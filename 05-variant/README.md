@@ -2,4 +2,4 @@
 
 Do two callsets describe the same change using different VCF records?
 
-The first case study for this module is in preparation. [Workflow documentation](https://lixiviant.ai/docs/modules/variant/)
+Published studies for this module will appear here. [Workflow documentation](https://lixiviant.ai/docs/modules/variant/)

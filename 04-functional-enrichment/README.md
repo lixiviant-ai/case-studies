@@ -2,4 +2,4 @@
 
 Which pathway findings hold across plausible gene mappings?
 
-The first case study for this module is in preparation. [Workflow documentation](https://lixiviant.ai/docs/modules/functional/)
+Published studies for this module will appear here. [Workflow documentation](https://lixiviant.ai/docs/modules/functional/)

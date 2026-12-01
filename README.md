@@ -1,6 +1,6 @@
 # Lixiviant case studies
 
-Reproducible comparisons of bioinformatics workflows. Each published study will pair a scientific question with a public dataset, a baseline analysis and a table readers can check. The first case studies are in preparation.
+Reproducible comparisons of bioinformatics workflows. Each published study pairs a scientific question with a public dataset, a baseline analysis and a table readers can check. The index is awaiting its first published study.
 
 ## Module index
 
@@ -26,4 +26,4 @@ Start with its README for the finding and its limits. `DATA_PROVENANCE.md` ident
 
 The [MIT license](LICENSE) covers the repository’s original scripts and their usage documentation. Dataset and third-party material rights are recorded separately with each study. Cite the original authors when reusing their work.
 
-[Study template](_template/) · [Contributing](CONTRIBUTING.md) · [Corrections](mailto:contact@lixiviant.ai)
+[Lixiviant Analyses](https://lixiviant.ai/analyses/) · [Study template](_template/) · [Contributing](CONTRIBUTING.md) · [Corrections](mailto:contact@lixiviant.ai)

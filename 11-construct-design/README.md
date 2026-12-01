@@ -2,4 +2,4 @@
 
 Which rows of a supplied sequence table satisfy the declared quality checks?
 
-The first case study for this module is in preparation. [Workflow documentation](https://lixiviant.ai/docs/modules/construct/)
+Published studies for this module will appear here. [Workflow documentation](https://lixiviant.ai/docs/modules/construct/)
