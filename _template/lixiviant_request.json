@@ -1,0 +1,8 @@
+{
+  "workflow": "<public workflow ID>",
+  "version": "<public workflow version>",
+  "inputs": {
+    "<input role>": "<logical filename in DATA_PROVENANCE.md>"
+  },
+  "options": {}
+}
