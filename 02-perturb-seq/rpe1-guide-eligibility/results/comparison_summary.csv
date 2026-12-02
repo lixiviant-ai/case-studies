@@ -1,0 +1,5 @@
+policy,method,file_cells,in_scope,outside_scope,retained,controls,TFAM,SLC1A5,observed_batches,TFAM_matched,SLC1A5_matched
+exclude,Independent Python,167119,16815,150304,0,0,0,0,0,0,0
+exclude,Lixiviant Screen,167119,16815,150304,0,0,0,0,0,0,0
+include,Independent Python,167119,16815,150304,16815,11485,3455,1875,56,56,50
+include,Lixiviant Screen,167119,16815,150304,16815,11485,3455,1875,56,56,50

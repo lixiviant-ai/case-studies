@@ -1,10 +1,10 @@
 # Lixiviant case studies
 
-Reproducible comparisons of bioinformatics workflows. Each published study pairs a scientific question with a public dataset, a baseline analysis and a table readers can check. The index is awaiting its first published study.
+Reproducible comparisons of bioinformatics workflows. Each published study pairs a scientific question with a public dataset, a baseline analysis and a table readers can check. The first study examines [guide eligibility in RPE1 Perturb-seq](02-perturb-seq/rpe1-guide-eligibility/).
 
 ## Module index
 
-These are questions the workflows can address. The module links lead to their documentation while the studies are being prepared.
+These are questions the workflows can address. The module links lead to their documentation.
 
 | Module folder | Example question | Workflow documentation |
 | --- | --- | --- |
