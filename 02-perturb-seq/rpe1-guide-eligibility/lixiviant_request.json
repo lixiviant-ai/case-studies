@@ -1,0 +1,10 @@
+{
+  "workflow": "perturb.analyze-screen.v1",
+  "version": "1",
+  "inputs": {
+    "screen.h5ad": "screen.h5ad",
+    "mapping.json": "mapping.json",
+    "request.json": "request-include.json"
+  },
+  "options": {}
+}
