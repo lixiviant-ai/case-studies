@@ -1,0 +1,8 @@
+{
+  "schema": "lixiviant.functional.enrichment-audit.request.v2",
+  "model": "hypergeometric-BH-independent-identifier-choices.v2",
+  "alpha": "1/20",
+  "audit_scope": "full_family",
+  "universe_mode": "fixed",
+  "compute_curation_minimum": false
+}
