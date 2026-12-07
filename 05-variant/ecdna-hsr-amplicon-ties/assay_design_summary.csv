@@ -1,0 +1,4 @@
+scenario,clinical_context,design_status,selected_assays,minimum_relative_cost
+viable_cells_menu,Viable dividing cells / cell lines (metaphase FISH available),OPTIMAL_DESIGN,obs_metaphase_fish,5
+frozen_biopsy_menu,Frozen tumor biopsy / PDX (no metaphase spreads),OPTIMAL_DESIGN,obs_crispr_catch_pfge,8
+sequencing_only_menu,Short-read + standard 20-50 kb long-read sequencing only,UNRESOLVABLE_WITH_MENU,,INFEASIBLE

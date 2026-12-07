@@ -1,0 +1,227 @@
+{
+  "schema": "metabocert.ir.augmented-network.draft.v0",
+  "network_id": "physiological_EMP_DILUTION",
+  "support_provenance": "USER_DECLARED",
+  "species": [
+    {
+      "id": "GLC"
+    },
+    {
+      "id": "ATP"
+    },
+    {
+      "id": "G6P"
+    },
+    {
+      "id": "ADP"
+    },
+    {
+      "id": "F6P"
+    },
+    {
+      "id": "FBP"
+    },
+    {
+      "id": "DHAP"
+    },
+    {
+      "id": "GAP"
+    },
+    {
+      "id": "NAD"
+    },
+    {
+      "id": "PI"
+    },
+    {
+      "id": "BPG"
+    },
+    {
+      "id": "NADH"
+    },
+    {
+      "id": "PG3"
+    },
+    {
+      "id": "PG2"
+    },
+    {
+      "id": "PEP"
+    },
+    {
+      "id": "PYR"
+    },
+    {
+      "id": "NADP"
+    },
+    {
+      "id": "PGL6"
+    },
+    {
+      "id": "NADPH"
+    },
+    {
+      "id": "PG6"
+    },
+    {
+      "id": "KDPG"
+    }
+  ],
+  "reactions": [
+    {
+      "id": "HK",
+      "reactants": {
+        "GLC": "1",
+        "ATP": "1"
+      },
+      "products": {
+        "G6P": "1",
+        "ADP": "1"
+      },
+      "standard_affinity_rt": "20400/2479"
+    },
+    {
+      "id": "PGI",
+      "reactants": {
+        "G6P": "1"
+      },
+      "products": {
+        "F6P": "1"
+      },
+      "standard_affinity_rt": "-2600/2479"
+    },
+    {
+      "id": "PFK",
+      "reactants": {
+        "F6P": "1",
+        "ATP": "1"
+      },
+      "products": {
+        "FBP": "1",
+        "ADP": "1"
+      },
+      "standard_affinity_rt": "17800/2479"
+    },
+    {
+      "id": "ALD",
+      "reactants": {
+        "FBP": "1"
+      },
+      "products": {
+        "DHAP": "1",
+        "GAP": "1"
+      },
+      "standard_affinity_rt": "-23200/2479"
+    },
+    {
+      "id": "TPI",
+      "reactants": {
+        "DHAP": "1"
+      },
+      "products": {
+        "GAP": "1"
+      },
+      "standard_affinity_rt": "-5600/2479"
+    },
+    {
+      "id": "GAPDH",
+      "reactants": {
+        "GAP": "1",
+        "NAD": "1",
+        "PI": "1"
+      },
+      "products": {
+        "BPG": "1",
+        "NADH": "1"
+      },
+      "standard_affinity_rt": "-1200/2479"
+    },
+    {
+      "id": "PGK",
+      "reactants": {
+        "BPG": "1",
+        "ADP": "1"
+      },
+      "products": {
+        "PG3": "1",
+        "ATP": "1"
+      },
+      "standard_affinity_rt": "19500/2479"
+    },
+    {
+      "id": "PGM",
+      "reactants": {
+        "PG3": "1"
+      },
+      "products": {
+        "PG2": "1"
+      },
+      "standard_affinity_rt": "-4500/2479"
+    },
+    {
+      "id": "ENO",
+      "reactants": {
+        "PG2": "1"
+      },
+      "products": {
+        "PEP": "1"
+      },
+      "standard_affinity_rt": "3800/2479"
+    },
+    {
+      "id": "PYK",
+      "reactants": {
+        "PEP": "1",
+        "ADP": "1"
+      },
+      "products": {
+        "PYR": "1",
+        "ATP": "1"
+      },
+      "standard_affinity_rt": "25000/2479"
+    },
+    {
+      "id": "G6PDH",
+      "reactants": {
+        "G6P": "1",
+        "NADP": "1"
+      },
+      "products": {
+        "PGL6": "1",
+        "NADPH": "1"
+      },
+      "standard_affinity_rt": "6800/2479"
+    },
+    {
+      "id": "PGL",
+      "reactants": {
+        "PGL6": "1"
+      },
+      "products": {
+        "PG6": "1"
+      },
+      "standard_affinity_rt": "25400/2479"
+    },
+    {
+      "id": "EDD",
+      "reactants": {
+        "PG6": "1"
+      },
+      "products": {
+        "KDPG": "1"
+      },
+      "standard_affinity_rt": "42800/2479"
+    },
+    {
+      "id": "EDA",
+      "reactants": {
+        "KDPG": "1"
+      },
+      "products": {
+        "PYR": "1",
+        "GAP": "1"
+      },
+      "standard_affinity_rt": "-16300/2479"
+    }
+  ]
+}

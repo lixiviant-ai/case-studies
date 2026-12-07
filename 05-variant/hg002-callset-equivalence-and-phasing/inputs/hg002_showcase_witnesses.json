@@ -1,0 +1,181 @@
+{
+  "assembly": "GRCh38",
+  "sample": "HG002 (NA24385)",
+  "part_a_exact_equivalent": [
+    {
+      "window_id": "W0422",
+      "gene": "PRKCG",
+      "chr": "chr19",
+      "start1": 53892727,
+      "end1": 53892817,
+      "ref_seq": "TCCTTCCCTCTGCCTCCCAGCATGCGCACACACACACACACACACACACACACACGCACACACACGCACACACCCCTCTCTCTCTATTCTT",
+      "deepvariant_records": [
+        {"pos": 53892754, "ref": "A", "alts": ["G"], "gt": "1/1"},
+        {"pos": 53892778, "ref": "A", "alts": ["G"], "gt": "1/1"},
+        {"pos": 53892782, "ref": "G", "alts": ["A"], "gt": "1/1"},
+        {"pos": 53892788, "ref": "A", "alts": ["G"], "gt": "1/1"},
+        {"pos": 53892792, "ref": "G", "alts": ["A"], "gt": "1/1"}
+      ],
+      "gatk4_records": [
+        {"pos": 53892752, "ref": "GCACA", "alts": ["G"], "gt": "1/1"},
+        {"pos": 53892758, "ref": "A", "alts": ["G"], "gt": "1/1"},
+        {"pos": 53892792, "ref": "G", "alts": ["GCACA"], "gt": "1/1"}
+      ],
+      "t2t_q100_records": [
+        {"chr": "chr19", "pos": 53892754, "ref": "A", "alts": ["G"], "gt": "1|1"},
+        {"chr": "chr19", "pos": 53892778, "ref": "A", "alts": ["G"], "gt": "1|1"},
+        {"chr": "chr19", "pos": 53892782, "ref": "G", "alts": ["A"], "gt": "1|1"},
+        {"chr": "chr19", "pos": 53892788, "ref": "A", "alts": ["G"], "gt": "1|1"},
+        {"chr": "chr19", "pos": 53892792, "ref": "G", "alts": ["A"], "gt": "1|1"}
+      ]
+    },
+    {
+      "window_id": "W0211",
+      "gene": "KMT2C",
+      "chr": "chr7",
+      "start1": 152307165,
+      "end1": 152307224,
+      "ref_seq": "GGAAAGAAGAGGAAGGAAGGAAAGAAGAGGGAGGAAGGAAGGAAGGAAGGAAGGAAGGAA",
+      "deepvariant_records": [
+        {"pos": 152307190, "ref": "AGAGG", "alts": ["A"], "gt": "1/1"},
+        {"pos": 152307195, "ref": "GAGGA", "alts": ["G"], "gt": "1/1"}
+      ],
+      "gatk4_records": [
+        {"pos": 152307191, "ref": "GAGGGAGGA", "alts": ["G"], "gt": "1/1"}
+      ],
+      "t2t_q100_records": [
+        {"chr": "chr7", "pos": 152307191, "ref": "GAGGGAGGA", "alts": ["G"], "gt": "1|1"}
+      ]
+    },
+    {
+      "window_id": "W0264",
+      "gene": "FXN",
+      "chr": "chr9",
+      "start1": 69037245,
+      "end1": 69037309,
+      "ref_seq": "GAAACCCAGTATCTACTAAAAAATACAAAAAAAAAAAAAAAAGAAGAAGAAGAAGAAGAAAATAA",
+      "deepvariant_records": [
+        {"pos": 69037270, "ref": "C", "alts": ["CAAA"], "gt": "0/1"},
+        {"pos": 69037284, "ref": "A", "alts": ["AAAGAAGAAG"], "gt": "1/1"}
+      ],
+      "gatk4_records": [
+        {"pos": 69037284, "ref": "A", "alts": ["AAAGAAGAAG", "AAAAAAGAAGAAG"], "gt": "1/2"}
+      ],
+      "t2t_q100_records": [
+        {"chr": "chr9", "pos": 69037284, "ref": "A", "alts": ["AAAGAAGAAG", "AAAAAAGAAGAAG"], "gt": "2|1"}
+      ]
+    }
+  ],
+  "part_a_native_subset_pkn3": {
+    "window_id": "W0266",
+    "gene": "PKN3",
+    "chr": "chr9",
+    "start1": 128716570,
+    "end1": 128716622,
+    "ref_seq": "CCCAGGCGACAGAGCAAGACTGTGTCTCAAAAAAAAAAAAAAAATGAAAAGAA",
+    "deepvariant_records": [
+      {"pos": 128716597, "ref": "C", "alts": ["T", "TA"], "gt": "1/2"}
+    ],
+    "gatk4_records": [
+      {"pos": 128716595, "ref": "C", "alts": ["CT"], "gt": "0/1"},
+      {"pos": 128716597, "ref": "C", "alts": ["T", "A"], "gt": "1/2"}
+    ],
+    "t2t_q100_records": [
+      {"chr": "chr9", "pos": 128716595, "ref": "C", "alts": ["CT"], "gt": "0|1"},
+      {"chr": "chr9", "pos": 128716597, "ref": "C", "alts": ["A", "T"], "gt": "2|1"}
+    ]
+  },
+  "part_a_strict_subset_dok7": {
+    "gene": "DOK7",
+    "chr": "chr4",
+    "start1": 3492850,
+    "end1": 3493400,
+    "ref_seq": "CTCGTCGTCAGCCAGCACGTCACAGGAGGGGCCTAGACCAGCAGCTGCCCAGGCCGCCGGGGAAGCCATGGTGGGTGCCTCAAGGCCACCCCCCAAGCCGCTGCGTCCGCGGCAGCTGCAGGAGGTTGGCCGCCAGAGCTCCTCGGACAGCGGCATCGCCACTGGCAGCCACTCCTCTTACTCCAGCAGCCTCTCGTCCTACGCGGGCAGCAGCCTGGACGTGTGGCGGGCCACAGATGAACTGGGCTCACTGCTCAGCCTGCCAGCAGCGGGGGCCCCCGAGCCCAGCCTGTGCACCTGCCTGCCCGGGACAGTCGAGTACCAGGTGCCCACCTCCCTGCGGGCCCACTATGACACACCACGCAGCCTTTGCCTGGCTCCTAGAGACCACAGCCCCCCCTCACAGGGCAGCCCCGGCAACAGTGCGGCCAGGGACTCAGGCGGCCAGACGTCCGCCGGGTGTCCCTCTGGCTGGCTGGGCACGAGACGGCGGGGCCTGGTGATGGAGGCCCCCCAGGGCAGCGAGGCCACACTGCCTGGCCCTGCCCCTG",
+    "whatshap_phased_records": [
+      {"pos": 3492873, "ref": "A", "alts": ["G"], "gt": "0|1", "ps": "3492016"},
+      {"pos": 3493099, "ref": "A", "alts": ["C"], "gt": "0|1", "ps": "3492016"},
+      {"pos": 3493120, "ref": "G", "alts": ["A"], "gt": "0|1", "ps": "3492016"},
+      {"pos": 3493171, "ref": "C", "alts": ["T"], "gt": "0|1", "ps": "3492016"},
+      {"pos": 3493368, "ref": "G", "alts": ["A"], "gt": "1|0", "ps": "3492016"}
+    ],
+    "unphased_records": [
+      {"pos": 3492873, "ref": "A", "alts": ["G"], "gt": "0/1", "ps": null},
+      {"pos": 3493099, "ref": "A", "alts": ["C"], "gt": "0/1", "ps": null},
+      {"pos": 3493120, "ref": "G", "alts": ["A"], "gt": "0/1", "ps": null},
+      {"pos": 3493171, "ref": "C", "alts": ["T"], "gt": "0/1", "ps": null},
+      {"pos": 3493368, "ref": "G", "alts": ["A"], "gt": "0/1", "ps": null}
+    ],
+    "t2t_q100_records": [
+      {"chr": "chr4", "pos": 3492873, "ref": "A", "alts": ["G"], "gt": "0|1"},
+      {"chr": "chr4", "pos": 3493099, "ref": "A", "alts": ["C"], "gt": "0|1"},
+      {"chr": "chr4", "pos": 3493120, "ref": "G", "alts": ["A"], "gt": "0|1"},
+      {"chr": "chr4", "pos": 3493171, "ref": "C", "alts": ["T"], "gt": "0|1"},
+      {"chr": "chr4", "pos": 3493368, "ref": "G", "alts": ["A"], "gt": "1|0"}
+    ]
+  },
+  "part_b_cis_trans_ties": [
+    {
+      "gene": "GALT",
+      "inheritance": "AR (classic galactosemia; Los Angeles D1 vs. Duarte D2 haplotype)",
+      "chr": "chr9",
+      "pos1": 34648421,
+      "ref1": "C",
+      "alt1": "T",
+      "hgvs1": "NM_000155.4:c.652C>T (p.Leu218=)",
+      "pos2": 34649445,
+      "ref2": "A",
+      "alt2": "G",
+      "hgvs2": "NM_000155.4:c.940A>G (p.Asn314Asp)",
+      "dist_bp": 1024,
+      "short_read_bridging_molecules": 0,
+      "short_read_mec_cis": 0,
+      "short_read_mec_trans": 0,
+      "selected_amplicon_window": "chr9:34,648,321-34,649,545 (1.2 kb long-PCR)",
+      "pacbio_hifi_spanning_reads": 46,
+      "pacbio_hifi_haplotype_counts": {"11": 21, "00": 25},
+      "t2t_q100_truth_phase": "CIS"
+    },
+    {
+      "gene": "ZNF469",
+      "inheritance": "AR (brittle cornea syndrome 1; double missense)",
+      "chr": "chr16",
+      "pos1": 88435563,
+      "ref1": "T",
+      "alt1": "A",
+      "hgvs1": "NM_001367624.2:c.8093T>A (p.Leu2698Gln)",
+      "pos2": 88437795,
+      "ref2": "G",
+      "alt2": "C",
+      "hgvs2": "NM_001367624.2:c.10325G>C (p.Arg3442Thr)",
+      "dist_bp": 2232,
+      "short_read_bridging_molecules": 0,
+      "short_read_mec_cis": 0,
+      "short_read_mec_trans": 0,
+      "selected_amplicon_window": "chr16:88,434,526-88,437,895 (3.4 kb long-PCR; part of 5-het gene plan)",
+      "pacbio_hifi_spanning_reads": 23,
+      "pacbio_hifi_haplotype_counts": {"10": 13, "01": 10},
+      "t2t_q100_truth_phase": "TRANS"
+    },
+    {
+      "gene": "ECHS1",
+      "inheritance": "AR (mitochondrial ECHS1 deficiency; double missense)",
+      "chr": "chr10",
+      "pos1": 133370622,
+      "ref1": "G",
+      "alt1": "A",
+      "hgvs1": "NM_004092.4:c.224C>T (p.Thr75Ile)",
+      "pos2": 133373302,
+      "ref2": "A",
+      "alt2": "G",
+      "hgvs2": "NM_004092.4:c.32T>C (p.Val11Ala)",
+      "dist_bp": 2680,
+      "short_read_bridging_molecules": 0,
+      "short_read_mec_cis": 0,
+      "short_read_mec_trans": 0,
+      "selected_amplicon_window": "chr10:133,370,522-133,373,402 (2.9 kb long-PCR)",
+      "pacbio_hifi_spanning_reads": 15,
+      "pacbio_hifi_haplotype_counts": {"00": 10, "11": 5},
+      "t2t_q100_truth_phase": "CIS"
+    }
+  ]
+}
