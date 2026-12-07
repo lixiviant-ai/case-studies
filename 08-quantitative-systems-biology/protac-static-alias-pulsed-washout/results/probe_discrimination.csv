@@ -1,0 +1,5 @@
+probe,ordering,declared_low,declared_high,comparison_low,comparison_high,strict_separation_margin,worst_case_fold_ratio,units
+frozen_target_washout,declared_higher,0.047486,0.138431,0.006609,0.019627,0.027859,2.42,catalytic events per loaded ligase
+frozen_target_ternary_washout,declared_higher,0.122922,0.306571,0.017124,0.043515,0.079407,2.82,catalytic events per initial ternary complex
+baseline_pulse_onset,overlaps,0.000000,0.000000,0.000000,0.000000,0.000000,overlap,target concentration per squared input time unit
+calibrated_e3_competition,overlaps,0.039217,0.126667,0.032331,0.088164,0.000000,overlap,target concentration divided by baseline target concentration

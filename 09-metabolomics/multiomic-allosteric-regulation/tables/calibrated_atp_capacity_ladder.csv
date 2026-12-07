@@ -1,0 +1,10 @@
+target_atp_nmol_gDW_s,target_atp_mmol_gDW_h,optimistic_possible,adaptive_robust,single_plan_committed
+7000,25.20,Met,Met,Met
+8400,30.24,Met,Met,Met
+8450,30.42,Met,Met,Excluded
+10000,36.00,Met,Met,Excluded
+11350,40.86,Met,Met,Excluded
+11400,41.04,Met,Excluded,Excluded
+13000,46.80,Met,Excluded,Excluded
+15250,54.90,Met,Excluded,Excluded
+15300,55.08,Excluded,Excluded,Excluded

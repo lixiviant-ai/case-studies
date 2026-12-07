@@ -1,0 +1,25 @@
+reaction_id,enzyme_genes,reaction_name,simmer_called_regulated,condition_pair,proteomics_log2_95ci_lo,proteomics_log2_95ci_hi,max_passive_metabolite_gain_log2_95ci_lo,max_passive_metabolite_gain_log2_95ci_hi,fluxomics_log2_95ci_lo,fluxomics_log2_95ci_hi,unexplained_shortfall_log2,unexplained_fold_lb,pair_proteomics_metabolomics,pair_proteomics_fluxomics,pair_metabolomics_fluxomics,joint_3assay_verdict,hidden_3way_contradiction
+r_0005,GSC2/FKS1,"1,3-beta-glucan synthase",No,N0.05 -> P0.30,-0.519,0.761,-1.706,0.000,3.308,3.445,2.547,5.84,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0042,ARO3/ARO4,3-deoxy-D-arabino-heptulosonate 7-phosphate synthetase,Yes,C0.05 -> P0.30,-0.485,0.669,-10.339,0.154,2.816,2.818,1.993,3.98,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0097,ILV2/ILV6,acetolactate synthase,Yes,N0.05 -> C0.30,-0.194,0.739,-4.602,1.986,2.893,2.905,0.168,1.12,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0115,"ARG5,6",acetylglutamate kinase,No,C0.05 -> N0.30,0.196,0.747,-8.304,0.791,2.759,2.763,1.222,2.33,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0195,TPS1/TPS2/TPS3/TSL1,"alpha,alpha-trehalose-phosphate synthase (UDP-forming)",Yes,C0.30 -> N0.30,-1.404,0.341,-4.835,0.000,0.447,0.477,0.106,1.08,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0208,ARG1,argininosuccinate synthase,No,N0.30 -> P0.05,-0.917,-0.635,-10.948,1.218,-1.772,-1.614,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0215,HOM3,aspartate kinase,Yes,C0.05 -> P0.30,-0.061,0.449,-2.604,3.524,2.856,2.860,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0250,CPA2/CPA1/YJL130C,carbamoyl-phosphate synthase (glutamine-hydrolysing),No,C0.05 -> C0.30,-0.263,1.897,-3.241,3.256,3.141,3.144,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0468,PRO1,glutamate 5-kinase,Yes,C0.30 -> P0.30,-0.764,1.894,-4.928,0.648,0.188,0.191,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0471,GDH1/GDH3,glutamate dehydrogenase (NADP),Yes,N0.05 -> P0.30,0.296,0.689,-3.864,0.000,3.219,3.230,2.530,5.78,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0476,GLN1,glutamine synthetase,No,N0.05 -> P0.30,-0.462,0.015,-3.819,3.431,3.583,3.600,0.137,1.10,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0548,THR1,homoserine kinase,No,C0.05 -> P0.30,-2.027,1.408,-4.066,2.183,2.935,2.938,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0658,IDH2/IDH1,isocitrate dehydrogenase (NAD+),No,C0.05 -> N0.30,-0.286,0.614,-7.385,0.378,2.834,2.891,1.842,3.59,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0718,MAE1,malic enzyme (NAD),Yes,N0.05 -> P0.30,0.973,1.774,-4.304,0.775,3.401,3.419,0.851,1.80,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0816,ARG3,ornithine carbamoyltransferase,Yes,P0.05 -> C0.30,-1.552,-0.972,-1.202,3.619,1.790,1.848,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0886,PFK1/PFK2,phosphofructokinase,Yes,C0.05 -> N0.30,0.360,0.743,-5.005,2.305,5.375,6.200,2.327,5.02,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0891,SER33/SER3,phosphoglycerate dehydrogenase,Yes,C0.05 -> P0.30,0.945,1.787,-9.842,0.333,2.576,2.832,0.457,1.37,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0916,PRS3/PRS1/YOL061W/YBL068W/YER099C,phosphoribosylpyrophosphate synthetase,No,N0.05 -> P0.05,-1.934,5.131,-8.216,0.404,0.353,0.457,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0959,PDC5/PDC6/PDC1,pyruvate decarboxylase,Yes,C0.05 -> P0.30,0.306,1.374,-0.295,3.145,8.198,8.225,3.680,12.82,Consistent,Consistent,Consistent,Contradictory,Yes
+r_0961,PDB1/PDA1/YFL018C/YGR193C/YNL071W,pyruvate dehydrogenase,No,N0.05 -> N0.30,-1.918,0.984,-3.120,3.600,3.762,6.371,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_0962,PYK2/CDC19,pyruvate kinase,Yes,C0.05 -> N0.30,0.937,1.396,-4.581,0.865,5.049,5.196,2.788,6.90,Consistent,Consistent,Consistent,Contradictory,Yes
+r_1051,TPS1/TPS2/TPS3/TSL1,trehalose-phosphatase,Yes,P0.05 -> P0.30,-2.285,-0.893,-1.351,0.909,0.235,0.253,0.219,1.16,Consistent,Consistent,Consistent,Contradictory,Yes
+r_1838,LYS21/LYS20,homocitrate synthase,Yes,N0.05 -> N0.30,0.110,1.291,-3.384,1.423,2.400,2.411,0.000,1.00,Consistent,Consistent,Consistent,Consistent,No
+r_4040,VTC3/YJL012C/VTC2,polyphosphate kinase,No,P0.05 -> N0.30,-2.354,-0.688,-0.621,3.379,4.882,4.911,2.191,4.57,Consistent,Consistent,Consistent,Contradictory,Yes

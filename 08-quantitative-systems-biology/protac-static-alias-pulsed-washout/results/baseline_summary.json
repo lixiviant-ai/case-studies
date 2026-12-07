@@ -1,0 +1,31 @@
+{
+  "model_a_midpoint": {
+    "d_star_nM": 31.464265445104548,
+    "Dmax_pct": 94.82868167911566,
+    "nadir_remaining_pct": 5.1713183208843345,
+    "DC50_nM": 0.17648662680994676,
+    "Hook50_nM": 5609.490180039857
+  },
+  "model_b_midpoint": {
+    "d_star_nM": 31.464265445104548,
+    "Dmax_pct": 94.82868167911566,
+    "nadir_remaining_pct": 5.1713183208843345,
+    "DC50_nM": 0.17648662680994676,
+    "Hook50_nM": 5609.490180039857
+  },
+  "max_abs_diff_midpoint_1000_doses": 0.0,
+  "max_abs_diff_200_paired_draws": 0.0,
+  "four_pl_dc50_nM_model_a": 0.16115885423172935,
+  "four_pl_dc50_nM_model_b": 0.16115885423172935,
+  "four_pl_dmax_pct_model_a": 95.51766741759323,
+  "four_pl_dmax_pct_model_b": 95.51766741759323,
+  "fisher_jacobian_singular_values": [
+    2.8141898369659013,
+    2.2688106897866876e-10,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "fisher_effective_rank_tol_1e8": 1,
+  "reciprocal_ridge_sensitivity_norm": 2.4848360797099033e-10
+}

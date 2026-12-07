@@ -1,0 +1,71 @@
+{
+  "schema": "perturb.stationary-composition.request.v1",
+  "model": "disjoint_single_source_additive_ctmc",
+  "states": [
+    "Progenitor_G1",
+    "Progenitor_S",
+    "Progenitor_G2M_Early",
+    "Primed_Baseline",
+    "Erythroid_Early",
+    "G1_Arrest_Diff",
+    "Progenitor_G2M_Mitotic",
+    "Granulocytic_MAPK",
+    "Immediate_Early_Stress",
+    "Erythroid_KLF1",
+    "SET_Erythroid",
+    "TBX_Program"
+  ],
+  "baseline": [
+    "2778/11867",
+    "2545/11867",
+    "1759/11867",
+    "1739/11867",
+    "731/11867",
+    "443/11867",
+    "1499/11867",
+    "97/11867",
+    "223/11867",
+    "38/11867",
+    "7/11867",
+    "8/11867"
+  ],
+  "guides": [
+    {
+      "source": 1,
+      "law": [
+        "37/242",
+        "9/121",
+        "1/11",
+        "10/121",
+        "20/121",
+        "75/242",
+        "7/121",
+        "2/121",
+        "9/242",
+        "1/242",
+        "1/242",
+        "1/242"
+      ]
+    },
+    {
+      "source": 1,
+      "law": [
+        "46/281",
+        "34/281",
+        "69/562",
+        "49/562",
+        "41/281",
+        "141/562",
+        "21/281",
+        "7/562",
+        "3/281",
+        "3/562",
+        "1/562",
+        "1/281"
+      ]
+    }
+  ],
+  "law_assurance": {
+    "kind": "exact_population"
+  }
+}

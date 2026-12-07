@@ -1,0 +1,423 @@
+{
+  "forced_allostery_95ci_irreversible": {
+    "Pdc1_pyruvate_decarboxylase": {
+      "rxn_id": "r_0959",
+      "pair": [
+        "C0.05",
+        "P0.30"
+      ],
+      "proteomics_delta_log2_95ci": [
+        0.306,
+        1.374
+      ],
+      "passive_metabolite_gain_log2_95ci": [
+        -0.295,
+        3.145
+      ],
+      "fluxomics_delta_log2_95ci": [
+        8.198,
+        8.225
+      ]
+    },
+    "Cdc19_pyruvate_kinase": {
+      "rxn_id": "r_0962",
+      "pair": [
+        "C0.05",
+        "N0.30"
+      ],
+      "proteomics_delta_log2_95ci": [
+        0.937,
+        1.396
+      ],
+      "passive_metabolite_gain_log2_95ci": [
+        -4.581,
+        0.865
+      ],
+      "fluxomics_delta_log2_95ci": [
+        5.049,
+        5.196
+      ]
+    },
+    "Pfk1_Pfk2_phosphofructokinase": {
+      "rxn_id": "r_0886",
+      "pair": [
+        "C0.05",
+        "N0.30"
+      ],
+      "proteomics_delta_log2_95ci": [
+        0.36,
+        0.743
+      ],
+      "passive_metabolite_gain_log2_95ci": [
+        -5.005,
+        2.305
+      ],
+      "fluxomics_delta_log2_95ci": [
+        5.375,
+        6.2
+      ]
+    },
+    "Idh1_Idh2_isocitrate_dehydrogenase": {
+      "rxn_id": "r_0658",
+      "pair": [
+        "C0.05",
+        "N0.30"
+      ],
+      "proteomics_delta_log2_95ci": [
+        -0.286,
+        0.614
+      ],
+      "passive_metabolite_gain_log2_95ci": [
+        -7.385,
+        0.378
+      ],
+      "fluxomics_delta_log2_95ci": [
+        2.834,
+        2.891
+      ]
+    }
+  },
+  "fum1_reversible_mm_6cond_witness_95ci": {
+    "rxn_id": "r_0451",
+    "enzyme": "Fum1 (fumarase)",
+    "substrate": "fumarate",
+    "product": "(S)-malate",
+    "params": {
+      "kcat": 0.00224091,
+      "Ks": 0.0001190603,
+      "Kp": 0.0012189205,
+      "Keq": 26.73345896
+    },
+    "conditions": [
+      {
+        "condition": "C0.05",
+        "flux_interval": [
+          0.0001483,
+          0.0001489
+        ],
+        "e_log2_95ci": [
+          0.52048,
+          0.78863
+        ],
+        "e_star_log2": 0.56701,
+        "s_log2_95ci": [
+          -13.65933,
+          -12.67151
+        ],
+        "s_star_log2": -13.01279,
+        "p_log2_95ci": [
+          -9.20595,
+          -7.06714
+        ],
+        "p_star_log2": -8.56597,
+        "v_pred": 0.0001487
+      },
+      {
+        "condition": "C0.30",
+        "flux_interval": [
+          0.0001406,
+          0.0001407
+        ],
+        "e_log2_95ci": [
+          0.05569,
+          0.32419
+        ],
+        "e_star_log2": 0.05703,
+        "s_log2_95ci": [
+          -13.90335,
+          -11.24786
+        ],
+        "s_star_log2": -13.59068,
+        "p_log2_95ci": [
+          -9.82022,
+          -8.2963
+        ],
+        "p_star_log2": -9.2938,
+        "v_pred": 0.0001406
+      },
+      {
+        "condition": "N0.05",
+        "flux_interval": [
+          6e-06,
+          8.14e-05
+        ],
+        "e_log2_95ci": [
+          -0.34219,
+          -0.03034
+        ],
+        "e_star_log2": -0.34219,
+        "s_log2_95ci": [
+          -10.54446,
+          -9.48757
+        ],
+        "s_star_log2": -10.54446,
+        "p_log2_95ci": [
+          -6.96779,
+          -6.04796
+        ],
+        "p_star_log2": -6.04796,
+        "v_pred": 8.13e-05
+      },
+      {
+        "condition": "N0.30",
+        "flux_interval": [
+          0.0011522,
+          0.0011606
+        ],
+        "e_log2_95ci": [
+          -0.40042,
+          -0.11692
+        ],
+        "e_star_log2": -0.25267,
+        "s_log2_95ci": [
+          -11.00927,
+          -9.67828
+        ],
+        "s_star_log2": -9.73619,
+        "p_log2_95ci": [
+          -8.06989,
+          -7.06363
+        ],
+        "p_star_log2": -8.02271,
+        "v_pred": 0.0011605
+      },
+      {
+        "condition": "P0.05",
+        "flux_interval": [
+          9e-06,
+          8.94e-05
+        ],
+        "e_log2_95ci": [
+          -0.13769,
+          0.16111
+        ],
+        "e_star_log2": -0.06498,
+        "s_log2_95ci": [
+          -13.36565,
+          -12.43513
+        ],
+        "s_star_log2": -12.74384,
+        "p_log2_95ci": [
+          -8.42323,
+          -7.42311
+        ],
+        "p_star_log2": -8.12274,
+        "v_pred": 4.03e-05
+      },
+      {
+        "condition": "P0.30",
+        "flux_interval": [
+          0.0003729,
+          0.0003759
+        ],
+        "e_log2_95ci": [
+          -0.24663,
+          0.12653
+        ],
+        "e_star_log2": 0.12653,
+        "s_log2_95ci": [
+          -13.01792,
+          -12.10837
+        ],
+        "s_star_log2": -12.10837,
+        "p_log2_95ci": [
+          -8.23731,
+          -7.48714
+        ],
+        "p_star_log2": -8.23731,
+        "v_pred": 0.0003748
+      }
+    ]
+  },
+  "hackett_cross_modal_3way_contradictions_95ci": {
+    "Pdc1_pyruvate_decarboxylase": {
+      "rxn_id": "r_0959",
+      "pair": [
+        "C0.05",
+        "P0.30"
+      ],
+      "de_95ci": [
+        0.306,
+        1.374
+      ],
+      "dm_95ci": [
+        -0.295,
+        3.145
+      ],
+      "dv_95ci": [
+        8.198,
+        8.225
+      ],
+      "physiological_ceilings_log2": {
+        "e_cap": 8,
+        "m_lo_cap": -12,
+        "m_hi_cap": 9
+      },
+      "pair_witnesses_de_dm_dv": {
+        "Proteomics_Metabolomics": [
+          1.374,
+          3.145,
+          4.517
+        ],
+        "Proteomics_Fluxomics": [
+          1.374,
+          6.826,
+          8.198
+        ],
+        "Metabolomics_Fluxomics": [
+          5.055,
+          3.145,
+          8.198
+        ]
+      }
+    },
+    "Cdc19_pyruvate_kinase": {
+      "rxn_id": "r_0962",
+      "pair": [
+        "C0.05",
+        "N0.30"
+      ],
+      "de_95ci": [
+        0.937,
+        1.396
+      ],
+      "dm_95ci": [
+        -4.581,
+        0.865
+      ],
+      "dv_95ci": [
+        5.049,
+        5.196
+      ],
+      "physiological_ceilings_log2": {
+        "e_cap": 8,
+        "m_lo_cap": -12,
+        "m_hi_cap": 9
+      },
+      "pair_witnesses_de_dm_dv": {
+        "Proteomics_Metabolomics": [
+          1.396,
+          0.865,
+          2.259
+        ],
+        "Proteomics_Fluxomics": [
+          1.396,
+          3.655,
+          5.049
+        ],
+        "Metabolomics_Fluxomics": [
+          4.186,
+          0.865,
+          5.049
+        ]
+      }
+    },
+    "Pfk1_Pfk2_phosphofructokinase": {
+      "rxn_id": "r_0886",
+      "pair": [
+        "C0.05",
+        "N0.30"
+      ],
+      "de_95ci": [
+        0.36,
+        0.743
+      ],
+      "dm_95ci": [
+        -5.005,
+        2.305
+      ],
+      "dv_95ci": [
+        5.375,
+        6.2
+      ],
+      "physiological_ceilings_log2": {
+        "e_cap": 8,
+        "m_lo_cap": -12,
+        "m_hi_cap": 9
+      },
+      "pair_witnesses_de_dm_dv": {
+        "Proteomics_Metabolomics": [
+          0.743,
+          2.305,
+          3.046
+        ],
+        "Proteomics_Fluxomics": [
+          0.743,
+          4.634,
+          5.375
+        ],
+        "Metabolomics_Fluxomics": [
+          3.072,
+          2.305,
+          5.375
+        ]
+      }
+    },
+    "Idh1_Idh2_isocitrate_dehydrogenase": {
+      "rxn_id": "r_0658",
+      "pair": [
+        "C0.05",
+        "N0.30"
+      ],
+      "de_95ci": [
+        -0.286,
+        0.614
+      ],
+      "dm_95ci": [
+        -7.385,
+        0.378
+      ],
+      "dv_95ci": [
+        2.834,
+        2.891
+      ],
+      "physiological_ceilings_log2": {
+        "e_cap": 8,
+        "m_lo_cap": -12,
+        "m_hi_cap": 9
+      },
+      "pair_witnesses_de_dm_dv": {
+        "Proteomics_Metabolomics": [
+          0.614,
+          0.378,
+          0.99
+        ],
+        "Proteomics_Fluxomics": [
+          0.614,
+          2.222,
+          2.834
+        ],
+        "Metabolomics_Fluxomics": [
+          2.458,
+          0.378,
+          2.834
+        ]
+      }
+    }
+  },
+  "shen_calibrated_atp_capacity_d028": {
+    "inventories_nmol_gDW": {
+      "C4": {
+        "CDC19": 154.2,
+        "ATPS_m": 9.57
+      },
+      "P4": {
+        "CDC19": 312.0,
+        "ATPS_m": 3.73
+      },
+      "N4": {
+        "CDC19": 258.4,
+        "ATPS_m": 3.6
+      }
+    },
+    "turnovers_per_s": {
+      "CDC19": 43.0,
+      "ATPS_m": 495.0
+    },
+    "expected_ceilings_mmol_gDW_h": {
+      "optimistic_possible": 54.94,
+      "adaptive_robust": 40.92,
+      "single_plan_committed": 30.29
+    }
+  }
+}

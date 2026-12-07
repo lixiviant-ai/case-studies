@@ -1,0 +1,6 @@
+entrywise_radius,rational_radius,distinct_pairs_total,pairs_band_closed,pairs_with_resolved_sign,resolved_state_directions,total_state_directions,approx_cells_per_guide_1se,approx_cells_per_guide_95ci
+0.050,50/1000,47,9,0,0,564,100,385
+0.040,40/1000,47,24,0,0,564,157,601
+0.030,30/1000,47,42,2,2,564,278,1068
+0.020,20/1000,47,47,22,36,564,625,2401
+0.010,10/1000,47,47,43,230,564,2500,9604
