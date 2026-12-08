@@ -1,0 +1,8 @@
+reactome_id,pathway_name,pathway_genes_in_universe,perseus_pass_seeds_of_100,min_bh_q_across_100_seeds,max_bh_q_across_100_seeds,seed_0_significant,seed_3_significant,invariant_core_167_bh_q,invariant_core_167_significant
+R-HSA-611105,Respiratory electron transport,42,35,0.001,1.0,No,Yes,0.2767,No
+R-HSA-1428517,Aerobic respiration and respiratory electron transport,82,22,0.0024,1.0,No,Yes,0.4454,No
+R-HSA-6799198,Complex I biogenesis,14,10,0.0035,1.0,No,Yes,0.8458,No
+R-HSA-77289,Mitochondrial Fatty Acid Beta-Oxidation,13,4,0.0258,1.0,No,No,0.4454,No
+R-HSA-8978868,Fatty acid metabolism,42,3,0.0396,1.0,No,No,0.7249,No
+R-HSA-1834941,STING mediated induction of host immune responses,7,1,0.028,1.0,No,No,0.2767,No
+R-HSA-77286,mitochondrial fatty acid beta-oxidation of saturated fatty acids,6,1,0.0458,1.0,No,No,0.7249,No

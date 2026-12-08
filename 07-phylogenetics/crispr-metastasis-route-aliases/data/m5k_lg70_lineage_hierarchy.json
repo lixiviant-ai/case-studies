@@ -1,0 +1,48 @@
+{
+  "cells": [
+    "Liv.TTAGTTCTCGCCGTGA-1",
+    "RL_c8_10",
+    "LL.CTACGTCGTGGTCTCG-1",
+    "M1.GGTGCGTCATCGATTG-1",
+    "M1.CAAGTTGCATGTCCTC-1",
+    "RL_c55_6",
+    "LL.GAACATCAGCCCTAAT-1",
+    "LL_c80_24",
+    "RL_c151_3"
+  ],
+  "clades": [
+    [
+      "LL.CTACGTCGTGGTCTCG-1",
+      "M1.GGTGCGTCATCGATTG-1"
+    ],
+    [
+      "RL_c55_6",
+      "LL.GAACATCAGCCCTAAT-1"
+    ],
+    [
+      "M1.CAAGTTGCATGTCCTC-1",
+      "RL_c55_6",
+      "LL.GAACATCAGCCCTAAT-1"
+    ],
+    [
+      "RL_c8_10",
+      "LL.CTACGTCGTGGTCTCG-1",
+      "M1.GGTGCGTCATCGATTG-1",
+      "M1.CAAGTTGCATGTCCTC-1",
+      "RL_c55_6",
+      "LL.GAACATCAGCCCTAAT-1",
+      "LL_c80_24"
+    ]
+  ],
+  "organ_labels": {
+    "Liv.TTAGTTCTCGCCGTGA-1": "Liv",
+    "RL_c8_10": "RL",
+    "LL.CTACGTCGTGGTCTCG-1": "LL",
+    "M1.GGTGCGTCATCGATTG-1": "M",
+    "M1.CAAGTTGCATGTCCTC-1": "M",
+    "RL_c55_6": "RL",
+    "LL.GAACATCAGCCCTAAT-1": "LL",
+    "LL_c80_24": "LL",
+    "RL_c151_3": "RL"
+  }
+}

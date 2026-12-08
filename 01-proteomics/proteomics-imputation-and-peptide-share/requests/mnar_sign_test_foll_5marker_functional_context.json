@@ -1,0 +1,39 @@
+{
+  "schema": "lixiviant.proteomics.functional-context.v1",
+  "taxon_id": 9606,
+  "input_namespace": "HGNC_SYMBOL",
+  "mapping_reference_sha256": "42baa724297e2d98f4afef9deda3a8004984e5cadee34ba3f7aca61095800f5b",
+  "context_evidence_sha256": "42baa724297e2d98f4afef9deda3a8004984e5cadee34ba3f7aca61095800f5b",
+  "mapping": [
+    {
+      "protein_id": "sp|P0DJI8|SAA1_HUMAN",
+      "gene_ids": [
+        "SAA1"
+      ]
+    },
+    {
+      "protein_id": "sp|P02741|CRP_HUMAN",
+      "gene_ids": [
+        "CRP"
+      ]
+    },
+    {
+      "protein_id": "sp|P19957|ELAF_HUMAN",
+      "gene_ids": [
+        "PI3"
+      ]
+    },
+    {
+      "protein_id": "sp|P35625|TIMP3_HUMAN",
+      "gene_ids": [
+        "TIMP3"
+      ]
+    },
+    {
+      "protein_id": "sp|Q02388|CO7A1_HUMAN",
+      "gene_ids": [
+        "COL7A1"
+      ]
+    }
+  ]
+}

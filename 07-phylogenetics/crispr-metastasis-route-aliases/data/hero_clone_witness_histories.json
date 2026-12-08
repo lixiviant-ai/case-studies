@@ -1,0 +1,1701 @@
+{
+  "m5k_lg70": {
+    "clone_id": "m5k_lg70",
+    "primary_site": "LL",
+    "L_star": 6,
+    "feature_tested": "metastasis_to_metastasis",
+    "status": "WITHIN_BUDGET_ALIAS",
+    "v0_without_feature": 6,
+    "v1_with_feature": 6,
+    "hierarchy": {
+      "cells": [
+        "Liv.TTAGTTCTCGCCGTGA-1",
+        "RL_c8_10",
+        "LL.CTACGTCGTGGTCTCG-1",
+        "M1.GGTGCGTCATCGATTG-1",
+        "M1.CAAGTTGCATGTCCTC-1",
+        "RL_c55_6",
+        "LL.GAACATCAGCCCTAAT-1",
+        "LL_c80_24",
+        "RL_c151_3"
+      ],
+      "clades": [
+        [
+          "LL.CTACGTCGTGGTCTCG-1",
+          "M1.GGTGCGTCATCGATTG-1"
+        ],
+        [
+          "RL_c55_6",
+          "LL.GAACATCAGCCCTAAT-1"
+        ],
+        [
+          "M1.CAAGTTGCATGTCCTC-1",
+          "RL_c55_6",
+          "LL.GAACATCAGCCCTAAT-1"
+        ],
+        [
+          "RL_c8_10",
+          "LL.CTACGTCGTGGTCTCG-1",
+          "M1.GGTGCGTCATCGATTG-1",
+          "M1.CAAGTTGCATGTCCTC-1",
+          "RL_c55_6",
+          "LL.GAACATCAGCCCTAAT-1",
+          "LL_c80_24"
+        ]
+      ],
+      "organ_labels": {
+        "Liv.TTAGTTCTCGCCGTGA-1": "Liv",
+        "RL_c8_10": "RL",
+        "LL.CTACGTCGTGGTCTCG-1": "LL",
+        "M1.GGTGCGTCATCGATTG-1": "M",
+        "M1.CAAGTTGCATGTCCTC-1": "M",
+        "RL_c55_6": "RL",
+        "LL.GAACATCAGCCCTAAT-1": "LL",
+        "LL_c80_24": "LL",
+        "RL_c151_3": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: Parallel Primary Seeding (0 met-to-met edges, L*=6)",
+      "root": 16,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RL_c151_3",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "Liv.TTAGTTCTCGCCGTGA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 2,
+          "leaf": "RL_c8_10",
+          "organ": "RL"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c80_24",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "M1.GGTGCGTCATCGATTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "leaf": "LL.CTACGTCGTGGTCTCG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            4,
+            5
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "leaf": "M1.CAAGTTGCATGTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "RL_c55_6",
+          "organ": "RL"
+        },
+        {
+          "id": 9,
+          "leaf": "LL.GAACATCAGCCCTAAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 10,
+          "children": [
+            8,
+            9
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "children": [
+            7,
+            10
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            6,
+            11
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            3,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            2,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            1,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            0,
+            15
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: Liver-to-Right-Lung Cascade (Liv->RL, L*=6)",
+      "root": 16,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RL_c151_3",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "Liv.TTAGTTCTCGCCGTGA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 2,
+          "children": [
+            0,
+            1
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 3,
+          "leaf": "RL_c8_10",
+          "organ": "RL"
+        },
+        {
+          "id": 4,
+          "leaf": "LL_c80_24",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "leaf": "M1.GGTGCGTCATCGATTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "LL.CTACGTCGTGGTCTCG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "children": [
+            5,
+            6
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.CAAGTTGCATGTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "RL_c55_6",
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "leaf": "LL.GAACATCAGCCCTAAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "children": [
+            9,
+            10
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            8,
+            11
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            7,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            4,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            3,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            2,
+            15
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg95": {
+    "clone_id": "m5k_lg95",
+    "primary_site": "LL",
+    "L_star": 5,
+    "feature_tested": "metastasis_to_metastasis",
+    "status": "WITHIN_BUDGET_ALIAS",
+    "v0_without_feature": 5,
+    "v1_with_feature": 5,
+    "hierarchy": {
+      "cells": [
+        "LL_c2_3",
+        "LL_c15_2",
+        "M1.TTAACTCGTAGCGTCC-1",
+        "LL_c26_4",
+        "LL_c40_2",
+        "M_c46_3",
+        "LL.GCGCAACAGGTAGCTG-1",
+        "RL_c60_2",
+        "RL_c68_2",
+        "RE.GAATGAAAGATGTCGG-1",
+        "LL_c78_4",
+        "LL_c90_3"
+      ],
+      "clades": [
+        [
+          "M1.TTAACTCGTAGCGTCC-1",
+          "LL_c26_4",
+          "LL_c40_2"
+        ],
+        [
+          "LL_c2_3",
+          "LL_c15_2",
+          "M1.TTAACTCGTAGCGTCC-1",
+          "LL_c26_4",
+          "LL_c40_2"
+        ],
+        [
+          "LL.GCGCAACAGGTAGCTG-1",
+          "RL_c60_2"
+        ],
+        [
+          "M_c46_3",
+          "LL.GCGCAACAGGTAGCTG-1",
+          "RL_c60_2"
+        ],
+        [
+          "RE.GAATGAAAGATGTCGG-1",
+          "LL_c78_4"
+        ],
+        [
+          "RE.GAATGAAAGATGTCGG-1",
+          "LL_c78_4",
+          "LL_c90_3"
+        ],
+        [
+          "M_c46_3",
+          "LL.GCGCAACAGGTAGCTG-1",
+          "RL_c60_2",
+          "RL_c68_2",
+          "RE.GAATGAAAGATGTCGG-1",
+          "LL_c78_4",
+          "LL_c90_3"
+        ]
+      ],
+      "organ_labels": {
+        "LL_c2_3": "LL",
+        "LL_c15_2": "LL",
+        "M1.TTAACTCGTAGCGTCC-1": "M",
+        "LL_c26_4": "LL",
+        "LL_c40_2": "LL",
+        "M_c46_3": "M",
+        "LL.GCGCAACAGGTAGCTG-1": "LL",
+        "RL_c60_2": "RL",
+        "RL_c68_2": "RL",
+        "RE.GAATGAAAGATGTCGG-1": "RL",
+        "LL_c78_4": "LL",
+        "LL_c90_3": "LL"
+      }
+    },
+    "history_without": {
+      "label": "History A: Parallel Primary Seeding (0 met-to-met edges, L*=5)",
+      "root": 22,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "LL_c15_2",
+          "organ": "LL"
+        },
+        {
+          "id": 1,
+          "leaf": "LL_c2_3",
+          "organ": "LL"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.TTAACTCGTAGCGTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c40_2",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "LL_c26_4",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "children": [
+            0,
+            7
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "leaf": "RL_c68_2",
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "leaf": "M_c46_3",
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "leaf": "RL_c60_2",
+          "organ": "RL"
+        },
+        {
+          "id": 12,
+          "leaf": "LL.GCGCAACAGGTAGCTG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            10,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "leaf": "LL_c90_3",
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "leaf": "RE.GAATGAAAGATGTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 17,
+          "leaf": "LL_c78_4",
+          "organ": "LL"
+        },
+        {
+          "id": 18,
+          "children": [
+            16,
+            17
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 19,
+          "children": [
+            15,
+            18
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 20,
+          "children": [
+            14,
+            19
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 21,
+          "children": [
+            9,
+            20
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 22,
+          "children": [
+            8,
+            21
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: Right-Lung Cascade + Primary Reseeding (RL->M, RL->LL, L*=5)",
+      "root": 22,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "LL_c15_2",
+          "organ": "LL"
+        },
+        {
+          "id": 1,
+          "leaf": "LL_c2_3",
+          "organ": "LL"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.TTAACTCGTAGCGTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c40_2",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "LL_c26_4",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "children": [
+            0,
+            7
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "leaf": "RL_c68_2",
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "leaf": "RL_c60_2",
+          "organ": "RL"
+        },
+        {
+          "id": 11,
+          "leaf": "LL.GCGCAACAGGTAGCTG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            10,
+            11
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 13,
+          "leaf": "M_c46_3",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            12,
+            13
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 15,
+          "children": [
+            9,
+            14
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 16,
+          "leaf": "LL_c90_3",
+          "organ": "LL"
+        },
+        {
+          "id": 17,
+          "leaf": "RE.GAATGAAAGATGTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 18,
+          "leaf": "LL_c78_4",
+          "organ": "LL"
+        },
+        {
+          "id": 19,
+          "children": [
+            17,
+            18
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 20,
+          "children": [
+            16,
+            19
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 21,
+          "children": [
+            15,
+            20
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 22,
+          "children": [
+            8,
+            21
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg83_M_to_Liv": {
+    "clone_id": "m5k_lg83",
+    "primary_site": "LL",
+    "L_star": 8,
+    "feature_tested": "M->Liv",
+    "status": "WITHIN_BUDGET_ALIAS",
+    "v0_without_feature": 8,
+    "v1_with_feature": 8,
+    "hierarchy": {
+      "cells": [
+        "M1.TCTCATAGTATGGTTC-1",
+        "LL_c8_2",
+        "M_c15_8",
+        "M_c41_7",
+        "RE.CTACATTTCACCCGAG-1",
+        "Liv.CTTCTCTTCCCAAGTA-1",
+        "M_c75_2",
+        "M_c79_4",
+        "M1.TGCCCTAAGAATCTCC-1",
+        "RW.CATCCACAGTGGAGAA-1",
+        "M2.ATCTGCCAGGGTGTGT-1",
+        "Liv.TGCTACCAGGTCATCT-1",
+        "LL_c106_7",
+        "M_c121_2"
+      ],
+      "clades": [
+        [
+          "M1.TCTCATAGTATGGTTC-1",
+          "LL_c8_2"
+        ],
+        [
+          "M1.TCTCATAGTATGGTTC-1",
+          "LL_c8_2",
+          "M_c15_8"
+        ],
+        [
+          "M1.TCTCATAGTATGGTTC-1",
+          "LL_c8_2",
+          "M_c15_8",
+          "M_c41_7"
+        ],
+        [
+          "RE.CTACATTTCACCCGAG-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M_c75_2"
+        ],
+        [
+          "RE.CTACATTTCACCCGAG-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M_c75_2",
+          "M_c79_4"
+        ],
+        [
+          "RE.CTACATTTCACCCGAG-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M_c75_2",
+          "M_c79_4",
+          "M1.TGCCCTAAGAATCTCC-1"
+        ],
+        [
+          "Liv.TGCTACCAGGTCATCT-1",
+          "LL_c106_7"
+        ],
+        [
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "LL_c106_7"
+        ],
+        [
+          "RW.CATCCACAGTGGAGAA-1",
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "LL_c106_7"
+        ],
+        [
+          "RE.CTACATTTCACCCGAG-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M_c75_2",
+          "M_c79_4",
+          "M1.TGCCCTAAGAATCTCC-1",
+          "RW.CATCCACAGTGGAGAA-1",
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "LL_c106_7"
+        ],
+        [
+          "RE.CTACATTTCACCCGAG-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M_c75_2",
+          "M_c79_4",
+          "M1.TGCCCTAAGAATCTCC-1",
+          "RW.CATCCACAGTGGAGAA-1",
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "LL_c106_7",
+          "M_c121_2"
+        ]
+      ],
+      "organ_labels": {
+        "M1.TCTCATAGTATGGTTC-1": "M",
+        "LL_c8_2": "LL",
+        "M_c15_8": "M",
+        "M_c41_7": "M",
+        "RE.CTACATTTCACCCGAG-1": "RL",
+        "Liv.CTTCTCTTCCCAAGTA-1": "Liv",
+        "M_c75_2": "M",
+        "M_c79_4": "M",
+        "M1.TGCCCTAAGAATCTCC-1": "M",
+        "RW.CATCCACAGTGGAGAA-1": "RL",
+        "M2.ATCTGCCAGGGTGTGT-1": "M",
+        "Liv.TGCTACCAGGTCATCT-1": "Liv",
+        "LL_c106_7": "LL",
+        "M_c121_2": "M"
+      }
+    },
+    "history_without": {
+      "label": "History A: Direct Primary + Right-Lung Liver Seeding (0 M->Liv edges, L*=8)",
+      "root": 26,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "M_c41_7",
+          "organ": "M"
+        },
+        {
+          "id": 1,
+          "leaf": "M_c15_8",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.TCTCATAGTATGGTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c8_2",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "children": [
+            2,
+            3
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "children": [
+            1,
+            4
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "children": [
+            0,
+            5
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "leaf": "M_c121_2",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.TGCCCTAAGAATCTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "M_c79_4",
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "leaf": "Liv.CTTCTCTTCCCAAGTA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 11,
+          "leaf": "RE.CTACATTTCACCCGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 12,
+          "children": [
+            10,
+            11
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 13,
+          "leaf": "M_c75_2",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            12,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "children": [
+            9,
+            14
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "children": [
+            8,
+            15
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 17,
+          "leaf": "RW.CATCCACAGTGGAGAA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 18,
+          "leaf": "M2.ATCTGCCAGGGTGTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "leaf": "Liv.TGCTACCAGGTCATCT-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 20,
+          "leaf": "LL_c106_7",
+          "organ": "LL"
+        },
+        {
+          "id": 21,
+          "children": [
+            19,
+            20
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 22,
+          "children": [
+            18,
+            21
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 23,
+          "children": [
+            17,
+            22
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 24,
+          "children": [
+            16,
+            23
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 25,
+          "children": [
+            7,
+            24
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 26,
+          "children": [
+            6,
+            25
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: Mediastinal-to-Liver Seeding (M->Liv + Liv->LL, L*=8)",
+      "root": 26,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "M_c41_7",
+          "organ": "M"
+        },
+        {
+          "id": 1,
+          "leaf": "M_c15_8",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.TCTCATAGTATGGTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c8_2",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "children": [
+            2,
+            3
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "children": [
+            1,
+            4
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "children": [
+            0,
+            5
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "leaf": "M_c121_2",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.TGCCCTAAGAATCTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "M_c79_4",
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "leaf": "Liv.CTTCTCTTCCCAAGTA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 11,
+          "leaf": "RE.CTACATTTCACCCGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 12,
+          "children": [
+            10,
+            11
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 13,
+          "leaf": "M_c75_2",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            12,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "children": [
+            9,
+            14
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "children": [
+            8,
+            15
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 17,
+          "leaf": "RW.CATCCACAGTGGAGAA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 18,
+          "leaf": "Liv.TGCTACCAGGTCATCT-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 19,
+          "leaf": "LL_c106_7",
+          "organ": "LL"
+        },
+        {
+          "id": 20,
+          "children": [
+            18,
+            19
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 21,
+          "leaf": "M2.ATCTGCCAGGGTGTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "children": [
+            20,
+            21
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 23,
+          "children": [
+            17,
+            22
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 24,
+          "children": [
+            16,
+            23
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 25,
+          "children": [
+            7,
+            24
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 26,
+          "children": [
+            6,
+            25
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg47_M_to_RL": {
+    "clone_id": "m5k_lg47",
+    "primary_site": "LL",
+    "L_star": 5,
+    "feature_tested": "M->RL",
+    "status": "WITHIN_BUDGET_ALIAS",
+    "v0_without_feature": 5,
+    "v1_with_feature": 5,
+    "hierarchy": {
+      "cells": [
+        "M_c1_85",
+        "RE.ATCATGGAGAGAACAG-1",
+        "RE.AGCGGTCTCACGATGT-1",
+        "M1.TCCACACGTTAAAGAC-1",
+        "M_c379_5",
+        "RW.AGTCTTTGTGGTACAG-1",
+        "M_c398_2"
+      ],
+      "clades": [
+        [
+          "M1.TCCACACGTTAAAGAC-1",
+          "M_c379_5",
+          "RW.AGTCTTTGTGGTACAG-1"
+        ],
+        [
+          "RE.AGCGGTCTCACGATGT-1",
+          "M1.TCCACACGTTAAAGAC-1",
+          "M_c379_5",
+          "RW.AGTCTTTGTGGTACAG-1"
+        ],
+        [
+          "RE.AGCGGTCTCACGATGT-1",
+          "M1.TCCACACGTTAAAGAC-1",
+          "M_c379_5",
+          "RW.AGTCTTTGTGGTACAG-1",
+          "M_c398_2"
+        ]
+      ],
+      "organ_labels": {
+        "M_c1_85": "M",
+        "RE.ATCATGGAGAGAACAG-1": "RL",
+        "RE.AGCGGTCTCACGATGT-1": "RL",
+        "M1.TCCACACGTTAAAGAC-1": "M",
+        "M_c379_5": "M",
+        "RW.AGTCTTTGTGGTACAG-1": "RL",
+        "M_c398_2": "M"
+      }
+    },
+    "history_without": {
+      "label": "History A: Right-Lung-to-Mediastinum Direction (RL->M only, 0 M->RL, L*=5)",
+      "root": 12,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.ATCATGGAGAGAACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "RE.AGCGGTCTCACGATGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 2,
+          "leaf": "RW.AGTCTTTGTGGTACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 3,
+          "leaf": "M_c379_5",
+          "organ": "M"
+        },
+        {
+          "id": 4,
+          "leaf": "M1.TCCACACGTTAAAGAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 8,
+          "leaf": "M_c398_2",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "children": [
+            7,
+            8
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "children": [
+            0,
+            9
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 11,
+          "leaf": "M_c1_85",
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "children": [
+            10,
+            11
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: Mediastinum-to-Right-Lung Direction (M->RL only, 0 RL->M, L*=5)",
+      "root": 12,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.ATCATGGAGAGAACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "M_c1_85",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M_c398_2",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "RE.AGCGGTCTCACGATGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 4,
+          "leaf": "RW.AGTCTTTGTGGTACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 5,
+          "leaf": "M_c379_5",
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "M1.TCCACACGTTAAAGAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "children": [
+            5,
+            6
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "children": [
+            4,
+            7
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "children": [
+            3,
+            8
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "children": [
+            2,
+            9
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "children": [
+            1,
+            10
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "children": [
+            0,
+            11
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m100k_lg20_reseeding": {
+    "clone_id": "m100k_lg20",
+    "primary_site": "LL",
+    "L_star": 5,
+    "feature_tested": "reseeding_primary",
+    "status": "WITHIN_BUDGET_ALIAS",
+    "v0_without_feature": 5,
+    "v1_with_feature": 5,
+    "hierarchy": {
+      "cells": [
+        "SE_c2_4",
+        "TCATTACTCAACGAAA-2",
+        "TGGACGCGTTCGTGAT-1",
+        "LL_c20_2",
+        "CCCAATCGTACTCAAC-2",
+        "MS_c33_2",
+        "MS_c36_3",
+        "LL_c42_16",
+        "LL_c82_2",
+        "GTACTCCGTGACGCCT-2"
+      ],
+      "clades": [
+        [
+          "MS_c33_2",
+          "MS_c36_3",
+          "LL_c42_16"
+        ],
+        [
+          "TGGACGCGTTCGTGAT-1",
+          "LL_c20_2",
+          "CCCAATCGTACTCAAC-2",
+          "MS_c33_2",
+          "MS_c36_3",
+          "LL_c42_16"
+        ],
+        [
+          "LL_c82_2",
+          "GTACTCCGTGACGCCT-2"
+        ],
+        [
+          "TCATTACTCAACGAAA-2",
+          "TGGACGCGTTCGTGAT-1",
+          "LL_c20_2",
+          "CCCAATCGTACTCAAC-2",
+          "MS_c33_2",
+          "MS_c36_3",
+          "LL_c42_16",
+          "LL_c82_2",
+          "GTACTCCGTGACGCCT-2"
+        ]
+      ],
+      "organ_labels": {
+        "SE_c2_4": "SE",
+        "TCATTACTCAACGAAA-2": "MS",
+        "TGGACGCGTTCGTGAT-1": "LL",
+        "LL_c20_2": "LL",
+        "CCCAATCGTACTCAAC-2": "MS",
+        "MS_c33_2": "MS",
+        "MS_c36_3": "MS",
+        "LL_c42_16": "LL",
+        "LL_c82_2": "LL",
+        "GTACTCCGTGACGCCT-2": "MS"
+      }
+    },
+    "history_without": {
+      "label": "History A: Pure Primary Outward Seeding (0 reseeding, L*=5)",
+      "root": 18,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "SE_c2_4",
+          "organ": "SE"
+        },
+        {
+          "id": 1,
+          "leaf": "TCATTACTCAACGAAA-2",
+          "organ": "MS"
+        },
+        {
+          "id": 2,
+          "leaf": "CCCAATCGTACTCAAC-2",
+          "organ": "MS"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c20_2",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "TGGACGCGTTCGTGAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "leaf": "MS_c36_3",
+          "organ": "MS"
+        },
+        {
+          "id": 6,
+          "leaf": "MS_c33_2",
+          "organ": "MS"
+        },
+        {
+          "id": 7,
+          "children": [
+            5,
+            6
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 8,
+          "leaf": "LL_c42_16",
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "children": [
+            7,
+            8
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 10,
+          "children": [
+            4,
+            9
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "children": [
+            3,
+            10
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            2,
+            11
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "leaf": "GTACTCCGTGACGCCT-2",
+          "organ": "MS"
+        },
+        {
+          "id": 14,
+          "leaf": "LL_c82_2",
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            13,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            12,
+            15
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 17,
+          "children": [
+            1,
+            16
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 18,
+          "children": [
+            0,
+            17
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: Mediastinum-to-Primary Reseeding (MS->LL, L*=5)",
+      "root": 18,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "SE_c2_4",
+          "organ": "SE"
+        },
+        {
+          "id": 1,
+          "leaf": "TCATTACTCAACGAAA-2",
+          "organ": "MS"
+        },
+        {
+          "id": 2,
+          "leaf": "GTACTCCGTGACGCCT-2",
+          "organ": "MS"
+        },
+        {
+          "id": 3,
+          "leaf": "LL_c82_2",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "children": [
+            2,
+            3
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 5,
+          "children": [
+            1,
+            4
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 6,
+          "leaf": "CCCAATCGTACTCAAC-2",
+          "organ": "MS"
+        },
+        {
+          "id": 7,
+          "leaf": "LL_c20_2",
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "leaf": "TGGACGCGTTCGTGAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "leaf": "MS_c36_3",
+          "organ": "MS"
+        },
+        {
+          "id": 10,
+          "leaf": "MS_c33_2",
+          "organ": "MS"
+        },
+        {
+          "id": 11,
+          "children": [
+            9,
+            10
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 12,
+          "leaf": "LL_c42_16",
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            8,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            7,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            6,
+            15
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 17,
+          "children": [
+            5,
+            16
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 18,
+          "children": [
+            0,
+            17
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  }
+}

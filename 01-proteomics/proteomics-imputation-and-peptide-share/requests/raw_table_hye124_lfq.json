@@ -1,0 +1,15 @@
+{
+  "schema": "lixiviant.proteomics.request.v1",
+  "operation": "ingest",
+  "parameters": {
+    "adapter": "maxquant_v2_adapter",
+    "input_path": "lixiviant-input:source.tsv",
+    "max_rows": 12000,
+    "max_keys": 400000,
+    "policy": {
+      "entity_table": "proteinGroups",
+      "quantity_semantics": "LFQ intensity",
+      "max_cell_chars": 32768
+    }
+  }
+}

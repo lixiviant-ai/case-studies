@@ -1,0 +1,7 @@
+clone_id,cells,cas9_cut_sites,missing_entries,dropout_pct,strict_single_gain_outcome,candidate_clades,certified_clades_all_3_models,site0_empirical_collision_rate,conflict_witness_note
+m5k_lg70,48,27,259,20.0,Model conflict,46,0,18.1% (13 of 72),"4-cell quartet at r0=2 & r5=2: RW.TTCCCAGAGAACAATC-1 (2,2), RW.TGAGGGAGTATTAGCC-1 (2,3), Liv.TTAGTTCTCGCCGTGA-1 (5,2), RW.TATCAGGGTCTAGCCG-1 (0,0)"
+m5k_lg83,39,27,333,31.6,Model conflict,37,0,21.4% (3 of 14),Direct single-gain conflict in raw character matrix
+m5k_lg84,37,23,353,41.5,Model conflict,35,0,NA,Direct single-gain conflict in raw character matrix
+m5k_lg95,28,27,156,20.6,Model conflict,26,0,18.8% (3 of 16),Direct single-gain conflict in raw character matrix
+m5k_lg97,27,34,265,28.9,Model conflict,25,0,24.4% (10 of 41),Direct single-gain conflict in raw character matrix
+m5k_lg99,27,24,143,22.1,Model conflict,25,0,NA,Direct single-gain conflict in raw character matrix

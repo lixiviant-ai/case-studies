@@ -1,0 +1,10 @@
+cohort,method,test,tested_proteins,imputed_cells,mean_sig_proteins,min_sig_proteins,max_sig_proteins,always_pass_100,seed_unstable_proteins,mean_human_1to1_fp,min_human_1to1_fp,max_human_1to1_fp,mean_fdp_pct,imputed_row_fdp_pct,mean_yeast_tp,mean_ecoli_tp,ecoli_discarded_pct_filtered
+"HYE124 (PXD028735, 3 vs 3)",Complete-case (na.omit),limma (Smyth eBayes),3478,0,892,892,892,892,0,6,6,6,0.67,,760,110,59.6
+"HYE124 (PXD028735, 3 vs 3)",Complete-case (na.omit),Welch t-test,3478,0,0,0,0,0,0,0,0,0,0.0,,0,0,59.6
+"HYE124 (PXD028735, 3 vs 3)",MinDet (1st percentile),limma (Smyth eBayes),4552,2426,1171,1171,1171,1171,0,32,32,32,2.73,9.66,899,227,0.0
+"HYE124 (PXD028735, 3 vs 3)",MinDet (1st percentile),Welch t-test,4552,2426,182,182,182,182,0,3,3,3,1.65,4.62,89,90,0.0
+"HYE124 (PXD028735, 3 vs 3)","Perseus (100 seeds, w=0.3, d=1.8)",limma (Smyth eBayes),4552,2426,1083.8,1060,1107,903,424,28.5,21,37,2.63,10.25,826.7,215.5,0.0
+"HYE124 (PXD028735, 3 vs 3)","Perseus (100 seeds, w=0.3, d=1.8)",Welch t-test,4552,2426,3.9,0,43,0,81,0.2,0,3,4.32,10.0,0.9,2.8,0.0
+Foll et al. (2018) cSCC (13 vs 6 donors),Complete-case (na.omit),limma (Smyth eBayes),830,0,171,171,171,171,0,,,,,,,,63.2
+Foll et al. (2018) cSCC (13 vs 6 donors),MinDet (1st percentile),limma (Smyth eBayes),2257,10846,292,292,292,292,0,,,,,,,,0.0
+Foll et al. (2018) cSCC (13 vs 6 donors),"Perseus (100 seeds, w=0.3, d=1.8)",limma (Smyth eBayes),2257,10846,281.4,251,312,167,505,,,,,,,,0.0

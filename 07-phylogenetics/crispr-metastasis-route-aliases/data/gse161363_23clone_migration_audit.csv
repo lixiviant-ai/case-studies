@@ -1,0 +1,24 @@
+cohort,clone_id,total_cells,contracted_monochrome_clades,max_branching_degree,sampled_primary_LL_cells,anatomical_sites,min_migrations_L_star,fixed_polytomy_fitch_L_star,metastasis_to_metastasis_d0,m2m_cost_without_v0,m2m_cost_with_v1,primary_reseeding_d0,forced_directed_edges_d0,aliased_directed_edges_d0,forbidden_directed_edges_d0,forced_directed_edges_d1,aliased_directed_edges_d1,forced_edge_list_d0,aliased_edge_list_d0,fitchcount_met_to_met_weights
+5k,m5k_lg47,96,7,3,False,"LL,M,RL",5,5,FORCED,9,5,FORBIDDEN_BY_BUDGET,2,2,2,0,4,LL->M;LL->RL,M->RL;RL->M,"{""M->RL"": 2.0}"
+5k,m5k_lg58,49,8,4,False,"LL,Liv,M,RL",5,6,FORCED,9,5,FORBIDDEN_BY_BUDGET,3,0,9,0,9,LL->Liv;LL->M;M->RL,,"{""RL->M"": 2.0}"
+5k,m5k_lg63,58,13,4,False,"LL,Liv,M,RL",7,8,FORCED,17,7,FORBIDDEN_BY_BUDGET,3,0,9,3,6,LL->M;M->Liv;M->RL,,"{""M->Liv"": 2.0, ""M->RL"": 2.0}"
+5k,m5k_lg67,45,5,3,False,"LL,M,RL",4,4,FORCED,7,4,FORBIDDEN_BY_BUDGET,2,0,4,1,3,LL->RL;RL->M,,"{""RL->M"": 1.0}"
+5k,m5k_lg70,48,9,4,True,"LL,Liv,M,RL",6,6,WITHIN_BUDGET_ALIAS,6,6,WITHIN_BUDGET_ALIAS,2,5,5,0,11,LL->RL;LL->M,LL->Liv;Liv->RL;RL->LL;RL->Liv;RL->M,{}
+5k,m5k_lg72,47,7,4,True,"LL,M,RL",3,5,FORCED,7,3,FORBIDDEN_BY_BUDGET,2,1,3,0,4,LL->M;M->RL,RL->M,"{""M->RL"": 0.75, ""RL->M"": 1.0}"
+5k,m5k_lg73,45,12,3,False,"LL,M,RL",7,7,FORCED,16,7,FORBIDDEN_BY_BUDGET,2,2,2,2,2,LL->M;M->RL,LL->RL;RL->M,"{""M->RL"": 3.0, ""RL->M"": 0.75}"
+5k,m5k_lg79,40,4,3,False,"LL,Liv,M,RL",4,4,FORCED,6,4,FORBIDDEN_BY_BUDGET,3,0,9,0,9,LL->M;LL->Liv;M->RL,,"{""M->RL"": 0.333, ""RL->M"": 0.333}"
+5k,m5k_lg80,42,5,3,False,"LL,Liv,M,RL",5,4,FORCED,7,5,FORBIDDEN_BY_BUDGET,1,8,3,1,8,LL->RL,LL->M;LL->Liv;RL->M;RL->Liv;M->RL;M->Liv;Liv->RL;Liv->M,"{""Liv->RL"": 0.333, ""M->Liv"": 0.667, ""M->RL"": 0.667, ""RL->Liv"": 0.333}"
+5k,m5k_lg82,40,12,4,True,"LL,M,RL",6,8,FORCED,12,6,WITHIN_BUDGET_ALIAS,4,1,1,2,4,LL->M;LL->RL;M->RL;RL->M,M->LL,"{""M->RL"": 1.0, ""RL->M"": 1.0}"
+5k,m5k_lg83,39,14,3,True,"LL,Liv,M,RL",8,8,FORCED,10,8,FORCED,3,5,4,1,11,LL->M;M->LL;M->RL,LL->Liv;M->Liv;RL->Liv;Liv->LL;Liv->RL,"{""Liv->LL"": 0.333, ""M->LL"": 1.667, ""M->Liv"": 1.667, ""M->RL"": 2.0}"
+5k,m5k_lg84,37,14,4,True,"LL,Liv,M,RL",5,5,FORCED,12,5,FORBIDDEN_BY_BUDGET,1,6,5,1,10,M->RL,LL->M;LL->Liv;M->Liv;Liv->M;Liv->RL;RL->Liv,"{""Liv->M"": 1.0, ""Liv->RL"": 1.0, ""M->RL"": 1.0}"
+5k,m5k_lg86,36,9,4,False,"LL,M,RL",4,3,FORCED,7,4,FORBIDDEN_BY_BUDGET,2,0,4,2,1,LL->M;M->RL,,"{""M->RL"": 1.0}"
+5k,m5k_lg89,34,9,3,False,"LL,M,RL",5,4,FORCED,10,5,FORBIDDEN_BY_BUDGET,2,0,4,2,2,LL->M;M->RL,,"{""M->RL"": 2.0}"
+5k,m5k_lg91,30,6,3,False,"LL,M,RL",5,5,FORCED,10,5,FORBIDDEN_BY_BUDGET,3,1,2,0,4,LL->M;LL->RL;RL->M,M->RL,"{""M->RL"": 0.333, ""RL->M"": 1.333}"
+5k,m5k_lg92,31,8,4,False,"LL,M,RL",5,7,FORCED,9,5,FORBIDDEN_BY_BUDGET,3,1,2,0,4,LL->M;LL->RL;M->RL,RL->M,"{""M->RL"": 1.083, ""RL->M"": 1.333}"
+5k,m5k_lg95,28,12,3,True,"LL,M,RL",5,5,WITHIN_BUDGET_ALIAS,5,5,WITHIN_BUDGET_ALIAS,2,2,2,2,4,LL->M;LL->RL,RL->LL;RL->M,{}
+5k,m5k_lg97,27,11,2,True,"LL,M,RL",6,6,FORCED,12,6,FORCED,3,0,3,2,2,LL->M;M->LL;M->RL,,"{""M->LL"": 1.5, ""M->RL"": 2.0}"
+5k,m5k_lg98,27,11,2,False,"LL,Liv,M,RL",7,6,FORCED,17,7,FORBIDDEN_BY_BUDGET,3,0,9,2,5,LL->M;M->RL;M->Liv,,"{""M->Liv"": 1.0, ""M->RL"": 3.0}"
+5k,m5k_lg99,27,10,3,True,"LL,M,RL",5,5,FORCED,11,5,FORBIDDEN_BY_BUDGET,3,0,3,1,4,LL->RL;LL->M;RL->M,,"{""RL->M"": 2.0}"
+5k,m5k_lg100,26,13,4,False,"LL,Liv,M,RL",6,7,FORCED,12,6,FORBIDDEN_BY_BUDGET,4,1,7,3,3,LL->M;LL->Liv;M->Liv;M->RL,RL->M,"{""M->Liv"": 1.0, ""M->RL"": 1.5, ""RL->M"": 0.5}"
+100k,m100k_lg16,47,2,2,False,"LL,MS,NW",3,2,FORBIDDEN_BY_BUDGET,3,,FORBIDDEN_BY_BUDGET,2,0,4,2,0,LL->NW;LL->MS,,{}
+100k,m100k_lg20,33,10,4,True,"LL,MS,SE",5,6,FORBIDDEN_BY_BUDGET,5,7,WITHIN_BUDGET_ALIAS,2,1,3,2,1,LL->SE;LL->MS,MS->LL,"{""MS->LL"": 1.667}"

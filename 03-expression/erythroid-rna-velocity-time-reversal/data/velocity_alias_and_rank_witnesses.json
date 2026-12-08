@@ -1,0 +1,224 @@
+{
+  "dataset": {
+    "name": "Mouse gastrulation erythroid lineage (scvelo.datasets.gastrulation_erythroid)",
+    "source_studies": [
+      "Pijuan-Sala et al., Nature 2019 (E-MTAB-6967 / GSE87038)",
+      "Barile et al., Genome Biology 2021 (MURK gene annotation)"
+    ],
+    "license": "CC BY 4.0",
+    "raw_h5ad_sha256": "0af49504137dc8dc930a19e3534243a121da1ddddbe28ebc5fab0470294d60d4",
+    "n_cells": 9815,
+    "n_raw_genes": 53801,
+    "n_audited_target_genes": 569,
+    "n_murk_genes": 89
+  },
+  "audit_summary": {
+    "finite_sample_raw_umi": {
+      "n_tested": 569,
+      "IDENTIFIED_ORIENTATION": 0,
+      "INCONCLUSIVE": 569,
+      "MODEL_INCONSISTENT": 0
+    },
+    "exact_empirical_moments": {
+      "n_tested": 569,
+      "MODEL_INCONSISTENT_total": 28,
+      "murk_model_inconsistent": 11,
+      "murk_total": 89,
+      "non_murk_model_inconsistent": 17,
+      "non_murk_total": 480,
+      "rate_ratio_murk_vs_non_murk": 3.4898,
+      "fisher_odds_ratio": 3.8409,
+      "fisher_two_sided_p": 0.001641
+    }
+  },
+  "graph_curve_alias": {
+    "status": "ALIASED",
+    "curve_formula": "u = h(s) = 1.0 + 0.01 * s^2",
+    "s_domain": [
+      1.0,
+      2.0
+    ],
+    "beta": 1.0,
+    "forward_model": {
+      "orientation": 1,
+      "gamma_over_beta": 0.2,
+      "s_start": 1.0,
+      "s_end": 2.0,
+      "description": "Strictly positive spliced drift ds/dt > 0 and strictly positive transcription alpha(t) > 0 across s in [1.0, 2.0]."
+    },
+    "reverse_model": {
+      "orientation": -1,
+      "gamma_over_beta": 2.0,
+      "s_start": 2.0,
+      "s_end": 1.0,
+      "description": "Strictly negative spliced drift ds/dt < 0 and strictly positive transcription alpha(t) > 0 along the identical 1D (s, u) phase curve on s in [1.0, 2.0] (and identical 2D snapshot distribution under reparameterized stage occupancy)."
+    }
+  },
+  "graph_curve_positive_control": {
+    "status": "IDENTIFIED_ORIENTATION",
+    "curve_formula": "u = h(s) = s^4",
+    "s_domain": [
+      1.0,
+      2.0
+    ],
+    "beta": 1.0,
+    "certified_orientation": 1,
+    "excluded_orientation": -1,
+    "certified_gamma_over_beta": 0.5,
+    "description": "Steep convex curve where any reverse traversal (ds/dt < 0) forces negative transcription alpha(t) < 0, certifying forward orientation (+1)."
+  },
+  "radial_alias_witness": {
+    "status": "ALIASED",
+    "duration": 2.0,
+    "rate_k": 0.5,
+    "genes": [
+      {
+        "gene_symbol": "Smim1",
+        "amplitude": 1.0,
+        "beta": 1.0,
+        "forward_gamma": 0.5,
+        "reverse_gamma": 1.5,
+        "forward_spliced_drift_multiplier": 0.5,
+        "reverse_spliced_drift_multiplier": -0.5
+      },
+      {
+        "gene_symbol": "Hba-x",
+        "amplitude": 3.0,
+        "beta": 2.0,
+        "forward_gamma": 1.5,
+        "reverse_gamma": 2.5,
+        "forward_spliced_drift_multiplier": 0.5,
+        "reverse_spliced_drift_multiplier": -0.5
+      }
+    ],
+    "note": "Exact pooled Poisson count law is invariant under time reversal t -> T - t with strictly positive kinetic rates in both directions."
+  },
+  "stationary_rank_advisor": {
+    "repair": "ONE_ADDITIONAL_ROW_RESTORES_OPERATOR_RANK",
+    "experimental_remedies": [
+      "Metabolic RNA labeling (4sU / scNT-seq) separating new from pre-existing transcripts",
+      "Chronological embryonic harvest-timepoint or physical lineage anchoring"
+    ]
+  },
+  "scvelo_baselines": {
+    "stochastic": {
+      "spearman_pt_vs_stage_all": -0.0259948079294325,
+      "spearman_pt_vs_stage_ery13": -0.7732095692019136,
+      "spearman_pt_vs_celltype": 0.1178578800921777,
+      "mean_confidence": 0.688340239195695,
+      "frac_conf_ge_085": 0.07682119205298013,
+      "spearman_pt_vs_stage_conf085": -0.20530073730434292,
+      "cbdir": {
+        "Blood progenitors 1 -> Blood progenitors 2": {
+          "n_boundary_cells": 584,
+          "mean_cbdir": 0.1483,
+          "frac_forward": 0.5668
+        },
+        "Blood progenitors 2 -> Erythroid1": {
+          "n_boundary_cells": 1049,
+          "mean_cbdir": 0.3826,
+          "frac_forward": 0.7245
+        },
+        "Erythroid1 -> Erythroid2": {
+          "n_boundary_cells": 1058,
+          "mean_cbdir": 0.1862,
+          "frac_forward": 0.6087
+        },
+        "Erythroid2 -> Erythroid3": {
+          "n_boundary_cells": 756,
+          "mean_cbdir": -0.2431,
+          "frac_forward": 0.3386
+        },
+        "OVERALL": {
+          "n_boundary_cells": 3447,
+          "mean_cbdir": 0.1454,
+          "frac_forward": 0.5776
+        }
+      }
+    },
+    "dynamical": {
+      "spearman_lt_vs_stage_all": -0.8105442453802957,
+      "spearman_lt_vs_stage_ery13": -0.8096538659216296,
+      "spearman_lt_vs_celltype": -0.9357004516665874,
+      "spearman_pt_vs_stage_all": -0.5157184856534373,
+      "mean_confidence": 0.899484138740938,
+      "frac_conf_ge_085": 0.7861436576668365,
+      "n_cells_conf_ge_085": 7716,
+      "spearman_lt_vs_stage_conf085": -0.813411609589718,
+      "spearman_pt_vs_stage_conf085": -0.3409387914022369,
+      "cbdir": {
+        "Blood progenitors 1 -> Blood progenitors 2": {
+          "n_boundary_cells": 584,
+          "mean_cbdir": -0.0462,
+          "frac_forward": 0.4658
+        },
+        "Blood progenitors 2 -> Erythroid1": {
+          "n_boundary_cells": 1049,
+          "mean_cbdir": -0.7902,
+          "frac_forward": 0.02
+        },
+        "Erythroid1 -> Erythroid2": {
+          "n_boundary_cells": 1058,
+          "mean_cbdir": -0.7776,
+          "frac_forward": 0.0246
+        },
+        "Erythroid2 -> Erythroid3": {
+          "n_boundary_cells": 756,
+          "mean_cbdir": -0.5711,
+          "frac_forward": 0.1429
+        },
+        "OVERALL": {
+          "n_boundary_cells": 3447,
+          "mean_cbdir": -0.6122,
+          "frac_forward": 0.1239
+        }
+      }
+    },
+    "top_likelihood_ge_02": {
+      "n_genes": 210,
+      "n_murk_genes": 21,
+      "spearman_lt_vs_stage_all": -0.8105442453802957,
+      "cbdir": {
+        "Blood progenitors 1 -> Blood progenitors 2": {
+          "n_boundary_cells": 584,
+          "mean_cbdir": 0.0029,
+          "frac_forward": 0.4897
+        },
+        "Blood progenitors 2 -> Erythroid1": {
+          "n_boundary_cells": 1049,
+          "mean_cbdir": -0.7229,
+          "frac_forward": 0.0667
+        },
+        "Erythroid1 -> Erythroid2": {
+          "n_boundary_cells": 1058,
+          "mean_cbdir": -0.8044,
+          "frac_forward": 0.0151
+        },
+        "Erythroid2 -> Erythroid3": {
+          "n_boundary_cells": 756,
+          "mean_cbdir": -0.6504,
+          "frac_forward": 0.1005
+        },
+        "OVERALL": {
+          "n_boundary_cells": 3447,
+          "mean_cbdir": -0.6091,
+          "frac_forward": 0.13
+        }
+      }
+    },
+    "true_column_subset_ablations": {
+      "dynamical_excluding_all_89_murk_genes": {
+        "remaining_velocity_genes": 420,
+        "spearman_lt_vs_stage_all": -0.7994
+      },
+      "dynamical_excluding_28_model_inconsistent_genes": {
+        "remaining_velocity_genes": 436,
+        "spearman_lt_vs_stage_all": -0.8185
+      },
+      "dynamical_fit_likelihood_ge_02_subset": {
+        "fitted_genes": 256,
+        "spearman_lt_vs_stage_all": -0.8221
+      }
+    }
+  }
+}
