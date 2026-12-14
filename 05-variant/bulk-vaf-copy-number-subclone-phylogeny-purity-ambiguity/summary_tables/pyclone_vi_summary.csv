@@ -1,0 +1,10 @@
+cohort,dataset_id,n_snvs,n_samples,ground_truth_clones,pyclone_vi_clusters,adjusted_rand_index,key_clustering_note
+HGSOC (Zenodo 15065504),p2_wgs_t,5060,4,6,5,0.85,"Splits Clone E (606 SNVs) across Cluster 3 (389 SNVs) and Clone C Cluster 0 (217 SNVs, 35.8%)"
+HGSOC (Zenodo 15065504),p2_wgs,5060,4,6,4,0.837,Merges 235 of 609 Clone E SNVs (38.6%) into Clone C Cluster 1
+HGSOC (Zenodo 15065504),p3_wgs_t,2882,4,8,7,0.5839,"Collapses two distinct ground-truth clones (1,463 and 524 SNVs) into one cluster"
+HGSOC (Zenodo 15065504),p3_wgs,2882,4,8,7,0.5802,"Collapses two distinct ground-truth clones (1,451 and 532 SNVs) into one cluster"
+HGSOC (Zenodo 15065504),p9_wgs_t,2014,5,3,4,0.9655,Recovers 3 major clones (18 of 493 Clone B SNVs merged with trunk)
+HGSOC (Zenodo 15065504),p9_wgs,2014,5,3,4,0.9643,Recovers 3 major clones (18 of 496 Clone B SNVs merged with trunk)
+HGSOC (Zenodo 15065504),p2_wgs_t_alt_purity_ro2_0.27,5060,4,6,5,0.8281,Changing ro2 purity 0.458->0.270 shifts 60 more Clone E SNVs into Clone C (277/606 = 45.7%)
+B-ALL (morrislab/orchard),SJBALL022611,84,3,8,9,0.9656,"Merges relapse subclones cl5, cl6, and cl7 into a single cluster"
+B-ALL (morrislab/orchard),SJMLL026,25,2,7,5,0.3629,"Merges all three branching relapse subclones cl5, cl6, and cl7 into one cluster"

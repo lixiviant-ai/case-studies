@@ -1,0 +1,11 @@
+tumor_id,cells_total,unique_profiles,physical_cassettes,flattened_site_columns,edited_cassette_rows,spanning_excision_rows,spanning_excision_pct,duplicate_column_entries_removed,cassiopeia_vg_flat_clades,cassiopeia_vg_flipped_clades,cassiopeia_vg_flipped_pct,cassiopeia_mc_flat_clades,cassiopeia_mc_flipped_clades,cassiopeia_mc_flipped_pct,startle_flat_clades,startle_flipped_clades,startle_sameseed_flipped_clades,flat_consensus_clades,flat_consensus_lost,flat_consensus_lost_pct,lixiviant_cassette_status,lixiviant_certified_clades,lixiviant_distinct_excision_features,lixiviant_scar_before_excision_pairs
+3505_Lkb1_T3,136,134,12,36,1319,668,50.6,870,132,45,34.1,130,22,16.9,132,74,67,33,11,33.3,Power-ceiling abstention (<13 cassettes),0,21,2
+3703_NT_T2,106,103,24,72,1755,563,32.1,642,74,40,54.1,55,12,21.8,101,94,92,3,2,66.7,In-scope partial (0 clades certified),0,13,1
+3457_Apc_T2,246,187,10,30,1628,744,45.7,754,182,95,52.2,180,32,17.8,185,155,139,19,10,52.6,Power-ceiling abstention (<13 cassettes),0,15,2
+3458_Apc_T1,462,142,10,30,2322,1156,49.8,422,89,35,39.3,79,45,57.0,140,115,111,20,8,40.0,Power-ceiling abstention (<13 cassettes),0,31,0
+3510_Apc_T2,765,203,10,30,7247,2861,39.5,688,185,70,37.8,125,67,53.6,201,145,156,27,5,18.5,Power-ceiling abstention (<13 cassettes),0,12,1
+3703_NT_T1,98,74,24,72,1986,749,37.7,563,65,11,16.9,44,6,13.6,72,45,46,8,2,25.0,In-scope partial (0 clades certified),0,26,0
+3432_NT_T2,197,120,10,30,1476,371,25.1,292,109,36,33.0,90,26,28.9,118,76,71,25,7,28.0,Power-ceiling abstention (<13 cassettes),0,18,5
+3520_NT_T1,149,144,10,30,1192,417,35.0,434,141,35,24.8,109,40,36.7,142,47,32,40,7,17.5,Power-ceiling abstention (<13 cassettes),0,43,3
+3454_Lkb1_T3,700,121,10,30,5037,2083,41.4,563,112,2,1.8,113,0,0.0,119,89,90,14,2,14.3,Power-ceiling abstention (<13 cassettes),0,10,4
+3505_Lkb1_T2,119,69,13,39,1320,304,23.0,165,64,4,6.2,59,3,5.1,67,39,29,14,2,14.3,In-scope partial (0 clades certified),0,24,1
