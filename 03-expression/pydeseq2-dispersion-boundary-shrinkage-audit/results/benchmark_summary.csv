@@ -1,0 +1,4 @@
+dataset,organism,design,filter_rule,pydeseq2_version,genes_tested,gw_boundary_stops_interior_opt,gw_boundary_pct,prior_disp_var_default,prior_disp_var_global,bh05_default,bh05_global,bh05_flips,composite_flips_dispersion,map_prior_drop_gaps,cauchy_mode_traps_total,cauchy_mode_traps_padj05_cross1
+airway (GSE52778),Homo sapiens,"~ cell + dex (4 paired donors, 8 libraries)",>=10 reads in >=4 samples,0.7.0,16139,3996,24.8,0.2500,0.6571,3878,4991,1149,70,0,0,0
+pasilla (GSE18508),Drosophila melanogaster,~ type + condition (7 libraries),rowSums >= 10,0.7.0,9921,1471,14.8,0.2588,0.6658,1112,1351,277,28,0,2,2
+Bottomly (SRP004777),Mus musculus,"~ experiment + strain (21 mice, 3 batches)",rowSums >= 10,0.7.0,11870,1144,9.6,0.5536,0.6870,1954,2035,91,11,0,10,9

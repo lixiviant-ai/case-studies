@@ -1,0 +1,22 @@
+{
+  "title": "Unweighted GSEA seed flips and topGO uncalibrated BH calls on airway RNA-seq",
+  "alt": "Two-panel dark-plate chart auditing unweighted GSEA (gseaParam = 0 / weight = 0) seed stability and topGO ontology calls on airway RNA-seq (GSE52778). Left panel (A): 50-seed BH-adjusted p-value spread from fgseaMultilevel (1,000 permutations, gseaParam = 0) across seven boundary MSigDB 2026.2.Hs PID pathways (176 sets) versus Lixiviant exact deterministic BH q-values. Four significant pathways (ATF2, CD40, AVB3/OPN, S1P/S1P2; exact q 0.0425 to 0.0486) pass in only 31 to 40 of 50 seeds, while three non-significant pathways (FRA/AP-1 exact q=0.0510, Fanconi q=0.0539, Angiopoietin R q=0.0608) falsely pass in 10 to 23 of 50 seeds. Right panel (B): significant GO:CC calls across 661 terms (size 10 to 200, 493 edges) for classic+BH (49 calls, 39 not retained), weight01 p<0.01 (36, 27 not retained), elim p<0.01 (35, 26 not retained), elim+naive BH (23, 14 not retained), weight01+BH (21, 12 not retained), and Lixiviant conditional DAG 5% control (10 retained, including GO:0140151 which elim and weight01 dropped).",
+  "caption": "Matched-input audit of unweighted fgsea/GSEApy (weight = 0) on 176 MSigDB 2026.2.Hs PID pathways and topGO on 661 GO:CC terms in GSE52778.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "gsea_topgo_audit_2panel.png": "b9a5c101188f8cbb3c463d3003734961f2e12ed0b42d8cfde9eef75a6564d99a",
+    "gsea_topgo_audit_2panel.svg": "43d7b25fbcbb4cf52448f03fdb081400940af8a34484b3c139eec08788084452"
+  },
+  "inputs": {
+    "sanitized_gsea_comparison.csv": "f6dbf715c1c5249fd3c2c9466dd6c7bcca7fae3b74a0cd2878f7e0135cda924e",
+    "pid_50seed_boundary_spread.csv": "cde6976c3e4cb8ef7ebed96bd731ed67e212b577ea9b5237c45b2c7dc37d91cb",
+    "sanitized_topgo_comparison.csv": "e4bb029fc341a2e6b1c915e6f647c83cb5aa70894d9c5882e72528d1f3a0b593"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Bimodal adaptive Cauchy shrinkage trap on mouse Lypd2 (Bottomly, PyDESeq2 0.7.0)",
+  "alt": "Two-panel square dark-plate chart detailing the bimodal adaptive Cauchy shrinkage trap on mouse gene Lypd2 (ENSMUSG00000022595, padj = 0.0094) in Bottomly et al. (2011, SRP004777). Top panel: profile log-posterior shows a local mode near +0.21 separated from the global peak; PyDESeq2 0.7.0 stops with converged=True at the lower local mode (+0.21, rank 2,460, failing |log2FC| >= 1), while the global MAP optimum sits at +2.84 (Delta log-posterior = +1.11, rank 82, resolved > +1, unshrunken MLE +3.02). Bottom panel: observed size-factor normalized counts across all 21 mice (C57BL/6J mean 0.15, 2 raw reads total; DBA/2J mean 2.41, 31 raw reads across 8 of 11 mice).",
+  "caption": null,
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "pydeseq2_cauchy_bimodal_square.png": "ae621cd1f456f3be27e4c54d079e2331d384601b4391eff068ad1d42a1aba58e",
+    "pydeseq2_cauchy_bimodal_square.svg": "03f9c20b698f93dbb63d3e8aadb6313fbb381bed3f9e5d498c0435fffacab344"
+  },
+  "inputs": {
+    "curve_data_lypd2.csv": "5be1845a58bc9375185931d42094678e7df6ec8cdc676a02b3fc7dcdfb960100",
+    "lypd2_sample_counts.csv": "aa12083784841955654f8bb217780cc5e78f700b59d2dde81bbda2c7c3742d90"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

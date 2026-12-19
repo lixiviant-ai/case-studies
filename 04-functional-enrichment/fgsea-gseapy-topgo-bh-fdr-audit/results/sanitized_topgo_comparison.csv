@@ -1,0 +1,662 @@
+go_id,term_name,annotated_genes,deg_count,classic_p,classic_bh,elim_p,elim_naive_bh,weight01_p,weight01_naive_bh,lixiviant_status
+GO:0001725,stress fiber,70,47,4.33357e-11,5.72898e-09,4.33357e-11,2.86449e-08,4.33357e-11,2.86449e-08,Retained (5% DAG)
+GO:0140149,non-collagenous component of interstitial matrix,119,65,4.257e-09,3.02887e-07,6.49761e-08,2.14746e-05,6.49761e-08,2.14746e-05,Retained (5% DAG)
+GO:0140392,extracellular protein-containing complex,94,55,2.35548e-09,1.94621e-07,1.25357e-06,0.000271881,6.60101e-06,0.000872653,Retained (5% DAG)
+GO:0009897,external side of plasma membrane,169,78,1.64527e-06,8.36557e-05,1.64527e-06,0.000271881,1.64527e-06,0.000362508,Retained (5% DAG)
+GO:0030864,cortical actin cytoskeleton,61,35,3.54881e-06,0.00014661,3.54881e-06,0.000469152,3.54881e-06,0.00058644,Retained (5% DAG)
+GO:0005581,collagen trimer,33,26,4.58226e-09,3.02887e-07,2.74938e-05,0.0030289,2.74938e-05,0.0030289,Retained (5% DAG)
+GO:0005583,fibrillar collagen trimer,11,10,3.45779e-05,0.00126978,3.45779e-05,0.00321869,3.45779e-05,0.00321869,Retained (5% DAG)
+GO:0005912,adherens junction,159,70,3.89554e-05,0.00135524,3.89554e-05,0.00321869,3.89554e-05,0.00321869,Retained (5% DAG)
+GO:0016323,basolateral plasma membrane,161,70,6.33571e-05,0.00199424,6.33571e-05,0.0041879,6.33571e-05,0.00465322,Retained (5% DAG)
+GO:0140151,solid phase of interstitial matrix,134,78,1.5986e-12,5.28338e-10,0.0746212,0.536137,1,1,Retained (5% DAG)
+GO:0140144,non-collagenous component of basement membrane,74,38,4.43259e-05,0.00146497,4.43259e-05,0.00325549,0.000395568,0.0163419,Not retained
+GO:0005604,basement membrane,119,67,4.37634e-10,4.82127e-08,0.000101394,0.00609285,0.000101394,0.00670213,Not retained
+GO:0005901,caveola,65,33,0.000183342,0.00484755,0.000183342,0.00932462,0.000183342,0.0101017,Not retained
+GO:0098644,complex of collagen trimers,29,23,2.94404e-08,1.7691e-06,0.000183389,0.00932462,0.000183389,0.0101017,Not retained
+GO:0031941,filamentous actin,23,15,0.0003452,0.00786817,0.0003452,0.0162983,0.0003452,0.0152957,Not retained
+GO:0030027,lamellipodium,184,75,0.000416275,0.00887605,0.000416275,0.0183438,0.000347104,0.0152957,Not retained
+GO:0048787,presynaptic active zone membrane,26,16,0.000571083,0.0117964,0.000571083,0.0235929,0.000571083,0.022205,Not retained
+GO:0031594,neuromuscular junction,67,32,0.000908672,0.0171609,0.000908672,0.035156,0.000908672,0.0333685,Not retained
+GO:0005903,brush border,62,30,0.000995816,0.0182843,0.000995816,0.035156,0.000333859,0.0152957,Not retained
+GO:0140139,solid phase of basement membrane,82,45,8.44512e-07,4.65185e-05,0.00101054,0.035156,0.00101054,0.035156,Not retained
+GO:0045211,postsynaptic membrane,160,65,0.00107945,0.0192842,0.00107945,0.0356758,0.0083831,0.170097,Not retained
+GO:0014704,intercalated disc,42,22,0.00124789,0.0211752,0.00124789,0.0375378,0.00124789,0.0393253,Not retained
+GO:0030018,Z disc,87,39,0.00124937,0.0211752,0.00124937,0.0375378,0.00124937,0.0393253,Not retained
+GO:0042383,sarcolemma,104,45,0.00136359,0.0219838,0.00136359,0.0391885,0.00270617,0.0745325,Not retained
+GO:0005796,Golgi lumen,56,27,0.00187074,0.0280158,0.00187074,0.0504285,0.00187074,0.0548136,Not retained
+GO:0002102,podosome,38,20,0.00190728,0.0280158,0.00190728,0.0504285,0.00190728,0.0548136,Not retained
+GO:0008328,ionotropic glutamate receptor complex,19,12,0.00208049,0.02865,0.00208049,0.0528924,0.0507474,0.493295,Not retained
+GO:0043198,dendritic shaft,30,16,0.00449015,0.0593598,0.00449015,0.109926,0.00449015,0.109926,Not retained
+GO:0032587,ruffle membrane,84,36,0.00474799,0.0615376,0.00474799,0.112086,0.00474799,0.112086,Not retained
+GO:0008305,integrin complex,23,13,0.00535503,0.0667863,0.00535503,0.122058,0.00535503,0.122058,Not retained
+GO:0042827,platelet dense granule,14,9,0.00657065,0.0748828,0.00657065,0.144773,0.00657065,0.144773,Not retained
+GO:0005775,vacuolar lumen,138,54,0.00681686,0.0763719,0.00681686,0.145353,0.495323,1,Not retained
+GO:0044309,neuron spine,124,49,0.00778572,0.0857727,0.00778572,0.160824,0.289683,1,Not retained
+GO:0043679,axon terminus,61,27,0.00812883,0.0880845,0.00812883,0.161341,0.00350274,0.0890503,Not retained
+GO:0071953,elastic fiber,42,20,0.00829894,0.0884774,0.00829894,0.161341,0.059995,0.550422,Not retained
+GO:0005921,gap junction,10,7,0.00874932,0.0917984,0.00874932,0.165237,0.00874932,0.170097,Not retained
+GO:0042734,presynaptic membrane,108,50,0.000104677,0.00288298,0.0103897,0.190766,0.0103897,0.18561,Not retained
+GO:0043197,dendritic spine,123,48,0.0109068,0.112647,0.0109068,0.194848,0.0109068,0.189721,Not retained
+GO:0031901,early endosome membrane,166,62,0.0126119,0.128253,0.0126119,0.21938,0.0126119,0.208411,Not retained
+GO:0005884,actin filament,89,43,9.33827e-05,0.00268374,0.013451,0.227978,0.013451,0.216857,Not retained
+GO:0055038,recycling endosome membrane,95,38,0.0142115,0.14233,0.0142115,0.234845,0.0142115,0.223662,Not retained
+GO:0043296,apical junction complex,110,43,0.014882,0.146821,0.014882,0.239926,0.119896,0.793388,Not retained
+GO:0090665,glycoprotein complex,18,10,0.01666,0.161945,0.01666,0.262197,0.49639,1,Not retained
+GO:0032281,AMPA glutamate receptor complex,11,7,0.0180526,0.172939,0.0180526,0.277507,0.0180526,0.277507,Not retained
+GO:0016010,dystrophin-associated glycoprotein complex,16,9,0.0208113,0.196518,0.0208113,0.311581,0.0208113,0.312642,Not retained
+GO:0044304,main axon,48,21,0.021212,0.197481,0.021212,0.311581,0.145934,0.884065,Not retained
+GO:0098982,GABA-ergic synapse,57,24,0.0239872,0.218821,0.0239872,0.319946,0.0239872,0.328653,Not retained
+GO:0032839,dendrite cytoplasm,24,12,0.0245165,0.218821,0.0245165,0.319946,0.0245165,0.328653,Not retained
+GO:0016528,sarcoplasm,60,25,0.0247187,0.218821,0.0247187,0.319946,0.00946895,0.174019,Not retained
+GO:0140152,collagenous component of interstitial matrix,18,15,2.7645e-06,0.000121822,0.0248579,0.319946,0.0248579,0.328653,Not retained
+GO:0016460,myosin II complex,14,8,0.0260264,0.218821,0.0260264,0.319946,0.0260264,0.328653,Not retained
+GO:0043034,costamere,14,8,0.0260264,0.218821,0.0260264,0.319946,0.0260264,0.328653,Not retained
+GO:0097440,apical dendrite,14,8,0.0260264,0.218821,0.0260264,0.319946,0.0260264,0.328653,Not retained
+GO:0098637,protein complex involved in cell-matrix adhesion,14,8,0.0260264,0.218821,0.0260264,0.319946,0.0260264,0.328653,Not retained
+GO:0034706,sodium channel complex,19,10,0.0261526,0.218821,0.0261526,0.319946,0.063141,0.564003,Not retained
+GO:0032432,actin filament bundle,75,51,3.04487e-12,6.70887e-10,0.0266219,0.319946,0.0266219,0.328653,Not retained
+GO:0030672,synaptic vesicle membrane,93,36,0.0284052,0.231801,0.0284052,0.325875,0.00727394,0.155099,Not retained
+GO:0099501,exocytic vesicle membrane,93,36,0.0284052,0.231801,0.0284052,0.325875,1,1,Not retained
+GO:0005614,interstitial matrix,152,86,1.03823e-12,5.28338e-10,0.0285942,0.325875,0.492056,1,Not retained
+GO:1990752,microtubule end,30,14,0.0307643,0.247508,0.0307643,0.333761,0.238004,1,Not retained
+GO:0098839,postsynaptic density membrane,67,27,0.0317035,0.247508,0.0317035,0.333761,0.0317035,0.36497,Not retained
+GO:0032809,neuronal cell body membrane,12,7,0.0325767,0.247508,0.0325767,0.333761,0.0325767,0.36497,Not retained
+GO:0043256,laminin trimer,12,7,0.0325767,0.247508,0.0325767,0.333761,0.0325767,0.36497,Not retained
+GO:0140349,laminin network,12,7,0.0325767,0.247508,0.0325767,0.333761,1,1,Not retained
+GO:0099634,postsynaptic specialization membrane,79,31,0.0330213,0.247508,0.0330213,0.333761,0.476721,1,Not retained
+GO:0043202,lysosomal lumen,82,32,0.0332023,0.247508,0.0332023,0.333761,0.0268491,0.328653,Not retained
+GO:0090533,cation-transporting ATPase complex,33,15,0.0333256,0.247508,0.0333256,0.333761,0.00873001,0.170097,Not retained
+GO:0005902,microvillus,59,24,0.0368821,0.270879,0.0368821,0.355972,0.0586199,0.550422,Not retained
+GO:0043292,contractile muscle fiber,161,68,0.000228462,0.00577761,0.0371593,0.355972,0.328147,1,Not retained
+GO:0098636,protein complex involved in cell adhesion,43,23,0.000662976,0.0132796,0.0385018,0.355972,0.648696,1,Not retained
+GO:0097386,glial cell projection,20,10,0.0389523,0.276446,0.0389523,0.355972,0.040723,0.427268,Not retained
+GO:0140150,gel phase of interstitial matrix,20,10,0.0389523,0.276446,0.0389523,0.355972,0.0389523,0.419128,Not retained
+GO:0098685,Schaffer collateral - CA1 synapse,74,29,0.0389813,0.276446,0.0389813,0.355972,0.0389813,0.419128,Not retained
+GO:0005923,bicellular tight junction,92,35,0.0393131,0.276446,0.0393131,0.355972,0.0393131,0.419128,Not retained
+GO:0098858,actin-based cell projection,193,75,0.00204369,0.02865,0.0462482,0.409275,1,1,Not retained
+GO:0120111,neuron projection cytoplasm,78,30,0.0464381,0.323112,0.0464381,0.409275,0.330972,1,Not retained
+GO:0060076,excitatory synapse,40,17,0.0480155,0.328093,0.0480155,0.413312,0.12081,0.793388,Not retained
+GO:0070971,endoplasmic reticulum exit site,26,12,0.0481467,0.328093,0.0481467,0.413312,0.0481467,0.492429,Not retained
+GO:0001527,microfibril,18,9,0.0493503,0.332863,0.0493503,0.418212,0.0493503,0.493295,Not retained
+GO:0001772,immunological synapse,29,13,0.0516344,0.344751,0.0516344,0.432029,0.0516344,0.494642,Not retained
+GO:0030016,myofibril,154,65,0.000317489,0.00749501,0.0524937,0.43373,0.507718,1,Not retained
+GO:0044298,cell body membrane,13,7,0.0531893,0.351581,0.0531893,0.434051,1,1,Not retained
+GO:0031091,platelet alpha granule,64,25,0.0546019,0.357345,0.0546019,0.440145,0.558415,1,Not retained
+GO:0035371,microtubule plus-end,24,11,0.0604103,0.390704,0.0604103,0.479078,0.0604103,0.550422,Not retained
+GO:0070160,tight junction,98,36,0.0608813,0.390704,0.0608813,0.479078,0.871976,1,Not retained
+GO:0098686,hippocampal mossy fiber to CA3 synapse,30,13,0.0675939,0.422934,0.0675939,0.514249,0.0675939,0.576736,Not retained
+GO:0098871,postsynaptic actin cytoskeleton,11,6,0.0680566,0.422934,0.0680566,0.514249,0.0680566,0.576736,Not retained
+GO:0106139,symbiont cell surface,11,6,0.0680566,0.422934,0.0680566,0.514249,0.0680566,0.576736,Not retained
+GO:0030658,transport vesicle membrane,174,60,0.0684629,0.422934,0.0684629,0.514249,0.487342,1,Not retained
+GO:0001726,ruffle,162,65,0.00156921,0.024122,0.0721022,0.535501,0.0721022,0.603286,Not retained
+GO:0030175,filopodium,84,31,0.0734627,0.449512,0.0734627,0.536137,0.0914712,0.679353,Not retained
+GO:0005811,lipid droplet,81,30,0.0741253,0.449512,0.0741253,0.536137,0.0741253,0.61246,Not retained
+GO:0031093,platelet alpha granule lumen,45,18,0.0758699,0.455909,0.0758699,0.539247,0.0758699,0.619135,Not retained
+GO:0033268,node of Ranvier,14,7,0.0803521,0.478493,0.0803521,0.565029,0.0803521,0.639912,Not retained
+GO:0030427,site of polarized growth,135,47,0.0849067,0.501101,0.0849067,0.590772,0.496037,1,Not retained
+GO:0055037,recycling endosome,183,62,0.0879271,0.512813,0.0879271,0.602687,0.601896,1,Not retained
+GO:0036019,endolysosome,34,14,0.0884428,0.512813,0.0884428,0.602687,0.0875633,0.66528,Not retained
+GO:0031256,leading edge membrane,133,55,0.00156037,0.024122,0.0896429,0.604632,0.329672,1,Not retained
+GO:0098533,ATPase dependent transmembrane transport complex,40,16,0.0909155,0.522566,0.0909155,0.607021,0.909333,1,Not retained
+GO:0044291,cell-cell contact zone,62,31,0.000403123,0.00887605,0.0944197,0.61625,0.0944197,0.69346,Not retained
+GO:0044217,other organism part,20,9,0.0958176,0.542273,0.0958176,0.61625,0.511527,1,Not retained
+GO:0030426,growth cone,133,46,0.0959849,0.542273,0.0959849,0.61625,0.147121,0.884065,Not retained
+GO:0150034,distal axon,188,71,0.00596718,0.070434,0.0960269,0.61625,0.289398,1,Not retained
+GO:0090543,Flemming body,23,10,0.100606,0.55883,0.100606,0.630682,0.100606,0.713872,Not retained
+GO:0099091,"postsynaptic specialization, intracellular component",23,10,0.100606,0.55883,0.100606,0.630682,0.452079,1,Not retained
+GO:0030863,cortical cytoskeleton,87,46,2.57518e-06,0.000121585,0.101138,0.630682,0.101138,0.713872,Not retained
+GO:0033177,"proton-transporting two-sector ATPase complex, proton-transporting domain",12,6,0.103536,0.5656,0.103536,0.633681,0.103536,0.713872,Not retained
+GO:0097413,Lewy body,12,6,0.103536,0.5656,0.103536,0.633681,0.103536,0.713872,Not retained
+GO:0032589,neuron projection membrane,32,13,0.108326,0.585607,0.108326,0.654816,0.331493,1,Not retained
+GO:0016328,lateral plasma membrane,53,20,0.108971,0.585607,0.108971,0.654816,0.108971,0.742574,Not retained
+GO:0032590,dendrite membrane,18,8,0.121229,0.640708,0.121229,0.714418,0.121229,0.793388,Not retained
+GO:0099092,"postsynaptic density, intracellular component",18,8,0.121229,0.640708,0.121229,0.714418,0.121229,0.793388,Not retained
+GO:0030666,endocytic vesicle membrane,145,49,0.122132,0.640708,0.122132,0.714418,0.0114289,0.193705,Not retained
+GO:0016234,inclusion body,48,18,0.130249,0.664284,0.130249,0.735653,0.2508,1,Not retained
+GO:0008021,synaptic vesicle,191,63,0.131694,0.664284,0.131694,0.735653,0.660972,1,Not retained
+GO:0031904,endosome lumen,30,12,0.132591,0.664284,0.132591,0.735653,0.0958041,0.695896,Not retained
+GO:0034399,nuclear periphery,30,12,0.132591,0.664284,0.132591,0.735653,0.0892548,0.670425,Not retained
+GO:0030315,T-tubule,36,14,0.133189,0.664284,0.133189,0.735653,0.133189,0.842641,Not retained
+GO:0005940,septin ring,10,5,0.134666,0.664284,0.134666,0.735653,0.134666,0.842641,Not retained
+GO:0031105,septin complex,10,5,0.134666,0.664284,0.134666,0.735653,0.134666,0.842641,Not retained
+GO:0044305,calyx of Held,10,5,0.134666,0.664284,0.134666,0.735653,0.134666,0.842641,Not retained
+GO:0072562,blood microparticle,58,21,0.145999,0.707758,0.145999,0.781958,0.145999,0.884065,Not retained
+GO:0001518,voltage-gated sodium channel complex,13,6,0.146691,0.707758,0.146691,0.781958,0.146691,0.884065,Not retained
+GO:0036379,myofilament,13,6,0.146691,0.707758,0.146691,0.781958,0.496683,1,Not retained
+GO:0016529,sarcoplasmic reticulum,52,19,0.150313,0.719979,0.150313,0.794856,0.379891,1,Not retained
+GO:0031527,filopodium membrane,16,7,0.153966,0.72694,0.153966,0.801351,0.153966,0.900634,Not retained
+GO:0043194,axon initial segment,16,7,0.153966,0.72694,0.153966,0.801351,0.153966,0.900634,Not retained
+GO:0001533,cornified envelope,19,8,0.15832,0.736969,0.15832,0.811237,0.15832,0.91688,Not retained
+GO:0031082,BLOC complex,19,8,0.15832,0.736969,0.15832,0.811237,0.027374,0.328986,Not retained
+GO:0005905,clathrin-coated pit,65,23,0.161476,0.743229,0.161476,0.816984,0.206105,1,Not retained
+GO:0033017,sarcoplasmic reticulum membrane,25,10,0.161914,0.743229,0.161914,0.816984,0.161914,0.922629,Not retained
+GO:0005882,intermediate filament,47,17,0.179487,0.81261,0.179487,0.898796,0.159518,0.91688,Not retained
+GO:0035580,specific granule lumen,38,14,0.188373,0.827072,0.188373,0.905505,0.188373,1,Not retained
+GO:0019898,extrinsic component of membrane,108,36,0.190129,0.827072,0.190129,0.905505,0.00343435,0.0890503,Not retained
+GO:0005865,striated muscle thin filament,11,5,0.190173,0.827072,0.190173,0.905505,0.190173,1,Not retained
+GO:0070176,DRM complex,11,5,0.190173,0.827072,0.190173,0.905505,0.190173,1,Not retained
+GO:0097470,ribbon synapse,11,5,0.190173,0.827072,0.190173,0.905505,0.190173,1,Not retained
+GO:1904724,tertiary granule lumen,35,13,0.191153,0.827072,0.191153,0.905505,0.191153,1,Not retained
+GO:0045334,clathrin-coated endocytic vesicle,57,20,0.194251,0.827072,0.194251,0.905505,0.0680034,0.576736,Not retained
+GO:0005766,primary lysosome,118,39,0.195131,0.827072,0.195131,0.905505,1,1,Not retained
+GO:0042582,azurophil granule,118,39,0.195131,0.827072,0.195131,0.905505,0.558718,1,Not retained
+GO:0031092,platelet alpha granule membrane,14,6,0.196445,0.827072,0.196445,0.905505,0.196445,1,Not retained
+GO:0032994,protein-lipid complex,14,6,0.196445,0.827072,0.196445,0.905505,0.204269,1,Not retained
+GO:0030017,sarcomere,138,57,0.00134023,0.0219838,0.197266,0.905505,0.0300952,0.355231,Not retained
+GO:0031902,late endosome membrane,141,46,0.198898,0.832098,0.198898,0.9067,0.0503436,0.493295,Not retained
+GO:0034705,potassium channel complex,51,18,0.202321,0.841097,0.202321,0.91599,0.0250589,0.328653,Not retained
+GO:0032153,cell division site,61,21,0.214793,0.887365,0.214793,0.965839,0.384773,1,Not retained
+GO:0098554,cytoplasmic side of endoplasmic reticulum membrane,36,13,0.223916,0.919308,0.223916,1,0.223916,1,Not retained
+GO:0031526,brush border membrane,30,11,0.232862,0.950133,0.232862,1,0.232862,1,Not retained
+GO:0042581,specific granule,104,34,0.236972,0.952055,0.236972,1,0.649896,1,Not retained
+GO:0031528,microvillus membrane,21,8,0.24547,0.952055,0.24547,1,0.24547,1,Not retained
+GO:0005637,nuclear inner membrane,43,15,0.246568,0.952055,0.246568,1,0.246568,1,Not retained
+GO:0044295,axonal growth cone,18,7,0.248891,0.952055,0.248891,1,0.248891,1,Not retained
+GO:0098845,postsynaptic endosome,18,7,0.248891,0.952055,0.248891,1,0.424294,1,Not retained
+GO:0044306,neuron projection terminus,76,33,0.00526239,0.0667863,0.249217,1,0.249217,1,Not retained
+GO:0045178,basal part of cell,198,83,6.81123e-05,0.00204646,0.250375,1,0.0779478,0.628335,Not retained
+GO:0036020,endolysosome membrane,15,6,0.251355,0.952055,0.251355,1,0.251355,1,Not retained
+GO:0099571,postsynaptic cytoskeleton,15,6,0.251355,0.952055,0.251355,1,1,1,Not retained
+GO:0032156,septin cytoskeleton,12,5,0.252057,0.952055,0.252057,1,1,1,Not retained
+GO:0038201,TOR complex,12,5,0.252057,0.952055,0.252057,1,0.252057,1,Not retained
+GO:0042588,zymogen granule,12,5,0.252057,0.952055,0.252057,1,0.0844774,0.66472,Not retained
+GO:0044292,dendrite terminus,12,5,0.252057,0.952055,0.252057,1,0.252057,1,Not retained
+GO:0072687,meiotic spindle,12,5,0.252057,0.952055,0.252057,1,0.252057,1,Not retained
+GO:1990531,phospholipid-translocating ATPase complex,12,5,0.252057,0.952055,0.252057,1,0.252057,1,Not retained
+GO:0035578,azurophil granule lumen,69,23,0.254723,0.956657,0.254723,1,0.254723,1,Not retained
+GO:0005776,autophagosome,112,36,0.266339,0.994634,0.266339,1,0.513557,1,Not retained
+GO:0032154,cleavage furrow,47,16,0.272438,1,0.272438,1,0.272438,1,Not retained
+GO:0045111,intermediate filament cytoskeleton,60,20,0.274495,1,0.274495,1,0.775987,1,Not retained
+GO:0097225,sperm midpiece,44,15,0.279705,1,0.279705,1,0.279705,1,Not retained
+GO:0060170,ciliary membrane,57,19,0.281677,1,0.281677,1,0.281677,1,Not retained
+GO:0030136,clathrin-coated vesicle,166,52,0.285531,1,0.285531,1,0.271844,1,Not retained
+GO:0031672,A band,25,9,0.286292,1,0.286292,1,0.331738,1,Not retained
+GO:0000164,protein phosphatase type 1 complex,22,8,0.293872,1,0.293872,1,0.293872,1,Not retained
+GO:0005834,heterotrimeric G-protein complex,22,8,0.293872,1,0.293872,1,0.293872,1,Not retained
+GO:0001891,phagocytic cup,19,7,0.301724,1,0.301724,1,0.301724,1,Not retained
+GO:0097038,perinuclear endoplasmic reticulum,19,7,0.301724,1,0.301724,1,0.301724,1,Not retained
+GO:0045335,phagocytic vesicle,114,36,0.308554,1,0.308554,1,0.060788,0.550422,Not retained
+GO:0036038,MKS complex,16,6,0.309788,1,0.309788,1,0.309788,1,Not retained
+GO:0016459,myosin complex,32,11,0.312969,1,0.312969,1,0.929373,1,Not retained
+GO:0002116,semaphorin receptor complex,13,5,0.317911,1,0.317911,1,0.317911,1,Not retained
+GO:0045120,pronucleus,13,5,0.317911,1,0.317911,1,0.317911,1,Not retained
+GO:0098985,"asymmetric, glutamatergic, excitatory synapse",13,5,0.317911,1,0.317911,1,0.317911,1,Not retained
+GO:0042470,melanosome,98,31,0.322216,1,0.322216,1,0.31115,1,Not retained
+GO:0048770,pigment granule,98,31,0.322216,1,0.322216,1,1,1,Not retained
+GO:0090571,RNA polymerase II transcription repressor complex,29,10,0.322631,1,0.322631,1,0.634908,1,Not retained
+GO:0005793,endoplasmic reticulum-Golgi intermediate compartment,118,37,0.323161,1,0.323161,1,0.349208,1,Not retained
+GO:0005797,Golgi medial cisterna,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0031094,platelet dense tubular network,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0031588,nucleotide-activated protein kinase complex,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0043218,compact myelin,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0097449,astrocyte projection,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0098688,parallel fiber to Purkinje cell synapse,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0098691,dopaminergic synapse,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0098837,postsynaptic recycling endosome,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0140047,specialized extracellular matrix,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:0140284,endoplasmic reticulum-endosome membrane contact site,10,4,0.325678,1,0.325678,1,0.325678,1,Not retained
+GO:7770088,endoplasmic reticulum-endolysosomal membrane contact site,10,4,0.325678,1,0.325678,1,1,1,Not retained
+GO:0016471,vacuolar proton-transporting V-type ATPase complex,23,8,0.344236,1,0.344236,1,0.103679,0.713872,Not retained
+GO:0033176,proton-transporting V-type ATPase complex,23,8,0.344236,1,0.344236,1,1,1,Not retained
+GO:0000421,autophagosome membrane,56,18,0.352836,1,0.352836,1,0.352836,1,Not retained
+GO:1904115,axon cytoplasm,56,18,0.352836,1,0.352836,1,0.352836,1,Not retained
+GO:0099568,cytoplasmic region,20,7,0.356504,1,0.356504,1,1,1,Not retained
+GO:0099738,cell cortex region,20,7,0.356504,1,0.356504,1,0.356504,1,Not retained
+GO:0140268,endoplasmic reticulum-plasma membrane contact site,20,7,0.356504,1,0.356504,1,0.356504,1,Not retained
+GO:0035577,azurophil granule membrane,43,14,0.360613,1,0.360613,1,0.360613,1,Not retained
+GO:0030132,clathrin coat of coated pit,17,6,0.370085,1,0.370085,1,0.238625,1,Not retained
+GO:0030992,intraciliary transport particle B,17,6,0.370085,1,0.370085,1,0.370085,1,Not retained
+GO:0030134,COPII-coated ER to Golgi transport vesicle,70,22,0.374356,1,0.374356,1,0.395378,1,Not retained
+GO:0019897,extrinsic component of plasma membrane,60,19,0.374725,1,0.374725,1,0.615518,1,Not retained
+GO:0005942,phosphatidylinositol 3-kinase complex,14,5,0.385392,1,0.385392,1,0.385392,1,Not retained
+GO:1990907,beta-catenin-TCF complex,14,5,0.385392,1,0.385392,1,0.385392,1,Not retained
+GO:0048786,presynaptic active zone,60,27,0.00622604,0.0722002,0.394848,1,0.394848,1,Not retained
+GO:0005640,nuclear outer membrane,24,8,0.395596,1,0.395596,1,0.395596,1,Not retained
+GO:0000407,phagophore assembly site,34,11,0.398302,1,0.398302,1,0.452276,1,Not retained
+GO:0043209,myelin sheath,34,11,0.398302,1,0.398302,1,0.572169,1,Not retained
+GO:0016235,aggresome,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0030673,axolemma,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0032009,early phagosome,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0032426,stereocilium tip,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0034358,plasma lipoprotein particle,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0035631,CD40 receptor complex,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0042555,MCM complex,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:0060077,inhibitory synapse,11,4,0.403109,1,0.403109,1,0.403109,1,Not retained
+GO:1990777,lipoprotein particle,11,4,0.403109,1,0.403109,1,1,1,Not retained
+GO:0098802,plasma membrane signaling receptor complex,120,49,0.00369546,0.049851,0.403782,1,0.481909,1,Not retained
+GO:0097730,non-motile cilium,115,35,0.407375,1,0.407375,1,0.0484234,0.492429,Not retained
+GO:0031258,lamellipodium membrane,21,7,0.412022,1,0.412022,1,0.412022,1,Not retained
+GO:0030867,rough endoplasmic reticulum membrane,31,10,0.413004,1,0.413004,1,0.413004,1,Not retained
+GO:0031234,extrinsic component of cytoplasmic side of plasma membrane,31,10,0.413004,1,0.413004,1,0.786766,1,Not retained
+GO:0016363,nuclear matrix,112,34,0.416517,1,0.416517,1,0.416517,1,Not retained
+GO:0071782,endoplasmic reticulum tubular network,28,9,0.429137,1,0.429137,1,0.429137,1,Not retained
+GO:0030057,desmosome,18,6,0.430682,1,0.430682,1,0.430682,1,Not retained
+GO:0031430,M band,18,6,0.430682,1,0.430682,1,0.430682,1,Not retained
+GO:0032580,Golgi cisterna membrane,72,22,0.43408,1,0.43408,1,0.43408,1,Not retained
+GO:0033116,endoplasmic reticulum-Golgi intermediate compartment membrane,72,22,0.43408,1,0.43408,1,0.43408,1,Not retained
+GO:0032421,stereocilium bundle,45,14,0.436387,1,0.436387,1,0.151,0.8992,Not retained
+GO:0070820,tertiary granule,103,31,0.445689,1,0.445689,1,0.643047,1,Not retained
+GO:0043195,terminal bouton,25,8,0.447033,1,0.447033,1,0.447033,1,Not retained
+GO:0035579,specific granule membrane,59,18,0.452199,1,0.452199,1,0.452199,1,Not retained
+GO:0016342,catenin complex,15,5,0.45241,1,0.45241,1,0.45241,1,Not retained
+GO:0030127,COPII vesicle coat,15,5,0.45241,1,0.45241,1,0.45241,1,Not retained
+GO:0035098,ESC/E(Z) complex,15,5,0.45241,1,0.45241,1,0.45241,1,Not retained
+GO:0044754,autolysosome,15,5,0.45241,1,0.45241,1,0.45241,1,Not retained
+GO:0046930,pore complex,15,5,0.45241,1,0.45241,1,0.45241,1,Not retained
+GO:0000791,euchromatin,46,14,0.474313,1,0.474313,1,0.474313,1,Not retained
+GO:0012507,ER to Golgi transport vesicle membrane,46,14,0.474313,1,0.474313,1,0.569177,1,Not retained
+GO:0030669,clathrin-coated endocytic vesicle membrane,46,14,0.474313,1,0.474313,1,0.441644,1,Not retained
+GO:0035869,ciliary transition zone,70,21,0.476727,1,0.476727,1,0.520819,1,Not retained
+GO:0000813,ESCRT I complex,12,4,0.478635,1,0.478635,1,0.478635,1,Not retained
+GO:0031143,pseudopodium,12,4,0.478635,1,0.478635,1,0.478635,1,Not retained
+GO:0071682,endocytic vesicle lumen,12,4,0.478635,1,0.478635,1,0.478635,1,Not retained
+GO:0098862,cluster of actin-based cell projections,105,43,0.0058947,0.070434,0.484843,1,1,1,Not retained
+GO:0034045,phagophore assembly site membrane,19,6,0.490202,1,0.490202,1,0.490202,1,Not retained
+GO:0005791,rough endoplasmic reticulum,57,17,0.49991,1,0.49991,1,0.666586,1,Not retained
+GO:0017053,transcription repressor complex,88,26,0.501045,1,0.501045,1,0.675796,1,Not retained
+GO:0034703,cation channel complex,126,37,0.504545,1,0.504545,1,0.331968,1,Not retained
+GO:0000932,P-body,85,25,0.513289,1,0.513289,1,0.513289,1,Not retained
+GO:0030130,clathrin coat of trans-Golgi network vesicle,16,5,0.517238,1,0.517238,1,0.238729,1,Not retained
+GO:1905360,GTPase complex,30,9,0.524015,1,0.524015,1,0.935888,1,Not retained
+GO:0010494,cytoplasmic stress granule,89,26,0.5282,1,0.5282,1,0.5282,1,Not retained
+GO:0008076,voltage-gated potassium channel complex,44,13,0.529163,1,0.529163,1,0.529163,1,Not retained
+GO:0097542,ciliary tip,58,17,0.533508,1,0.533508,1,0.533508,1,Not retained
+GO:1904813,ficolin-1-rich granule lumen,110,32,0.534193,1,0.534193,1,0.534193,1,Not retained
+GO:0043204,perikaryon,93,27,0.542455,1,0.542455,1,0.542455,1,Not retained
+GO:0044853,plasma membrane raft,85,39,0.000720551,0.0140084,0.54296,1,0.54296,1,Not retained
+GO:0030140,trans-Golgi network transport vesicle,34,10,0.547123,1,0.547123,1,0.517305,1,Not retained
+GO:0031045,dense core granule,20,6,0.547501,1,0.547501,1,0.424622,1,Not retained
+GO:1905286,serine-type peptidase complex,20,6,0.547501,1,0.547501,1,1,1,Not retained
+GO:1905370,serine-type endopeptidase complex,20,6,0.547501,1,0.547501,1,0.547501,1,Not retained
+GO:1990498,mitotic spindle microtubule,20,6,0.547501,1,0.547501,1,0.547501,1,Not retained
+GO:0097546,ciliary base,41,12,0.547746,1,0.547746,1,0.547746,1,Not retained
+GO:0000153,cytoplasmic ubiquitin ligase complex,13,4,0.550068,1,0.550068,1,0.550068,1,Not retained
+GO:0005652,nuclear lamina,13,4,0.550068,1,0.550068,1,0.550068,1,Not retained
+GO:0035060,brahma complex,13,4,0.550068,1,0.550068,1,0.550068,1,Not retained
+GO:0120212,sperm head-tail coupling apparatus,13,4,0.550068,1,0.550068,1,0.550068,1,Not retained
+GO:0031985,Golgi cisterna,94,27,0.568514,1,0.568514,1,0.954543,1,Not retained
+GO:0030990,intraciliary transport particle,24,7,0.572547,1,0.572547,1,1,1,Not retained
+GO:0034702,monoatomic ion channel complex,152,50,0.169372,0.772103,0.57803,1,0.384089,1,Not retained
+GO:0000930,gamma-tubulin complex,17,5,0.578551,1,0.578551,1,0.650561,1,Not retained
+GO:0005767,secondary lysosome,17,5,0.578551,1,0.578551,1,1,1,Not retained
+GO:0033162,melanosome membrane,17,5,0.578551,1,0.578551,1,0.578551,1,Not retained
+GO:0043083,synaptic cleft,17,5,0.578551,1,0.578551,1,0.578551,1,Not retained
+GO:0045009,chitosome,17,5,0.578551,1,0.578551,1,1,1,Not retained
+GO:0090443,FAR/SIP/STRIPAK complex,17,5,0.578551,1,0.578551,1,0.578551,1,Not retained
+GO:0090741,pigment granule membrane,17,5,0.578551,1,0.578551,1,1,1,Not retained
+GO:0005777,peroxisome,126,36,0.582813,1,0.582813,1,0.0872305,0.66528,Not retained
+GO:0042579,microbody,126,36,0.582813,1,0.582813,1,1,1,Not retained
+GO:0000931,gamma-tubulin ring complex,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0002947,tumor necrosis factor receptor superfamily complex,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0005883,neurofilament,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0031080,nuclear pore outer ring,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0031314,extrinsic component of mitochondrial inner membrane,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0036021,endolysosome lumen,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0042589,zymogen granule membrane,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0044194,cytolytic granule,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0070938,contractile ring,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0097179,protease inhibitor complex,10,3,0.592058,1,0.592058,1,0.592058,1,Not retained
+GO:0030118,clathrin coat,46,13,0.603308,1,0.603308,1,0.872672,1,Not retained
+GO:0030665,clathrin-coated vesicle membrane,99,28,0.606268,1,0.606268,1,0.569732,1,Not retained
+GO:0005881,cytoplasmic microtubule,85,24,0.60799,1,0.60799,1,0.466609,1,Not retained
+GO:0044232,organelle membrane contact site,71,20,0.610821,1,0.610821,1,0.886244,1,Not retained
+GO:0005721,pericentric heterochromatin,32,9,0.612845,1,0.612845,1,0.612845,1,Not retained
+GO:0000145,exocyst,14,4,0.615939,1,0.615939,1,0.615939,1,Not retained
+GO:0030688,"preribosome, small subunit precursor",14,4,0.615939,1,0.615939,1,0.615939,1,Not retained
+GO:0031083,BLOC-1 complex,14,4,0.615939,1,0.615939,1,0.615939,1,Not retained
+GO:0034709,methylosome,14,4,0.615939,1,0.615939,1,0.615939,1,Not retained
+GO:0043186,P granule,14,4,0.615939,1,0.615939,1,0.615939,1,Not retained
+GO:0060293,germ plasm,14,4,0.615939,1,0.615939,1,1,1,Not retained
+GO:1990909,Wnt signalosome,14,4,0.615939,1,0.615939,1,0.615939,1,Not retained
+GO:0016442,RISC complex,25,7,0.621358,1,0.621358,1,0.621358,1,Not retained
+GO:0030131,clathrin adaptor complex,25,7,0.621358,1,0.621358,1,0.452683,1,Not retained
+GO:1902911,protein kinase complex,149,42,0.624638,1,0.624638,1,0.00947758,0.174019,Not retained
+GO:0005778,peroxisomal membrane,61,17,0.629427,1,0.629427,1,0.629427,1,Not retained
+GO:0031903,microbody membrane,61,17,0.629427,1,0.629427,1,1,1,Not retained
+GO:0012510,trans-Golgi network transport vesicle membrane,18,5,0.635424,1,0.635424,1,1,1,Not retained
+GO:0097229,sperm end piece,18,5,0.635424,1,0.635424,1,0.635424,1,Not retained
+GO:0008180,COP9 signalosome,29,8,0.638559,1,0.638559,1,0.638559,1,Not retained
+GO:0032420,stereocilium,40,11,0.644884,1,0.644884,1,0.781568,1,Not retained
+GO:0080008,Cul4-RING E3 ubiquitin ligase complex,33,9,0.653905,1,0.653905,1,1,1,Not retained
+GO:0098576,lumenal side of membrane,33,9,0.653905,1,0.653905,1,0.24963,1,Not retained
+GO:0001741,XY body,11,3,0.662914,1,0.662914,1,0.662914,1,Not retained
+GO:0017101,aminoacyl-tRNA synthetase multienzyme complex,11,3,0.662914,1,0.662914,1,0.662914,1,Not retained
+GO:0030122,AP-2 adaptor complex,11,3,0.662914,1,0.662914,1,0.662914,1,Not retained
+GO:0030128,clathrin coat of endocytic vesicle,11,3,0.662914,1,0.662914,1,1,1,Not retained
+GO:0030897,HOPS complex,11,3,0.662914,1,0.662914,1,0.662914,1,Not retained
+GO:0042611,MHC protein complex,11,3,0.662914,1,0.662914,1,0.662914,1,Not retained
+GO:0071162,CMG complex,11,3,0.662914,1,0.662914,1,0.662914,1,Not retained
+GO:0001750,photoreceptor outer segment,55,15,0.664707,1,0.664707,1,0.567283,1,Not retained
+GO:0031332,RNAi effector complex,26,7,0.666913,1,0.666913,1,1,1,Not retained
+GO:0016581,NuRD complex,15,4,0.675404,1,0.675404,1,0.675404,1,Not retained
+GO:0090545,CHD-type complex,15,4,0.675404,1,0.675404,1,1,1,Not retained
+GO:0030662,coated vesicle membrane,159,44,0.680287,1,0.680287,1,1,1,Not retained
+GO:0101002,ficolin-1-rich granule,145,40,0.683527,1,0.683527,1,1,1,Not retained
+GO:0005790,smooth endoplasmic reticulum,19,5,0.687288,1,0.687288,1,0.687288,1,Not retained
+GO:0009925,basal plasma membrane,184,76,0.000235999,0.00577761,0.691423,1,0.691423,1,Not retained
+GO:0000242,pericentriolar material,23,6,0.698451,1,0.698451,1,0.698451,1,Not retained
+GO:0030991,intraciliary transport particle A,23,6,0.698451,1,0.698451,1,0.698451,1,Not retained
+GO:0031462,Cul2-RING ubiquitin ligase complex,23,6,0.698451,1,0.698451,1,0.698451,1,Not retained
+GO:0031465,Cul4B-RING E3 ubiquitin ligase complex,23,6,0.698451,1,0.698451,1,0.698451,1,Not retained
+GO:0008287,protein serine/threonine phosphatase complex,53,14,0.713294,1,0.713294,1,0.958661,1,Not retained
+GO:0031464,Cul4A-RING E3 ubiquitin ligase complex,31,8,0.718745,1,0.718745,1,0.718745,1,Not retained
+GO:0030670,phagocytic vesicle membrane,68,18,0.72397,1,0.72397,1,0.72397,1,Not retained
+GO:0016327,apicolateral plasma membrane,12,3,0.724341,1,0.724341,1,0.724341,1,Not retained
+GO:0031261,DNA replication preinitiation complex,12,3,0.724341,1,0.724341,1,1,1,Not retained
+GO:0042405,nuclear inclusion body,12,3,0.724341,1,0.724341,1,0.724341,1,Not retained
+GO:0098992,neuronal dense core vesicle,12,3,0.724341,1,0.724341,1,0.724341,1,Not retained
+GO:0097228,sperm principal piece,35,9,0.728,1,0.728,1,0.728,1,Not retained
+GO:0000159,protein phosphatase type 2A complex,16,4,0.728126,1,0.728126,1,0.728126,1,Not retained
+GO:0000176,nuclear exosome (RNase complex),16,4,0.728126,1,0.728126,1,0.559683,1,Not retained
+GO:0045240,alpha-ketoacid dehydrogenase complex,16,4,0.728126,1,0.728126,1,0.728126,1,Not retained
+GO:0000795,synaptonemal complex,20,5,0.733884,1,0.733884,1,0.733884,1,Not retained
+GO:0002080,acrosomal membrane,20,5,0.733884,1,0.733884,1,0.733884,1,Not retained
+GO:0005697,telomerase holoenzyme complex,20,5,0.733884,1,0.733884,1,0.733884,1,Not retained
+GO:0035145,exon-exon junction complex,20,5,0.733884,1,0.733884,1,0.733884,1,Not retained
+GO:0099086,synaptonemal structure,20,5,0.733884,1,0.733884,1,1,1,Not retained
+GO:0099523,presynaptic cytosol,20,5,0.733884,1,0.733884,1,0.733884,1,Not retained
+GO:0030119,AP-type membrane coat adaptor complex,39,10,0.736738,1,0.736738,1,0.559807,1,Not retained
+GO:0031201,SNARE complex,39,10,0.736738,1,0.736738,1,0.736738,1,Not retained
+GO:0097733,photoreceptor cell cilium,76,20,0.740981,1,0.740981,1,0.290915,1,Not retained
+GO:0031519,PcG protein complex,54,14,0.741292,1,0.741292,1,0.726162,1,Not retained
+GO:0005795,Golgi stack,127,34,0.74652,1,0.74652,1,0.885312,1,Not retained
+GO:0031463,Cul3-RING ubiquitin ligase complex,58,15,0.749406,1,0.749406,1,0.749406,1,Not retained
+GO:0030125,clathrin vesicle coat,32,8,0.754045,1,0.754045,1,0.909745,1,Not retained
+GO:0032391,photoreceptor connecting cilium,32,8,0.754045,1,0.754045,1,0.754045,1,Not retained
+GO:0016469,proton-transporting two-sector ATPase complex,40,10,0.767356,1,0.767356,1,1,1,Not retained
+GO:1903293,phosphatase complex,55,14,0.767443,1,0.767443,1,1,1,Not retained
+GO:0030120,vesicle coat,59,15,0.774236,1,0.774236,1,1,1,Not retained
+GO:0016586,RSC-type complex,13,3,0.776622,1,0.776622,1,0.776622,1,Not retained
+GO:0030126,COPI vesicle coat,13,3,0.776622,1,0.776622,1,0.776622,1,Not retained
+GO:0035859,Seh1-associated complex,13,3,0.776622,1,0.776622,1,0.776622,1,Not retained
+GO:0098574,cytoplasmic side of lysosomal membrane,13,3,0.776622,1,0.776622,1,0.776622,1,Not retained
+GO:1904090,peptidase inhibitor complex,13,3,0.776622,1,0.776622,1,1,1,Not retained
+GO:0022624,proteasome accessory complex,25,6,0.778016,1,0.778016,1,0.20459,1,Not retained
+GO:0005879,axonemal microtubule,29,7,0.781792,1,0.781792,1,0.135128,0.842641,Not retained
+GO:0016605,PML body,100,26,0.78323,1,0.78323,1,0.78323,1,Not retained
+GO:0097731,9+0 non-motile cilium,89,23,0.783323,1,0.783323,1,0.777022,1,Not retained
+GO:0051233,spindle midzone,37,9,0.790666,1,0.790666,1,0.573163,1,Not retained
+GO:0070821,tertiary granule membrane,41,10,0.795374,1,0.795374,1,0.795374,1,Not retained
+GO:0030117,membrane coat,90,23,0.801966,1,0.801966,1,1,1,Not retained
+GO:0048475,coated membrane,90,23,0.801966,1,0.801966,1,1,1,Not retained
+GO:0016514,SWI/SNF complex,26,6,0.811347,1,0.811347,1,0.811347,1,Not retained
+GO:0044233,mitochondria-associated endoplasmic reticulum membrane contact site,26,6,0.811347,1,0.811347,1,0.811347,1,Not retained
+GO:0005891,voltage-gated calcium channel complex,22,5,0.811386,1,0.811386,1,0.811386,1,Not retained
+GO:0035267,NuA4 histone acetyltransferase complex,22,5,0.811386,1,0.811386,1,0.811386,1,Not retained
+GO:0043189,H4/H2A histone acetyltransferase complex,22,5,0.811386,1,0.811386,1,1,1,Not retained
+GO:0070822,Sin3-type complex,22,5,0.811386,1,0.811386,1,0.811386,1,Not retained
+GO:0045171,intercellular bridge,30,7,0.812708,1,0.812708,1,0.812708,1,Not retained
+GO:0034515,proteasome storage granule,18,4,0.813784,1,0.813784,1,0.813784,1,Not retained
+GO:0009898,cytoplasmic side of plasma membrane,124,32,0.816192,1,0.816192,1,0.899411,1,Not retained
+GO:0000307,cyclin-dependent protein kinase holoenzyme complex,61,15,0.818676,1,0.818676,1,0.34564,1,Not retained
+GO:0000177,cytoplasmic exosome (RNase complex),14,3,0.820445,1,0.820445,1,0.820445,1,Not retained
+GO:0032433,filopodium tip,14,3,0.820445,1,0.820445,1,0.820445,1,Not retained
+GO:0071565,nBAF complex,14,3,0.820445,1,0.820445,1,0.820445,1,Not retained
+GO:0000439,transcription factor TFIIH core complex,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0002177,manchette,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0008541,"proteasome regulatory particle, lid subcomplex",10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0017119,COG complex,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0030121,AP-1 adaptor complex,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0042583,chromaffin granule,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0072546,EMC complex,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0097381,photoreceptor disc membrane,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0101019,nucleolar exosome (RNase complex),10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0120103,centriolar subdistal appendage,10,2,0.835751,1,0.835751,1,0.835751,1,Not retained
+GO:0035102,PRC1 complex,31,7,0.840114,1,0.840114,1,0.840114,1,Not retained
+GO:0101003,ficolin-1-rich granule membrane,35,8,0.840692,1,0.840692,1,0.840692,1,Not retained
+GO:0044322,endoplasmic reticulum quality control compartment,23,5,0.842757,1,0.842757,1,0.842757,1,Not retained
+GO:1902554,serine/threonine protein kinase complex,137,35,0.843218,1,0.843218,1,0.742359,1,Not retained
+GO:0000940,outer kinetochore,19,4,0.847517,1,0.847517,1,0.847517,1,Not retained
+GO:0042575,DNA polymerase complex,19,4,0.847517,1,0.847517,1,0.847517,1,Not retained
+GO:0030008,TRAPP complex,15,3,0.856706,1,0.856706,1,1,1,Not retained
+GO:0005771,multivesicular body,48,11,0.865588,1,0.865588,1,0.448358,1,Not retained
+GO:0030660,Golgi-associated vesicle membrane,48,11,0.865588,1,0.865588,1,0.724849,1,Not retained
+GO:0000794,condensed nuclear chromosome,52,12,0.867083,1,0.867083,1,0.864388,1,Not retained
+GO:0098553,lumenal side of endoplasmic reticulum membrane,24,5,0.869689,1,0.869689,1,0.869689,1,Not retained
+GO:0098562,cytoplasmic side of membrane,195,50,0.874047,1,0.874047,1,0.980571,1,Not retained
+GO:0000221,"vacuolar proton-transporting V-type ATPase, V1 domain",11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0001931,uropod,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0005675,transcription factor TFIIH holo complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0005858,axonemal dynein complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0030123,AP-3 adaptor complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0031074,nucleocytoplasmic transport complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0033178,"proton-transporting two-sector ATPase complex, catalytic domain",11,2,0.874159,1,0.874159,1,1,1,Not retained
+GO:0033180,"proton-transporting V-type ATPase, V1 domain",11,2,0.874159,1,0.874159,1,1,1,Not retained
+GO:0034657,GID complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0044666,MLL3/4 complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:1990071,TRAPPII protein complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:1990072,TRAPPIII protein complex,11,2,0.874159,1,0.874159,1,0.874159,1,Not retained
+GO:0000178,exosome (RNase complex),20,4,0.875925,1,0.875925,1,1,1,Not retained
+GO:0000792,heterochromatin,80,19,0.881471,1,0.881471,1,0.926048,1,Not retained
+GO:0000502,proteasome complex,53,12,0.883923,1,0.883923,1,0.592841,1,Not retained
+GO:0005643,nuclear pore,88,21,0.885963,1,0.885963,1,0.672727,1,Not retained
+GO:0000109,nucleotide-excision repair complex,16,3,0.886378,1,0.886378,1,0.886378,1,Not retained
+GO:0008303,caspase complex,16,3,0.886378,1,0.886378,1,0.886378,1,Not retained
+GO:0030014,CCR4-NOT complex,16,3,0.886378,1,0.886378,1,0.886378,1,Not retained
+GO:0030687,"preribosome, large subunit precursor",16,3,0.886378,1,0.886378,1,0.886378,1,Not retained
+GO:1905369,endopeptidase complex,96,23,0.890421,1,0.890421,1,0.65145,1,Not retained
+GO:0000781,"chromosome, telomeric region",149,37,0.893253,1,0.893253,1,0.893253,1,Not retained
+GO:0034704,calcium channel complex,42,9,0.8998,1,0.8998,1,0.876146,1,Not retained
+GO:0099023,vesicle tethering complex,62,14,0.900176,1,0.900176,1,0.904378,1,Not retained
+GO:0005871,kinesin complex,38,8,0.901202,1,0.901202,1,0.901202,1,Not retained
+GO:0000922,spindle pole,165,41,0.902677,1,0.902677,1,0.575519,1,Not retained
+GO:0008540,"proteasome regulatory particle, base subcomplex",12,2,0.904122,1,0.904122,1,0.904122,1,Not retained
+GO:0031254,cell trailing edge,12,2,0.904122,1,0.904122,1,1,1,Not retained
+GO:0033106,cis-Golgi network membrane,12,2,0.904122,1,0.904122,1,0.904122,1,Not retained
+GO:0043240,Fanconi anaemia nuclear complex,12,2,0.904122,1,0.904122,1,0.904122,1,Not retained
+GO:0044753,amphisome,12,2,0.904122,1,0.904122,1,0.904122,1,Not retained
+GO:0071203,WASH complex,12,2,0.904122,1,0.904122,1,0.904122,1,Not retained
+GO:0106068,SUMO ligase complex,12,2,0.904122,1,0.904122,1,0.904122,1,Not retained
+GO:0042641,actomyosin,77,48,1.26751e-09,1.19689e-07,0.90777,1,0.90777,1,Not retained
+GO:0005839,proteasome core complex,17,3,0.910427,1,0.910427,1,0.910427,1,Not retained
+GO:0000803,sex chromosome,26,5,0.911954,1,0.911954,1,0.958726,1,Not retained
+GO:0005798,Golgi-associated vesicle,79,18,0.915532,1,0.915532,1,0.904473,1,Not retained
+GO:0097431,mitotic spindle pole,39,8,0.91648,1,0.91648,1,0.91648,1,Not retained
+GO:0000137,Golgi cis cisterna,22,4,0.919235,1,0.919235,1,0.919235,1,Not retained
+GO:0005838,proteasome regulatory particle,22,4,0.919235,1,0.919235,1,1,1,Not retained
+GO:0099524,postsynaptic cytosol,22,4,0.919235,1,0.919235,1,0.919235,1,Not retained
+GO:0008250,oligosaccharyltransferase complex,13,2,0.927304,1,0.927304,1,0.927304,1,Not retained
+GO:0045239,tricarboxylic acid cycle heteromeric enzyme complex,13,2,0.927304,1,0.927304,1,0.927304,1,Not retained
+GO:0071564,npBAF complex,13,2,0.927304,1,0.927304,1,0.927304,1,Not retained
+GO:0140288,GBAF complex,13,2,0.927304,1,0.927304,1,0.927304,1,Not retained
+GO:1990023,mitotic spindle midzone,13,2,0.927304,1,0.927304,1,0.927304,1,Not retained
+GO:0001917,photoreceptor inner segment,40,8,0.929682,1,0.929682,1,0.929682,1,Not retained
+GO:0030663,COPI-coated vesicle membrane,18,3,0.929756,1,0.929756,1,1,1,Not retained
+GO:0034451,centriolar satellite,73,16,0.933785,1,0.933785,1,0.933785,1,Not retained
+GO:0030894,replisome,23,4,0.935335,1,0.935335,1,0.497249,1,Not retained
+GO:0030496,midbody,174,42,0.938695,1,0.938695,1,0.988904,1,Not retained
+GO:0032045,guanyl-nucleotide exchange factor complex,28,5,0.941665,1,0.941665,1,0.941665,1,Not retained
+GO:0036452,ESCRT complex,28,5,0.941665,1,0.941665,1,0.995907,1,Not retained
+GO:0072379,ER membrane insertion complex,14,2,0.945114,1,0.945114,1,0.945114,1,Not retained
+GO:0150005,enzyme activator complex,14,2,0.945114,1,0.945114,1,0.497178,1,Not retained
+GO:0005685,U1 snRNP,19,3,0.945175,1,0.945175,1,0.945175,1,Not retained
+GO:0030904,retromer complex,19,3,0.945175,1,0.945175,1,0.945175,1,Not retained
+GO:0032806,carboxy-terminal domain protein kinase complex,19,3,0.945175,1,0.945175,1,0.936052,1,Not retained
+GO:0101031,protein folding chaperone complex,50,10,0.946515,1,0.946515,1,0.946515,1,Not retained
+GO:0031312,extrinsic component of organelle membrane,24,4,0.948465,1,0.948465,1,1,1,Not retained
+GO:1990391,DNA repair complex,24,4,0.948465,1,0.948465,1,0.948465,1,Not retained
+GO:0036126,sperm flagellum,134,31,0.949637,1,0.949637,1,0.981379,1,Not retained
+GO:0005782,peroxisomal matrix,42,8,0.950729,1,0.950729,1,0.950729,1,Not retained
+GO:0031907,microbody lumen,42,8,0.950729,1,0.950729,1,1,1,Not retained
+GO:0031674,I band,96,40,0.00546347,0.066877,0.953954,1,0.953954,1,Not retained
+GO:0000118,histone deacetylase complex,80,17,0.95599,1,0.95599,1,0.787469,1,Not retained
+GO:0035861,site of double-strand break,100,22,0.956039,1,0.956039,1,0.956039,1,Not retained
+GO:0005744,TIM23 mitochondrial import inner membrane translocase complex,15,2,0.958715,1,0.958715,1,0.958715,1,Not retained
+GO:0043527,tRNA methyltransferase complex,15,2,0.958715,1,0.958715,1,0.958715,1,Not retained
+GO:0120293,dynein axonemal particle,15,2,0.958715,1,0.958715,1,0.958715,1,Not retained
+GO:1905354,exoribonuclease complex,25,4,0.959104,1,0.959104,1,1,1,Not retained
+GO:0005876,spindle microtubule,85,18,0.961473,1,0.961473,1,0.825512,1,Not retained
+GO:0032588,trans-Golgi network membrane,98,21,0.965975,1,0.965975,1,0.965975,1,Not retained
+GO:0043601,nuclear replisome,21,3,0.967024,1,0.967024,1,0.787394,1,Not retained
+GO:0001669,acrosomal vesicle,78,16,0.96728,1,0.96728,1,0.971758,1,Not retained
+GO:0036396,RNA N6-methyladenosine methyltransferase complex,10,1,0.967809,1,0.967809,1,0.967809,1,Not retained
+GO:0090576,RNA polymerase III transcription regulator complex,10,1,0.967809,1,0.967809,1,0.967809,1,Not retained
+GO:0098850,extrinsic component of synaptic vesicle membrane,10,1,0.967809,1,0.967809,1,0.967809,1,Not retained
+GO:0031514,motile cilium,181,42,0.968787,1,0.968787,1,0.649122,1,Not retained
+GO:0000939,inner kinetochore,16,2,0.969049,1,0.969049,1,0.969049,1,Not retained
+GO:0005852,eukaryotic translation initiation factor 3 complex,16,2,0.969049,1,0.969049,1,0.969049,1,Not retained
+GO:0031466,Cul5-RING ubiquitin ligase complex,16,2,0.969049,1,0.969049,1,0.969049,1,Not retained
+GO:1990111,spermatoproteasome complex,16,2,0.969049,1,0.969049,1,0.969049,1,Not retained
+GO:0140534,endoplasmic reticulum protein-containing complex,123,27,0.970368,1,0.970368,1,0.93018,1,Not retained
+GO:0072686,mitotic spindle,155,35,0.972262,1,0.972262,1,0.919859,1,Not retained
+GO:0005657,replication fork,75,15,0.972399,1,0.972399,1,0.615371,1,Not retained
+GO:0005801,cis-Golgi network,67,13,0.973986,1,0.973986,1,0.953438,1,Not retained
+GO:0001650,fibrillar center,100,21,0.973988,1,0.973988,1,0.973988,1,Not retained
+GO:0090734,site of DNA damage,140,31,0.974331,1,0.974331,1,0.865388,1,Not retained
+GO:0009295,nucleoid,46,8,0.976809,1,0.976809,1,1,1,Not retained
+GO:0042645,mitochondrial nucleoid,46,8,0.976809,1,0.976809,1,0.976809,1,Not retained
+GO:0000346,transcription export complex,17,2,0.976865,1,0.976865,1,0.976865,1,Not retained
+GO:0033276,transcription factor TFTC complex,17,2,0.976865,1,0.976865,1,0.976865,1,Not retained
+GO:0033290,eukaryotic 48S preinitiation complex,17,2,0.976865,1,0.976865,1,0.976865,1,Not retained
+GO:0045259,proton-transporting ATP synthase complex,17,2,0.976865,1,0.976865,1,0.976865,1,Not retained
+GO:0071004,U2-type prespliceosome,17,2,0.976865,1,0.976865,1,0.976865,1,Not retained
+GO:0071010,prespliceosome,17,2,0.976865,1,0.976865,1,1,1,Not retained
+GO:1905368,peptidase complex,129,28,0.976904,1,0.976904,1,0.726209,1,Not retained
+GO:0005690,U4atac snRNP,11,1,0.977174,1,0.977174,1,0.977174,1,Not retained
+GO:0032797,SMN complex,11,1,0.977174,1,0.977174,1,0.977174,1,Not retained
+GO:0045275,respiratory chain complex III,11,1,0.977174,1,0.977174,1,0.977174,1,Not retained
+GO:1990877,FNIP-folliculin RagC/D GAP,11,1,0.977174,1,0.977174,1,0.977174,1,Not retained
+GO:0097729,9+2 motile cilium,141,31,0.977192,1,0.977192,1,1,1,Not retained
+GO:0030137,COPI-coated vesicle,23,3,0.980455,1,0.980455,1,1,1,Not retained
+GO:0032585,multivesicular body membrane,23,3,0.980455,1,0.980455,1,0.980455,1,Not retained
+GO:0005677,chromatin silencing complex,18,2,0.982754,1,0.982754,1,0.982754,1,Not retained
+GO:0016282,eukaryotic 43S preinitiation complex,18,2,0.982754,1,0.982754,1,0.982754,1,Not retained
+GO:0034719,SMN-Sm protein complex,18,2,0.982754,1,0.982754,1,0.909885,1,Not retained
+GO:0001401,SAM complex,12,1,0.983815,1,0.983815,1,0.983815,1,Not retained
+GO:0005662,DNA replication factor A complex,12,1,0.983815,1,0.983815,1,0.983815,1,Not retained
+GO:0016281,eukaryotic translation initiation factor 4F complex,12,1,0.983815,1,0.983815,1,0.983815,1,Not retained
+GO:0030877,beta-catenin destruction complex,12,1,0.983815,1,0.983815,1,0.983815,1,Not retained
+GO:0048188,Set1C/COMPASS complex,12,1,0.983815,1,0.983815,1,0.983815,1,Not retained
+GO:0097504,Gemini of Cajal bodies,12,1,0.983815,1,0.983815,1,0.983815,1,Not retained
+GO:1902773,GTPase activator complex,12,1,0.983815,1,0.983815,1,1,1,Not retained
+GO:1904949,ATPase complex,136,29,0.984152,1,0.984152,1,0.893936,1,Not retained
+GO:0035097,histone methyltransferase complex,66,12,0.985092,1,0.985092,1,0.250827,1,Not retained
+GO:0000152,nuclear ubiquitin ligase complex,58,10,0.987132,1,0.987132,1,0.5608,1,Not retained
+GO:0070993,cytosolic translation preinitiation complex,19,2,0.987175,1,0.987175,1,1,1,Not retained
+GO:0071002,U4atac/U6atac snRNP,19,2,0.987175,1,0.987175,1,0.987175,1,Not retained
+GO:0097649,A axonemal microtubule,19,2,0.987175,1,0.987175,1,0.747304,1,Not retained
+GO:0005687,U4 snRNP,13,1,0.988525,1,0.988525,1,0.988525,1,Not retained
+GO:0031010,ISWI-type complex,13,1,0.988525,1,0.988525,1,0.988525,1,Not retained
+GO:0031616,spindle pole centrosome,13,1,0.988525,1,0.988525,1,0.988525,1,Not retained
+GO:0044615,nuclear pore nuclear basket,13,1,0.988525,1,0.988525,1,0.988525,1,Not retained
+GO:0140275,MIB complex,13,1,0.988525,1,0.988525,1,0.988525,1,Not retained
+GO:0140672,ATAC complex,13,1,0.988525,1,0.988525,1,0.988525,1,Not retained
+GO:0019908,nuclear cyclin-dependent protein kinase holoenzyme complex,25,3,0.98856,1,0.98856,1,0.991879,1,Not retained
+GO:1902562,H4 histone acetyltransferase complex,36,5,0.990374,1,0.990374,1,1,1,Not retained
+GO:0071001,U4/U6 snRNP,20,2,0.990484,1,0.990484,1,0.990484,1,Not retained
+GO:0030686,90S preribosome,26,3,0.991284,1,0.991284,1,0.991284,1,Not retained
+GO:0000812,Swr1 complex,14,1,0.991864,1,0.991864,1,0.991864,1,Not retained
+GO:0000974,Prp19 complex,14,1,0.991864,1,0.991864,1,0.991864,1,Not retained
+GO:0045277,respiratory chain complex IV,14,1,0.991864,1,0.991864,1,0.991864,1,Not retained
+GO:0043596,nuclear replication fork,42,6,0.9925,1,0.9925,1,0.9672,1,Not retained
+GO:0000124,SAGA complex,21,2,0.992953,1,0.992953,1,0.992953,1,Not retained
+GO:0160110,axonemal microtubule doublet inner sheath,21,2,0.992953,1,0.992953,1,0.872998,1,Not retained
+GO:0070603,SWI/SNF superfamily-type complex,88,16,0.993314,1,0.993314,1,0.240199,1,Not retained
+GO:0036064,ciliary basal body,196,42,0.994102,1,0.994102,1,0.994102,1,Not retained
+GO:0034708,methyltransferase complex,106,20,0.994185,1,0.994185,1,0.748157,1,Not retained
+GO:0034518,RNA cap binding complex,15,1,0.994232,1,0.994232,1,1,1,Not retained
+GO:0160111,axonemal A tubule inner sheath,15,1,0.994232,1,0.994232,1,0.994232,1,Not retained
+GO:0005930,axoneme,148,30,0.994459,1,0.994459,1,0.989093,1,Not retained
+GO:0097014,ciliary plasm,148,30,0.994459,1,0.994459,1,1,1,Not retained
+GO:0097545,axonemal doublet microtubule,22,2,0.994791,1,0.994791,1,1,1,Not retained
+GO:0071009,U4atac/U6atac x U5 tri-snRNP complex,28,3,0.994978,1,0.994978,1,0.994978,1,Not retained
+GO:0031011,Ino80 complex,16,1,0.99591,1,0.99591,1,0.99591,1,Not retained
+GO:0001673,male germ cell nucleus,23,2,0.996157,1,0.996157,1,0.996157,1,Not retained
+GO:0160232,INTAC complex,17,1,0.997101,1,0.997101,1,0.997101,1,Not retained
+GO:0005828,kinetochore microtubule,24,2,0.997168,1,0.997168,1,0.997168,1,Not retained
+GO:0019005,SCF ubiquitin ligase complex,75,12,0.997217,1,0.997217,1,0.997217,1,Not retained
+GO:0015030,Cajal body,57,8,0.997692,1,0.997692,1,0.997692,1,Not retained
+GO:0005875,microtubule associated complex,129,24,0.997738,1,0.997738,1,0.8383,1,Not retained
+GO:0043073,germ cell nucleus,25,2,0.997917,1,0.997917,1,1,1,Not retained
+GO:0005686,U2 snRNP,26,2,0.99847,1,0.99847,1,0.99847,1,Not retained
+GO:0005732,sno(s)RNA-containing ribonucleoprotein complex,26,2,0.99847,1,0.99847,1,0.99847,1,Not retained
+GO:0070847,core mediator complex,26,2,0.99847,1,0.99847,1,0.99847,1,Not retained
+GO:0070069,cytochrome complex,27,2,0.998877,1,0.998877,1,1,1,Not retained
+GO:0005682,U5 snRNP,20,1,0.998967,1,0.998967,1,0.998967,1,Not retained
+GO:0032039,integrator complex,20,1,0.998967,1,0.998967,1,0.998967,1,Not retained
+GO:0046540,U4/U6 x U5 tri-snRNP complex,34,3,0.999085,1,0.999085,1,0.999085,1,Not retained
+GO:0097346,INO80-type complex,28,2,0.999177,1,0.999177,1,1,1,Not retained
+GO:1905348,endonuclease complex,46,5,0.99921,1,0.99921,1,0.454052,1,Not retained
+GO:0005680,anaphase-promoting complex,21,1,0.999268,1,0.999268,1,0.999268,1,Not retained
+GO:0005742,mitochondrial outer membrane translocase complex,21,1,0.999268,1,0.999268,1,1,1,Not retained
+GO:0034693,U11/U12 snRNP,21,1,0.999268,1,0.999268,1,0.999268,1,Not retained
+GO:0070461,SAGA-type complex,35,3,0.999315,1,0.999315,1,1,1,Not retained
+GO:0097526,spliceosomal tri-snRNP complex,35,3,0.999315,1,0.999315,1,1,1,Not retained
+GO:0008023,transcription elongation factor complex,47,5,0.999392,1,0.999392,1,0.999392,1,Not retained
+GO:0005669,transcription factor TFIID complex,29,2,0.999398,1,0.999398,1,0.999398,1,Not retained
+GO:0044665,MLL1/2 complex,29,2,0.999398,1,0.999398,1,1,1,Not retained
+GO:0071339,MLL1 complex,29,2,0.999398,1,0.999398,1,0.999398,1,Not retained
+GO:0016591,"RNA polymerase II, holoenzyme",68,9,0.99941,1,0.99941,1,0.985233,1,Not retained
+GO:0055029,nuclear DNA-directed RNA polymerase complex,73,10,0.999417,1,0.999417,1,0.821616,1,Not retained
+GO:0098799,outer mitochondrial membrane protein complex,22,1,0.999481,1,0.999481,1,1,1,Not retained
+GO:1990229,iron-sulfur cluster assembly complex,22,1,0.999481,1,0.999481,1,0.999481,1,Not retained
+GO:0016592,mediator complex,36,3,0.999488,1,0.999488,1,0.999488,1,Not retained
+GO:0071018,U12-type catalytic step 2 spliceosome,37,3,0.999618,1,0.999618,1,0.999618,1,Not retained
+GO:0005814,centriole,154,27,0.999683,1,0.999683,1,0.999683,1,Not retained
+GO:0000315,organellar large ribosomal subunit,50,5,0.999725,1,0.999725,1,1,1,Not retained
+GO:0005762,mitochondrial large ribosomal subunit,50,5,0.999725,1,0.999725,1,0.999725,1,Not retained
+GO:0071005,U2-type precatalytic spliceosome,50,5,0.999725,1,0.999725,1,0.999725,1,Not retained
+GO:0032993,protein-DNA complex,160,28,0.999759,1,0.999759,1,0.915813,1,Not retained
+GO:0000786,nucleosome,63,7,0.999836,1,0.999836,1,0.999836,1,Not retained
+GO:0071011,precatalytic spliceosome,69,8,0.999861,1,0.999861,1,0.652724,1,Not retained
+GO:0030286,dynein complex,34,2,0.999875,1,0.999875,1,1,1,Not retained
+GO:0071016,U12-type precatalytic spliceosome,34,2,0.999875,1,0.999875,1,0.999875,1,Not retained
+GO:1902555,endoribonuclease complex,41,3,0.999883,1,0.999883,1,0.999883,1,Not retained
+GO:0000776,kinetochore,151,25,0.999885,1,0.999885,1,0.999522,1,Not retained
+GO:0000779,"condensed chromosome, centromeric region",160,27,0.999887,1,0.999887,1,0.789933,1,Not retained
+GO:0000123,histone acetyltransferase complex,86,11,0.999904,1,0.999904,1,0.930897,1,Not retained
+GO:0032040,small-subunit processome,73,8,0.999948,1,0.999948,1,0.999948,1,Not retained
+GO:0031248,protein acetyltransferase complex,95,12,0.999961,1,0.999961,1,0.955258,1,Not retained
+GO:0031970,organelle envelope lumen,91,11,0.99997,1,0.99997,1,0.515649,1,Not retained
+GO:0022627,cytosolic small ribosomal subunit,39,2,0.999975,1,0.999975,1,0.999975,1,Not retained
+GO:1902493,acetyltransferase complex,102,13,0.999975,1,0.999975,1,0.910858,1,Not retained
+GO:1990204,oxidoreductase complex,117,16,0.999976,1,0.999976,1,0.846131,1,Not retained
+GO:0098800,inner mitochondrial membrane protein complex,53,4,0.999977,1,0.999977,1,0.999871,1,Not retained
+GO:0030684,preribosome,104,13,0.999984,1,0.999984,1,1,1,Not retained
+GO:0000428,DNA-directed RNA polymerase complex,93,10,0.999995,1,0.999995,1,1,1,Not retained
+GO:0005758,mitochondrial intermembrane space,82,8,0.999995,1,0.999995,1,0.999995,1,Not retained
+GO:0071014,post-mRNA release spliceosomal complex,36,1,0.999996,1,0.999996,1,0.999996,1,Not retained
+GO:0030880,RNA polymerase complex,95,10,0.999997,1,0.999997,1,1,1,Not retained
+GO:0030964,NADH dehydrogenase complex,37,1,0.999997,1,0.999997,1,1,1,Not retained
+GO:0045271,respiratory chain complex I,37,1,0.999997,1,0.999997,1,0.999997,1,Not retained
+GO:0005689,U12-type spliceosomal complex,60,4,0.999997,1,0.999997,1,1,1,Not retained
+GO:0071020,post-spliceosomal complex,38,1,0.999998,1,0.999998,1,0.999998,1,Not retained
+GO:0071007,U2-type catalytic step 2 spliceosome,39,1,0.999999,1,0.999999,1,0.999999,1,Not retained
+GO:0097525,spliceosomal snRNP complex,76,6,0.999999,1,0.999999,1,1,1,Not retained
+GO:0120114,Sm-like protein family complex,98,9,1,1,1,1,0.0854784,0.66472,Not retained
+GO:0071013,catalytic step 2 spliceosome,104,10,1,1,1,1,0.991389,1,Not retained
+GO:0022626,cytosolic ribosome,114,11,1,1,1,1,0.99989,1,Not retained
+GO:0071006,U2-type catalytic step 1 spliceosome,65,3,1,1,1,1,1,1,Not retained
+GO:0030532,small nuclear ribonucleoprotein complex,86,6,1,1,1,1,1,1,Not retained
+GO:0071012,catalytic step 1 spliceosome,66,3,1,1,1,1,1,1,Not retained
+GO:0000313,organellar ribosome,81,5,1,1,1,1,1,1,Not retained
+GO:0005761,mitochondrial ribosome,81,5,1,1,1,1,1,1,Not retained
+GO:0098803,respiratory chain complex,87,5,1,1,1,1,1,1,Not retained
+GO:0005681,spliceosomal complex,196,23,1,1,1,1,0.795631,1,Not retained
+GO:0015935,small ribosomal subunit,71,2,1,1,1,1,1,1,Not retained
+GO:0015934,large ribosomal subunit,105,6,1,1,1,1,1,1,Not retained
+GO:0005684,U2-type spliceosomal complex,107,6,1,1,1,1,1,1,Not retained
+GO:0098798,mitochondrial protein-containing complex,172,14,1,1,1,1,0.999979,1,Not retained
+GO:0097517,contractile actin filament bundle,70,47,4.33357e-11,5.72898e-09,1,1,1,1,Not retained
+GO:0098643,fibrillar collagen complex,11,10,3.45779e-05,0.00126978,1,1,1,1,Not retained
+GO:0098878,neurotransmitter receptor complex,19,12,0.00208049,0.02865,1,1,1,1,Not retained
+GO:0000172,ribonuclease MRP complex,12,0,1,1,1,1,1,1,Not retained
+GO:0000314,organellar small ribosomal subunit,31,0,1,1,1,1,1,1,Not retained
+GO:0000815,ESCRT III complex,10,0,1,1,1,1,1,1,Not retained
+GO:0005655,nucleolar ribonuclease P complex,10,0,1,1,1,1,1,1,Not retained
+GO:0005665,"RNA polymerase II, core complex",15,0,1,1,1,1,1,1,Not retained
+GO:0005666,RNA polymerase III complex,18,0,1,1,1,1,1,1,Not retained
+GO:0005736,RNA polymerase I complex,13,0,1,1,1,1,1,1,Not retained
+GO:0005763,mitochondrial small ribosomal subunit,31,0,1,1,1,1,1,1,Not retained
+GO:0005847,mRNA cleavage and polyadenylation specificity factor complex,16,0,1,1,1,1,1,1,Not retained
+GO:0005849,mRNA cleavage factor complex,21,0,1,1,1,1,1,1,Not retained
+GO:0005868,cytoplasmic dynein complex,19,0,1,1,1,1,1,1,Not retained
+GO:0022625,cytosolic large ribosomal subunit,53,0,1,1,1,1,1,1,Not retained
+GO:0030677,ribonuclease P complex,12,0,1,1,1,1,1,1,Not retained
+GO:0030681,multimeric ribonuclease P complex,10,0,1,1,1,1,1,1,Not retained
+GO:0044391,ribosomal subunit,173,8,1,1,1,1,1,1,Not retained
+GO:0044545,NSL complex,11,0,1,1,1,1,1,1,Not retained
+GO:0097550,transcription preinitiation complex,13,0,1,1,1,1,1,1,Not retained
+GO:0140445,"chromosome, telomeric repeat region",11,0,1,1,1,1,1,1,Not retained
+GO:1904930,amphisome membrane,10,0,1,1,1,1,1,1,Not retained
+GO:1990062,RPAP3/R2TP/prefoldin-like complex,11,0,1,1,1,1,1,1,Not retained

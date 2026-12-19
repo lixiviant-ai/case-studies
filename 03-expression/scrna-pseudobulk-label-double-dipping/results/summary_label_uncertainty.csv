@@ -1,0 +1,12 @@
+perturbation,scope,cells_affected,pct_monocytes,pydeseq2_degs_bh05,pydeseq2_lost,pydeseq2_gained,pydeseq2_total_flipped,r_deseq2_degs_bh05,r_deseq2_total_flipped
+Baseline hard labels (Kang 2018),Fixed published annotations,0,0.0,3324,0,0,0,3221.0,0.0
+Drop top 1% uncertain boundary monocytes,Strict coin-flip zone (|P-0.5| <= 0.076),60,0.86,3328,32,36,68,,
+Reassign top 1% uncertain boundary monocytes,Strict coin-flip zone (|P-0.5| <= 0.076),60,0.86,3347,38,61,99,3226.0,81.0
+Drop top 2% uncertain boundary monocytes,Boundary zone (|P-0.5| <= 0.132),131,1.88,3320,53,49,102,,
+Reassign top 2% uncertain boundary monocytes,Boundary zone (|P-0.5| <= 0.132),131,1.88,3359,60,95,155,3237.0,146.0
+Drop top 5% uncertain boundary monocytes,Boundary zone (|P-0.5| <= 0.283),341,4.88,3309,95,80,175,,
+Reassign top 5% uncertain boundary monocytes,Boundary zone (|P-0.5| <= 0.283),341,4.88,3348,115,139,254,3218.0,215.0
+5-fold CV linear boundary relabel,Out-of-fold 30-PC classifier,490,7.02,3374,119,169,288,,
+Leiden re-clustering (res = 0.4),Standard Scanpy 6-cluster re-annotation,615,8.81,3342,175,193,368,,
+Leiden re-clustering (res = 0.8),Standard Scanpy 11-cluster re-annotation,625,8.95,3346,173,195,368,,
+Leiden re-clustering (res = 1.2),Standard Scanpy 15-cluster re-annotation,639,9.15,3336,188,200,388,,

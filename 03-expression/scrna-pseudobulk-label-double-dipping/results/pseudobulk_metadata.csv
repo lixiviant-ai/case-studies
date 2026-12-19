@@ -1,0 +1,17 @@
+sample_id,donor,condition,n_cells_baseline,n_cells_reassigned_cxcl16_2pct
+101_ctrl,D101,ctrl,202,200
+101_stim,D101,stim,253,253
+107_ctrl,D107,ctrl,209,211
+107_stim,D107,stim,169,165
+1015_ctrl,D1015,ctrl,779,779
+1015_stim,D1015,stim,671,668
+1016_ctrl,D1016,ctrl,369,365
+1016_stim,D1016,stim,329,333
+1039_ctrl,D1039,ctrl,126,126
+1039_stim,D1039,stim,165,165
+1244_ctrl,D1244,ctrl,415,414
+1244_stim,D1244,stim,290,290
+1256_ctrl,D1256,ctrl,390,390
+1256_stim,D1256,stim,375,376
+1488_ctrl,D1488,ctrl,295,297
+1488_stim,D1488,stim,348,347

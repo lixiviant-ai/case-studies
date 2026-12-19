@@ -1,0 +1,21 @@
+{
+  "title": "Default DESeq2 and edgeR invert 3,662–4,043 calls under a 2.78x global mRNA collapse in GSE155000 NGP",
+  "alt": "Two-panel dark-plate chart auditing compositional normalization on Zimmerman et al. (2021) GSE155000 neuroblastoma bulk RNA-seq (ATRA vs. DMSO, 6 days, n = 3 per arm, BH < 0.05). Left panel (A): default DESeq2 1.54.1 MA plot across 13,694 expressed NGP genes showing mean normalized count versus default log2 fold change (display-clipped at +-6), with a horizontal dashed line at zero and a solid teal line at +1.48 log2 marking per-cell zero under 21 pre-lysis cell-number ERCC spike-ins (0.359x global mRNA shift, a 2.78x collapse). Inside the shaded coral inversion band between 0 and +1.48, 3,662 default DESeq2 significant upregulated calls flip to downregulated per cell (2,917 coral dots significant in both opposite directions; 745 amber dots significant under default DESeq2 only), while 6,883 blue dots keep the same sign; direct callouts mark TP53, RPL3, and EEF1A1 inside the inversion band and MYCN below. Right panel (B): diverging directional gene counts on one unified gene scale (downward left in blue, same-sign upward right in teal, inverted upward right in coral). On NGP, default DESeq2 calls 5,234 down and 5,311 up (1,649 same-sign up, 3,662 flipped), default edgeR 5.0.0 TMM calls 5,435 down and 5,694 up (1,651 same-sign up, 4,043 flipped), and pre-lysis ERCC DESeq2 calls 11,132 down (91.1%) and 1,088 up. On built-in zero-shift controls from the same GSE155000 run, default DESeq2 calls 4,980 down / 5,053 up in BE2C (0.96x shift, 0 sign flips) and 3,175 down / 3,406 up in NBL-S (0.95x shift, 0 sign flips). A bottom note reports that an unanchored +-2x audit flags 7,608 of 10,545 calls (99.5% of both-significant flips) while leaving 2,937 sign-locked.",
+  "caption": "Default DESeq2 MA plot highlighting the 0 to +1.48 log2 compositional inversion band in NGP (Panel A) and directional gene counts across NGP versus built-in zero-shift controls BE2C and NBL-S (Panel B).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "fig1_compositional_scale_2panel.png": "09be47672a06adbfdf240ca346498967f5cb3ca43c54549f753ab88061676cd9",
+    "fig1_compositional_scale_2panel.svg": "edc15f6dc80c9126d9b66bca76d5f5c4346109ae90a922a6b4828f7e09214653"
+  },
+  "inputs": {
+    "ngp_ma_summary.csv.gz": "a3769fb1f2b272af7d3a91ce2c2a54b9602f7968d2ab2aaf42d7f9442c2f5716",
+    "summary_metrics.json": "4b687bd2a170795a636fe7cdd61a168ca39502871afc6690e8289cedc1e0b351"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

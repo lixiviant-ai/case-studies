@@ -1,0 +1,21 @@
+{
+  "title": "PyDESeq2 0.7.0 dispersion-boundary and bimodal Cauchy shrinkage analysis",
+  "alt": "Two-panel dark-plate chart comparing default PyDESeq2 0.7.0 return points against global optima under PyDESeq2's exact declared negative-binomial objectives. Left panel (ARHGEF40 in airway GSE52778): Cox-Reid genewise log-likelihood peaks globally at dispersion alpha = 1.56e-2, whereas PyDESeq2 0.7.0 stops with converged=True at 1e-8 (Delta log-likelihood = -23.3), placing it below the 1e-6 threshold used by fit_dispersion_prior. Right panel (Lypd2 in Bottomly SRP004777, padj = 0.0094): bimodal adaptive Cauchy shrinkage log-posterior peaks globally at log2FC = +2.84 (rank 82, passing |log2FC| >= 1), whereas PyDESeq2 0.7.0 stops with converged=True at the lower near-zero mode +0.21 (Delta = -1.11, rank 2,460, dropped).",
+  "caption": null,
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "pydeseq2_audit_2panel.png": "db177014245788dd47cd6f73a1bc32e5d09d2f8c34905c3fbd91b873d19775a6",
+    "pydeseq2_audit_2panel.svg": "63d5a6ca781f48f78ed996b9df56c32b8d9ac4ab4b3525dacae53639fc9bbafb"
+  },
+  "inputs": {
+    "curve_data_arhgef40.csv": "8301400e05f2742a4c1c3b58edce6af9c625ad887439a9366694f7d0a31ec014",
+    "curve_data_lypd2.csv": "5be1845a58bc9375185931d42094678e7df6ec8cdc676a02b3fc7dcdfb960100"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

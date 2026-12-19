@@ -1,0 +1,253 @@
+{
+  "study_id": "deseq2-edger-compositional-normalization-global-shift",
+  "primary_dataset": {
+    "accession": "GSE155000",
+    "citation": "Zimmerman et al. (2021), Science Advances 7(43):eabe0834",
+    "doi": "10.1126/sciadv.abe0834",
+    "license": "CC BY 4.0 (PMC8528416)",
+    "spike_in_protocol": "Pre-lysis ERCC Mix 1 added directly to TRIzol lysates proportional to cell number prior to RNA extraction (500 ng purified RNA library input)",
+    "software_versions": {
+      "R": "4.6.2",
+      "DESeq2": "1.54.1",
+      "edgeR": "5.0.0",
+      "limma": "4.0.0"
+    },
+    "filter_rule": ">= 10 raw reads in >= 3 of 6 samples (endogenous); >= 10 raw reads in all 6 samples (ERCC)",
+    "fdr_threshold": 0.05,
+    "cell_lines": {
+      "NGP": {
+        "genes_tested": 13694,
+        "erccs_detected": 21,
+        "gm_shift_factor": 0.3592,
+        "gm_shift_log2": -1.4773,
+        "ercc_median_log2": -1.5218,
+        "ercc_iqr_log2": [
+          -1.6675,
+          -1.1841
+        ],
+        "ercc_sd_log2": 0.4193,
+        "deseq2_def_total": 10545,
+        "deseq2_def_up": 5311,
+        "deseq2_def_down": 5234,
+        "edger_tmm_total": 11129,
+        "edger_tmm_up": 5694,
+        "edger_tmm_down": 5435,
+        "deseq2_ercc_total": 12220,
+        "deseq2_ercc_up": 1088,
+        "deseq2_ercc_down": 11132,
+        "edger_ercc_total": 12427,
+        "edger_ercc_up": 1168,
+        "edger_ercc_down": 11259,
+        "deseq2_flip_any": 3662,
+        "deseq2_flip_both_sig": 2917,
+        "edger_flip_any": 4043,
+        "edger_flip_both_sig": 3295,
+        "deseq2_default_size_factors": {
+          "NGP_DMSO_1": 1.083495,
+          "NGP_DMSO_2": 0.970717,
+          "NGP_DMSO_3": 1.096302,
+          "NGP_ATRA_1": 0.684707,
+          "NGP_ATRA_2": 1.176395,
+          "NGP_ATRA_3": 1.094326
+        },
+        "ercc_prelysis_size_factors": {
+          "NGP_DMSO_1": 0.674309,
+          "NGP_DMSO_2": 0.568965,
+          "NGP_DMSO_3": 0.634312,
+          "NGP_ATRA_1": 1.350946,
+          "NGP_ATRA_2": 1.816439,
+          "NGP_ATRA_3": 1.636237
+        },
+        "replicate_95pct_t_ci_log2": [
+          -1.8394,
+          -1.1152
+        ],
+        "replicate_95pct_t_ci_half_width_log2": 0.3621,
+        "ercc_mad_log2": 0.2536,
+        "ercc_negative_count": 21,
+        "deseq2_std_independent_filtering_total": 10543,
+        "deseq2_std_independent_filtering_flip_any": 3662,
+        "deseq2_std_independent_filtering_flip_both_sig": 2917,
+        "unanchored_sensitivity_recall": {
+          "window_1_5x": {
+            "default_deseq2_hits_flagged": 5479,
+            "default_deseq2_hits_flagged_pct": 52.0,
+            "recall_all_sign_flips_pct": 71.6,
+            "recall_both_sig_inversions_pct": 80.6,
+            "recall_both_sig_by_sign_reversal_alone_pct": 54.7
+          },
+          "window_2_0x": {
+            "default_deseq2_hits_flagged": 7608,
+            "default_deseq2_hits_flagged_pct": 72.1,
+            "recall_all_sign_flips_pct": 94.0,
+            "recall_both_sig_inversions_pct": 99.5,
+            "recall_both_sig_by_sign_reversal_alone_pct": 94.2,
+            "default_deseq2_hits_sign_locked": 2937,
+            "default_deseq2_hits_sign_locked_pct": 27.9,
+            "sign_locked_same_sign_under_ercc": 2718,
+            "sign_locked_same_sign_under_ercc_pct": 92.5,
+            "sign_locked_both_sig_inversions_escaped": 14
+          },
+          "window_3_0x": {
+            "default_deseq2_hits_flagged": 9004,
+            "default_deseq2_hits_flagged_pct": 85.4,
+            "recall_all_sign_flips_pct": 100.0,
+            "recall_both_sig_inversions_pct": 100.0,
+            "recall_both_sig_by_sign_reversal_alone_pct": 100.0
+          }
+        },
+        "ercc_uncertainty_propagation": {
+          "prospective_stage_half_width_0_28_log2": {
+            "settled_up": 882,
+            "settled_dn": 10501,
+            "unresolved": 837
+          },
+          "observed_replicate_95pct_ci_0_362_log2": {
+            "settled_up": 825,
+            "settled_dn": 10234,
+            "unresolved": 1161
+          },
+          "observed_ercc_iqr_band": {
+            "settled_up": 939,
+            "settled_dn": 10467,
+            "unresolved": 814
+          },
+          "both_sig_inversions_settled_down_0_28": 2383,
+          "both_sig_inversions_settled_down_0_362": 2160
+        }
+      },
+      "NBLS": {
+        "genes_tested": 13982,
+        "erccs_detected": 31,
+        "gm_shift_factor": 0.9522,
+        "gm_shift_log2": -0.0707,
+        "ercc_median_log2": -0.0071,
+        "ercc_iqr_log2": [
+          -0.4851,
+          0.0666
+        ],
+        "ercc_sd_log2": 0.4127,
+        "deseq2_def_total": 6581,
+        "deseq2_def_up": 3406,
+        "deseq2_def_down": 3175,
+        "edger_tmm_total": 7721,
+        "edger_tmm_up": 3948,
+        "edger_tmm_down": 3773,
+        "deseq2_ercc_total": 6541,
+        "deseq2_ercc_up": 2531,
+        "deseq2_ercc_down": 4010,
+        "edger_ercc_total": 7589,
+        "edger_ercc_up": 2979,
+        "edger_ercc_down": 4610,
+        "deseq2_flip_any": 0,
+        "deseq2_flip_both_sig": 0,
+        "edger_flip_any": 0,
+        "edger_flip_both_sig": 0,
+        "deseq2_default_size_factors": {
+          "NBLS_DMSO_1": 1.021477,
+          "NBLS_DMSO_2": 0.932626,
+          "NBLS_DMSO_3": 1.148361,
+          "NBLS_ATRA_1": 0.89859,
+          "NBLS_ATRA_2": 1.219672,
+          "NBLS_ATRA_3": 0.847842
+        },
+        "ercc_prelysis_size_factors": {
+          "NBLS_DMSO_1": 0.989072,
+          "NBLS_DMSO_2": 0.926226,
+          "NBLS_DMSO_3": 1.122098,
+          "NBLS_ATRA_1": 0.958758,
+          "NBLS_ATRA_2": 1.246736,
+          "NBLS_ATRA_3": 0.846081
+        }
+      },
+      "BE2C": {
+        "genes_tested": 13478,
+        "erccs_detected": 24,
+        "gm_shift_factor": 0.9583,
+        "gm_shift_log2": -0.0614,
+        "ercc_median_log2": -0.0672,
+        "ercc_iqr_log2": [
+          -0.1777,
+          -0.0074
+        ],
+        "ercc_sd_log2": 0.1556,
+        "deseq2_def_total": 10033,
+        "deseq2_def_up": 5053,
+        "deseq2_def_down": 4980,
+        "edger_tmm_total": 10824,
+        "edger_tmm_up": 5510,
+        "edger_tmm_down": 5314,
+        "deseq2_ercc_total": 9367,
+        "deseq2_ercc_up": 4349,
+        "deseq2_ercc_down": 5018,
+        "edger_ercc_total": 9776,
+        "edger_ercc_up": 4566,
+        "edger_ercc_down": 5210,
+        "deseq2_flip_any": 0,
+        "deseq2_flip_both_sig": 0,
+        "edger_flip_any": 0,
+        "edger_flip_both_sig": 0,
+        "deseq2_default_size_factors": {
+          "BE2C_DMSO_1": 0.854132,
+          "BE2C_DMSO_2": 0.971564,
+          "BE2C_DMSO_3": 1.008612,
+          "BE2C_ATRA_1": 1.015126,
+          "BE2C_ATRA_2": 1.086917,
+          "BE2C_ATRA_3": 1.107827
+        },
+        "ercc_prelysis_size_factors": {
+          "BE2C_DMSO_1": 0.846302,
+          "BE2C_DMSO_2": 0.909653,
+          "BE2C_DMSO_3": 1.011002,
+          "BE2C_ATRA_1": 1.037595,
+          "BE2C_ATRA_2": 1.017735,
+          "BE2C_ATRA_3": 1.223024
+        }
+      }
+    }
+  },
+  "lixiviant_workflow_audit": {
+    "workflow": "expression.audit.bulk",
+    "gse155000_unified_bulk_audit": {
+      "NGP": {
+        "genes_tested": 13694,
+        "erccs_used_as_anchors": 21,
+        "models_4_of_4": 10737,
+        "unanchored_2x": {
+          "exposure_radius_log2": 1.0,
+          "default_deseq2_flagged_scale_sensitive": 7511,
+          "default_deseq2_scale_robust": 3034,
+          "locked_in_4_of_4": 3032,
+          "recall_all_sign_flips": 3404,
+          "recall_both_sig_inversions": 2898,
+          "locked_same_sign_under_ercc": 2776
+        },
+        "ercc_anchored": {
+          "auto_calibrated_exposure_radius_log2": 2.2635,
+          "default_deseq2_flagged_scale_sensitive": 9716,
+          "default_deseq2_scale_robust": 829,
+          "locked_in_4_of_4": 828,
+          "recall_all_sign_flips": 3662,
+          "recall_both_sig_inversions": 2917,
+          "locked_same_sign_under_ercc": 829
+        }
+      },
+      "BE2C": {
+        "genes_tested": 13478,
+        "erccs_used_as_anchors": 24,
+        "models_4_of_4": 10312,
+        "unanchored_2x_locked_in_4_of_4": 2285,
+        "ercc_anchored_auto_radius_log2": 0.3201,
+        "ercc_anchored_locked_in_4_of_4": 6558
+      },
+      "NBLS": {
+        "genes_tested": 13982,
+        "erccs_used_as_anchors": 31,
+        "models_4_of_4": 7116,
+        "unanchored_2x_locked_in_4_of_4": 547,
+        "ercc_anchored_auto_radius_log2": 0.4887,
+        "ercc_anchored_locked_in_4_of_4": 1383
+      }
+    }
+  }
+}

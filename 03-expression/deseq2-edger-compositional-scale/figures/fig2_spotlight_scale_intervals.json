@@ -1,0 +1,22 @@
+{
+  "title": "Spotlight gene sign inversions and pre-lysis ERCC transcript shift distributions across GSE155000",
+  "alt": "Two-panel square dark-plate chart auditing spotlight gene fold-change intervals and pre-lysis ERCC scatter on Zimmerman et al. (2021) GSE155000. Top panel (A): horizontal log2 fold-change interval plot across 9 NGP genes showing default DESeq2 1.54.1 point estimates (coral circle) with unanchored +-2x sensitivity spans (grey bar) above pre-lysis ERCC point estimates and biological-replicate 95% confidence intervals (+-0.362 log2; teal diamond and teal bar when settled, amber diamond and amber bar when BH significance is lost across the ERCC interval). Six spotlight genes called upregulated under default DESeq2 cross zero within +-2x and settle strictly negative under pre-lysis ERCC calibration: EEF1A1 (+0.62 to -0.84), TP53 (+0.60 to -0.86), BRD4 (+0.56 to -0.91), EP300 (+0.51 to -0.96), RPL3 (+0.50 to -0.96), and B2M (+0.24 to -1.23). Housekeeping control ACTB moves from -0.08 (non-significant) to -1.54, sign-locked MYCN shifts from -3.26 to -4.73, and RARA drops from +1.95 to +0.49 with its ERCC 95% CI reaching +0.12 (loses BH significance across the ERCC CI, max padj = 0.379, marked in amber); a footnote notes off-scale sign-locked up controls CRABP2 (+10.75 to +9.28) and FN1 (+7.81 to +6.35). Bottom panel (B): per-transcript pre-lysis ERCC implied global mRNA log2 shifts across 3 neuroblastoma cell lines, keyed by NGP ERCCs (coral dots), control ERCCs (blue dots), per-ERCC IQR (cream bars), and geometric mean with biological-replicate 95% CI (teal diamonds and bars): all 21 detected ERCCs in NGP shift negative (-1.48 +- 0.36 log2, 0.36x), whereas 24 ERCCs in BE2C (-0.06 log2, 0.96x, 0 flips) and 31 ERCCs in NBL-S (-0.07 log2, 0.95x, 0 flips) cluster tightly around zero.",
+  "caption": "Default DESeq2 ±2× sensitivity spans versus pre-lysis ERCC 95% CIs for nine NGP genes (Panel A) and per-transcript pre-lysis ERCC shift distributions across NGP, BE2C, and NBL-S (Panel B).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "fig2_spotlight_scale_intervals.png": "5fbe523aec4255c4d142c0a928add6c21212455105cb0a96bd612fdab4c8510e",
+    "fig2_spotlight_scale_intervals.svg": "002f6011980dcd61636a5c4fbf173147bdde024de2070b974875448e47ba1a0c"
+  },
+  "inputs": {
+    "spotlight_genes.csv": "620537cbc2d3c5596ab4b89e62645710e3978f6619e82aa4a0e75d6566d2fb3c",
+    "ercc_all_lines_shifts.csv": "598d8fe40eacccf4c85f3e6bdfaa8a9f5bf7163242640c4c35c93ef78f73ccf1",
+    "summary_metrics.json": "4b687bd2a170795a636fe7cdd61a168ca39502871afc6690e8289cedc1e0b351"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

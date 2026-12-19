@@ -1,0 +1,21 @@
+{
+  "title": "50-seed unweighted GSEA BH q-value spread on PID_FRA_PATHWAY and PID_S1P_S1P2_PATHWAY",
+  "alt": "Two-panel square dark-plate chart showing 50-seed unweighted GSEA (weight = 0 / gseaParam = 0) BH-adjusted p-value spreads on two adjacent MSigDB 2026.2.Hs PID pathways in airway RNA-seq (GSE52778). Top panel (A): PID_FRA_PATHWAY (32 genes, exact deterministic BH q=0.0510, not significant) receives false-positive calls below 0.05 in 13/50 fgseaSimple (1k) seeds, 17/50 GSEApy (1k, BH applied to nominal p-values) seeds, 23/50 fgseaMultilevel (1k) seeds, and 13/50 fgseaMultilevel (10k) seeds (native GSEApy pooled-NES FDR avoids this false call while flipping 4 other PID pathways). Bottom panel (B): PID_S1P_S1P2_PATHWAY (21 genes, exact deterministic BH q=0.0486, significant under BH) is missed above 0.05 in 34/50 fgseaSimple (1k) seeds, 24/50 GSEApy (1k, BH) seeds, 19/50 fgseaMultilevel (1k) seeds, and 21/50 fgseaMultilevel (10k) seeds.",
+  "caption": "50-seed unweighted GSEA (weight = 0) Monte Carlo spread versus exact deterministic BH q-values on ranks 59 and 60 of 176 MSigDB PID pathways.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "gsea_seed_spread_detail.png": "10840f48bb722ce1858c653b39e0f4f50f28cc4f96bf9e51955b5ad1373c8eea",
+    "gsea_seed_spread_detail.svg": "909a5a809469afcc3c622bfbce775fafb3fbff3e69e18f26486358e06b760251"
+  },
+  "inputs": {
+    "sanitized_gsea_comparison.csv": "f6dbf715c1c5249fd3c2c9466dd6c7bcca7fae3b74a0cd2878f7e0135cda924e",
+    "pid_50seed_boundary_spread.csv": "cde6976c3e4cb8ef7ebed96bd731ed67e212b577ea9b5237c45b2c7dc37d91cb"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

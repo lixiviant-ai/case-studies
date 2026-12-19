@@ -1,0 +1,17 @@
+name: deseq2-edger-compositional-scale
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - numpy>=2.0
+  - pandas>=2.2
+  - matplotlib>=3.9
+  - pillow>=10.0
+  - r-base=4.6.2
+  - bioconductor-deseq2=1.54.1
+  - bioconductor-edger=5.0.0
+  - bioconductor-limma=4.0.0
+  - r-jsonlite
+  - r-statmod
+  - r-locfit

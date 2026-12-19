@@ -1,0 +1,21 @@
+{
+  "title": "CXCL16 paired donor shifts and five audited monocyte DEGs crossing 5% BH FDR under boundary relabeling",
+  "alt": "Two-panel square dark-plate chart showing boundary-cell label flips in GSE96583 CD14+ monocyte pseudobulk differential expression (8 paired donors, 10,029 genes). Top panel (A): DESeq2-normalized paired donor log2(stim/ctrl) shifts for CXCL16 across all 8 donors (D107, D1488, D1244, D101, D1016, D1256, D1015, D1039). Under baseline hard labels, 7 of 8 donors decrease (PyDESeq2 q = 0.0212, R DESeq2 q = 0.0257); reassigning 74 coin-flip boundary monocytes (1.06% of monocytes, within the top 2% pool) pushes donor D1015 across zero and lifts CXCL16 above 5% FDR (PyDESeq2 q = 0.0672, R DESeq2 q = 0.0759); reassigning 177 cells within the top 5% pool (2.53%) lifts CXCL16 to q = 0.220 (R DESeq2 q = 0.243). Bottom panel (B): BH-adjusted q-value shifts on a log scale from baseline (coral circle) through the top 2% boundary pool (cream diamond) to the top 5% boundary pool (teal square) for five audited immune DEGs crossing 5% BH FDR: C1QB (0.0021 to 0.812; flips at 75 cells), CXCL16 (0.0212 to 0.220; flips at 74 cells), JUN (0.0284 to 0.151; flips at 61 cells), TMEM176B (0.0324 to 0.095; 168 cells), and BACH1 (0.0168 to 0.094; 171 cells). Positive controls ISG15, IFIT1, MX1, and STAT1 remain invariant below q = 3e-30.",
+  "caption": "Paired 8-donor DESeq2-normalized shifts for CXCL16 (Panel A) and BH q-value shifts across five boundary-sensitive monocyte DEGs versus invariant canonical ISGs (Panel B).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "fig2_spotlight_gene_flip.png": "1249cab3872f99fbadc588315fe5582c0cbc628e562eb60eca160022cbbb7226",
+    "fig2_spotlight_gene_flip.svg": "1d52fdb74273dd421f538c4292dfe856c36ee7d61bd6d8cfad96c6eb6a83ac21"
+  },
+  "inputs": {
+    "spotlight_donor_trajectories.csv": "5f26c4e380127f7a0613e0cc3d896c21b60787c47148f022e541b7d11ce9e85f",
+    "spotlight_panel_audit.csv": "67437540c49afd5f9d4e3646f65464b0af2ea4a70abf4b3dad1cdd37904220ff"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

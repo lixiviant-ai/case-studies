@@ -1,0 +1,21 @@
+{
+  "title": "Pseudobulk boundary-cell label flips and unstimulated control false discoveries in GSE96583",
+  "alt": "Multi-panel dark-plate chart auditing pseudobulk boundary-cell label uncertainty and post-clustering false positives on Kang et al. (2018) GSE96583 human PBMC single-cell RNA-seq (8 paired donors, 6,984 monocytes, zero raw UMI counts changed). Left panel (A): paired pseudobulk DEGs crossing 5% BH FDR out of 3,324 baseline PyDESeq2 0.7.0 calls (10,029 genes) under boundary-cell perturbations: dropping top 1% per stratum (60 cells) flips 68 DEGs; reassigning top 1% (60 cells) flips 99 (81 in R DESeq2 1.54.1); reassigning top 2% (131 cells) flips 155 (146 in R DESeq2); dropping top 5% (341 cells) flips 175; reassigning top 5% (341 cells) flips 254 (215 in R DESeq2); 5-fold CV relabeling (490 cells) flips 288; Leiden re-clustering at resolution 0.8 (625 cells) flips 368 and at resolution 1.2 (639 cells) flips 388. Top-right panel (B1, x-axis 0 to 60): false-positive gene calls (BH < 0.05) on unstimulated single-donor CD14+ monocytes (Donor 1015, 779 cells, 500 HVGs) under median splits of top Leiden markers FTH1 and S100A8: Seurat calls 48 (12 Bonferroni) on FTH1 and 14 (9 Bonferroni) on S100A8; Scanpy calls 10 on S100A8 (q = 4.8e-101) and 9 on FTH1 (q = 9.7e-21); Lixiviant selection-aware post-clustering testing calls 0 of 500 on both splits. Bottom-right panel (B2, separate x-axis 0 to 300): median false-positive calls across five balanced 4-vs-4 unstimulated donor splits (2,785 ctrl cells, 8,969 genes): Seurat cell-level calls 263 (range 212 to 425), Scanpy cell-level calls 118 (range 102 to 175), and donor-level PyDESeq2 and R DESeq2 pseudobulk both call a median of 0 (range 0 to 1).",
+  "caption": "Paired pseudobulk DEGs flipped by monocyte boundary relabeling (Panel A) and false discoveries on unstimulated CD14+ monocytes under post-clustering splits (B1) and 4-vs-4 donor splits (B2).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "fig1_scrna_audit_2panel.png": "1f6088b4f74c5d5d4d3402a80455f832c7492d076479122063070b07808b86d8",
+    "fig1_scrna_audit_2panel.svg": "95edbffea1cab4148645c09a1b5f84b3e36d274b1b5943e8acc789821c810764"
+  },
+  "inputs": {
+    "summary_label_uncertainty.csv": "42aaa8a5c1262b0f7411ed19c2367155b02f63e8e5eb4201006bc4f89009c39a",
+    "summary_double_dipping.csv": "8f96bef1af7d90954545817f3f7c24e322c6e4f12c7fdf45929d7b003fd94854"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}
