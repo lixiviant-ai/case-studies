@@ -1,0 +1,146 @@
+{
+  "study_slug": "crispr-metastasis-route-aliases",
+  "primary_series": "GSE161363",
+  "primary_license": "Open Access (NCBI GEO GSE161363; Zenodo 4243162 CC BY 4.0)",
+  "public_redistribution_policy": "Zero raw GEO archives or raw count/tree tarballs staged publicly; only sanitized derived CSV/JSON summaries and zero-dependency verifier scripts.",
+  "programmatic_gsm_accessions": [
+    {
+      "gsm": "GSM4905334",
+      "title": "A549 5k-TS"
+    },
+    {
+      "gsm": "GSM4905335",
+      "title": "A549 5k-RNA"
+    },
+    {
+      "gsm": "GSM4905336",
+      "title": "A549 30k-TS"
+    },
+    {
+      "gsm": "GSM4905337",
+      "title": "A549 30k-RNA"
+    },
+    {
+      "gsm": "GSM4905338",
+      "title": "A549 10k-TS"
+    },
+    {
+      "gsm": "GSM4905339",
+      "title": "A549 10k-RNA"
+    },
+    {
+      "gsm": "GSM4905340",
+      "title": "A549 100k-TS"
+    },
+    {
+      "gsm": "GSM4905341",
+      "title": "A549 100k-RNA"
+    },
+    {
+      "gsm": "GSM4905342",
+      "title": "A549 LM0-RNA"
+    }
+  ],
+  "primary_inputs_upstream": [
+    {
+      "accession": "GSM4905334",
+      "filename": "GSM4905334_character_matrices_5k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905334/suppl/GSM4905334_character_matrices_5k.tar.gz",
+      "bytes": 762881,
+      "sha256": "8db553274f6f5f0c0999d3936faee55e0dfaf489d4703f262702e431846afc23"
+    },
+    {
+      "accession": "GSM4905334",
+      "filename": "GSM4905334_trees_5k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905334/suppl/GSM4905334_trees_5k.tar.gz",
+      "bytes": 2818293,
+      "sha256": "c99a02449c2fe9af2af5312409abad36f516c7d1dfa8e7d0f061fa3e6587b8b5"
+    },
+    {
+      "accession": "GSM4905335",
+      "filename": "GSM4905335_meta.5k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905335/suppl/GSM4905335_meta.5k.tsv.gz",
+      "bytes": 819458,
+      "sha256": "9246fabe8ef186aa84f7f0566fd73280916efc56e130255abbcf7c0a2780d84b"
+    },
+    {
+      "accession": "GSM4905336",
+      "filename": "GSM4905336_character_matrices_30k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905336/suppl/GSM4905336_character_matrices_30k.tar.gz",
+      "bytes": 266530,
+      "sha256": "57c5e0d8d1bb51210f7f504cd555d992fd62f73dffd82ea4cc6627dc81103de2"
+    },
+    {
+      "accession": "GSM4905336",
+      "filename": "GSM4905336_trees_30k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905336/suppl/GSM4905336_trees_30k.tar.gz",
+      "bytes": 299521,
+      "sha256": "1bf50b5ff3b0dd02874621d82d9461b36929a50834f169010944e7f126e5fe5c"
+    },
+    {
+      "accession": "GSM4905337",
+      "filename": "GSM4905337_meta.30k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905337/suppl/GSM4905337_meta.30k.tsv.gz",
+      "bytes": 247747,
+      "sha256": "f3fd20f4934db9c061ec009c8b6b8d40023a8a94178352910ec6173219da4f5c"
+    },
+    {
+      "accession": "GSM4905338",
+      "filename": "GSM4905338_character_matrices_10k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905338/suppl/GSM4905338_character_matrices_10k.tar.gz",
+      "bytes": 34688,
+      "sha256": "326b80f5bdfbb946b0a3646d5724294696a61e8ed120a5257904844d7f050b60"
+    },
+    {
+      "accession": "GSM4905338",
+      "filename": "GSM4905338_trees_10k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905338/suppl/GSM4905338_trees_10k.tar.gz",
+      "bytes": 44772,
+      "sha256": "6159caca06b97b91fa7d132f874acc5dc6f89ead1a030a93347251945b33937c"
+    },
+    {
+      "accession": "GSM4905339",
+      "filename": "GSM4905339_meta.10k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905339/suppl/GSM4905339_meta.10k.tsv.gz",
+      "bytes": 37348,
+      "sha256": "06a885299fd536c0be274a6726642ec4cfcb9749f5576657b9686b60d21090c0"
+    },
+    {
+      "accession": "GSM4905340",
+      "filename": "GSM4905340_character_matrices_100k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905340/suppl/GSM4905340_character_matrices_100k.tar.gz",
+      "bytes": 81447,
+      "sha256": "2e752d5f8133bd1537238e295b7282c340398785642a2d960b4d51079853161f"
+    },
+    {
+      "accession": "GSM4905340",
+      "filename": "GSM4905340_trees_100k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905340/suppl/GSM4905340_trees_100k.tar.gz",
+      "bytes": 53421,
+      "sha256": "a6dcb352d8afe7ff7eaa9f1abb9b8702b9e8d1cdc6300318d5c960cc56e3ae4c"
+    },
+    {
+      "accession": "GSM4905341",
+      "filename": "GSM4905341_meta.100k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905341/suppl/GSM4905341_meta.100k.tsv.gz",
+      "bytes": 60284,
+      "sha256": "9e6c81873dcfac854c186daf26430887cf5a053eb3f2529fa0f09dd0faf43939"
+    },
+    {
+      "accession": "GSM4905342",
+      "filename": "GSM4905342_meta.LM0.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905342/suppl/GSM4905342_meta.LM0.tsv.gz",
+      "bytes": 42793,
+      "sha256": "4236c979bd6ac55e0927f210e994484df7e901712de0d15cfa1951fc342fd311"
+    },
+    {
+      "accession": "Zenodo:4243162",
+      "doi": "10.5281/zenodo.4243162",
+      "license": "CC BY 4.0",
+      "filename": "MetastasisTracing-master.zip",
+      "source_url": "https://zenodo.org/api/records/4243162/files/MetastasisTracing-master.zip/content",
+      "bytes": 7836785,
+      "sha256": "a8500ead491b0a335f67392b27cb9a91447f225b16a5a2859206c4b9e7f41100"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "YKR045C three-way aligner split and YGOB v7 quartet flip rates",
+  "alt": "Two-panel dark-plate figure summarizing aligner-driven quartet reversals across YGOB v7 single-copy yeast orthologs evaluated with IQ-TREE 3.1.4 (1,000 ultrafast bootstrap replicates). Left panel: on the same four unaligned DNA sequences of YKR045C (Smik, Skud, Suva, Lklu), ClustalW 2.1 backs the true synteny split S0 ({Smik, Skud} | {Suva, Lklu}) at 78% MFP, 90% HKY+G, 93% GTR+G, and 100% JC; MUSCLE v5.3 backs false split S1 ({Smik, Suva} | {Skud, Lklu}) at 64% MFP, 92% GTR+G, 94% HKY+G, and 97% JC; and MAFFT v7.526 backs false split S2 ({Smik, Lklu} | {Skud, Suva}) at 56% JC, 76% HKY+G, 79% GTR+G, and 82% MFP, while Lixiviant alignment-uniform testing returns zero false splits across all inputs. Right panel: horizontal bar chart of quartet and locus flip rates showing modern MUSCLE v5.3 versus MAFFT v7.526 flips 13 of 24 top quartets (54.2%) under HKY+G, 12 of 24 (50.0%) under default MFP, and 10 of 24 (41.7%) under JC, alongside ClustalW 2.1 versus MUSCLE v5.3 flipping 23 of 24 top quartets (95.8%) under both JC and HKY+G, 81 of 150 loci (54.0%), and 98 of 600 quartets (16.3%).",
+  "caption": "Three standard aligners drive IQ-TREE 3.1.4 to back all three mutually exclusive quartet trees on YKR045C, and modern MUSCLE v5.3 versus MAFFT v7.526 still flips half of the top 24 quartets under default ModelFinder. Left: per-model ultrafast bootstrap support (1,000 replicates) on YKR045C (Smik, Skud, Suva, Lklu; n = 4 models per aligner across ClustalW 2.1, MUSCLE v5.3 6-species projection, and MAFFT v7.526 --auto/L-INS-i); markers distinguish models (circle MFP default, square JC, triangle HKY+G, diamond GTR+G) with vertical lanes preventing occlusion of adjacent points, and the dashed reference line marks 95% UFBoot. Right: flip rates across the top 24 flipped quartets (IQ-TREE 3.1.4 MUSCLE v5.3 vs MAFFT v7.526 in cream; IQ-TREE 2.4.0 ClustalW 2.1 vs MUSCLE v5.3 and full 150-locus / 600-quartet YGOB v7 screen in grey). Source: YGOB v7 (Byrne & Wolfe, 2005).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "unaligned-quartet-splits-hero.png": "21e2d4ed5705b5c6522a6c1a7bc6ee797156ee9879f53ba158263082f7f3691c",
+    "unaligned-quartet-splits-hero.svg": "a5d38afbdd47ba93319d53ded4dfe5a10bbc8fd44c1261e1263c0f706971a104"
+  },
+  "inputs": {
+    "iqtree3_and_modern_aligners_baseline.csv": "22011894c1aab6966eeb78ea9c4d6e399174e12e4030fa54beb8cbaba6c6eda8",
+    "top24_flipped_quartets_iqtree3_muscle_vs_mafft.csv": "21f49c840b3d3f8fcb6bfbc00f780299abbe5375d8edc42b2031a9ca21c21835",
+    "top_flipped_quartets_iqtree_audit.csv": "19d7c6228289f665946896a7052dba0b448e868a8238cea0212dd1fea049cd0a",
+    "ygob_150_loci_aligner_flip_screen.csv": "6f1bd53a5d6bac129aa74a21245ac43a2afac6c91ec2dcb4adb42c40316c8ea3"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

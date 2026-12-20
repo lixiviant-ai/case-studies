@@ -1,0 +1,353 @@
+[
+  {
+    "key": "edelman2019",
+    "in_existing_article": true,
+    "doi": "10.1126/science.aaw2090",
+    "title": "Genomic architecture and introgression shape a butterfly radiation",
+    "authors": [
+      "Edelman, Nathaniel B.",
+      "Frandsen, Paul B.",
+      "Miyagi, Miriam",
+      "Clavijo, Bernardo",
+      "Davey, John",
+      "Dikow, Rebecca B.",
+      "Garc\u00eda-Accinelli, Gonzalo",
+      "Van Belleghem, Steven M.",
+      "Patterson, Nick",
+      "Neafsey, Daniel E.",
+      "Challis, Richard",
+      "Kumar, Sujai",
+      "Moreira, Gilson R. P.",
+      "Salazar, Camilo",
+      "Chouteau, Mathieu",
+      "Counterman, Brian A.",
+      "Papa, Riccardo",
+      "Blaxter, Mark",
+      "Reed, Robert D.",
+      "Dasmahapatra, Kanchon K.",
+      "Kronforst, Marcus",
+      "Joron, Mathieu",
+      "Jiggins, Chris D.",
+      "McMillan, W. Owen",
+      "Di Palma, Federica",
+      "Blumberg, Andrew J.",
+      "Wakeley, John",
+      "Jaffe, David",
+      "Mallet, James"
+    ],
+    "author_count": 29,
+    "container_title": "Science",
+    "volume": "366",
+    "issue": "6465",
+    "page": "594-599",
+    "article_number": null,
+    "published_print": [
+      2019,
+      11
+    ],
+    "published_online": [],
+    "issued": [
+      2019,
+      11
+    ],
+    "verified": true
+  },
+  {
+    "key": "blischak2018_hyde",
+    "in_existing_article": true,
+    "doi": "10.1093/sysbio/syy023",
+    "title": "HyDe: A Python Package for Genome-Scale Hybridization Detection",
+    "authors": [
+      "Blischak, Paul D",
+      "Chifman, Julia",
+      "Wolfe, Andrea D",
+      "Kubatko, Laura S"
+    ],
+    "author_count": 4,
+    "container_title": "Systematic Biology",
+    "volume": "67",
+    "issue": "5",
+    "page": "821-829",
+    "article_number": null,
+    "published_print": [
+      2018,
+      9,
+      1
+    ],
+    "published_online": [
+      2018,
+      3,
+      19
+    ],
+    "issued": [
+      2018,
+      3,
+      19
+    ],
+    "verified": true
+  },
+  {
+    "key": "holtgrefe2025_squirrel",
+    "in_existing_article": true,
+    "doi": "10.1093/molbev/msaf067",
+    "title": "<scp>Squirrel</scp>\n                    : Reconstructing Semi-directed Phylogenetic Level-1 Networks from Four-Leaved Networks or Sequence Alignments",
+    "authors": [
+      "Holtgrefe, Niels",
+      "Huber, Katharina T",
+      "van Iersel, Leo",
+      "Jones, Mark",
+      "Martin, Samuel",
+      "Moulton, Vincent"
+    ],
+    "author_count": 6,
+    "container_title": "Molecular Biology and Evolution",
+    "volume": "42",
+    "issue": "4",
+    "page": null,
+    "article_number": "msaf067",
+    "published_print": [
+      2025,
+      4,
+      1
+    ],
+    "published_online": [
+      2025,
+      3,
+      27
+    ],
+    "issued": [
+      2025,
+      3,
+      27
+    ],
+    "verified": true
+  },
+  {
+    "key": "solis_lemus2016_snaq",
+    "in_existing_article": true,
+    "doi": "10.1371/journal.pgen.1005896",
+    "title": "Inferring Phylogenetic Networks with Maximum Pseudolikelihood under Incomplete Lineage Sorting",
+    "authors": [
+      "Sol\u00eds-Lemus, Claudia",
+      "An\u00e9, C\u00e9cile"
+    ],
+    "author_count": 2,
+    "container_title": "PLOS Genetics",
+    "volume": "12",
+    "issue": "3",
+    "page": "e1005896",
+    "article_number": null,
+    "published_print": [],
+    "published_online": [
+      2016,
+      3,
+      7
+    ],
+    "issued": [
+      2016,
+      3,
+      7
+    ],
+    "verified": true
+  },
+  {
+    "key": "banos2019_quartets",
+    "in_existing_article": true,
+    "doi": "10.1007/s11538-018-0485-4",
+    "title": "Identifying Species Network Features from Gene Tree Quartets Under the Coalescent Model",
+    "authors": [
+      "Ba\u00f1os, Hector"
+    ],
+    "author_count": 1,
+    "container_title": "Bulletin of Mathematical Biology",
+    "volume": "81",
+    "issue": "2",
+    "page": "494-534",
+    "article_number": null,
+    "published_print": [
+      2019,
+      2
+    ],
+    "published_online": [
+      2018,
+      8,
+      9
+    ],
+    "issued": [
+      2018,
+      8,
+      9
+    ],
+    "verified": true
+  },
+  {
+    "key": "allman2024_level1",
+    "in_existing_article": true,
+    "doi": "10.1007/s11538-024-01339-4",
+    "title": "Identifiability of Level-1 Species Networks from Gene Tree Quartets",
+    "authors": [
+      "Allman, Elizabeth S.",
+      "Ba\u00f1os, Hector",
+      "Garrote-Lopez, Marina",
+      "Rhodes, John A."
+    ],
+    "author_count": 4,
+    "container_title": "Bulletin of Mathematical Biology",
+    "volume": "86",
+    "issue": "9",
+    "page": null,
+    "article_number": "110",
+    "published_print": [
+      2024,
+      9
+    ],
+    "published_online": [
+      2024,
+      7,
+      25
+    ],
+    "issued": [
+      2024,
+      7,
+      25
+    ],
+    "verified": true
+  },
+  {
+    "key": "patterson2012_admixture",
+    "in_existing_article": true,
+    "doi": "10.1534/genetics.112.145037",
+    "title": "Ancient Admixture in Human History",
+    "authors": [
+      "Patterson, Nick",
+      "Moorjani, Priya",
+      "Luo, Yontao",
+      "Mallick, Swapan",
+      "Rohland, Nadin",
+      "Zhan, Yiping",
+      "Genschoreck, Teri",
+      "Webster, Teresa",
+      "Reich, David"
+    ],
+    "author_count": 9,
+    "container_title": "Genetics",
+    "volume": "192",
+    "issue": "3",
+    "page": "1065-1093",
+    "article_number": null,
+    "published_print": [
+      2012,
+      11,
+      1
+    ],
+    "published_online": [
+      2012,
+      11,
+      1
+    ],
+    "issued": [
+      2012,
+      11,
+      1
+    ],
+    "verified": true
+  },
+  {
+    "key": "solis_lemus2017_phylonetworks",
+    "in_existing_article": false,
+    "doi": "10.1093/molbev/msx235",
+    "title": "PhyloNetworks: A Package for Phylogenetic Networks",
+    "authors": [
+      "Sol\u00eds-Lemus, Claudia",
+      "Bastide, Paul",
+      "An\u00e9, C\u00e9cile"
+    ],
+    "author_count": 3,
+    "container_title": "Molecular Biology and Evolution",
+    "volume": "34",
+    "issue": "12",
+    "page": "3292-3298",
+    "article_number": null,
+    "published_print": [
+      2017,
+      12,
+      1
+    ],
+    "published_online": [
+      2017,
+      9,
+      4
+    ],
+    "issued": [
+      2017,
+      9,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "key": "wen2018_phylonet",
+    "in_existing_article": false,
+    "doi": "10.1093/sysbio/syy015",
+    "title": "Inferring Phylogenetic Networks Using PhyloNet",
+    "authors": [
+      "Wen, Dingqiao",
+      "Yu, Yun",
+      "Zhu, Jiafan",
+      "Nakhleh, Luay"
+    ],
+    "author_count": 4,
+    "container_title": "Systematic Biology",
+    "volume": "67",
+    "issue": "4",
+    "page": "735-740",
+    "article_number": null,
+    "published_print": [
+      2018,
+      7,
+      1
+    ],
+    "published_online": [
+      2018,
+      3,
+      5
+    ],
+    "issued": [
+      2018,
+      3,
+      5
+    ],
+    "verified": true
+  },
+  {
+    "key": "allman2019_nanuq",
+    "in_existing_article": false,
+    "doi": "10.1186/s13015-019-0159-2",
+    "title": "NANUQ: a method for inferring species networks from gene trees under the coalescent model",
+    "authors": [
+      "Allman, Elizabeth S.",
+      "Ba\u00f1os, Hector",
+      "Rhodes, John A."
+    ],
+    "author_count": 3,
+    "container_title": "Algorithms for Molecular Biology",
+    "volume": "14",
+    "issue": "1",
+    "page": null,
+    "article_number": "24",
+    "published_print": [
+      2019,
+      12
+    ],
+    "published_online": [
+      2019,
+      12,
+      6
+    ],
+    "issued": [
+      2019,
+      12
+    ],
+    "verified": true
+  }
+]

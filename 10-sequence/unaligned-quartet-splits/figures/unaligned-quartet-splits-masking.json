@@ -1,0 +1,22 @@
+{
+  "title": "Quartet masking breakdown thresholds and gapped-column overturn budgets",
+  "alt": "Two-panel stacked dark-plate figure quantifying quartet masking breakdown thresholds and gap-overturn fragility on YGOB v7 yeast orthologs and the Ensembl mammalian coding regime. Top panel: horizontal bars of exact masking breakdown fraction rho-star from sequence.quartet-masking-bounds.v1 showing mammalian coding exons tolerate 5.367% K80 masking (20,964/390,625) and 4.800% equal-input masking (6/125), whereas the yeast short internal branch breaks down at 0.938% equal-input pure refit (3/320), 0.753% K80 pure refit (771/102,400, 7.1 times lower than mammals), and 0.439% equal-input site-mixture (9/2,048). Bottom panel: bullet tracks from phylo.sequence.audit comparing gapped columns needed to overturn the leading split (filled cream circles) against the tested 10% gap budget (hollow grey circles) across five gap-sensitive yeast alignments: YER046W MAFFT v7.526 (2 of 78), YER046W MUSCLE v5.3 (6 of 77), YGL081W MUSCLE v5.3 (12 of 64), YKR045C ClustalW 2.1 (21 of 59), and YGL081W MAFFT v7.526 (28 of 75), with 0 of 16 false splits across all gapped yeast audits.",
+  "caption": "Exact masking breakdown thresholds are 7.1 times tighter on yeast short branches than on mammalian exons, and 2 to 28 adversarial gapped columns suffice to overturn high-bootstrap yeast alignments within a 10% gap budget. Top: exact fractional masking breakdown thresholds (rho-star, percent of columns) computed by sequence.quartet-masking-bounds.v1 under K80 and equal-input models. Bottom: filled cream markers show the minimum gapped columns that overturn the leading split in phylo.sequence.audit (GTR, alpha = 0.05) relative to the 10% tested gap budget (grey bar and hollow ring); parenthetical percentages give IQ-TREE 3.1.4 default ModelFinder UFBoot support on the same alignment. Source: YGOB v7 (Byrne & Wolfe, 2005) and Ensembl CC0 (Yates et al., 2026).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "unaligned-quartet-splits-masking.png": "4f5ff8a53dd1c6aa85033da83d11772ac651921dccad5b16aa96f74f0d7afd6b",
+    "unaligned-quartet-splits-masking.svg": "3a3fa4757c780ac075a4061c952b57f43e8b54c81dba3bee975df7fe65c6f175"
+  },
+  "inputs": {
+    "quartet_masking_bounds.csv": "5bf914bdabac53fed9adbabbd49ebfd5de5aff5b1c86e2657447d63e36d0e916",
+    "phylo_sequence_audit.csv": "8cbda106af88d3bec382dff2fce34a009723df1825f8bd351dabc3e6fc47d588",
+    "iqtree3_and_modern_aligners_baseline.csv": "22011894c1aab6966eeb78ea9c4d6e399174e12e4030fa54beb8cbaba6c6eda8"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

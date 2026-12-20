@@ -1,0 +1,21 @@
+{
+  "title": "CRISPR metastasis route aliases across 74 GSE161363 lung adenocarcinoma clones",
+  "alt": "Two-panel dark-plate figure auditing cancer metastasis route identifiability across 74 eligible multi-organ mouse lung adenocarcinoma clones in Quinn et al. (Science 2021, GSE161363; 68 all-edges-decided, 6 partial-edge bounded; 49 of 68, 72.1%, carry aliased routes at exact minimum cost L*). Left panel (A): migration schematic for clone m5k_lg70 (48 cells, 9 monochrome clades, L* = 6) contrasting two competing equal-parsimony binary refinements anchored at primary left lung LL: History A routes all six transitions directly from LL (2x M, 3x RL, 1x Liv; solid teal arrows, 0 metastasis-to-metastasis jumps), whereas History B routes LL to M (2x), LL to RL (2x), LL to Liv (1x) in muted grey and adds a dashed coral Liv to RL cascade (1x) at the identical cost L* = 6; a note states fixed-polytomy LL-anchored FitchCount reports L* = 6 and n_opt = 1 (History A only). Right panel (B): horizontal stacked bars comparing forced (solid teal) versus aliased (hatched coral) directed organ-to-organ edges at exact L* across seven signature clones: m5k_lg12 (510 cells, 6 forced, 5 aliased, LL to Liv alias), m5k_lg19 (323 cells, 4 forced, 6 aliased, primary reseeding alias), m5k_lg83 (39 cells, 3 forced, 5 aliased, M to Liv drops from 1.67 to 0), m5k_lg70 (48 cells, 2 forced, 5 aliased, Liv to RL tie), m100k_lg20 (33 cells, 2 forced, 1 aliased, MS to LL drops from 1.67 to 0), and two zero-alias controls: 241-cell m5k_lg23 (6 forced, 0 aliased) and binary m5k_lg97 (27 cells, 3 forced, 0 aliased).",
+  "caption": "Competing equal-parsimony migration histories on clone m5k_lg70 at L* = 6 (Panel A) and forced-versus-aliased directed edges across seven signature GSE161363 clones including large clones m5k_lg12 (510 cells), m5k_lg19 (323 cells), and zero-alias control m5k_lg23 (241 cells) (Panel B). Across 68 all-edges-decided clones in the 74-clone 5k and 100k cohort, 49 (72.1%) carry route aliases at exact L*; 6 larger clones hit partial-edge work limits and 24 clones exceed 128 contracted clades.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "crispr-metastasis-route-aliases-hero.png": "7b6f85e68152d8805e94f95a7766ed0a6c2f909ea6597580919994121dbf1b94",
+    "crispr-metastasis-route-aliases-hero.svg": "61fc743fac191362027dd329346204ab79efb5fec1ea7d728123c49705755af7"
+  },
+  "inputs": {
+    "gse161363_migration_5k_100k.csv": "4bb4ff180b78e75f2cc4ba7795030764c7c2e02a9c6924f54b9b0ca3f3bdffef",
+    "competing_optimal_histories.json": "8cc55ad5a2f1b6f5f4118b45dbf27819f973cc5f2ccaa09cf7e35b45219e095c"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

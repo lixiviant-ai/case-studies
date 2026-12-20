@@ -1,0 +1,23 @@
+{
+  "title": "Same autosomes, all six Heliconius species called hybrid",
+  "alt": "Two-panel dark-plate comparison of Heliconius autosomal hybrid calls and four-cycle symmetry breaking from Edelman et al. (2019). Panel A plots a six-species call matrix (Hpar, Hnum, Hbes, HmelRef, Htim, Hcyd) across seven autosomal runs on 10,350,165 sites and 9,355 50 kb gene trees: HyDe v1.0.2 flags 17 of 60 triplets across Hpar, Hnum, HmelRef, and Htim; Squirrel v2.0.1 calls the {Hnum, Hpar} clade at 207k bp, Hbes on 7 taxa at 10.35M bp, Hpar on 5 taxa with Hcyd at 10.35M bp, HmelRef on 5 taxa with Hnum at 10.35M bp, and Hcyd on 5 taxa at 207k bp, naming all six ingroup species; Lixiviant phylo.network.trees places zero hybrid dots, locking two scaffold cuts while holding the reticulated blob open. Panel B stacks two horizontal bar charts: top bars show the autosomal quartet (HmelRef, Hbes, Hpar, Etal) concordance factors across 9,355 windows at 53.3% (4,988), 30.8% (2,881), and 15.9% (1,486), where all four hybrid placements tie identically (Delta logL = 0); bottom bars show five-port (+Hnum) Z-chromosome chr21 pure-tree deviance across 481 windows, where dropping Hpar yields 0.05 deviance (83.0% tree) versus 13.2 for Etal, 150.2 for Hnum, 198.0 for Hbes, and 328.3 for HmelRef.",
+  "caption": "HyDe v1.0.2 and Squirrel v2.0.1 collectively name all six Heliconius ingroup species (plus the {Hnum, Hpar} clade) as hybrid across the same 10.35M autosomal sites, whereas Lixiviant phylo.network.trees locks two scaffold cuts and leaves the reticulated blob open with zero guessed hybrids. On (HmelRef, Hbes, Hpar, Etal), all four four-cycle hybrid placements fit all 9,355 autosomal 50 kb gene trees identically (Delta logL = 0), until adding fifth cycle port Hnum and contrasting autosomes against Z chromosome chr21 (481 trees) isolates Hpar (pure-tree deviance 0.05 vs. 13.2 to 328.3).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "phylogenetic-network-hybrid-naming-ambiguity-hero.png": "7719df5009cfaa80a8069ed6ca648abc236b47a4b866751310b741bb339e9159",
+    "phylogenetic-network-hybrid-naming-ambiguity-hero.svg": "25f59aba86a5e9a344136ad8dd0265dc5a698896e97e93dd957cb22912bc1eb1"
+  },
+  "inputs": {
+    "hyde_significant_triplets.csv": "d58bafe14746449516eb728ffaabc6ed4d72735abd5f968ad172dc7e77175da5",
+    "squirrel_hybrid_flips.csv": "7f1c6be2811170d2ae4ba4733e427ecb85f2edb7697528443df06af5ddd51d3e",
+    "quartet_counts_exact_35.csv": "68e8ef159621e9592d2811165d4d971507221ec8544062c39b2ac528427d23ed",
+    "lixiviant_network_trees_audit.csv": "903bb9b857ac511e8bfa3685b7df42323ebacfea56079b3ebd85e15e61fb92b3"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

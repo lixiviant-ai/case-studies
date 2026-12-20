@@ -1,0 +1,610 @@
+{
+  "positive_control_synthetic_12x18": {
+    "description": "Pre-declared 12-cell x 18-site synthetic binary lineage with 3 true clades (6 independent sites each, zero homoplasy).",
+    "verified": true,
+    "cells": 12,
+    "sites": 18,
+    "missing_calls": 0,
+    "candidates_tested": 3,
+    "locked_clade_intervals": 3,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "1.632e-03",
+    "max_fwer_bound": "4.688e-02",
+    "top_intervals": [
+      {
+        "core_size": 6,
+        "dropout_size": 0,
+        "fwer_bound": "4.688e-02"
+      },
+      {
+        "core_size": 3,
+        "dropout_size": 0,
+        "fwer_bound": "1.632e-03"
+      },
+      {
+        "core_size": 3,
+        "dropout_size": 0,
+        "fwer_bound": "1.632e-03"
+      }
+    ]
+  },
+  "positive_control_synthetic_12x12": {
+    "description": "Pre-declared 12-cell x 12-site synthetic binary lineage (4 sites/clade: locks 2/3 smaller clades, abstains on 6-cell clade at Laplace q=1/2).",
+    "verified": true,
+    "cells": 12,
+    "sites": 12,
+    "missing_calls": 0,
+    "candidates_tested": 3,
+    "locked_clade_intervals": 2,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "1.999e-02",
+    "max_fwer_bound": "1.999e-02",
+    "top_intervals": [
+      {
+        "core_size": 3,
+        "dropout_size": 0,
+        "fwer_bound": "1.999e-02"
+      },
+      {
+        "core_size": 3,
+        "dropout_size": 0,
+        "fwer_bound": "1.999e-02"
+      }
+    ]
+  },
+  "positive_control_3732_Lkb1_T1_complete15_laplace": {
+    "description": "Real KP-Tracer 3732_Lkb1_T1 (15 complete profiles x 29 sites, conservative Laplace priors): locks F9 (9 profiles) and complementary G6 (6 profiles).",
+    "verified": true,
+    "cells": 15,
+    "sites": 29,
+    "missing_calls": 0,
+    "candidates_tested": 11,
+    "locked_clade_intervals": 2,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "3.662e-08",
+    "max_fwer_bound": "1.049e-05",
+    "top_intervals": [
+      {
+        "core_size": 9,
+        "dropout_size": 0,
+        "fwer_bound": "1.049e-05"
+      },
+      {
+        "core_size": 6,
+        "dropout_size": 0,
+        "fwer_bound": "3.662e-08"
+      }
+    ]
+  },
+  "positive_control_3732_Lkb1_T1_complete15_supplied": {
+    "description": "Real KP-Tracer 3732_Lkb1_T1 (15 complete profiles x 29 sites, Yang et al. supplied priors): locks F9 (9), G6 (6), and 3-profile nested subclone.",
+    "verified": true,
+    "cells": 15,
+    "sites": 29,
+    "missing_calls": 0,
+    "candidates_tested": 11,
+    "locked_clade_intervals": 3,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "1.177e-24",
+    "max_fwer_bound": "5.835e-03",
+    "top_intervals": [
+      {
+        "core_size": 9,
+        "dropout_size": 0,
+        "fwer_bound": "1.234e-10"
+      },
+      {
+        "core_size": 6,
+        "dropout_size": 0,
+        "fwer_bound": "1.177e-24"
+      },
+      {
+        "core_size": 3,
+        "dropout_size": 0,
+        "fwer_bound": "5.835e-03"
+      }
+    ]
+  },
+  "positive_control_3732_Lkb1_T1_dropout570_laplace": {
+    "description": "Real KP-Tracer 3732_Lkb1_T1 full dropout-preserving cohort (570 unique profiles covering 3,404 cells, Laplace priors).",
+    "verified": true,
+    "cells": 570,
+    "sites": 29,
+    "missing_calls": 3943,
+    "candidates_tested": 151,
+    "locked_clade_intervals": 44,
+    "crossing_conflicts": 10,
+    "min_fwer_bound": "1.299e-13",
+    "max_fwer_bound": "2.295e-02",
+    "top_intervals": [
+      {
+        "core_size": 17,
+        "dropout_size": 57,
+        "fwer_bound": "1.256e-02"
+      },
+      {
+        "core_size": 16,
+        "dropout_size": 89,
+        "fwer_bound": "6.584e-03"
+      },
+      {
+        "core_size": 16,
+        "dropout_size": 57,
+        "fwer_bound": "1.186e-02"
+      },
+      {
+        "core_size": 15,
+        "dropout_size": 57,
+        "fwer_bound": "7.973e-05"
+      },
+      {
+        "core_size": 14,
+        "dropout_size": 57,
+        "fwer_bound": "2.691e-03"
+      },
+      {
+        "core_size": 14,
+        "dropout_size": 32,
+        "fwer_bound": "5.824e-08"
+      }
+    ]
+  },
+  "positive_control_3732_Lkb1_T1_dropout570_supplied": {
+    "description": "Real KP-Tracer 3732_Lkb1_T1 full dropout-preserving cohort (570 unique profiles covering 3,404 cells, Yang et al. priors).",
+    "verified": true,
+    "cells": 570,
+    "sites": 29,
+    "missing_calls": 3943,
+    "candidates_tested": 151,
+    "locked_clade_intervals": 24,
+    "crossing_conflicts": 2,
+    "min_fwer_bound": "5.796e-05",
+    "max_fwer_bound": "1.903e-02",
+    "top_intervals": [
+      {
+        "core_size": 496,
+        "dropout_size": 57,
+        "fwer_bound": "2.694e-03"
+      },
+      {
+        "core_size": 122,
+        "dropout_size": 249,
+        "fwer_bound": "1.078e-02"
+      },
+      {
+        "core_size": 61,
+        "dropout_size": 249,
+        "fwer_bound": "1.684e-04"
+      },
+      {
+        "core_size": 14,
+        "dropout_size": 32,
+        "fwer_bound": "3.658e-03"
+      },
+      {
+        "core_size": 14,
+        "dropout_size": 17,
+        "fwer_bound": "1.903e-02"
+      },
+      {
+        "core_size": 13,
+        "dropout_size": 6,
+        "fwer_bound": "5.500e-04"
+      }
+    ]
+  },
+  "negative_control_permuted_3732_complete15": {
+    "description": "Pre-declared column-permuted null control (seed=20261220) of 3732_Lkb1_T1 complete 15x29.",
+    "verified": true,
+    "cells": 15,
+    "sites": 29,
+    "missing_calls": 0,
+    "candidates_tested": 57,
+    "locked_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "",
+    "max_fwer_bound": "",
+    "top_intervals": []
+  },
+  "negative_control_permuted_3457_complete21": {
+    "description": "Pre-declared column-permuted null control (seed=20261220) of 3457_Apc_T4_Fam complete 21x9.",
+    "verified": true,
+    "cells": 21,
+    "sites": 9,
+    "missing_calls": 0,
+    "candidates_tested": 4,
+    "locked_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "",
+    "max_fwer_bound": "",
+    "top_intervals": []
+  },
+  "negative_control_permuted_3457_raw430": {
+    "description": "Pre-declared column-permuted null control (seed=20261220) of 3457_Apc_T4_Fam raw 430x9.",
+    "verified": true,
+    "cells": 430,
+    "sites": 9,
+    "missing_calls": 254,
+    "candidates_tested": 24,
+    "locked_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "",
+    "max_fwer_bound": "",
+    "top_intervals": []
+  },
+  "focal_3457_Apc_T4_Fam_complete21_laplace": {
+    "description": "Focal 3457_Apc_T4_Fam complete 21x9 (Laplace): 0 locked clades (refuses to lock M15).",
+    "verified": true,
+    "cells": 21,
+    "sites": 9,
+    "missing_calls": 0,
+    "candidates_tested": 4,
+    "locked_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "",
+    "max_fwer_bound": "",
+    "top_intervals": [],
+    "spotlight_r5_r7_candidates": [
+      {
+        "scar_sites": [
+          "r5=2"
+        ],
+        "core_size": 15,
+        "dropout_size": 0,
+        "locked": false,
+        "fwer_bound_float": 2.0
+      },
+      {
+        "scar_sites": [
+          "r7=2"
+        ],
+        "core_size": 6,
+        "dropout_size": 0,
+        "locked": false,
+        "fwer_bound_float": 1.2174
+      }
+    ]
+  },
+  "focal_3457_Apc_T4_Fam_complete21_supplied": {
+    "description": "Focal 3457_Apc_T4_Fam complete 21x9 (Yang et al. priors): 0 locked clades (refuses to lock M15).",
+    "verified": true,
+    "cells": 21,
+    "sites": 9,
+    "missing_calls": 0,
+    "candidates_tested": 4,
+    "locked_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "",
+    "max_fwer_bound": "",
+    "top_intervals": [],
+    "spotlight_r5_r7_candidates": [
+      {
+        "scar_sites": [
+          "r5=2"
+        ],
+        "core_size": 15,
+        "dropout_size": 0,
+        "locked": false,
+        "fwer_bound_float": 2.5723
+      },
+      {
+        "scar_sites": [
+          "r7=2"
+        ],
+        "core_size": 6,
+        "dropout_size": 0,
+        "locked": false,
+        "fwer_bound_float": 2.5723
+      }
+    ]
+  },
+  "focal_3457_Apc_T4_Fam_dropout52_laplace": {
+    "description": "Focal 3457_Apc_T4_Fam all 52 unique profiles incl. dropout (Laplace).",
+    "verified": true,
+    "cells": 52,
+    "sites": 9,
+    "missing_calls": 49,
+    "candidates_tested": 19,
+    "locked_clade_intervals": 4,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "7.004e-05",
+    "max_fwer_bound": "7.004e-05",
+    "top_intervals": [
+      {
+        "core_size": 6,
+        "dropout_size": 0,
+        "fwer_bound": "7.004e-05"
+      },
+      {
+        "core_size": 6,
+        "dropout_size": 1,
+        "fwer_bound": "7.004e-05"
+      },
+      {
+        "core_size": 5,
+        "dropout_size": 3,
+        "fwer_bound": "7.004e-05"
+      },
+      {
+        "core_size": 5,
+        "dropout_size": 4,
+        "fwer_bound": "7.004e-05"
+      }
+    ],
+    "spotlight_r5_r7_candidates": [
+      {
+        "scar_sites": [
+          "r5=2"
+        ],
+        "core_size": 31,
+        "dropout_size": 1,
+        "locked": false,
+        "fwer_bound_float": 9.5
+      },
+      {
+        "scar_sites": [
+          "r7=2"
+        ],
+        "core_size": 14,
+        "dropout_size": 12,
+        "locked": false,
+        "fwer_bound_float": 6.7857
+      }
+    ]
+  },
+  "focal_3457_Apc_T4_Fam_dropout52_supplied": {
+    "description": "Focal 3457_Apc_T4_Fam all 52 unique profiles incl. dropout (Yang et al. priors).",
+    "verified": true,
+    "cells": 52,
+    "sites": 9,
+    "missing_calls": 49,
+    "candidates_tested": 19,
+    "locked_clade_intervals": 8,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "2.292e-05",
+    "max_fwer_bound": "4.162e-05",
+    "top_intervals": [
+      {
+        "core_size": 46,
+        "dropout_size": 0,
+        "fwer_bound": "2.292e-05"
+      },
+      {
+        "core_size": 45,
+        "dropout_size": 1,
+        "fwer_bound": "2.292e-05"
+      },
+      {
+        "core_size": 44,
+        "dropout_size": 3,
+        "fwer_bound": "2.292e-05"
+      },
+      {
+        "core_size": 43,
+        "dropout_size": 4,
+        "fwer_bound": "2.292e-05"
+      },
+      {
+        "core_size": 6,
+        "dropout_size": 0,
+        "fwer_bound": "4.162e-05"
+      },
+      {
+        "core_size": 6,
+        "dropout_size": 1,
+        "fwer_bound": "4.162e-05"
+      }
+    ],
+    "spotlight_r5_r7_candidates": [
+      {
+        "scar_sites": [
+          "r5=2"
+        ],
+        "core_size": 31,
+        "dropout_size": 1,
+        "locked": false,
+        "fwer_bound_float": 12.2186
+      },
+      {
+        "scar_sites": [
+          "r7=2"
+        ],
+        "core_size": 14,
+        "dropout_size": 12,
+        "locked": false,
+        "fwer_bound_float": 12.2186
+      }
+    ]
+  },
+  "focal_3457_Apc_T4_Fam_raw430_laplace": {
+    "description": "Focal 3457_Apc_T4_Fam all 430 raw cells incl. dropout (Laplace).",
+    "verified": true,
+    "cells": 430,
+    "sites": 9,
+    "missing_calls": 254,
+    "candidates_tested": 20,
+    "locked_clade_intervals": 4,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "1.392e-05",
+    "max_fwer_bound": "1.392e-05",
+    "top_intervals": [
+      {
+        "core_size": 40,
+        "dropout_size": 0,
+        "fwer_bound": "1.392e-05"
+      },
+      {
+        "core_size": 40,
+        "dropout_size": 1,
+        "fwer_bound": "1.392e-05"
+      },
+      {
+        "core_size": 39,
+        "dropout_size": 4,
+        "fwer_bound": "1.392e-05"
+      },
+      {
+        "core_size": 39,
+        "dropout_size": 3,
+        "fwer_bound": "1.392e-05"
+      }
+    ],
+    "spotlight_r5_r7_candidates": [
+      {
+        "scar_sites": [
+          "r5=2"
+        ],
+        "core_size": 367,
+        "dropout_size": 1,
+        "locked": false,
+        "fwer_bound_float": 10.0
+      },
+      {
+        "scar_sites": [
+          "r7=2"
+        ],
+        "core_size": 324,
+        "dropout_size": 58,
+        "locked": false,
+        "fwer_bound_float": 10.0
+      }
+    ],
+    "locked_core_sizes": [
+      40,
+      39
+    ]
+  },
+  "focal_3457_Apc_T4_Fam_raw430_supplied": {
+    "description": "Focal 3457_Apc_T4_Fam all 430 raw cells incl. dropout (Yang et al. priors).",
+    "verified": true,
+    "cells": 430,
+    "sites": 9,
+    "missing_calls": 254,
+    "candidates_tested": 20,
+    "locked_clade_intervals": 8,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "2.413e-05",
+    "max_fwer_bound": "4.381e-05",
+    "top_intervals": [
+      {
+        "core_size": 390,
+        "dropout_size": 0,
+        "fwer_bound": "2.413e-05"
+      },
+      {
+        "core_size": 389,
+        "dropout_size": 1,
+        "fwer_bound": "2.413e-05"
+      },
+      {
+        "core_size": 388,
+        "dropout_size": 3,
+        "fwer_bound": "2.413e-05"
+      },
+      {
+        "core_size": 387,
+        "dropout_size": 4,
+        "fwer_bound": "2.413e-05"
+      },
+      {
+        "core_size": 40,
+        "dropout_size": 0,
+        "fwer_bound": "4.381e-05"
+      },
+      {
+        "core_size": 40,
+        "dropout_size": 1,
+        "fwer_bound": "4.381e-05"
+      }
+    ],
+    "spotlight_r5_r7_candidates": [
+      {
+        "scar_sites": [
+          "r5=2"
+        ],
+        "core_size": 367,
+        "dropout_size": 1,
+        "locked": false,
+        "fwer_bound_float": 12.8617
+      },
+      {
+        "scar_sites": [
+          "r7=2"
+        ],
+        "core_size": 324,
+        "dropout_size": 58,
+        "locked": false,
+        "fwer_bound_float": 12.8617
+      }
+    ],
+    "locked_core_sizes": [
+      390,
+      389,
+      388,
+      387,
+      40,
+      39
+    ]
+  },
+  "focal_3457_Apc_T3_complete6_laplace": {
+    "description": "Control clone 3457_Apc_T3 complete 6x11 (Laplace).",
+    "verified": true,
+    "cells": 6,
+    "sites": 11,
+    "missing_calls": 0,
+    "candidates_tested": 5,
+    "locked_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "",
+    "max_fwer_bound": "",
+    "top_intervals": []
+  },
+  "focal_3457_Apc_T3_raw348_laplace": {
+    "description": "Control clone 3457_Apc_T3 all 348 raw cells (Laplace).",
+    "verified": true,
+    "cells": 348,
+    "sites": 11,
+    "missing_calls": 625,
+    "candidates_tested": 11,
+    "locked_clade_intervals": 1,
+    "crossing_conflicts": 0,
+    "min_fwer_bound": "8.366e-04",
+    "max_fwer_bound": "8.366e-04",
+    "top_intervals": [
+      {
+        "core_size": 2,
+        "dropout_size": 6,
+        "fwer_bound": "8.366e-04"
+      }
+    ]
+  },
+  "focal_3457_Apc_T3_raw348_supplied": {
+    "description": "Control clone 3457_Apc_T3 all 348 raw cells (Yang et al. priors).",
+    "verified": true,
+    "cells": 348,
+    "sites": 11,
+    "missing_calls": 625,
+    "candidates_tested": 11,
+    "locked_clade_intervals": 3,
+    "crossing_conflicts": 1,
+    "min_fwer_bound": "1.104e-04",
+    "max_fwer_bound": "8.299e-03",
+    "top_intervals": [
+      {
+        "core_size": 338,
+        "dropout_size": 6,
+        "fwer_bound": "8.299e-03"
+      },
+      {
+        "core_size": 322,
+        "dropout_size": 22,
+        "fwer_bound": "1.104e-04"
+      },
+      {
+        "core_size": 172,
+        "dropout_size": 176,
+        "fwer_bound": "7.261e-03"
+      }
+    ]
+  }
+}

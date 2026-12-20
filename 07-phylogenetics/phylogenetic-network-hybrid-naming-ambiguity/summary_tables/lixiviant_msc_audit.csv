@@ -1,0 +1,22 @@
+run_id,workflow_id,evaluation_mode,partition,five_tuple_order,contains_Hpar,n_gene_trees,alpha_family,alpha_per_tuple,defect_exact,defect_decimal,reject_pure_tree_ils,first_overturn_loci,control_role
+B12_msc_auto_single_melpar,phylo.msc.audit,single_tuple_alpha_0.05,Autosomes (chr1-20),HmelRef;Hpar;Etal;Hbes;Hnum,yes,9355,1/20,1/20,188/9355,0.020096,yes,34,empirical_Hpar_focal
+B21_msc_auto_single_cydpar,phylo.msc.audit,single_tuple_alpha_0.05,Autosomes (chr1-20),Hcyd;Hpar;Etal;Hbes;Hnum,yes,9355,1/20,1/20,166/9355,0.017745,yes,12,empirical_Hpar_replication
+B22_msc_auto_single_timpar,phylo.msc.audit,single_tuple_alpha_0.05,Autosomes (chr1-20),Htim;Hpar;Etal;Hbes;Hnum,yes,9355,1/20,1/20,37/1871,0.019776,yes,31,empirical_Hpar_replication
+B18_msc_auto_single_noHpar,phylo.msc.audit,single_tuple_alpha_0.05,Autosomes (chr1-20),HmelRef;Hcyd;Etal;Hbes;Hnum,no,9355,1/20,1/20,23262/5835649,0.003986,no,,empirical_noHpar_control
+B13_msc_zchr21_single_melpar,phylo.msc.audit,single_tuple_alpha_0.05,Z chromosome (chr21),HmelRef;Hpar;Etal;Hbes;Hnum,yes,481,1/20,1/20,30/3367,0.008910,no,,empirical_Z_contrast
+B23_msc_zchr21_single_cydpar,phylo.msc.audit,single_tuple_alpha_0.05,Z chromosome (chr21),Hcyd;Hpar;Etal;Hbes;Hnum,yes,481,1/20,1/20,30/3367,0.008910,no,,empirical_Z_contrast
+B24_msc_zchr21_single_timpar,phylo.msc.audit,single_tuple_alpha_0.05,Z chromosome (chr21),Htim;Hpar;Etal;Hbes;Hnum,yes,481,1/20,1/20,30/3367,0.008910,no,,empirical_Z_contrast
+B19_msc_zchr21_single_noHpar,phylo.msc.audit,single_tuple_alpha_0.05,Z chromosome (chr21),HmelRef;Hcyd;Etal;Hbes;Hnum,no,481,1/20,1/20,463/77441,0.005979,no,,empirical_Z_noHpar_control
+B20_msc_ctrl_pure5_single,phylo.msc.audit,single_tuple_alpha_0.05,Synthetic pure MSC tree (5 taxa),HmelRef;Hpar;Etal;Hbes;Hnum,yes,2000,1/20,1/20,0/1,0.000000,no,,negative_null_control
+B25_msc_auto_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Autosomes (chr1-20),HmelRef;Hpar;Etal;Hbes;Hnum,yes,9355,1/20,1/80,188/9355,0.020096,yes,15,batch_bonferroni_4tuple
+B25_msc_auto_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Autosomes (chr1-20),Hcyd;Hpar;Etal;Hbes;Hnum,yes,9355,1/20,1/80,166/9355,0.017745,no,,batch_bonferroni_4tuple
+B25_msc_auto_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Autosomes (chr1-20),Htim;Hpar;Etal;Hbes;Hnum,yes,9355,1/20,1/80,37/1871,0.019776,yes,12,batch_bonferroni_4tuple
+B25_msc_auto_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Autosomes (chr1-20),HmelRef;Hcyd;Etal;Hbes;Hnum,no,9355,1/20,1/80,23262/5835649,0.003986,no,,batch_bonferroni_4tuple
+B26_msc_zchr21_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Z chromosome (chr21),HmelRef;Hpar;Etal;Hbes;Hnum,yes,481,1/20,1/80,30/3367,0.008910,no,,batch_bonferroni_4tuple
+B26_msc_zchr21_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Z chromosome (chr21),Hcyd;Hpar;Etal;Hbes;Hnum,yes,481,1/20,1/80,30/3367,0.008910,no,,batch_bonferroni_4tuple
+B26_msc_zchr21_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Z chromosome (chr21),Htim;Hpar;Etal;Hbes;Hnum,yes,481,1/20,1/80,30/3367,0.008910,no,,batch_bonferroni_4tuple
+B26_msc_zchr21_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Z chromosome (chr21),HmelRef;Hcyd;Etal;Hbes;Hnum,no,481,1/20,1/80,463/77441,0.005979,no,,batch_bonferroni_4tuple
+B27_msc_ctrl_pure7_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Synthetic pure MSC tree (7 taxa),HmelRef;Hpar;Etal;Hbes;Hnum,yes,2000,1/20,1/80,4911737/889778000,0.005520,no,,negative_null_control_batch4
+B27_msc_ctrl_pure7_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Synthetic pure MSC tree (7 taxa),Hcyd;Hpar;Etal;Hbes;Hnum,yes,2000,1/20,1/80,4488161/889778000,0.005044,no,,negative_null_control_batch4
+B27_msc_ctrl_pure7_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Synthetic pure MSC tree (7 taxa),Htim;Hpar;Etal;Hbes;Hnum,yes,2000,1/20,1/80,5483833/889778000,0.006163,no,,negative_null_control_batch4
+B27_msc_ctrl_pure7_4focal_batch,phylo.msc.audit,batch_4tuple_bonferroni_alpha_0.05,Synthetic pure MSC tree (7 taxa),HmelRef;Hcyd;Etal;Hbes;Hnum,no,2000,1/20,1/80,36172/55611125,0.000650,no,,negative_null_control_batch4

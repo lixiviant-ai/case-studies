@@ -1,0 +1,60 @@
+locus,quartet,taxa,aligner,aln_cols,complete_acgt_sites,s0_true_2plus2,s1_false_2plus2,s2_false_2plus2,jc_4pt_split,jc_4pt_margin,iqtree_version,requested_model,fitted_model,iqtree_split_index,iqtree_split_label,matches_species_tree,sh_alrt,ufboot
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",ClustalW 2.1 (frozen),1128,524,43,7,8,0,0.32213,3.1.4,MFP,HKY+F+G4,0,"{Smik,Skud}|{Suva,Lklu}",True,98.9,78.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",ClustalW 2.1 (frozen),1128,524,43,7,8,0,0.32213,3.1.4,JC,JC,0,"{Smik,Skud}|{Suva,Lklu}",True,99.8,100.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",ClustalW 2.1 (frozen),1128,524,43,7,8,0,0.32213,3.1.4,HKY+G,HKY+G,0,"{Smik,Skud}|{Suva,Lklu}",True,98.9,90.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",ClustalW 2.1 (frozen),1128,524,43,7,8,0,0.32213,3.1.4,GTR+G,GTR+G,0,"{Smik,Skud}|{Suva,Lklu}",True,99.2,93.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (frozen),1631,509,12,16,7,1,0.04162,3.1.4,MFP,TN+F+I,1,"{Smik,Suva}|{Skud,Lklu}",False,34.2,64.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (frozen),1631,509,12,16,7,1,0.04162,3.1.4,JC,JC,1,"{Smik,Suva}|{Skud,Lklu}",False,96.3,97.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (frozen),1631,509,12,16,7,1,0.04162,3.1.4,HKY+G,HKY+G,1,"{Smik,Suva}|{Skud,Lklu}",False,91.5,94.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (frozen),1631,509,12,16,7,1,0.04162,3.1.4,GTR+G,GTR+G,1,"{Smik,Suva}|{Skud,Lklu}",False,90.1,92.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (fresh),1321,509,11,17,7,1,0.05183,3.1.4,MFP,TN+F+I,1,"{Smik,Suva}|{Skud,Lklu}",False,34.0,68.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (fresh),1321,509,11,17,7,1,0.05183,3.1.4,JC,JC,1,"{Smik,Suva}|{Skud,Lklu}",False,98.3,98.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (fresh),1321,509,11,17,7,1,0.05183,3.1.4,HKY+G,HKY+G,1,"{Smik,Suva}|{Skud,Lklu}",False,84.1,95.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MUSCLE v5.3 (fresh),1321,509,11,17,7,1,0.05183,3.1.4,GTR+G,GTR+G,1,"{Smik,Suva}|{Skud,Lklu}",False,81.5,94.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (--auto),1321,503,12,8,11,0,0.00486,3.1.4,MFP,TN+F+I,2,"{Smik,Lklu}|{Skud,Suva}",False,85.3,82.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (--auto),1321,503,12,8,11,0,0.00486,3.1.4,JC,JC,2,"{Smik,Lklu}|{Skud,Suva}",False,48.0,56.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (--auto),1321,503,12,8,11,0,0.00486,3.1.4,HKY+G,HKY+G,2,"{Smik,Lklu}|{Skud,Suva}",False,83.4,76.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (--auto),1321,503,12,8,11,0,0.00486,3.1.4,GTR+G,GTR+G,2,"{Smik,Lklu}|{Skud,Suva}",False,83.8,79.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (L-INS-i),1321,503,12,8,11,0,0.00486,3.1.4,MFP,TN+F+I,2,"{Smik,Lklu}|{Skud,Suva}",False,85.3,82.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (L-INS-i),1321,503,12,8,11,0,0.00486,3.1.4,JC,JC,2,"{Smik,Lklu}|{Skud,Suva}",False,48.0,56.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (L-INS-i),1321,503,12,8,11,0,0.00486,3.1.4,HKY+G,HKY+G,2,"{Smik,Lklu}|{Skud,Suva}",False,83.4,76.0
+YKR045C,Q3,"Smik,Skud,Suva,Lklu",MAFFT v7.526 (L-INS-i),1321,503,12,8,11,0,0.00486,3.1.4,GTR+G,GTR+G,2,"{Smik,Lklu}|{Skud,Suva}",False,83.8,79.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",ClustalW 2.1 (frozen),851,410,19,12,8,1,0.0698,3.1.4,MFP,HKY,1,"{Scer,Ncas}|{Suva,Lklu}",False,72.0,71.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",ClustalW 2.1 (frozen),851,410,19,12,8,1,0.0698,3.1.4,JC,JC,1,"{Scer,Ncas}|{Suva,Lklu}",False,75.9,75.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",ClustalW 2.1 (frozen),851,410,19,12,8,1,0.0698,3.1.4,HKY+G,HKY+G,1,"{Scer,Ncas}|{Suva,Lklu}",False,73.4,67.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",ClustalW 2.1 (frozen),851,410,19,12,8,1,0.0698,3.1.4,GTR+G,GTR+G,1,"{Scer,Ncas}|{Suva,Lklu}",False,85.7,76.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (frozen),1137,358,27,5,10,0,0.19724,3.1.4,MFP,HKY+G4,0,"{Scer,Suva}|{Ncas,Lklu}",True,92.5,93.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (frozen),1137,358,27,5,10,0,0.19724,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,98.0,96.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (frozen),1137,358,27,5,10,0,0.19724,3.1.4,HKY+G,HKY+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,93.3,94.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (frozen),1137,358,27,5,10,0,0.19724,3.1.4,GTR+G,GTR+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,90.2,92.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1145,357,25,6,11,0,0.20086,3.1.4,MFP,HKY+G4,0,"{Scer,Suva}|{Ncas,Lklu}",True,90.2,86.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1145,357,25,6,11,0,0.20086,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,97.8,96.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1145,357,25,6,11,0,0.20086,3.1.4,HKY+G,HKY+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,91.2,86.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1145,357,25,6,11,0,0.20086,3.1.4,GTR+G,GTR+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,91.9,85.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1140,357,24,7,12,0,0.18181,3.1.4,MFP,HKY+I,0,"{Scer,Suva}|{Ncas,Lklu}",True,98.6,90.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1140,357,24,7,12,0,0.18181,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,94.7,91.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1140,357,24,7,12,0,0.18181,3.1.4,HKY+G,HKY+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,89.4,86.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1140,357,24,7,12,0,0.18181,3.1.4,GTR+G,GTR+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,87.8,86.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1140,357,24,7,12,0,0.18181,3.1.4,MFP,HKY+I,0,"{Scer,Suva}|{Ncas,Lklu}",True,98.6,90.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1140,357,24,7,12,0,0.18181,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,94.7,91.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1140,357,24,7,12,0,0.18181,3.1.4,HKY+G,HKY+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,89.4,86.0
+YER046W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1140,357,24,7,12,0,0.18181,3.1.4,GTR+G,GTR+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,87.8,86.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1181,533,39,8,13,0,0.07292,3.1.4,MFP,TPM3u+F+I,2,"{Scer,Lklu}|{Suva,Ncas}",False,36.1,51.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1181,533,39,8,13,0,0.07292,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,87.8,74.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1181,533,39,8,13,0,0.07292,3.1.4,HKY+G,HKY+G,2,"{Scer,Lklu}|{Suva,Ncas}",False,37.3,52.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MUSCLE v5.3 (fresh),1181,533,39,8,13,0,0.07292,3.1.4,GTR+G,GTR+G,2,"{Scer,Lklu}|{Suva,Ncas}",False,19.1,38.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1234,482,56,8,11,0,0.69381,3.1.4,MFP,TPM3u+F,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1234,482,56,8,11,0,0.69381,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1234,482,56,8,11,0,0.69381,3.1.4,HKY+G,HKY+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (--auto),1234,482,56,8,11,0,0.69381,3.1.4,GTR+G,GTR+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1234,482,56,8,11,0,0.69381,3.1.4,MFP,TPM3u+F,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1234,482,56,8,11,0,0.69381,3.1.4,JC,JC,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1234,482,56,8,11,0,0.69381,3.1.4,HKY+G,HKY+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+YGL081W,Q4,"Scer,Suva,Ncas,Lklu",MAFFT v7.526 (L-INS-i),1234,482,56,8,11,0,0.69381,3.1.4,GTR+G,GTR+G,0,"{Scer,Suva}|{Ncas,Lklu}",True,100.0,100.0
+Mammal_16loci_pos_ctrl,PositiveControl,"Human,Chimp,Mouse,Rat",Exact ungapped CDS (no MSA needed),6333,6333,607,1,1,0,0.222,3.1.4,MFP,TN+F+G4,0,"{Human,Chimp}|{Mouse,Rat}",True,100.0,100.0
+Mammal_16loci_pos_ctrl,PositiveControl,"Human,Chimp,Mouse,Rat",Exact ungapped CDS (no MSA needed),6333,6333,607,1,1,0,0.222,3.1.4,JC,JC,0,"{Human,Chimp}|{Mouse,Rat}",True,100.0,100.0
+Mammal_16loci_pos_ctrl,PositiveControl,"Human,Chimp,Mouse,Rat",Exact ungapped CDS (no MSA needed),6333,6333,607,1,1,0,0.222,3.1.4,HKY+G,HKY+G,0,"{Human,Chimp}|{Mouse,Rat}",True,100.0,100.0
+Mammal_16loci_pos_ctrl,PositiveControl,"Human,Chimp,Mouse,Rat",Exact ungapped CDS (no MSA needed),6333,6333,607,1,1,0,0.222,3.1.4,GTR+G,GTR+G,0,"{Human,Chimp}|{Mouse,Rat}",True,100.0,100.0
+Null_symmetric_1200bp,NegativeControl,"T1,T2,T3,T4",Exact symmetric null (S0=S1=S2=120),1200,1200,120,120,120,0,0.0,3.1.4,MFP,F81+R2,2,arbitrary_tie_S2,False,0.0,34.0
+Null_symmetric_1200bp,NegativeControl,"T1,T2,T3,T4",Exact symmetric null (S0=S1=S2=120),1200,1200,120,120,120,0,0.0,3.1.4,JC,JC,0,arbitrary_tie_S0,False,0.0,33.0
+Null_symmetric_1200bp,NegativeControl,"T1,T2,T3,T4",Exact symmetric null (S0=S1=S2=120),1200,1200,120,120,120,0,0.0,3.1.4,GTR+G,GTR+G,1,arbitrary_tie_S1,False,0.0,34.0

@@ -1,0 +1,126 @@
+{
+  "yang_2022_cell": {
+    "doi": "10.1016/j.cell.2022.04.015",
+    "title": "Lineage tracing reveals the phylodynamics, plasticity, and paths of tumor evolution",
+    "container_title": "Cell",
+    "volume": "185",
+    "issue": "11",
+    "page": "1905-1923.e25",
+    "article_number": null,
+    "published_print": [
+      [
+        2022,
+        5
+      ]
+    ],
+    "published_online": null,
+    "issued": [
+      [
+        2022,
+        5
+      ]
+    ],
+    "author_count": 23,
+    "authors": [
+      "Yang, Dian",
+      "Jones, Matthew G.",
+      "Naranjo, Santiago",
+      "Rideout, William M.",
+      "Min, Kyung Hoi (Joseph)",
+      "Ho, Raymond",
+      "Wu, Wei",
+      "Replogle, Joseph M.",
+      "Page, Jennifer L.",
+      "Quinn, Jeffrey J.",
+      "Horns, Felix",
+      "Qiu, Xiaojie",
+      "Chen, Michael Z.",
+      "Freed-Pastor, William A.",
+      "McGinnis, Christopher S.",
+      "Patterson, David M.",
+      "Gartner, Zev J.",
+      "Chow, Eric D.",
+      "Bivona, Trever G.",
+      "Chan, Michelle M.",
+      "Yosef, Nir",
+      "Jacks, Tyler",
+      "Weissman, Jonathan S."
+    ],
+    "url": "https://doi.org/10.1016/j.cell.2022.04.015",
+    "crossref_verified": true
+  },
+  "sashittal_2023_cell_systems": {
+    "doi": "10.1016/j.cels.2023.11.005",
+    "title": "Startle: A star homoplasy approach for CRISPR-Cas9 lineage tracing",
+    "container_title": "Cell Systems",
+    "volume": "14",
+    "issue": "12",
+    "page": "1113-1121.e9",
+    "article_number": null,
+    "published_print": [
+      [
+        2023,
+        12
+      ]
+    ],
+    "published_online": null,
+    "issued": [
+      [
+        2023,
+        12
+      ]
+    ],
+    "author_count": 4,
+    "authors": [
+      "Sashittal, Palash",
+      "Schmidt, Henri",
+      "Chan, Michelle",
+      "Raphael, Benjamin J."
+    ],
+    "url": "https://doi.org/10.1016/j.cels.2023.11.005",
+    "crossref_verified": true
+  },
+  "jones_2020_genome_biology": {
+    "doi": "10.1186/s13059-020-02000-8",
+    "title": "Inference of single-cell phylogenies from lineage tracing data using Cassiopeia",
+    "container_title": "Genome Biology",
+    "volume": "21",
+    "issue": "1",
+    "page": null,
+    "article_number": "92",
+    "published_print": [
+      [
+        2020,
+        12
+      ]
+    ],
+    "published_online": [
+      [
+        2020,
+        4,
+        14
+      ]
+    ],
+    "issued": [
+      [
+        2020,
+        4,
+        14
+      ]
+    ],
+    "author_count": 9,
+    "authors": [
+      "Jones, Matthew G",
+      "Khodaverdian, Alex",
+      "Quinn, Jeffrey J",
+      "Chan, Michelle M",
+      "Hussmann, Jeffrey A",
+      "Wang, Robert",
+      "Xu, Chenling",
+      "Weissman, Jonathan S",
+      "Yosef, Nir"
+    ],
+    "url": "https://doi.org/10.1186/s13059-020-02000-8",
+    "crossref_verified": true
+  }
+}

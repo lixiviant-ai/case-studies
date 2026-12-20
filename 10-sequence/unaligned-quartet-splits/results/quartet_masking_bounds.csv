@@ -1,0 +1,11 @@
+run_id,label,workflow_id,analysis,model,verified,outcome,rho_star,rho_star_decimal,columns_evaluated,skipped_gapped_columns,surviving_splits,notes
+thresh_k80_yeast_short_branch,"K80 (1,2) yeast-like short internal branch",sequence.quartet-masking-bounds.v1,threshold,k80,True,threshold_computed,771/102400,0.007529,,,,scope=pure_refit; du=2703/102400; df=771/25600; winning_score=f
+thresh_eq4_yeast_pure,Equal-input (m=4) yeast-like pure_refit,sequence.quartet-masking-bounds.v1,threshold,equal_input,True,threshold_computed,3/320,0.009375,,,,scope=pure_refit; du=; df=; winner=
+thresh_eq4_yeast_mixture,Equal-input (m=4) yeast-like site_mixture,sequence.quartet-masking-bounds.v1,threshold,equal_input,True,threshold_computed,9/2048,0.004395,,,,scope=site_mixture; du=; df=; winner=
+thresh_k80_mammal_regime,"K80 (1,2) mammalian coding exon regime",sequence.quartet-masking-bounds.v1,threshold,k80,True,threshold_computed,20964/390625,0.053668,,,,scope=pure_refit; du=419002/1953125; df=83856/390625; winning_score=f
+thresh_eq4_mammal_pure,Equal-input (m=4) mammalian pure_refit,sequence.quartet-masking-bounds.v1,threshold,equal_input,True,threshold_computed,6/125,0.048000,,,,scope=pure_refit; du=; df=; winner=
+hc_ykr045c_cw_reject_gaps,YKR045C ClustalW (gap_policy=reject),sequence.quartet-masking-bounds.v1,hard_cap,equal_input,False,refused,,,,,,explicit gap_policy=reject refuses gapped columns as documented
+hc_ykr045c_cw_skip_gaps,YKR045C ClustalW (default skip_gapped_columns),sequence.quartet-masking-bounds.v1,hard_cap,equal_input,True,conflict,0,,524,604,none,gap_policy=skip_gapped_columns; masked_cells=0
+hc_ykr045c_m5_skip_gaps,YKR045C MUSCLE v5.3 (default skip_gapped_columns),sequence.quartet-masking-bounds.v1,hard_cap,equal_input,True,conflict,0,,509,1122,none,gap_policy=skip_gapped_columns; masked_cells=0
+hc_mammal16_pos_ctrl,"Mammal 16-locus positive control (6,333 ungapped cols)",sequence.quartet-masking-bounds.v1,hard_cap,equal_input,True,unique_survivor,0,,6333,0,0,gap_policy=skip_gapped_columns; masked_cells=0
+hc_null1200_neg_ctrl,"Symmetric null negative control (1,200 cols, S0=S1=S2=120)",sequence.quartet-masking-bounds.v1,hard_cap,equal_input,True,ambiguous,0,,1200,0,"0,1,2",gap_policy=skip_gapped_columns; masked_cells=0

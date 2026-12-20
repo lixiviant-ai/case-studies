@@ -1,0 +1,7 @@
+clone_id,resolution,raw_cells,contracted_clades,organ_count,L_star,metastasis_to_metastasis_d0,primary_reseeding_d0,forced_edges_d0,aliased_edges_d0,undecided_edges_d0,forced_edge_list_d0,aliased_edge_list_d0,verified
+m5k_lg70,sampleID_6site,48,10,5,7,forced,aliased,3,8,0,LL->M1;LL->RE;LL->RW,LL->Liv;Liv->RE;Liv->RW;RE->LL;RE->Liv;RE->RW;RW->Liv;RW->RE,true
+m5k_lg83,sampleID_6site,39,15,6,12,forced,aliased,2,19,0,LL->M1;M1->M2,LL->Liv;LL->M2;LL->RW;Liv->LL;Liv->M2;Liv->RE;Liv->RW;M1->LL;M1->Liv;M1->RE;M1->RW;M2->LL;M2->Liv;M2->M1;M2->RW;RE->Liv;RW->LL;RW->Liv;RW->M2,true
+m5k_lg84,sampleID_6site,37,22,6,9,forced,excluded_at_budget,2,7,0,M1->M2;M1->RW,LL->Liv;LL->M1;Liv->M1;Liv->RE;M1->Liv;M1->RE;RE->Liv,true
+m5k_lg95,sampleID_6site,28,12,5,5,excluded_at_budget,excluded_at_budget,4,0,0,LL->M1;LL->M2;LL->RE;LL->RW,,true
+m5k_lg97,sampleID_6site,27,13,5,10,forced,aliased,1,15,0,LL->M2,LL->M1;LL->RW;M1->LL;M1->M2;M1->RE;M1->RW;M2->LL;M2->M1;M2->RE;M2->RW;RE->M1;RE->RW;RW->M1;RW->M2;RW->RE,true
+m5k_lg99,sampleID_6site,27,11,5,7,forced,excluded_at_budget,2,11,0,LL->M2;RW->M2,LL->M1;LL->RE;LL->RW;M1->M2;M1->RE;M1->RW;M2->M1;RE->M1;RE->RW;RW->M1;RW->RE,true

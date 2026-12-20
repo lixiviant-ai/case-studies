@@ -1,11 +1,11 @@
-tumor_id,cells_total,unique_profiles,physical_cassettes,flattened_site_columns,edited_cassette_rows,spanning_excision_rows,spanning_excision_pct,duplicate_column_entries_removed,cassiopeia_vg_flat_clades,cassiopeia_vg_flipped_clades,cassiopeia_vg_flipped_pct,cassiopeia_mc_flat_clades,cassiopeia_mc_flipped_clades,cassiopeia_mc_flipped_pct,startle_flat_clades,startle_flipped_clades,startle_sameseed_flipped_clades,flat_consensus_clades,flat_consensus_lost,flat_consensus_lost_pct,lixiviant_cassette_status,lixiviant_certified_clades,lixiviant_distinct_excision_features,lixiviant_scar_before_excision_pairs
-3505_Lkb1_T3,136,134,12,36,1319,668,50.6,870,132,45,34.1,130,22,16.9,132,74,67,33,11,33.3,Power-ceiling abstention (<13 cassettes),0,21,2
-3703_NT_T2,106,103,24,72,1755,563,32.1,642,74,40,54.1,55,12,21.8,101,94,92,3,2,66.7,In-scope partial (0 clades certified),0,13,1
-3457_Apc_T2,246,187,10,30,1628,744,45.7,754,182,95,52.2,180,32,17.8,185,155,139,19,10,52.6,Power-ceiling abstention (<13 cassettes),0,15,2
-3458_Apc_T1,462,142,10,30,2322,1156,49.8,422,89,35,39.3,79,45,57.0,140,115,111,20,8,40.0,Power-ceiling abstention (<13 cassettes),0,31,0
-3510_Apc_T2,765,203,10,30,7247,2861,39.5,688,185,70,37.8,125,67,53.6,201,145,156,27,5,18.5,Power-ceiling abstention (<13 cassettes),0,12,1
-3703_NT_T1,98,74,24,72,1986,749,37.7,563,65,11,16.9,44,6,13.6,72,45,46,8,2,25.0,In-scope partial (0 clades certified),0,26,0
-3432_NT_T2,197,120,10,30,1476,371,25.1,292,109,36,33.0,90,26,28.9,118,76,71,25,7,28.0,Power-ceiling abstention (<13 cassettes),0,18,5
-3520_NT_T1,149,144,10,30,1192,417,35.0,434,141,35,24.8,109,40,36.7,142,47,32,40,7,17.5,Power-ceiling abstention (<13 cassettes),0,43,3
-3454_Lkb1_T3,700,121,10,30,5037,2083,41.4,563,112,2,1.8,113,0,0.0,119,89,90,14,2,14.3,Power-ceiling abstention (<13 cassettes),0,10,4
-3505_Lkb1_T2,119,69,13,39,1320,304,23.0,165,64,4,6.2,59,3,5.1,67,39,29,14,2,14.3,In-scope partial (0 clades certified),0,24,1
+tumor_id,cells_total,unique_profiles,physical_cassettes,flattened_site_columns,edited_cassette_rows,spanning_excision_rows,spanning_excision_pct,duplicate_column_entries_removed,cassiopeia3_greedy_flat_clades,cassiopeia3_greedy_flipped_clades,cassiopeia3_greedy_flipped_pct,cassiopeia3_nj_flat_clades,cassiopeia3_nj_flipped_clades,cassiopeia3_nj_flipped_pct,startle_weighted_flat_clades,startle_weighted_flipped_clades,startle_unweighted_flat_clades,startle_unweighted_flipped_clades,startle_unweighted_sameseed_flipped_clades,flat_consensus_weighted_clades,flat_consensus_weighted_lost,flat_consensus_unweighted_clades,flat_consensus_unweighted_lost,flattened_scar_empirical_clade_intervals,flattened_scar_crossing_conflicts,physical_cassette_outcome,physical_cassette_resolved_clades,physical_cassette_distinct_excision_features,physical_cassette_scar_before_excision_pairs
+3505_Lkb1_T3,136,134,12,36,1319,668,50.6,870,132,45,34.1,132,62,47.0,132,57,132,81,75,28,6,32,11,36,3,below_cassette_power_floor (0 resolved clades),0,21,2
+3703_NT_T2,106,103,26,78,1767,563,31.9,642,72,41,56.9,101,63,62.4,101,85,101,94,82,1,0,1,1,54,17,clears_power_floor_unresolved (0 resolved clades),0,13,1
+3457_Apc_T2,246,187,10,30,1628,744,45.7,754,182,95,52.2,185,52,28.1,185,142,185,151,137,16,6,21,11,3,0,below_cassette_power_floor (0 resolved clades),0,15,2
+3458_Apc_T1,462,142,10,30,2322,1156,49.8,422,90,40,44.4,140,78,55.7,140,110,140,119,102,20,7,15,2,44,20,below_cassette_power_floor (0 resolved clades),0,31,0
+3510_Apc_T2,765,203,10,30,7247,2861,39.5,688,184,67,36.4,201,93,46.3,201,141,201,156,132,28,12,29,9,24,4,below_cassette_power_floor (0 resolved clades),0,12,1
+3703_NT_T1,98,73,28,84,2004,752,37.5,558,62,12,19.4,71,11,15.5,71,43,71,58,33,8,1,12,6,60,86,clears_power_floor_unresolved (0 resolved clades),0,28,0
+3432_NT_T2,197,120,10,30,1476,371,25.1,292,109,36,33.0,118,55,46.6,118,75,118,78,70,24,7,21,6,14,3,below_cassette_power_floor (0 resolved clades),0,18,5
+3520_NT_T1,149,141,10,30,1192,417,35.0,431,139,47,33.8,139,35,25.2,139,35,139,51,55,42,14,41,12,57,11,below_cassette_power_floor (0 resolved clades),0,43,3
+3454_Lkb1_T3,700,119,10,30,5037,2083,41.4,553,108,32,29.6,117,59,50.4,117,88,117,88,88,10,3,15,4,20,2,below_cassette_power_floor (0 resolved clades),0,10,3
+3505_Lkb1_T2,119,69,13,39,1320,304,23.0,165,64,4,6.2,67,19,28.4,67,41,67,44,32,13,1,15,2,47,46,clears_power_floor_unresolved (0 resolved clades),0,24,1

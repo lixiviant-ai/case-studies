@@ -1,0 +1,16 @@
+{
+  "workflow": "phylo.migration",
+  "version": "1",
+  "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/migration/",
+  "inputs": {
+    "source": "clone_tree_and_organs.json"
+  },
+  "options": {
+    "caller": {
+      "model": "NEWICK_MONOCHROME_MIGRATION_V1",
+      "primary_site": "LL",
+      "budget_delta": 0
+    }
+  },
+  "notes": "Accepts raw Cassiopeia Newick trees (2 to 5,000 raw cells contracted losslessly to <= 128 monochrome clades across 2 to 12 anatomical organs) paired with cell-to-organ labels. Set budget_delta to 1 to audit route aliases up to L* + 1."
+}

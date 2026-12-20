@@ -1,0 +1,53 @@
+{
+  "startle": {
+    "repo": "https://github.com/raphael-group/startle",
+    "pinned_study_commit": "e247f346cd0e1fcfbc49df74b2a6533be2dd5915",
+    "latest_commit_sha": "e247f346cd0e1fcfbc49df74b2a6533be2dd5915",
+    "latest_commit_date": "2025-01-29T16:28:19Z",
+    "latest_commit_msg": "Startle C++ hill climbing bug fix.",
+    "releases": [
+      "v1.1.0",
+      "v1.0.0"
+    ],
+    "tags": [
+      "v1.1.0",
+      "v1.0.0"
+    ]
+  },
+  "cassiopeia": {
+    "repo": "https://github.com/YosefLab/Cassiopeia",
+    "pypi_url": "https://pypi.org/project/cassiopeia-lineage/",
+    "pinned_study_commit": "1ee5959eb9d3f8d4d26e2af5678234493bf54d6d",
+    "latest_commit_sha": "438680780a9fb6fe47e849a479745fa3335bbab0",
+    "latest_commit_date": "2026-12-18T18:07:18Z",
+    "latest_commit_msg": "Merge pull request #298 from YosefLab/multi-capture",
+    "github_releases": [
+      [
+        "v3.0.0",
+        "2026-12-15T20:47:22Z"
+      ],
+      [
+        "v2.1.1",
+        "2026-12-15T20:01:34Z"
+      ],
+      [
+        "2.0.0",
+        "2021-08-02T21:16:27Z"
+      ]
+    ],
+    "pypi_latest_version": "3.0.0"
+  },
+  "zenodo_5847462": {
+    "id": 5847462,
+    "doi": "10.5281/zenodo.5847462",
+    "license": "cc-by-4.0",
+    "title": "Processed data for KP-Tracer Tumors from study \"Lineage Recording Reveals the Phylodynamics, Plasticity and Paths of Tumor Evolution\"",
+    "files": [
+      {
+        "key": "KPTracer-Data.tar.gz",
+        "size": 1304975216,
+        "checksum": "md5:353d18a618f60e975089f2d278acaa88"
+      }
+    ]
+  }
+}

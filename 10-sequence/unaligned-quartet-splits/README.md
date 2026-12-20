@@ -1,46 +1,52 @@
 # Unaligned Quartet Splits — Companion Data & Verification Kit
 
-Companion repository for **[Same four unaligned yeast genes, 100% vs. 97% bootstrap support for opposite trees](https://lixiviant.ai/analyses/unaligned-quartet-splits/)**.
+Companion repository for **[Same Four Unaligned Yeast Sequences: ClustalW, MUSCLE v5, and MAFFT Back All Three Quartet Trees](https://lixiviant.ai/analyses/unaligned-quartet-splits/)**.
 
-## Quick Verification (< 0.5 seconds, Python 3 stdlib only)
+![Two-panel dark-plate figure summarizing aligner-driven quartet reversals across YGOB v7 single-copy yeast orthologs evaluated with IQ-TREE 3.1.4 (1,000 ultrafast bootstrap replicates). Left panel: on the same four unaligned DNA sequences of YKR045C (Smik, Skud, Suva, Lklu), ClustalW 2.1 backs the true synteny split S0 ({Smik, Skud} | {Suva, Lklu}) at 78% MFP, 90% HKY+G, 93% GTR+G, and 100% JC; MUSCLE v5.3 backs false split S1 ({Smik, Suva} | {Skud, Lklu}) at 64% MFP, 92% GTR+G, 94% HKY+G, and 97% JC; and MAFFT v7.526 backs false split S2 ({Smik, Lklu} | {Skud, Suva}) at 56% JC, 76% HKY+G, 79% GTR+G, and 82% MFP, while Lixiviant alignment-uniform testing returns zero false splits across all inputs. Right panel: horizontal bar chart of quartet and locus flip rates showing modern MUSCLE v5.3 versus MAFFT v7.526 flips 13 of 24 top quartets (54.2%) under HKY+G, 12 of 24 (50.0%) under default MFP, and 10 of 24 (41.7%) under JC, alongside ClustalW 2.1 versus MUSCLE v5.3 flipping 23 of 24 top quartets (95.8%) under both JC and HKY+G, 81 of 150 loci (54.0%), and 98 of 600 quartets (16.3%).](figures/unaligned-quartet-splits-hero.png)
+
+## Quick Verification (< 0.1 seconds, Python 3 stdlib only)
 
 ```bash
-python scripts/verify_quartet_aligner_flip.py
+python verify_quartet_aligner_flip.py
 ```
 
-This script independently verifies from the frozen data files in `data/`:
+This standalone script requires zero third-party packages and zero Lixiviant API access. From the frozen companion files in `verifier_inputs/` and `results/`, it independently checks:
 
-1. Stripping `-` characters from `hero_ykr045c_clustalw.fa` and `hero_ykr045c_muscle5.fa` reproduces `hero_ykr045c_unaligned.fa` byte-for-byte (and likewise for the reversed control `control_yer046w_*`).
-2. *S. uvarum* carries a polyglutamine `CAG` expansion in YKR045C (159 `CAG` occurrences vs. 24 in *S. kudriavzevii* and 17 in *S. mikatae*).
-3. Exact complete-case Jukes-Cantor four-point distances and 2+2 informative site patterns flip topology solely between ClustalW 2.1 and MUSCLE v5.3 — in opposite directions on YKR045C (ClustalW true vs. MUSCLE v5.3 false) and YER046W (MUSCLE v5.3 true vs. ClustalW false).
-4. The frozen 16-locus Ensembl mammalian coding positive control (`positive_control_mammals_16loci.json`; Human, Chimp, Mouse, Rat; 6,333 bp; minimum pairwise identity 81.8%) carries 607 informative sites for the true `{Human, Chimp} | {Mouse, Rat}` split versus 1 and 1 for the two discordant splits.
+1. Exact SHA-256 integrity across all staged summary tables, verification inputs, and all nine embedded 4-taxon FASTA records (`verifier_inputs/quartet_sequences_and_alignments.json`).
+2. Byte-for-byte gap-erasure identity: stripping `-` from ClustalW 2.1, MUSCLE v5.3, and MAFFT v7.526 (`--auto`) alignments of `YKR045C` (`Anc_1.237`) and `YER046W` (`Anc_7.212`) reproduces the exact unaligned DNA sequences.
+3. The polyglutamine `CAG` expansion in *S. uvarum* `YKR045C` (159 `CAG` occurrences vs. 24 in *S. kudriavzevii* and 17 in *S. mikatae*; 450 bp length span).
+4. Complete-case Jukes-Cantor four-point distances, 2+2 informative site-pattern balances, and gap counts across all three aligners on `YKR045C` and `YER046W`.
+5. Cohort flip denominators: 98 of 600 quartets (16.3%) across 81 of 150 loci (54.0%) in the YGOB v7 screen; 23 of 24 (95.8%) top flipped quartets under both `JC` and `HKY+G` (ClustalW 2.1 vs. MUSCLE v5.3); and modern MUSCLE v5.3 vs. MAFFT v7.526 IQ-TREE 3.1.4 flips (`12/24 = 50.0%` `-m MFP`, `13/24 = 54.2%` `HKY+G`, `10/24 = 41.7%` `JC`).
+6. Positive control (`16`-locus Ensembl CC0 mammalian CDS, `6,333 bp`, `81.8%` minimum pairwise identity, `607:1:1` informative sites) and negative null control (`1,200 bp` symmetric quartet, `288/1,200` pairwise differences on all six taxon pairs, `120:120:120` 2+2 sites, JC four-point spread `< 1e-12`).
+7. Consistency invariants across all 59 IQ-TREE 3.1.4 baseline rows, 54 alignment-uniform rows, 61 sequence-audit rows, 6 TN93 eigenchannel rows, and 10 masking-bounds rows.
 
 ## Optional Baseline Re-Run
 
-If you have `clustalw2`, `muscle` (v5.3+), and `iqtree2` installed locally, you can reproduce the alignments and IQ-TREE 2 SH-aLRT / UFBoot runs across JC, HKY+G, and GTR+G:
+If you have `muscle` (v5.3+), `mafft` (v7.526+), and `iqtree3` (v3.1.4+) installed locally (and optionally `clustalw2`), you can reproduce the alignments and IQ-TREE 3.1.4 `-m MFP`, `JC`, `HKY+G`, and `GTR+G` (`-B 1000 -alrt 1000`) runs directly from the frozen unaligned sequences:
 
 ```bash
-python scripts/run_aligner_baseline.py --fasta data/hero_ykr045c_unaligned.fa
-python scripts/run_aligner_baseline.py --fasta data/control_yer046w_unaligned.fa
+python scripts/run_aligner_baseline.py --record hero_ykr045c_unaligned.fa
+python scripts/run_aligner_baseline.py --record control_yer046w_unaligned.fa
 ```
 
 ## Contents
 
-- `data/hero_ykr045c_unaligned.fa`, `hero_ykr045c_clustalw.fa`, `hero_ykr045c_muscle5.fa` — Frozen 4-taxon DNA sequences and alignments for YGOB v7 pillar `Anc_1.237` (YKR045C).
-- `data/control_yer046w_unaligned.fa`, `control_yer046w_clustalw.fa`, `control_yer046w_muscle5.fa` — Reversed-flip control ortholog `Anc_7.212` (YER046W).
-- `data/positive_control_mammals_16loci.json` — Frozen 16-locus Ensembl (`CC0`) single-copy mammalian coding ortholog positive control (`Human, Chimp, Mouse, Rat`, 6,333 bp).
-- `data/ygob_150_loci_aligner_flip_screen.csv` — Complete 150-locus (600-quartet) ClustalW 2.1 vs. MUSCLE v5.3 quartet flip screen.
-- `data/top_flipped_quartets_iqtree_audit.csv` — IQ-TREE 2.4.0 JC and HKY+G 1,000-replicate UFBoot audit across top flipped quartets.
-- `data/quartet_workflow_audit_summary.csv` — Summary of Lixiviant `sequence.alignment-uniform-phylogeny.v1`, `phylo.sequence.jc.raw`, and `phylo.sequence.tn93.raw` outcomes.
-- `scripts/verify_quartet_aligner_flip.py` — Zero-dependency standalone verifier.
-- `scripts/run_aligner_baseline.py` — Reproducible aligner and IQ-TREE 2 runner.
-- `DATA_PROVENANCE.md` — Upstream source citations, accession details, and licensing.
+- `verify_quartet_aligner_flip.py` — Standalone zero-dependency Python 3 verifier (`exit 0`, `< 0.1 s`).
+- `scripts/run_aligner_baseline.py` — Reproducible aligner and IQ-TREE 3.1.4 runner.
+- `verifier_inputs/quartet_sequences_and_alignments.json` — Lossless UTF-8 JSON bundle of the nine frozen 4-taxon DNA FASTAs (`YKR045C`, `YER046W`, and the `1,200 bp` symmetric null) with exact byte SHA-256 digests.
+- `verifier_inputs/positive_control_mammals_16loci.json` — Frozen 16-locus Ensembl (`CC0`) single-copy mammalian coding ortholog positive control (`Human, Chimp, Mouse, Rat`, 6,333 bp).
+- `verifier_inputs/ygob_150_loci_aligner_flip_screen.csv` — Complete 150-locus (600-quartet) ClustalW 2.1 vs. MUSCLE v5.3 flip screen.
+- `verifier_inputs/top_flipped_quartets_iqtree_audit.csv` — Frozen 24-quartet ClustalW 2.1 vs. MUSCLE v5.3 IQ-TREE `JC` and `HKY+G` audit.
+- `verifier_inputs/sha256_manifest.json` — SHA-256 manifest for upstream YGOB v7 archive files, embedded FASTA records, and staged tables.
+- `results/` — Sanitized IQ-TREE 3.1.4 baseline (`iqtree3_and_modern_aligners_baseline.csv`, `top24_flipped_quartets_iqtree3_muscle_vs_mafft.csv`), Lixiviant workflow summaries (`alignment_uniform_phylogeny.csv`, `quartet_masking_bounds.csv`, `phylo_sequence_audit.csv`, `phylo_sequence_audit_tn93_eigenchannel.csv`), `citations_verified.json`, and column dictionary (`results/README.md`).
+- `figures/` — Deterministic `lixfig` renderer (`render_figures.py`, `lixfig.py`), publication PNG + path-outlined SVG + JSON provenance manifests for `unaligned-quartet-splits-hero` (`1600×900`) and `unaligned-quartet-splits-masking` (`1600×1600`), and `figures/README.md`.
+- `AGENTS.md`, `SKILL.md`, `DATA_PROVENANCE.md` — Agent navigation contract, reproducible workflow skill, and upstream source provenance.
 
-## Documentation Links
-
-- Quickstart: https://lixiviant.ai/docs/quickstart/
-- Sequence module: https://lixiviant.ai/docs/modules/sequence/
-- Alignment-uniform phylogeny workflow: https://lixiviant.ai/docs/modules/sequence/alignment-uniform-phylogeny/
-- Phylogenetics module: https://lixiviant.ai/docs/modules/phylogenetics/
-- Jukes-Cantor alignment workflow: https://lixiviant.ai/docs/modules/phylogenetics/sequence-jc-alignment/
-- TN93 workflow: https://lixiviant.ai/docs/modules/phylogenetics/sequence-tn93-raw/
+## References & Live Backlinks
+- **Canonical Analysis:** https://lixiviant.ai/analyses/unaligned-quartet-splits/
+- **Lixiviant Workflows:**
+  - `sequence.alignment-uniform-phylogeny.v1`: https://lixiviant.ai/docs/modules/sequence/alignment-uniform-phylogeny/
+  - `sequence.quartet-masking-bounds.v1`: https://lixiviant.ai/docs/modules/sequence/quartet-masking-bounds/
+  - `phylo.sequence.audit`: https://lixiviant.ai/docs/modules/phylogenetics/sequence-audit/
+- **Upstream Baseline Tools:** `IQ-TREE 3` v3.1.4 (`https://github.com/iqtree/iqtree3/releases/tag/v3.1.4`), `MUSCLE` v5.3 (`https://github.com/rcedgar/muscle/releases/tag/v5.3`), `MAFFT` v7.526 (`https://mafft.cbrc.jp/alignment/software/`), `ClustalW` 2.1 (`http://www.clustal.org/clustal2/`)
+- **Primary Dataset & License:** Byrne & Wolfe (2005), `YGOB v7` (`http://ygob.ucd.ie/ygob/data/v7-Aug2012/`, DOI `https://doi.org/10.1101/gr.3672305`, open academic archive `https://ygob.ucd.ie/`); Yates et al. (2026) / Harrison et al. (2024), `Ensembl REST` (`https://rest.ensembl.org/`, DOI `https://doi.org/10.1093/nar/gkaf1239`, `CC0` `https://creativecommons.org/publicdomain/zero/1.0/`)

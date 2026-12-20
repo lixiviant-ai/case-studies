@@ -1,0 +1,61 @@
+{
+  "budget_delta_0": {
+    "job_id": "synthetic_null_pure_primary",
+    "budget_delta": 0,
+    "ok": true,
+    "verified": true,
+    "raw_cells": 8,
+    "contracted_clades": 4,
+    "organ_count": 3,
+    "L_star": 2,
+    "budget": 2,
+    "forced_edges": [
+      "LL->M",
+      "LL->RL"
+    ],
+    "aliased_edges": [],
+    "excluded_edges": [
+      "M->LL",
+      "M->RL",
+      "RL->LL",
+      "RL->M"
+    ],
+    "undecided_edges": [],
+    "m2m_status": "excluded_at_budget",
+    "m2m_v0": 2,
+    "m2m_v1": 5,
+    "reseed_status": "excluded_at_budget",
+    "reseed_v0": 2,
+    "reseed_v1": 3
+  },
+  "budget_delta_1": {
+    "job_id": "synthetic_null_pure_primary",
+    "budget_delta": 1,
+    "ok": true,
+    "verified": true,
+    "raw_cells": 8,
+    "contracted_clades": 4,
+    "organ_count": 3,
+    "L_star": 2,
+    "budget": 3,
+    "forced_edges": [
+      "LL->M",
+      "LL->RL"
+    ],
+    "aliased_edges": [
+      "M->LL",
+      "RL->LL"
+    ],
+    "excluded_edges": [
+      "M->RL",
+      "RL->M"
+    ],
+    "undecided_edges": [],
+    "m2m_status": "excluded_at_budget",
+    "m2m_v0": 2,
+    "m2m_v1": 5,
+    "reseed_status": "aliased",
+    "reseed_v0": 2,
+    "reseed_v1": 3
+  }
+}

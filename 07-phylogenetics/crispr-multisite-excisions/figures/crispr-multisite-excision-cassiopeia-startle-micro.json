@@ -1,0 +1,21 @@
+{
+  "title": "Single-event excision collapse flips clades across solvers (10 KP-Tracer tumors)",
+  "alt": "Two-panel dark-plate quantitative comparison across 10 untruncated KP-Tracer mouse lung tumors (2,978 cells, 10 to 28 physical cassettes, 5,375 duplicate excision column entries masked; Yang et al., Cell 2022, GSE191015). Panel A (top) ranks the 10 tumors by clade flip rate after single-event excision collapse across three solvers: deterministic Cassiopeia 3.0.0 greedy (cream circles; 36.7% aggregate, 419/1,142, ranging from 56.9% on 26-cassette 3703_NT_T2 and 52.2% on 3457_Apc_T2 down to 6.2% on 3505_Lkb1_T2), Cassiopeia 3.0.0 neighbor joining (teal squares; 41.5%, 527/1,271), and default weighted Startle v1.1.0+ (coral triangles; 64.3%, 817/1,271, noting 42.4% to 81.2% seed-42 vs. seed-7 drift on unchanged flattened matrices). Panel B (bottom) shows clade counts for the same 10 tumors plus two clearly separated synthetic 16x48 controls (50% excisions): flattened phylo.lineage.scar emits 359 clade intervals with 192 crossing conflicts (coral diamonds, up to 60 intervals and 86 conflicts on 28-cassette 3703_NT_T1), whereas physical phylo.lineage.cassette resolves 0 clades across all 10 real tumors (teal circles at 0), resolves all 12 of 12 planted full-tree clades (0 gaps) on the synthetic positive control, and returns 0 of 12 false positives on the synthetic private-edit null control.",
+  "caption": "Per-tumor clade sensitivity and flattened-vs-physical clade counts across 10 untruncated KP-Tracer tumors (5,375 duplicate excision columns masked; Yang et al., Cell 2022, GSE191015) alongside synthetic 16×48 controls (50% r1–r2 excisions). Panel A separates deterministic Cassiopeia 3.0.0 greedy (419/1,142, 36.7%) and neighbor joining (527/1,271, 41.5%) from weighted Startle v1.1.0+ (817/1,271, 64.3%, which compounds flattening with 42.4%–81.2% unchanged-matrix seed drift). Panel B shows flattened phylo.lineage.scar intervals (359, 192 crossing conflicts) collapsing to 0 physical clades on real tumors while phylo.lineage.cassette recovers 12/12 planted clades on the synthetic positive control and 0/12 on the null control.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "crispr-multisite-excision-cassiopeia-startle-micro.png": "1c78c1dc6debadc8c20ade530cfcfb662529738b4bd75c94ea6265e486f8d14b",
+    "crispr-multisite-excision-cassiopeia-startle-micro.svg": "1ad9bdf9109cbe0997ee0f4f39e66f2b6f7688673b99205a9425406dad0dfc87"
+  },
+  "inputs": {
+    "summary_metrics.csv": "003789cf68d522cd2c782f380f9bea6f375cb98fc86c75a6246e2c0703b429d8",
+    "clade_audit_summary.csv": "1aca40287bb27e9b1a60db2e6e4804919922aca124f415d42bfcf9b3759533dd"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

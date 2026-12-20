@@ -1,0 +1,93 @@
+{
+  "study_slug": "phylogenetic-network-hybrid-naming-ambiguity",
+  "audit_date": "2026-12-20",
+  "dataset": {
+    "citation": "Edelman et al. (2019), Science 366(6465):594-599",
+    "paper_doi": "10.1126/science.aaw2090",
+    "dryad_doi": "10.5061/dryad.b7bj832",
+    "zenodo_record": "5039535",
+    "zenodo_url": "https://zenodo.org/records/5039535",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "primary_inputs_not_redistributed": [
+    {
+      "file": "melpomene_phyloNetFastas.tar.gz",
+      "bytes": 13588172,
+      "sha256": "c56f2e98a66ff6525fd9e1941e912d290e4574cedad94469db3d370885032af8",
+      "license": "CC0-1.0",
+      "source_url": "https://zenodo.org/api/records/5039535/files/melpomene_phyloNetFastas.tar.gz/content",
+      "redistributed_publicly": false
+    },
+    {
+      "file": "melpomeneClade.50KBSliding.allTrees.nwk.tsv",
+      "bytes": 3689345,
+      "sha256": "739c10c3ffc23427faf89958b1241341f771d74b2e39813e15b2705b19361a84",
+      "license": "CC0-1.0",
+      "source_url": "https://zenodo.org/api/records/5039535/files/melpomeneClade.50KBSliding.allTrees.nwk.tsv/content",
+      "redistributed_publicly": false
+    }
+  ],
+  "sanitized_tables": [
+    {
+      "file": "abba_baba_autosome_vs_z.csv",
+      "bytes": 914,
+      "sha256": "95a980a4c06f226ae642033eab8b5b6575bacddf1f31005ec6f8dea17e670ea5"
+    },
+    {
+      "file": "baseline_tool_versions.json",
+      "bytes": 4791,
+      "sha256": "5e3208daf0b0763996bdcae296b74f29aae5f4a42661c558100ebcd70aae93c6"
+    },
+    {
+      "file": "citations_verified.json",
+      "bytes": 7831,
+      "sha256": "26f6705f21c838a0d8e8dbbbb57fff9935ed792393f880cda2ae4658ff00521a"
+    },
+    {
+      "file": "hyde_significant_triplets.csv",
+      "bytes": 1855,
+      "sha256": "d58bafe14746449516eb728ffaabc6ed4d72735abd5f968ad172dc7e77175da5"
+    },
+    {
+      "file": "lixiviant_msc_audit.csv",
+      "bytes": 4254,
+      "sha256": "382718d74622d1f8ef90f95727f2676f4fbd81854fe4e3607e94d36afcdefae8"
+    },
+    {
+      "file": "lixiviant_msc_null_sweep_summary.csv",
+      "bytes": 1287,
+      "sha256": "47864484f1f6efa3cef9454759c6472b5473efb65445ee94b8cd14657ba89f51"
+    },
+    {
+      "file": "lixiviant_network_dna_audit.csv",
+      "bytes": 2054,
+      "sha256": "3e82e68bb86628ad2ccbcbb379c491c32cba7842cea3cad2a354f42f74a8d1bc"
+    },
+    {
+      "file": "lixiviant_network_trees_audit.csv",
+      "bytes": 7900,
+      "sha256": "903bb9b857ac511e8bfa3685b7df42323ebacfea56079b3ebd85e15e61fb92b3"
+    },
+    {
+      "file": "quartet_concordance_factors_35.csv",
+      "bytes": 5577,
+      "sha256": "41dfcf1c3a1b1fd7080f16d810aa39a4ac2b4d6934a5ae0e7fb8137435294147"
+    },
+    {
+      "file": "quartet_counts_exact_35.csv",
+      "bytes": 4370,
+      "sha256": "68e8ef159621e9592d2811165d4d971507221ec8544062c39b2ac528427d23ed"
+    },
+    {
+      "file": "squirrel_hybrid_flips.csv",
+      "bytes": 6862,
+      "sha256": "7f1c6be2811170d2ae4ba4733e427ecb85f2edb7697528443df06af5ddd51d3e"
+    },
+    {
+      "file": "verify_hybrid_alias.py",
+      "bytes": 21835,
+      "sha256": "cf4bf331b6f85dcd8d05f8dd2443c66d7c585262dad73733268523a4c632faae"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "workflow": "phylo.lineage.cassette",
+  "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/lineage-cassette/",
+  "source_file": "inputs/spot_3505_Lkb1_T3_4cell_cassettes.tsv",
+  "source_media_type": "text/plain",
+  "quote_options": {
+    "caller": {
+      "model": "auto",
+      "error_threshold": 0.05
+    }
+  },
+  "notes": "Upload inputs/spot_3505_Lkb1_T3_4cell_cassettes.tsv (or any raw cellBC/intBC/r1/r2/r3 TSV up to 4 MiB, 3-384 cells, 1-48 physical cassettes, cell * cassette <= 18,432) as the `source` artifact with caller options documented at https://lixiviant.ai/docs/modules/phylogenetics/lineage-cassette/."
+}

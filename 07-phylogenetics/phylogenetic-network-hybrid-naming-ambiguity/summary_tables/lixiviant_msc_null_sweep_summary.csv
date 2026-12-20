@@ -1,0 +1,9 @@
+run_id,workflow_id,partition,sweep_scope,n_gene_trees,tuples_evaluated,tuples_rejected,alpha_family,alpha_per_tuple,max_defect_decimal,control_role
+B1_msc_auto_all21,phylo.msc.audit,Autosomes (chr1-20),all_21_five_subsets,9355,21,0,1/20,1/420,0.005331,empirical_broad_sweep
+B2_msc_zchr21_all21,phylo.msc.audit,Z chromosome (chr21),all_21_five_subsets,481,21,0,1/20,1/420,0.002079,empirical_broad_sweep
+B3_msc_ctrl_pure_7tax_all21,phylo.msc.audit,Synthetic pure MSC (7 taxa),all_21_five_subsets,2000,21,0,1/20,1/420,0.009421,negative_null_control
+B7_msc_auto_focal5_30orders,phylo.msc.audit,Autosomes (chr1-20),30_canonical_orders_focal5,9355,30,0,1/20,1/600,0.020096,empirical_order_sweep
+B8_msc_zchr21_focal5_30orders,phylo.msc.audit,Z chromosome (chr21),30_canonical_orders_focal5,481,30,0,1/20,1/600,0.023166,empirical_order_sweep
+B9_msc_ctrl_pure5_30orders,phylo.msc.audit,Synthetic pure MSC (5 taxa),30_canonical_orders_focal5,2000,30,0,1/20,1/600,0.001905,negative_null_control
+B10_msc_auto_noHpar5_30orders,phylo.msc.audit,Autosomes (no Hpar),30_canonical_orders_noHpar,9355,30,0,1/20,1/600,0.006734,empirical_order_sweep
+B11_msc_zchr21_noHpar5_30orders,phylo.msc.audit,Z chromosome (no Hpar),30_canonical_orders_noHpar,481,30,0,1/20,1/600,0.012474,empirical_order_sweep

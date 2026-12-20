@@ -1,0 +1,104 @@
+{
+  "upstream_tools_checked_2026_12_20": {
+    "Cassiopeia": {
+      "latest_version": "3.0.0",
+      "release_date": "2026-12-15",
+      "pypi_url": "https://pypi.org/project/cassiopeia-lineage/",
+      "github_url": "https://github.com/YosefLab/Cassiopeia",
+      "docs_url": "https://cassiopeia-lineage.readthedocs.io/",
+      "runtime_tested": "Python 3.13.5 (TreeData 0.4.0 functional API: cas.solver.greedy and cas.solver.nj)",
+      "currency_notes": "Major v3.0.0 rewrite removes MaxCutGreedySolver and deprecates CassiopeiaTree, but weissman.yaml and preprocess.characters.alleles_to_characters still flatten r1, r2, and r3 into three independent columns without spanning-excision collapse. cas.solver.greedy produces identical clade counts to v2.1.0 VanillaGreedySolver on identical inputs (0 repeat-run variance)."
+    },
+    "Startle": {
+      "latest_release": "v1.1.0",
+      "latest_main_commit": "e247f346",
+      "latest_main_date": "2025-01-29T16:28:19Z",
+      "github_url": "https://github.com/raphael-group/startle",
+      "cli_reported_version": "1.0",
+      "modes_tested": [
+        "default weighted empirical frequency priors (`startle large`, `startle small`)",
+        "unweighted parity (`--unweighted`, matching unweighted event-count parsimony)",
+        "same-seed NJ control (`--unweighted` seeded from identical flattened NJ tree)",
+        "seed-42 vs seed-7 unchanged-flat stability control"
+      ]
+    },
+    "LAML": {
+      "latest_version": "1.0.5",
+      "pypi_url": "https://pypi.org/project/laml/",
+      "github_url": "https://github.com/raphael-group/LAML",
+      "role": "Contextual literature reference (Chu et al., Genome Biology 2025, 26(1):189)."
+    }
+  },
+  "mini4_startle_scores": {
+    "unweighted": {
+      "flat": {
+        "HistoryB_c1c2": 14.0,
+        "HistoryA_c1c3": 17.0,
+        "Alt_c1c4": 18.0
+      },
+      "coll": {
+        "HistoryB_c1c2": 12.0,
+        "HistoryA_c1c3": 12.0,
+        "Alt_c1c4": 13.0
+      }
+    },
+    "weighted_default": {
+      "flat": {
+        "HistoryB_c1c2": 11.901288605177578,
+        "HistoryA_c1c3": 14.386193754965207,
+        "Alt_c1c4": 14.386194754965706
+      },
+      "coll": {
+        "HistoryB_c1c2": 9.010918347281788,
+        "HistoryA_c1c3": 9.704064527841233,
+        "Alt_c1c4": 9.704065527841735
+      }
+    },
+    "startle_large_from_HistoryA_unweighted": "((c3,(c1,c2)internal_1)internal_0,c4)root;",
+    "startle_large_from_HistoryA_weighted": "((c3,(c1,c2)internal_1)internal_0,c4)root;"
+  },
+  "startle_seed42_vs_seed7_unchanged_flat_controls": {
+    "3505_Lkb1_T3": {
+      "unweighted_n": 132,
+      "unweighted_seed42_vs_7_diff": 74,
+      "unweighted_seed_pct": 56.1,
+      "weighted_n": 132,
+      "weighted_seed42_vs_7_diff": 56,
+      "weighted_seed_pct": 42.4
+    },
+    "3703_NT_T2": {
+      "unweighted_n": 101,
+      "unweighted_seed42_vs_7_diff": 92,
+      "unweighted_seed_pct": 91.1,
+      "weighted_n": 101,
+      "weighted_seed42_vs_7_diff": 82,
+      "weighted_seed_pct": 81.2
+    },
+    "3457_Apc_T2": {
+      "unweighted_n": 185,
+      "unweighted_seed42_vs_7_diff": 152,
+      "unweighted_seed_pct": 82.2,
+      "weighted_n": 185,
+      "weighted_seed42_vs_7_diff": 142,
+      "weighted_seed_pct": 76.8
+    }
+  },
+  "aggregate_10_focal_tumors_untruncated": {
+    "cells_total": 2978,
+    "unique_profiles": 1291,
+    "duplicate_column_entries_removed": 5375,
+    "cassiopeia3_greedy_flipped": "419/1142 (36.7%)",
+    "cassiopeia3_nj_flipped": "527/1271 (41.5%)",
+    "startle_weighted_default_flipped": "817/1271 (64.3%)",
+    "startle_unweighted_parity_flipped": "920/1271 (72.4%)",
+    "startle_unweighted_sameseed_flipped": "806/1271 (63.4%)",
+    "flat_consensus_weighted_lost": "57/190 (30.0%)",
+    "flat_consensus_unweighted_lost": "64/202 (31.7%)",
+    "flattened_scar_empirical_clade_intervals": 359,
+    "flattened_scar_crossing_conflicts": 192,
+    "physical_cassette_resolved_clades": 0,
+    "physical_cassette_distinct_excision_features": 215,
+    "physical_cassette_unique_overwrites": 18,
+    "physical_cassette_raw_overwrites": 94
+  }
+}

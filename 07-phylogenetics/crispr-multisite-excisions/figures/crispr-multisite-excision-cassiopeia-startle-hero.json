@@ -1,0 +1,22 @@
+{
+  "title": "One Cas9 excision is not three independent columns (KP-Tracer 3505_Lkb1_T3)",
+  "alt": "Two-panel dark-plate diagram comparing flattened independent-site encoding against physical Cas9 cassette mechanics on KP-Tracer mouse lung tumor 3505_Lkb1_T3 (136 cells, 12 cassettes; 50.6% physical excisions; 31.1% across all 133 tumors in Yang et al., Cell 2022, GSE191015). Panel A (left) shows four real cells (c1 to c4) across cassettes GCCTTCAATTCCAA (A:r1, A:r2, A:r3) and TTTCGTCGCTCTTC (B:r3), where a single 108-bp r1-r3 deletion (square mark) is copied across three columns in c1 and c2, giving flattened Cassiopeia 3.0.0 and Startle a 14 vs. 17 edit lead locking clade {c1, c2}; single-event collapse flips 36.7% of Cassiopeia 3.0.0 greedy clades (419 of 1,142 across 10 untruncated tumors, reaching 56.9% on 26-cassette 3703_NT_T2). Panel B (right) shows the physical cassette schematic where one 108-bp r1-r3 deletion overwrites ancestral r2=2D (diamond mark), tying History A ((c1,c3),(c2,c4)) with B:r3=3D (triangle mark) gained once and History B ((c1,c2),(c3,c4)) at 12 physical Cas9 events apiece; physical cassette auditing drops 359 flattened scar clade intervals (192 crossing conflicts) to 0 across the 10 tumors, with 0 of 109 in-scope tumors resolving clades.",
+  "caption": "Flattened independent-site character matrices vs. physical Cas9 cassette excision mechanics on KP-Tracer tumor 3505_Lkb1_T3 (Yang et al., Cell 2022; GSE191015 / Zenodo 5847462, CC BY 4.0). Triple-counting one 108-bp r1–r3 deletion (squares) awards clade {c1, c2} a 14 vs. 17 edit margin over an exact 12 vs. 12 physical event tie; counting each excision once flips 419/1,142 (36.7%) Cassiopeia 3.0.0 greedy clades and drops 359 flattened scar clade intervals (192 conflicts) to 0 across 10 untruncated tumors.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "crispr-multisite-excision-cassiopeia-startle-hero.png": "ec149aff5d92907f747d12d83eb40262744e2826bd07c6c6ce8bc27ee01e0c76",
+    "crispr-multisite-excision-cassiopeia-startle-hero.svg": "ec84b610730715e84b2dbc43de2c69017fdb2365d07e03d612906c5d4d14f32b"
+  },
+  "inputs": {
+    "telling_subclone_example.csv": "56e244b426a5cf682adfaa53563f0837859cf00f50c6cb4ea75e0cd9ccebf689",
+    "summary_metrics.csv": "003789cf68d522cd2c782f380f9bea6f375cb98fc86c75a6246e2c0703b429d8",
+    "atlas_133_envelope.csv": "c4fd589490cccb3094e1b2aac944e15544d3b3ef0a6ac13738ea822283899013"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

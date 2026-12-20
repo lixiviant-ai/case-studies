@@ -1,0 +1,7 @@
+run_id,dataset,quartet,workflow_id,mode,loci_note,verified,outcome,resolved_split,backbone_newick
+tn93_zero_q1_65k,YGOB zero-indel Q1,"Q1: Scer,Smik,Skud,Suva",phylo.sequence.audit,tn93_eigenchannel,"13 loci (65,529 bp)",True,unresolved,none,"('Scer','Smik','Skud','Suva');"
+tn93_zero_q2_65k,YGOB zero-indel Q2,"Q2: Scer,Skud,Suva,Ncas",phylo.sequence.audit,tn93_eigenchannel,"27 loci (65,496 bp)",True,unresolved,none,"('Scer','Skud','Suva','Ncas');"
+tn93_zero_q3_65k,YGOB zero-indel Q3,"Q3: Smik,Skud,Suva,Lklu",phylo.sequence.audit,tn93_eigenchannel,"29 loci (65,535 bp)",True,unresolved,none,"('Smik','Skud','Suva','Lklu');"
+tn93_zero_q4_all,YGOB zero-indel Q4,"Q4: Scer,Suva,Ncas,Lklu",phylo.sequence.audit,tn93_eigenchannel,"all 79 loci (58,467 bp)",True,resolved,"{Scer,Suva}|{Ncas,Lklu}","('Scer','Suva',('Ncas','Lklu'));"
+tn93_mammal16_pos,Mammal 16-locus positive control,"Human,Chimp,Mouse,Rat",phylo.sequence.audit,tn93_eigenchannel,"16 loci (6,333 bp)",True,unresolved,none,"('Human','Chimp','Mouse','Rat');"
+tn93_null1200_neg,Symmetric null negative control,"T1,T2,T3,T4",phylo.sequence.audit,tn93_eigenchannel,"1,200 bp (S0=S1=S2=120)",True,unresolved,none,"('T1','T2','T3','T4');"

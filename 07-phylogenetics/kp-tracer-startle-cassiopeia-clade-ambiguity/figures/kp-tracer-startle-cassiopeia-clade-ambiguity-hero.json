@@ -1,0 +1,24 @@
+{
+  "title": "Opposite KP-Tracer tumor trees tie at minimum parsimony",
+  "alt": "Two-panel cladogram comparing opposite strictly binary trees on KP-Tracer metastatic family 3457_Apc_T4_Fam (228 of 430 complete cells; 21 profiles, 9 Cas9 sites; primary T4, metastases L1 and L2; Yang et al., Cell 2022, GSE191015). Left panel shows Tree A keeping 15-profile, 217-cell clade M15 monophyletic under r5 = 2 (matching Startle v1.1.0 and Cassiopeia 3.0.0 greedy runs), with the 190-cell T4+L1+L2 hub inside M15 beside L1 and L2 met-only profiles (4 cells), at 29 origins unweighted and 59.09 prior-weighted (r5 = 2 once, r7 = 2 twice). Right panel shows Tree B pulling that 190-cell hub out of M15 into primary T4 under r7 = 2, separated from the met-only profiles, at the exact same score (29 origins, 59.09 prior-weighted; r7 = 2 once, r5 = 2 twice). Across 14 k <= 2 lineages (177 profiles), 122/149 Startle (81.9%) and 44/57 consensus clades (77.2%) are unforced.",
+  "caption": "Opposite strictly binary trees (Tree A vs. Tree B) on KP-Tracer metastatic family 3457_Apc_T4_Fam tie at global minimum parsimony (29 irreversible origins unweighted; 59.09 prior-weighted under Yang et al. empirical priors). Tree A matches Startle v1.1.0 and Cassiopeia 3.0.0/2.1.0 greedy runs by keeping the 190-cell shared T4+L1+L2 hub inside M15 (r5 = 2 once, r7 = 2 twice); Tree B pulls the hub into primary-only T4 (r7 = 2 once, r5 = 2 twice). Data: Yang et al. (Cell 2022), GSE191015 / Zenodo 5847462 (CC BY 4.0).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "kp-tracer-startle-cassiopeia-clade-ambiguity-hero.png": "1931412be4f85580480f18834059d2c16496c6aacaf1f0ad12c5e6fc39b03f72",
+    "kp-tracer-startle-cassiopeia-clade-ambiguity-hero.svg": "6b70490fcae5009443891ee02d538dd70de06742c506270866ec03a7710285ae"
+  },
+  "inputs": {
+    "3457_Apc_T4_Fam_M15_tree_A_with_clade.nwk": "ab8b46a8bfb2b2558a510e1b6235c1f5393ef7f661aae5f27deafdfb5e0d9ec4",
+    "3457_Apc_T4_Fam_M15_tree_B_without_clade.nwk": "d5e80e72411fef99363499d62ab03ef48a81fe59b7500c70f1a75ce1878eee8d",
+    "3457_Apc_T4_Fam_complete_profiles.csv": "046919c42b14989416fede52d1b063f4020d0d9fcb2ea084848684dfc091f9f2",
+    "3457_Apc_T4_Fam_M15_spotlight_clade_leaves.txt": "242bd6a8f9b32fd31b26c6ff3d8e131da89c818f2f08b2d069ae4efc69a880c7",
+    "kptracer_14lineage_k2_summary.csv": "f437c005f607d1de8b55d3d1e861fb201f995c11ca8f42f4e103f5910713c347"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

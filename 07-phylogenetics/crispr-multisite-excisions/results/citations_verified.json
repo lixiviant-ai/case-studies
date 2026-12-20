@@ -1,0 +1,197 @@
+{
+  "verified_count": 5,
+  "unverified_count": 0,
+  "citations": {
+    "yang_2022_kptracer": {
+      "key": "yang_2022_kptracer",
+      "doi": "10.1016/j.cell.2022.04.015",
+      "url": "https://doi.org/10.1016/j.cell.2022.04.015",
+      "title": "Lineage tracing reveals the phylodynamics, plasticity, and paths of tumor evolution",
+      "container_title": "Cell",
+      "volume": "185",
+      "issue": "11",
+      "page": "1905-1923.e25",
+      "article_number": null,
+      "published_print": [
+        2022,
+        5
+      ],
+      "published_online": [],
+      "issued": [
+        2022,
+        5
+      ],
+      "year": 2022,
+      "author_count": 23,
+      "authors": [
+        "Dian Yang",
+        "Matthew G. Jones",
+        "Santiago Naranjo",
+        "William M. Rideout",
+        "Kyung Hoi (Joseph) Min",
+        "Raymond Ho",
+        "Wei Wu",
+        "Joseph M. Replogle",
+        "Jennifer L. Page",
+        "Jeffrey J. Quinn",
+        "Felix Horns",
+        "Xiaojie Qiu",
+        "Michael Z. Chen",
+        "William A. Freed-Pastor",
+        "Christopher S. McGinnis",
+        "David M. Patterson",
+        "Zev J. Gartner",
+        "Eric D. Chow",
+        "Trever G. Bivona",
+        "Michelle M. Chan",
+        "Nir Yosef",
+        "Tyler Jacks",
+        "Jonathan S. Weissman"
+      ],
+      "verified_via": "Crossref REST API"
+    },
+    "jones_2020_cassiopeia": {
+      "key": "jones_2020_cassiopeia",
+      "doi": "10.1186/s13059-020-02000-8",
+      "url": "https://doi.org/10.1186/s13059-020-02000-8",
+      "title": "Inference of single-cell phylogenies from lineage tracing data using Cassiopeia",
+      "container_title": "Genome Biology",
+      "volume": "21",
+      "issue": "1",
+      "page": null,
+      "article_number": "92",
+      "published_print": [
+        2020,
+        12
+      ],
+      "published_online": [
+        2020,
+        4,
+        14
+      ],
+      "issued": [
+        2020,
+        4,
+        14
+      ],
+      "year": 2020,
+      "author_count": 9,
+      "authors": [
+        "Matthew G Jones",
+        "Alex Khodaverdian",
+        "Jeffrey J Quinn",
+        "Michelle M Chan",
+        "Jeffrey A Hussmann",
+        "Robert Wang",
+        "Chenling Xu",
+        "Jonathan S Weissman",
+        "Nir Yosef"
+      ],
+      "verified_via": "Crossref REST API"
+    },
+    "sashittal_2023_startle": {
+      "key": "sashittal_2023_startle",
+      "doi": "10.1016/j.cels.2023.11.005",
+      "url": "https://doi.org/10.1016/j.cels.2023.11.005",
+      "title": "Startle: A star homoplasy approach for CRISPR-Cas9 lineage tracing",
+      "container_title": "Cell Systems",
+      "volume": "14",
+      "issue": "12",
+      "page": "1113-1121.e9",
+      "article_number": null,
+      "published_print": [
+        2023,
+        12
+      ],
+      "published_online": [],
+      "issued": [
+        2023,
+        12
+      ],
+      "year": 2023,
+      "author_count": 4,
+      "authors": [
+        "Palash Sashittal",
+        "Henri Schmidt",
+        "Michelle Chan",
+        "Benjamin J. Raphael"
+      ],
+      "verified_via": "Crossref REST API"
+    },
+    "chu_2025_laml": {
+      "key": "chu_2025_laml",
+      "doi": "10.1186/s13059-025-03649-9",
+      "url": "https://doi.org/10.1186/s13059-025-03649-9",
+      "title": "Maximum likelihood inference of time-scaled cell lineage trees with mixed-type missing data using LAML",
+      "container_title": "Genome Biology",
+      "volume": "26",
+      "issue": "1",
+      "page": null,
+      "article_number": "189",
+      "published_print": [],
+      "published_online": [
+        2025,
+        7,
+        2
+      ],
+      "issued": [
+        2025,
+        7,
+        2
+      ],
+      "year": 2025,
+      "author_count": 4,
+      "authors": [
+        "Gillian Chu",
+        "Uyen Mai",
+        "Henri Schmidt",
+        "Benjamin J. Raphael"
+      ],
+      "verified_via": "Crossref REST API"
+    },
+    "chan_2019_embryogenesis": {
+      "key": "chan_2019_embryogenesis",
+      "doi": "10.1038/s41586-019-1184-5",
+      "url": "https://doi.org/10.1038/s41586-019-1184-5",
+      "title": "Molecular recording of mammalian embryogenesis",
+      "container_title": "Nature",
+      "volume": "570",
+      "issue": "7759",
+      "page": "77-82",
+      "article_number": null,
+      "published_print": [
+        2019,
+        6
+      ],
+      "published_online": [
+        2019,
+        5,
+        13
+      ],
+      "issued": [
+        2019,
+        5,
+        13
+      ],
+      "year": 2019,
+      "author_count": 14,
+      "authors": [
+        "Michelle M. Chan",
+        "Zachary D. Smith",
+        "Stefanie Grosswendt",
+        "Helene Kretzmer",
+        "Thomas M. Norman",
+        "Britt Adamson",
+        "Marco Jost",
+        "Jeffrey J. Quinn",
+        "Dian Yang",
+        "Matthew G. Jones",
+        "Alex Khodaverdian",
+        "Nir Yosef",
+        "Alexander Meissner",
+        "Jonathan S. Weissman"
+      ],
+      "verified_via": "Crossref REST API"
+    }
+  }
+}

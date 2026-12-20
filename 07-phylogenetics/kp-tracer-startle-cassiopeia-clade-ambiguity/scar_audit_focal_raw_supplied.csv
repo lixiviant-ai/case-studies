@@ -1,0 +1,9 @@
+clone,in_independent_14,total_cells,input_rows,sites,status,verified,candidates_tested,locked_clade_intervals,crossing_conflicts,min_clade_core_size,max_clade_core_size,exact_zero_dropout_intervals,min_fwer_bound,max_fwer_bound
+3451_Lkb1_T1,yes,216,216,21,completed,True,28,7,0,2,214,0,3.297e-19,2.957e-02
+3457_Apc_T3,yes,348,348,11,completed,True,11,3,1,172,338,0,1.104e-04,8.299e-03
+3457_Apc_T4,no,346,346,9,completed,True,17,6,0,39,306,2,2.051e-05,3.724e-05
+3457_Apc_T4_Fam,yes,430,430,9,completed,True,20,8,0,39,390,2,2.413e-05,4.381e-05
+3465_Lkb1_T1,yes,126,126,21,completed,True,19,11,0,2,124,0,3.087e-09,2.050e-02
+3466_Lkb1_T1,yes,301,301,24,completed,True,53,25,4,2,292,0,1.899e-16,5.826e-03
+3513_NT_T4,yes,604,604,30,completed,True,156,39,11,2,193,0,4.394e-17,4.866e-02
+3777_Apc_T2,yes,215,215,18,completed,True,62,24,3,2,183,0,9.314e-12,1.652e-02

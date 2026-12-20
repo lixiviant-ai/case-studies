@@ -1,0 +1,74 @@
+[
+  {
+    "tool": "HyDe (phyde)",
+    "version_tested": "1.0.2",
+    "latest_released_version": "1.0.2",
+    "release_date": "2024-10-29",
+    "is_current": true,
+    "upstream_url": "https://github.com/pblischak/HyDe",
+    "package_url": "https://pypi.org/project/phyde/",
+    "citation_key": "blischak2018_hyde",
+    "run_parameters_disclosure": "Default HyDeData.test_triple across all 60 ordered ingroup triplets with outgroup Etal; strict Bonferroni threshold p < 0.01/60, 0 <= gamma <= 1, Z > 0 (more conservative than default alpha=0.05/60).",
+    "upstream_credit": "Fast exact site-pattern invariant testing on genome-scale alignments (10.35M sites across 60 triplets in seconds); accurately detects strong autosomal reticulation signal."
+  },
+  {
+    "tool": "Squirrel (physquirrel)",
+    "version_tested": "2.0.1",
+    "latest_released_version": "2.0.1",
+    "release_date": "2026-10-23",
+    "is_current": true,
+    "upstream_url": "https://github.com/nholtgrefe/squirrel",
+    "package_url": "https://pypi.org/project/physquirrel/",
+    "citation_key": "holtgrefe2025_squirrel",
+    "run_parameters_disclosure": "Default physquirrel delta_heuristic_from_msa + squirrel(..., outgroup='Etal') across 12 five-to-seven-taxon subsets on full 10,350,165 autosomal sites (stride 1), stride 10 (1,035,017 sites), stride 50 (207,004 sites), and full 579,791 Z-chr21 sites.",
+    "upstream_credit": "Rapid Level-1 semi-directed network reconstruction directly from sequence alignments; reliably recovers the major clade structure and detects autosomal reticulation across full alignments."
+  },
+  {
+    "tool": "PhyloNetworks.jl / SNaQ.jl",
+    "version_tested": "analytical MSC 4-cycle pseudolikelihood check",
+    "latest_released_version": "PhyloNetworks.jl v1.5.0 / SNaQ.jl v1.2.1",
+    "release_date": "2026-11-14",
+    "is_current": true,
+    "upstream_url": "https://github.com/JuliaPhylo/PhyloNetworks.jl",
+    "package_url": "https://github.com/JuliaPhylo/SNaQ.jl",
+    "citation_key": "solis_lemus2016_snaq",
+    "run_parameters_disclosure": "Exact analytical multinomial quartet-CF pseudolikelihood under the Level-1 MSC model (Solis-Lemus & Ane 2016); SNaQ was modularized into SNaQ.jl v1.2.1 alongside PhyloNetworks.jl v1.5.0.",
+    "upstream_credit": "Foundational quartet-CF pseudolikelihood framework and explicit theoretical analysis of 4-cycle identifiability under the network multispecies coalescent."
+  },
+  {
+    "tool": "PhyloNet",
+    "version_tested": "release currency check (literature comparison)",
+    "latest_released_version": "3.8.5",
+    "release_date": "2026-06-08",
+    "is_current": true,
+    "upstream_url": "https://github.com/NakhlehLab/PhyloNet",
+    "package_url": "https://github.com/NakhlehLab/PhyloNet/releases/tag/3.8.5",
+    "citation_key": "wen2018_phylonet",
+    "run_parameters_disclosure": "Latest release 3.8.5 adds pseudo-likelihood scoring in CalGTProb; subject to the same mathematical 4-cycle quartet-CF identifiability limit when scoring unrooted 4-taxon topologies.",
+    "upstream_credit": "Comprehensive gene-tree likelihood and pseudolikelihood network inference suite widely used in phylogenomic introgression studies including Heliconius."
+  },
+  {
+    "tool": "NANUQ (MSCquartets)",
+    "version_tested": "release currency check (literature comparison)",
+    "latest_released_version": "3.3",
+    "release_date": "2026-05-28",
+    "is_current": true,
+    "upstream_url": "https://cran.r-project.org/package=MSCquartets",
+    "package_url": "https://cran.r-project.org/package=MSCquartets",
+    "citation_key": "allman2019_nanuq",
+    "run_parameters_disclosure": "CRAN MSCquartets 3.3 implements NANUQ and quartet hypothesis tests under the MSC.",
+    "upstream_credit": "Statistically consistent quartet-based Level-1 network method that explicitly respects 4-cycle hybrid non-identifiability via splits-graph dart representations (Banos 2019; Allman et al. 2019, 2024)."
+  },
+  {
+    "tool": "Patterson ABBA-BABA block-jackknife",
+    "version_tested": "recomputed directly from 3,025 autosomal + 178 Z-chr21 FASTAs",
+    "latest_released_version": "exact leave-one-locus-out estimator (Patterson et al. 2012)",
+    "release_date": "2012-11-01",
+    "is_current": true,
+    "upstream_url": "https://doi.org/10.1534/genetics.112.145037",
+    "package_url": null,
+    "citation_key": "patterson2012_admixture",
+    "run_parameters_disclosure": "Exact leave-one-locus-out block-jackknife across 3,025 autosomal loci and 178 Z-chr21 loci with outgroup Etal; verified 8/8 rows byte-exact against raw Zenodo 5039535 alignments.",
+    "upstream_credit": "Standard genome-scale introgression asymmetry test with robust locus-block variance estimation."
+  }
+]

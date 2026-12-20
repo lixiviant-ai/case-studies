@@ -1,0 +1,321 @@
+{
+  "pycea_version": "0.4.0",
+  "treedata_version": "0.4.0",
+  "methodology_notes": {
+    "a_sum_vs_mean": "pycea.tl.fitch_count returns un-normalized off-diagonal transition counts summed across all pycea_n_solutions; dividing by pycea_n_solutions yields per-solution mean weights.",
+    "b_unanchored_vs_LL_anchored": "pycea.tl.fitch_count leaves the root unanchored across all optimal root labels, whereas biological xenograft parity anchors the root at primary left lung (LL).",
+    "c_polytomy_downpass": "pycea 0.4.0's _fitch_hartigan_downpass computes set.intersection(*child_sets) else set.union(*child_sets), which is exact on binary trees but admits suboptimal internal labels on multifurcating polytomies (e.g., m5k_lg47 L=4 vs exact Sankoff 3; m5k_lg70 10 solutions averaging 6.6 transitions vs exact 6 unanchored solutions at L=6). Normalized pycea 0.4.0 matches exact unanchored Sankoff to 0.000000 on m5k_lg95, m5k_lg97, and m100k_lg20."
+  },
+  "exact_match_normalized_unanchored_clones": [
+    "m100k_lg20",
+    "m5k_lg95",
+    "m5k_lg97"
+  ],
+  "focal_checks": [
+    {
+      "clone_id": "m100k_lg20",
+      "contracted_max_degree": 4,
+      "pycea_parsimony_L": 5,
+      "pycea_n_solutions": 2,
+      "pycea_raw_sum_offdiag": {
+        "SE->MS": 1.0,
+        "MS->SE": 1.0,
+        "MS->LL": 8.0
+      },
+      "pycea_per_solution_mean": {
+        "SE->MS": 0.5,
+        "MS->SE": 0.5,
+        "MS->LL": 4.0
+      },
+      "sankoff_unanchored_L": 5,
+      "sankoff_unanchored_n_opt": 2,
+      "sankoff_unanchored_mean": {
+        "MS->LL": 4.0,
+        "MS->SE": 0.5,
+        "SE->MS": 0.5
+      },
+      "sankoff_LL_anchored_L": 6,
+      "sankoff_LL_anchored_n_opt": 3,
+      "sankoff_LL_anchored_mean": {
+        "LL->MS": 3.3333,
+        "LL->SE": 1.0,
+        "MS->LL": 1.6667
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 0.0,
+      "comparison_classification": "exact_match_normalized_unanchored"
+    },
+    {
+      "clone_id": "m5k_lg47",
+      "contracted_max_degree": 3,
+      "pycea_parsimony_L": 4,
+      "pycea_n_solutions": 2,
+      "pycea_raw_sum_offdiag": {
+        "M->RL": 2.0,
+        "RL->M": 6.0
+      },
+      "pycea_per_solution_mean": {
+        "M->RL": 1.0,
+        "RL->M": 3.0
+      },
+      "sankoff_unanchored_L": 3,
+      "sankoff_unanchored_n_opt": 1,
+      "sankoff_unanchored_mean": {
+        "M->RL": 3.0
+      },
+      "sankoff_LL_anchored_L": 5,
+      "sankoff_LL_anchored_n_opt": 1,
+      "sankoff_LL_anchored_mean": {
+        "LL->M": 2.0,
+        "LL->RL": 1.0,
+        "M->RL": 2.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 3.0,
+      "comparison_classification": "polytomy_binary_fitch_downpass_divergence"
+    },
+    {
+      "clone_id": "m5k_lg70",
+      "contracted_max_degree": 4,
+      "pycea_parsimony_L": 6,
+      "pycea_n_solutions": 10,
+      "pycea_raw_sum_offdiag": {
+        "Liv->RL": 7.0,
+        "Liv->LL": 1.0,
+        "Liv->M": 2.0,
+        "RL->Liv": 2.0,
+        "RL->LL": 12.0,
+        "RL->M": 6.0,
+        "LL->Liv": 1.0,
+        "LL->RL": 7.0,
+        "LL->M": 6.0,
+        "M->Liv": 2.0,
+        "M->RL": 8.0,
+        "M->LL": 12.0
+      },
+      "pycea_per_solution_mean": {
+        "Liv->RL": 0.7,
+        "Liv->LL": 0.1,
+        "Liv->M": 0.2,
+        "RL->Liv": 0.2,
+        "RL->LL": 1.2,
+        "RL->M": 0.6,
+        "LL->Liv": 0.1,
+        "LL->RL": 0.7,
+        "LL->M": 0.6,
+        "M->Liv": 0.2,
+        "M->RL": 0.8,
+        "M->LL": 1.2
+      },
+      "sankoff_unanchored_L": 6,
+      "sankoff_unanchored_n_opt": 6,
+      "sankoff_unanchored_mean": {
+        "LL->Liv": 0.1667,
+        "LL->M": 1.1667,
+        "LL->RL": 1.1667,
+        "Liv->LL": 0.1667,
+        "Liv->RL": 0.1667,
+        "M->LL": 0.1667,
+        "RL->LL": 1.5,
+        "RL->Liv": 0.6667,
+        "RL->M": 0.8333
+      },
+      "sankoff_LL_anchored_L": 6,
+      "sankoff_LL_anchored_n_opt": 1,
+      "sankoff_LL_anchored_mean": {
+        "LL->Liv": 1.0,
+        "LL->M": 2.0,
+        "LL->RL": 3.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 1.0333,
+      "comparison_classification": "polytomy_binary_fitch_downpass_divergence"
+    },
+    {
+      "clone_id": "m5k_lg83",
+      "contracted_max_degree": 3,
+      "pycea_parsimony_L": 6,
+      "pycea_n_solutions": 2,
+      "pycea_raw_sum_offdiag": {
+        "M->LL": 3.0,
+        "M->RL": 4.0,
+        "M->Liv": 3.0,
+        "LL->Liv": 1.0,
+        "Liv->LL": 1.0
+      },
+      "pycea_per_solution_mean": {
+        "M->LL": 1.5,
+        "M->RL": 2.0,
+        "M->Liv": 1.5,
+        "LL->Liv": 0.5,
+        "Liv->LL": 0.5
+      },
+      "sankoff_unanchored_L": 6,
+      "sankoff_unanchored_n_opt": 3,
+      "sankoff_unanchored_mean": {
+        "LL->Liv": 0.3333,
+        "Liv->LL": 0.3333,
+        "M->LL": 1.6667,
+        "M->Liv": 1.6667,
+        "M->RL": 2.0
+      },
+      "sankoff_LL_anchored_L": 8,
+      "sankoff_LL_anchored_n_opt": 3,
+      "sankoff_LL_anchored_mean": {
+        "LL->Liv": 0.3333,
+        "LL->M": 2.0,
+        "Liv->LL": 0.3333,
+        "M->LL": 1.6667,
+        "M->Liv": 1.6667,
+        "M->RL": 2.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 0.1667,
+      "comparison_classification": "polytomy_binary_fitch_downpass_divergence"
+    },
+    {
+      "clone_id": "m5k_lg84",
+      "contracted_max_degree": 4,
+      "pycea_parsimony_L": 5,
+      "pycea_n_solutions": 3,
+      "pycea_raw_sum_offdiag": {
+        "LL->M": 1.0,
+        "LL->Liv": 1.0,
+        "M->LL": 1.0,
+        "M->Liv": 1.0,
+        "M->RL": 3.0,
+        "Liv->LL": 1.0,
+        "Liv->M": 4.0,
+        "Liv->RL": 3.0
+      },
+      "pycea_per_solution_mean": {
+        "LL->M": 0.3333,
+        "LL->Liv": 0.3333,
+        "M->LL": 0.3333,
+        "M->Liv": 0.3333,
+        "M->RL": 1.0,
+        "Liv->LL": 0.3333,
+        "Liv->M": 1.3333,
+        "Liv->RL": 1.0
+      },
+      "sankoff_unanchored_L": 5,
+      "sankoff_unanchored_n_opt": 6,
+      "sankoff_unanchored_mean": {
+        "LL->Liv": 0.1667,
+        "LL->M": 0.1667,
+        "Liv->LL": 0.1667,
+        "Liv->M": 0.6667,
+        "Liv->RL": 0.6667,
+        "M->LL": 0.6667,
+        "M->Liv": 1.0,
+        "M->RL": 1.3333,
+        "RL->Liv": 0.1667
+      },
+      "sankoff_LL_anchored_L": 5,
+      "sankoff_LL_anchored_n_opt": 1,
+      "sankoff_LL_anchored_mean": {
+        "LL->Liv": 1.0,
+        "LL->M": 1.0,
+        "Liv->M": 1.0,
+        "Liv->RL": 1.0,
+        "M->RL": 1.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 0.6667,
+      "comparison_classification": "polytomy_binary_fitch_downpass_divergence"
+    },
+    {
+      "clone_id": "m5k_lg95",
+      "contracted_max_degree": 3,
+      "pycea_parsimony_L": 5,
+      "pycea_n_solutions": 1,
+      "pycea_raw_sum_offdiag": {
+        "LL->M": 2.0,
+        "LL->RL": 3.0
+      },
+      "pycea_per_solution_mean": {
+        "LL->M": 2.0,
+        "LL->RL": 3.0
+      },
+      "sankoff_unanchored_L": 5,
+      "sankoff_unanchored_n_opt": 1,
+      "sankoff_unanchored_mean": {
+        "LL->M": 2.0,
+        "LL->RL": 3.0
+      },
+      "sankoff_LL_anchored_L": 5,
+      "sankoff_LL_anchored_n_opt": 1,
+      "sankoff_LL_anchored_mean": {
+        "LL->M": 2.0,
+        "LL->RL": 3.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 0.0,
+      "comparison_classification": "exact_match_normalized_unanchored"
+    },
+    {
+      "clone_id": "m5k_lg97",
+      "contracted_max_degree": 2,
+      "pycea_parsimony_L": 4,
+      "pycea_n_solutions": 1,
+      "pycea_raw_sum_offdiag": {
+        "M->LL": 2.0,
+        "M->RL": 2.0
+      },
+      "pycea_per_solution_mean": {
+        "M->LL": 2.0,
+        "M->RL": 2.0
+      },
+      "sankoff_unanchored_L": 4,
+      "sankoff_unanchored_n_opt": 1,
+      "sankoff_unanchored_mean": {
+        "M->LL": 2.0,
+        "M->RL": 2.0
+      },
+      "sankoff_LL_anchored_L": 6,
+      "sankoff_LL_anchored_n_opt": 2,
+      "sankoff_LL_anchored_mean": {
+        "LL->M": 2.5,
+        "M->LL": 1.5,
+        "M->RL": 2.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 0.0,
+      "comparison_classification": "exact_match_normalized_unanchored"
+    },
+    {
+      "clone_id": "m5k_lg99",
+      "contracted_max_degree": 3,
+      "pycea_parsimony_L": 5,
+      "pycea_n_solutions": 4,
+      "pycea_raw_sum_offdiag": {
+        "RL->M": 9.0,
+        "RL->LL": 1.0,
+        "M->RL": 1.0,
+        "M->LL": 2.0,
+        "LL->RL": 1.0,
+        "LL->M": 6.0
+      },
+      "pycea_per_solution_mean": {
+        "RL->M": 2.25,
+        "RL->LL": 0.25,
+        "M->RL": 0.25,
+        "M->LL": 0.5,
+        "LL->RL": 0.25,
+        "LL->M": 1.5
+      },
+      "sankoff_unanchored_L": 5,
+      "sankoff_unanchored_n_opt": 9,
+      "sankoff_unanchored_mean": {
+        "LL->M": 0.8889,
+        "LL->RL": 0.1111,
+        "M->LL": 1.0,
+        "M->RL": 0.6667,
+        "RL->LL": 0.2222,
+        "RL->M": 2.1111
+      },
+      "sankoff_LL_anchored_L": 5,
+      "sankoff_LL_anchored_n_opt": 1,
+      "sankoff_LL_anchored_mean": {
+        "LL->M": 2.0,
+        "LL->RL": 1.0,
+        "RL->M": 2.0
+      },
+      "max_abs_diff_normalized_pycea_vs_unanchored_sankoff": 0.6111,
+      "comparison_classification": "polytomy_binary_fitch_downpass_divergence"
+    }
+  ]
+}

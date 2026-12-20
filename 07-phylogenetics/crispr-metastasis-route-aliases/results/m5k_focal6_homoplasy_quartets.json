@@ -1,0 +1,235 @@
+{
+  "source_archive": "GSM4905334_character_matrices_5k.tar.gz",
+  "focal_clones_verified": 6,
+  "conclusion": "Every focal clone (6/6) exhibits all four binary presence/absence patterns (11, 10, 01, 00) directly across observed cells, ruling out any single-gain no-loss lineage tree.",
+  "quartets": [
+    {
+      "clone_id": "m5k_lg70",
+      "source_file": "m5k_lg70_character_matrix.alleleThresh.txt",
+      "cells_in_matrix": 48,
+      "sites_in_matrix": 27,
+      "missing_entries": 259,
+      "dropout_pct": 20.0,
+      "site_i": "r0",
+      "focal_allele_i": "2",
+      "site_j": "r5",
+      "focal_allele_j": "2",
+      "cells": [
+        {
+          "cell_id": "RW.TTCCCAGAGAACAATC-1",
+          "site_i_val": "2",
+          "site_j_val": "2",
+          "binary_pattern": "11"
+        },
+        {
+          "cell_id": "RW.TGAGGGAGTATTAGCC-1",
+          "site_i_val": "2",
+          "site_j_val": "3",
+          "binary_pattern": "10"
+        },
+        {
+          "cell_id": "Liv.TTAGTTCTCGCCGTGA-1",
+          "site_i_val": "5",
+          "site_j_val": "2",
+          "binary_pattern": "01"
+        },
+        {
+          "cell_id": "RW.TATCAGGGTCTAGCCG-1",
+          "site_i_val": "0",
+          "site_j_val": "0",
+          "binary_pattern": "00"
+        }
+      ]
+    },
+    {
+      "clone_id": "m5k_lg83",
+      "source_file": "m5k_lg83_character_matrix.alleleThresh.txt",
+      "cells_in_matrix": 39,
+      "sites_in_matrix": 27,
+      "missing_entries": 333,
+      "dropout_pct": 31.6,
+      "site_i": "r0",
+      "focal_allele_i": "3",
+      "site_j": "r5",
+      "focal_allele_j": "2",
+      "cells": [
+        {
+          "cell_id": "M2.TAGACCAGTACCGCTG-1",
+          "site_i_val": "3",
+          "site_j_val": "2",
+          "binary_pattern": "11"
+        },
+        {
+          "cell_id": "M2.GGCCGATTCTCAAGTG-1",
+          "site_i_val": "3",
+          "site_j_val": "5",
+          "binary_pattern": "10"
+        },
+        {
+          "cell_id": "RE.CTACATTTCACCCGAG-1",
+          "site_i_val": "2",
+          "site_j_val": "2",
+          "binary_pattern": "01"
+        },
+        {
+          "cell_id": "RW.CATCCACAGTGGAGAA-1",
+          "site_i_val": "0",
+          "site_j_val": "0",
+          "binary_pattern": "00"
+        }
+      ]
+    },
+    {
+      "clone_id": "m5k_lg84",
+      "source_file": "m5k_lg84_character_matrix.alleleThresh.txt",
+      "cells_in_matrix": 37,
+      "sites_in_matrix": 23,
+      "missing_entries": 353,
+      "dropout_pct": 41.5,
+      "site_i": "r4",
+      "focal_allele_i": "2",
+      "site_j": "r6",
+      "focal_allele_j": "2",
+      "cells": [
+        {
+          "cell_id": "RW.CATCAGACACTTAAGC-1",
+          "site_i_val": "2",
+          "site_j_val": "2",
+          "binary_pattern": "11"
+        },
+        {
+          "cell_id": "M2.CGGTTAACAGCTGCAC-1",
+          "site_i_val": "2",
+          "site_j_val": "0",
+          "binary_pattern": "10"
+        },
+        {
+          "cell_id": "Liv.CGAACATGTATAGGTA-1",
+          "site_i_val": "3",
+          "site_j_val": "2",
+          "binary_pattern": "01"
+        },
+        {
+          "cell_id": "M1.AGGGTGACAAGTTCTG-1",
+          "site_i_val": "0",
+          "site_j_val": "0",
+          "binary_pattern": "00"
+        }
+      ]
+    },
+    {
+      "clone_id": "m5k_lg95",
+      "source_file": "m5k_lg95_character_matrix.alleleThresh.txt",
+      "cells_in_matrix": 28,
+      "sites_in_matrix": 27,
+      "missing_entries": 156,
+      "dropout_pct": 20.6,
+      "site_i": "r0",
+      "focal_allele_i": "3",
+      "site_j": "r1",
+      "focal_allele_j": "3",
+      "cells": [
+        {
+          "cell_id": "LL.TCAGATGGTTAAAGAC-1",
+          "site_i_val": "3",
+          "site_j_val": "3",
+          "binary_pattern": "11"
+        },
+        {
+          "cell_id": "LL.GGGTCTGAGCCCAGCT-1",
+          "site_i_val": "3",
+          "site_j_val": "4",
+          "binary_pattern": "10"
+        },
+        {
+          "cell_id": "RE.CTCGGGACATTTGCTT-1",
+          "site_i_val": "0",
+          "site_j_val": "3",
+          "binary_pattern": "01"
+        },
+        {
+          "cell_id": "RE.GAATGAAAGATGTCGG-1",
+          "site_i_val": "0",
+          "site_j_val": "0",
+          "binary_pattern": "00"
+        }
+      ]
+    },
+    {
+      "clone_id": "m5k_lg97",
+      "source_file": "m5k_lg97_character_matrix.alleleThresh.txt",
+      "cells_in_matrix": 27,
+      "sites_in_matrix": 34,
+      "missing_entries": 265,
+      "dropout_pct": 28.9,
+      "site_i": "r0",
+      "focal_allele_i": "5",
+      "site_j": "r2",
+      "focal_allele_j": "3",
+      "cells": [
+        {
+          "cell_id": "LL.GAAGCAGGTTCGTGAT-1",
+          "site_i_val": "5",
+          "site_j_val": "3",
+          "binary_pattern": "11"
+        },
+        {
+          "cell_id": "LL.GATGCTATCCTATTCA-1",
+          "site_i_val": "5",
+          "site_j_val": "0",
+          "binary_pattern": "10"
+        },
+        {
+          "cell_id": "M2.CTCGGAGAGGTCATCT-1",
+          "site_i_val": "3",
+          "site_j_val": "3",
+          "binary_pattern": "01"
+        },
+        {
+          "cell_id": "M2.GCTTGAACAATACGCT-1",
+          "site_i_val": "0",
+          "site_j_val": "0",
+          "binary_pattern": "00"
+        }
+      ]
+    },
+    {
+      "clone_id": "m5k_lg99",
+      "source_file": "m5k_lg99_character_matrix.alleleThresh.txt",
+      "cells_in_matrix": 27,
+      "sites_in_matrix": 24,
+      "missing_entries": 143,
+      "dropout_pct": 22.1,
+      "site_i": "r0",
+      "focal_allele_i": "2",
+      "site_j": "r5",
+      "focal_allele_j": "2",
+      "cells": [
+        {
+          "cell_id": "RW.TGATTTCGTGTGACCC-1",
+          "site_i_val": "2",
+          "site_j_val": "2",
+          "binary_pattern": "11"
+        },
+        {
+          "cell_id": "RW.TCGAGGCCAATGTTGC-1",
+          "site_i_val": "2",
+          "site_j_val": "3",
+          "binary_pattern": "10"
+        },
+        {
+          "cell_id": "M2.AAGGTTCAGTAAGTAC-1",
+          "site_i_val": "3",
+          "site_j_val": "2",
+          "binary_pattern": "01"
+        },
+        {
+          "cell_id": "RE.CATATGGTCAATCTCT-1",
+          "site_i_val": "0",
+          "site_j_val": "0",
+          "binary_pattern": "00"
+        }
+      ]
+    }
+  ]
+}

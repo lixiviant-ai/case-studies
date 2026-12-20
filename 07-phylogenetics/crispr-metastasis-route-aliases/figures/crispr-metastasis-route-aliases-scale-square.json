@@ -1,0 +1,21 @@
+{
+  "title": "Metastasis route aliasing across clone size, migration budget, and Cas9 scar support",
+  "alt": "Two-panel square dark-plate chart testing whether larger clone sizes, suboptimal migration budgets, or raw Cas9 scars eliminate cancer metastasis route aliasing across 74 eligible 5k and 100k clones in Quinn et al. (Science 2021, GSE161363). Top panel (A): horizontal bars against a dashed 50% line showing the share of all-edges-decided clones with at least one aliased directed route: 56.5% (13 of 23, grey) in the small-clade subset (at most 16 clades, degree at most 4) at L*, 72.1% (49 of 68, cream) across all decided clones at L*, 80.0% (36 of 45, hatched coral) among larger clones (above 16 clades or degree above 4) at L*, and 98.5% (66 of 67, coral) when allowing one suboptimal step (L* + 1), with only negative control m100k_lg16 staying zero-alias at L* + 1 and 6 of 74 clones hitting partial-edge work limits (at least 51 of 74, 68.9%, aliased). Bottom panel (B): scatter plot of all 68 decided clones showing aliased directed edges at L* (0 to 17) versus raw clone size (20 to 510 cells, log scale), encoding 49 aliased clones as coral triangles, 19 zero-alias clones as teal circles, and two exact coordinate ties with hollow cream rings (4 clones tied at 27 cells and 0 aliases including binary control m5k_lg97; 2 clones tied at 63 cells and 6 aliases). Direct callouts highlight m100k_lg23 (26 cells, 17 aliased), m5k_lg70 (48 cells, 5 aliased, 0 cross-organ scar clades), m5k_lg19 (323 cells, 6 aliased), m5k_lg12 (510 cells, 5 aliased), and zero-alias large control m5k_lg23 (241 cells, 6 forced, 0 aliased). An upper-right note summarizes the phylo.lineage.scar audit (alpha = 0.05): 68 of 74 clones recover supported clades (54 of 74 cross-organ), yet m5k_lg70 (7 of 44) and m5k_lg95 (8 of 42) recover 0 cross-organ clades.",
+  "caption": "Route aliasing rises from 56.5% (13/23) in small-clade clones to 80.0% (36/45) in larger GSE161363 clones at exact L* and reaches 98.5% (66/67) at L* + 1 (Panel A), while clone-level counts across all 68 decided clones separate large aliased clones such as m5k_lg19 (323 cells) and m5k_lg12 (510 cells) from zero-alias controls such as 241-cell m5k_lg23 (Panel B). Hollow cream rings mark exact coordinate ties without offsetting measured coordinates (4 clones at 27 cells, 0 aliased; 2 clones at 63 cells, 6 aliased).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "crispr-metastasis-route-aliases-scale-square.png": "0c7e8f67f959427a5417dbe8bf46061d46cf1b1a80989874debe6cd8ba61e650",
+    "crispr-metastasis-route-aliases-scale-square.svg": "f395da68d55122cb340790044ae74a3e64e41dcc28a96f592be4a348eeed3ca9"
+  },
+  "inputs": {
+    "gse161363_migration_5k_100k.csv": "4bb4ff180b78e75f2cc4ba7795030764c7c2e02a9c6924f54b9b0ca3f3bdffef",
+    "gse161363_scar_audit_all.csv": "b578e0f10926963a9a41f03790ff51ff61a38de4a8d038566fe71b19a592aee0"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

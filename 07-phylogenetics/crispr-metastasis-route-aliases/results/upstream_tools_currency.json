@@ -1,0 +1,38 @@
+{
+  "checked_date": "2026-12-20",
+  "tools": [
+    {
+      "name": "Cassiopeia",
+      "package": "cassiopeia-lineage",
+      "latest_version": "3.0.0",
+      "release_date": "2026-12-15",
+      "previous_release": "2.1.1",
+      "repo_url": "https://github.com/YosefLab/Cassiopeia",
+      "pypi_url": "https://pypi.org/project/cassiopeia-lineage/",
+      "notes": "Major rewrite adopting TreeData functional API (Linux/macOS binary wheels); downstream tree analysis including FitchCount moved to YosefLab/pycea (pycea-lineage)."
+    },
+    {
+      "name": "pycea (Cassiopeia 3.0 downstream toolkit)",
+      "package": "pycea-lineage",
+      "latest_version": "0.4.0",
+      "release_date": "2026-10-08",
+      "repo_url": "https://github.com/YosefLab/pycea",
+      "pypi_url": "https://pypi.org/project/pycea-lineage/",
+      "notes": "Implements pycea.tl.fitch_count (Fitch-Hartigan fixed-topology transition-count averaging). Default mode sums over all optimal unanchored root states without refining unresolved polytomies; tested live on GSE161363 in both default unanchored and LL-anchored parity modes."
+    },
+    {
+      "name": "MACHINA",
+      "latest_version": "Release for Bioconda (commit ac71282ffe)",
+      "release_date": "2021-03-05",
+      "repo_url": "https://github.com/raphael-group/machina",
+      "notes": "El-Kebir, Satas, & Raphael (Nature Genetics 2018) parsimonious migration history solver (PMH/PMH-TR) over fixed/polytomy-refined clone trees; no new upstream release since March 2021."
+    },
+    {
+      "name": "Startle",
+      "latest_version": "v1.1.0 (latest commit e247f346cd)",
+      "release_date": "2023-11-06 (commit 2025-01-29)",
+      "repo_url": "https://github.com/raphael-group/startle",
+      "notes": "Sashittal, Schmidt, Chan, & Raphael (Cell Systems 2023) star-homoplasy CRISPR lineage tree reconstructor (C++ hill-climbing update Jan 2025; distinct from unrelated PyPI package 'startle')."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "study_slug": "unaligned-quartet-splits",
+  "audit_date": "2026-12-20",
+  "primary_ygob_v7": {
+    "README": {
+      "bytes": 4958,
+      "sha256": "162fb37cf0f7a50b44fae47f0d2c2f9b126b728660b65d9bee8d3175af8317f6"
+    },
+    "Pillars.tab": {
+      "bytes": 2778211,
+      "sha256": "162c1919b762f34006d0be8ea00b090531ea6c67be43d63b6bf683c4bc48212b"
+    },
+    "NT.fsa": {
+      "bytes": 177903303,
+      "sha256": "598745310d81f588e689c55d71cdb04c6622188d95f3bf36a12e27a8269b7ff5"
+    }
+  },
+  "ygob_cohort_counts": {
+    "strict_6sp_single_copy_with_anc": 3754,
+    "indel_rich_300_1500_span15_acgt": 1712,
+    "top_150_overlap_with_companion": 150,
+    "zero_indel_panels": {
+      "Q1": {
+        "taxa": [
+          "Scer",
+          "Smik",
+          "Skud",
+          "Suva"
+        ],
+        "strict_6sp_zero_indel_loci": 1046,
+        "strict_6sp_total_sites": 1236216,
+        "quartet_pos1_zero_indel_loci": 1111,
+        "quartet_pos1_total_sites": 1314081
+      },
+      "Q2": {
+        "taxa": [
+          "Scer",
+          "Skud",
+          "Suva",
+          "Ncas"
+        ],
+        "strict_6sp_zero_indel_loci": 188,
+        "strict_6sp_total_sites": 184371,
+        "quartet_pos1_zero_indel_loci": 188,
+        "quartet_pos1_total_sites": 184371
+      },
+      "Q3": {
+        "taxa": [
+          "Smik",
+          "Skud",
+          "Suva",
+          "Lklu"
+        ],
+        "strict_6sp_zero_indel_loci": 168,
+        "strict_6sp_total_sites": 162690,
+        "quartet_pos1_zero_indel_loci": 180,
+        "quartet_pos1_total_sites": 176793
+      },
+      "Q4": {
+        "taxa": [
+          "Scer",
+          "Suva",
+          "Ncas",
+          "Lklu"
+        ],
+        "strict_6sp_zero_indel_loci": 79,
+        "strict_6sp_total_sites": 58467,
+        "quartet_pos1_zero_indel_loci": 79,
+        "quartet_pos1_total_sites": 58467
+      }
+    }
+  },
+  "embedded_fasta_records": {
+    "control_yer046w_clustalw.fa": {
+      "bytes": 3472,
+      "sha256": "7848e259dae57ff8f0d2d50eedaa347f31c39840b8b156fbce9d8b2378928835"
+    },
+    "control_yer046w_mafft_auto.fa": {
+      "bytes": 4660,
+      "sha256": "0ac7b122ad65fd0c3f263ffdcf5f1950ebfcc8cc058f1fe5be58581555c3a9a0"
+    },
+    "control_yer046w_muscle5.fa": {
+      "bytes": 4632,
+      "sha256": "166917d648cfb62f6619ad19cbc67970b053424c993b26f02ca8f20491755e01"
+    },
+    "control_yer046w_unaligned.fa": {
+      "bytes": 2407,
+      "sha256": "9779ff7f63698fa9539cf8109aaf5d732426365679fb9eed2aae4f4298f5d92a"
+    },
+    "hero_ykr045c_clustalw.fa": {
+      "bytes": 4596,
+      "sha256": "1d179ae370324cfa0fb6409ab25ed1035076a53687555719ea3cd3db8375f47e"
+    },
+    "hero_ykr045c_mafft_auto.fa": {
+      "bytes": 5400,
+      "sha256": "a4e6a86fedc61fe9f7caabb31a9cf4f21cdaa8c7f05649a87e078b2e214c8363"
+    },
+    "hero_ykr045c_muscle5.fa": {
+      "bytes": 6632,
+      "sha256": "dae018ef17ccbfb6168dd09974c328bf97e87d3e60f4ec5d2a21d591a73bfa34"
+    },
+    "hero_ykr045c_unaligned.fa": {
+      "bytes": 2966,
+      "sha256": "4a38d75e8473df787bd7909e2de408a99ed6edb7d09154828da843b6a27a14b5"
+    },
+    "negative_control_symmetric_quartet_1200bp.fa": {
+      "bytes": 4820,
+      "sha256": "16fe6accdba6f9eebfc928b57ab417fbb71ded7a2aeee93b99c2cd231b04a76b"
+    }
+  },
+  "staged_files": {
+    "results/alignment_uniform_phylogeny.csv": {
+      "bytes": 11188,
+      "sha256": "1203d2ee248729e5ce7000ba98c882869807e1d9920a365f1c3cac798fee9f1d"
+    },
+    "results/citations_verified.json": {
+      "bytes": 15561,
+      "sha256": "bd47c200c68a4dc54b1b6a96076a4907e9c28ff046859df5d07e1c900601021a"
+    },
+    "results/iqtree3_and_modern_aligners_baseline.csv": {
+      "bytes": 8910,
+      "sha256": "22011894c1aab6966eeb78ea9c4d6e399174e12e4030fa54beb8cbaba6c6eda8"
+    },
+    "results/phylo_sequence_audit.csv": {
+      "bytes": 16300,
+      "sha256": "8cbda106af88d3bec382dff2fce34a009723df1825f8bd351dabc3e6fc47d588"
+    },
+    "results/phylo_sequence_audit_tn93_eigenchannel.csv": {
+      "bytes": 1204,
+      "sha256": "23d0c32c0ec195962a6a9c9d1a722a48a498baabdd41a04013a74f7032eb1c93"
+    },
+    "results/quartet_masking_bounds.csv": {
+      "bytes": 2272,
+      "sha256": "5bf914bdabac53fed9adbabbd49ebfd5de5aff5b1c86e2657447d63e36d0e916"
+    },
+    "results/top24_flipped_quartets_iqtree3_muscle_vs_mafft.csv": {
+      "bytes": 3334,
+      "sha256": "21f49c840b3d3f8fcb6bfbc00f780299abbe5375d8edc42b2031a9ca21c21835"
+    },
+    "verifier_inputs/positive_control_mammals_16loci.json": {
+      "bytes": 32953,
+      "sha256": "90e76348c882d935bb42baa8d0463be1dc34fcfa5368ddd8e99add280befe288"
+    },
+    "verifier_inputs/quartet_sequences_and_alignments.json": {
+      "bytes": 42009,
+      "sha256": "a06057c6e08ebbdb1140094defb97a2b902cc3f38caf245017d18ebfcbf8dec2"
+    },
+    "verifier_inputs/top_flipped_quartets_iqtree_audit.csv": {
+      "bytes": 3253,
+      "sha256": "19d7c6228289f665946896a7052dba0b448e868a8238cea0212dd1fea049cd0a"
+    },
+    "verifier_inputs/ygob_150_loci_aligner_flip_screen.csv": {
+      "bytes": 55984,
+      "sha256": "6f1bd53a5d6bac129aa74a21245ac43a2afac6c91ec2dcb4adb42c40316c8ea3"
+    }
+  }
+}

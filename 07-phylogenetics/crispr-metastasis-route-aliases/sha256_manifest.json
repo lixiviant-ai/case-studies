@@ -1,0 +1,303 @@
+{
+  "study_slug": "crispr-metastasis-route-aliases",
+  "primary_series": "GSE161363",
+  "primary_license": "Open Access (NCBI GEO GSE161363; Zenodo 4243162 CC BY 4.0)",
+  "public_redistribution_policy": "Zero raw GEO archives or raw count/tree tarballs staged publicly; only sanitized derived CSV/JSON summaries and zero-dependency verifier scripts.",
+  "programmatic_gsm_accessions": [
+    {
+      "gsm": "GSM4905334",
+      "title": "A549 5k-TS"
+    },
+    {
+      "gsm": "GSM4905335",
+      "title": "A549 5k-RNA"
+    },
+    {
+      "gsm": "GSM4905336",
+      "title": "A549 30k-TS"
+    },
+    {
+      "gsm": "GSM4905337",
+      "title": "A549 30k-RNA"
+    },
+    {
+      "gsm": "GSM4905338",
+      "title": "A549 10k-TS"
+    },
+    {
+      "gsm": "GSM4905339",
+      "title": "A549 10k-RNA"
+    },
+    {
+      "gsm": "GSM4905340",
+      "title": "A549 100k-TS"
+    },
+    {
+      "gsm": "GSM4905341",
+      "title": "A549 100k-RNA"
+    },
+    {
+      "gsm": "GSM4905342",
+      "title": "A549 LM0-RNA"
+    }
+  ],
+  "primary_inputs_upstream": [
+    {
+      "accession": "GSM4905334",
+      "filename": "GSM4905334_character_matrices_5k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905334/suppl/GSM4905334_character_matrices_5k.tar.gz",
+      "bytes": 762881,
+      "sha256": "8db553274f6f5f0c0999d3936faee55e0dfaf489d4703f262702e431846afc23"
+    },
+    {
+      "accession": "GSM4905334",
+      "filename": "GSM4905334_trees_5k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905334/suppl/GSM4905334_trees_5k.tar.gz",
+      "bytes": 2818293,
+      "sha256": "c99a02449c2fe9af2af5312409abad36f516c7d1dfa8e7d0f061fa3e6587b8b5"
+    },
+    {
+      "accession": "GSM4905335",
+      "filename": "GSM4905335_meta.5k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905335/suppl/GSM4905335_meta.5k.tsv.gz",
+      "bytes": 819458,
+      "sha256": "9246fabe8ef186aa84f7f0566fd73280916efc56e130255abbcf7c0a2780d84b"
+    },
+    {
+      "accession": "GSM4905336",
+      "filename": "GSM4905336_character_matrices_30k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905336/suppl/GSM4905336_character_matrices_30k.tar.gz",
+      "bytes": 266530,
+      "sha256": "57c5e0d8d1bb51210f7f504cd555d992fd62f73dffd82ea4cc6627dc81103de2"
+    },
+    {
+      "accession": "GSM4905336",
+      "filename": "GSM4905336_trees_30k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905336/suppl/GSM4905336_trees_30k.tar.gz",
+      "bytes": 299521,
+      "sha256": "1bf50b5ff3b0dd02874621d82d9461b36929a50834f169010944e7f126e5fe5c"
+    },
+    {
+      "accession": "GSM4905337",
+      "filename": "GSM4905337_meta.30k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905337/suppl/GSM4905337_meta.30k.tsv.gz",
+      "bytes": 247747,
+      "sha256": "f3fd20f4934db9c061ec009c8b6b8d40023a8a94178352910ec6173219da4f5c"
+    },
+    {
+      "accession": "GSM4905338",
+      "filename": "GSM4905338_character_matrices_10k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905338/suppl/GSM4905338_character_matrices_10k.tar.gz",
+      "bytes": 34688,
+      "sha256": "326b80f5bdfbb946b0a3646d5724294696a61e8ed120a5257904844d7f050b60"
+    },
+    {
+      "accession": "GSM4905338",
+      "filename": "GSM4905338_trees_10k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905338/suppl/GSM4905338_trees_10k.tar.gz",
+      "bytes": 44772,
+      "sha256": "6159caca06b97b91fa7d132f874acc5dc6f89ead1a030a93347251945b33937c"
+    },
+    {
+      "accession": "GSM4905339",
+      "filename": "GSM4905339_meta.10k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905339/suppl/GSM4905339_meta.10k.tsv.gz",
+      "bytes": 37348,
+      "sha256": "06a885299fd536c0be274a6726642ec4cfcb9749f5576657b9686b60d21090c0"
+    },
+    {
+      "accession": "GSM4905340",
+      "filename": "GSM4905340_character_matrices_100k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905340/suppl/GSM4905340_character_matrices_100k.tar.gz",
+      "bytes": 81447,
+      "sha256": "2e752d5f8133bd1537238e295b7282c340398785642a2d960b4d51079853161f"
+    },
+    {
+      "accession": "GSM4905340",
+      "filename": "GSM4905340_trees_100k.tar.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905340/suppl/GSM4905340_trees_100k.tar.gz",
+      "bytes": 53421,
+      "sha256": "a6dcb352d8afe7ff7eaa9f1abb9b8702b9e8d1cdc6300318d5c960cc56e3ae4c"
+    },
+    {
+      "accession": "GSM4905341",
+      "filename": "GSM4905341_meta.100k.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905341/suppl/GSM4905341_meta.100k.tsv.gz",
+      "bytes": 60284,
+      "sha256": "9e6c81873dcfac854c186daf26430887cf5a053eb3f2529fa0f09dd0faf43939"
+    },
+    {
+      "accession": "GSM4905342",
+      "filename": "GSM4905342_meta.LM0.tsv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4905nnn/GSM4905342/suppl/GSM4905342_meta.LM0.tsv.gz",
+      "bytes": 42793,
+      "sha256": "4236c979bd6ac55e0927f210e994484df7e901712de0d15cfa1951fc342fd311"
+    },
+    {
+      "accession": "Zenodo:4243162",
+      "doi": "10.5281/zenodo.4243162",
+      "license": "CC BY 4.0",
+      "filename": "MetastasisTracing-master.zip",
+      "source_url": "https://zenodo.org/api/records/4243162/files/MetastasisTracing-master.zip/content",
+      "bytes": 7836785,
+      "sha256": "a8500ead491b0a335f67392b27cb9a91447f225b16a5a2859206c4b9e7f41100"
+    }
+  ],
+  "companion_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 5813,
+      "sha256": "74a3bf87c8c13f9a065cad5c83d2f6045269574fb49c1bcd806ccc31b898ce38"
+    },
+    {
+      "path": "DATA_PROVENANCE.md",
+      "bytes": 6594,
+      "sha256": "575098445e847c8fb9ba4865b432f98a4dd8db77ec1f527982c19e8b7e3d0085"
+    },
+    {
+      "path": "figures/crispr-metastasis-route-aliases-hero.json",
+      "bytes": 2765,
+      "sha256": "a869d9e383998cff84f0f087b614aad4759621aa80dad7a593be9205078cdf8c"
+    },
+    {
+      "path": "figures/crispr-metastasis-route-aliases-hero.png",
+      "bytes": 186469,
+      "sha256": "7b6f85e68152d8805e94f95a7766ed0a6c2f909ea6597580919994121dbf1b94"
+    },
+    {
+      "path": "figures/crispr-metastasis-route-aliases-hero.svg",
+      "bytes": 314608,
+      "sha256": "61fc743fac191362027dd329346204ab79efb5fec1ea7d728123c49705755af7"
+    },
+    {
+      "path": "figures/crispr-metastasis-route-aliases-scale-square.json",
+      "bytes": 3057,
+      "sha256": "be0e0942f0ff2a5a91310bd33f3885f087ddac83bb240968dd9f0b9515537243"
+    },
+    {
+      "path": "figures/crispr-metastasis-route-aliases-scale-square.png",
+      "bytes": 274599,
+      "sha256": "0c7e8f67f959427a5417dbe8bf46061d46cf1b1a80989874debe6cd8ba61e650"
+    },
+    {
+      "path": "figures/crispr-metastasis-route-aliases-scale-square.svg",
+      "bytes": 308928,
+      "sha256": "f395da68d55122cb340790044ae74a3e64e41dcc28a96f592be4a348eeed3ca9"
+    },
+    {
+      "path": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 3054,
+      "sha256": "622d04fd1287252c8b0e890af54bd171ceee5cee8d627ffb6912ddfa5cb2e569"
+    },
+    {
+      "path": "figures/render_figures.py",
+      "bytes": 24950,
+      "sha256": "f1a314525253e4a0f932b923451494a738cdb355406f3e64e7dc6d575cd7961e"
+    },
+    {
+      "path": "inputs/gse161363_upstream_accessions.json",
+      "bytes": 5841,
+      "sha256": "67491742298c286455485a547c898c8009deee96ead644d2d56dfa0de1ba4d1c"
+    },
+    {
+      "path": "inputs/README.md",
+      "bytes": 2263,
+      "sha256": "1ac41d429aa35fc2d6fe91bde5cd0e13d28d8e0bb662f3b76e4c2dcffe2d7c18"
+    },
+    {
+      "path": "lixiviant_request_migration.json",
+      "bytes": 584,
+      "sha256": "3c7617987fac2def7367357f3a85792b30be5a9c7840f389810933a0195ca663"
+    },
+    {
+      "path": "lixiviant_request_scar.json",
+      "bytes": 520,
+      "sha256": "decbc242acee84a84a755b2b53417e1d4725eab70821fe1ae7c8dd519fa81324"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9661,
+      "sha256": "e44bc52d84c3e2381845705c1450913c705577fe10b01d91d9d281a6cfd770fe"
+    },
+    {
+      "path": "results/citations_verified.json",
+      "bytes": 5897,
+      "sha256": "11974b1007c6cb0b869444014c545cada4fde02ce16b3081ffc84be676ffb9ea"
+    },
+    {
+      "path": "results/competing_optimal_histories.json",
+      "bytes": 154832,
+      "sha256": "8cc55ad5a2f1b6f5f4118b45dbf27819f973cc5f2ccaa09cf7e35b45219e095c"
+    },
+    {
+      "path": "results/gse161363_fitchcount_baseline_all.csv",
+      "bytes": 27814,
+      "sha256": "3cfb51a5ef117609449824da36c7062cdf5d99ca3b761ccca8b1964edb4f1b15"
+    },
+    {
+      "path": "results/gse161363_migration_10k.csv",
+      "bytes": 2512,
+      "sha256": "f7245e39fcf4166df1cb9ee89f28a975f2d53b449b3c6dd7e90ba2940285f569"
+    },
+    {
+      "path": "results/gse161363_migration_5k_100k.csv",
+      "bytes": 14902,
+      "sha256": "4bb4ff180b78e75f2cc4ba7795030764c7c2e02a9c6924f54b9b0ca3f3bdffef"
+    },
+    {
+      "path": "results/gse161363_migration_5k_6site_sensitivity.csv",
+      "bytes": 1173,
+      "sha256": "b809ac8df33f7360790787067ed0699e6b4ed1e2fa952cdb625a2ab11fb89e70"
+    },
+    {
+      "path": "results/gse161363_scar_audit_all.csv",
+      "bytes": 4764,
+      "sha256": "b578e0f10926963a9a41f03790ff51ff61a38de4a8d038566fe71b19a592aee0"
+    },
+    {
+      "path": "results/m5k_focal6_homoplasy_quartets.json",
+      "bytes": 6441,
+      "sha256": "16b5f96125723b11ff465799e00266aadd45667d1b0986f532fb77e24c3345a8"
+    },
+    {
+      "path": "results/m5k_focal6_scar_audit.csv",
+      "bytes": 661,
+      "sha256": "616c1048d10c99f92c6f0b55335100cd340ae3c2b5d436faa6c027359ebdff50"
+    },
+    {
+      "path": "results/pycea_0_4_0_fitchcount_verification.json",
+      "bytes": 9574,
+      "sha256": "1cc9c8cbfce309b22ee14895d1390fc9e2b3307cfdd37cb7daa99d18a5816edc"
+    },
+    {
+      "path": "results/synthetic_null_control_migration.json",
+      "bytes": 1245,
+      "sha256": "91359cfbd0241a19f2a55c17a80680a22d87ed03cb2d56dab7ce65fe175d2d7b"
+    },
+    {
+      "path": "results/synthetic_scar_controls.json",
+      "bytes": 1009,
+      "sha256": "ae2d1ba66fb9345751fbd7e7c155aea45192774d0daf62c0abb7ae9d77d1a2f4"
+    },
+    {
+      "path": "results/upstream_tools_currency.json",
+      "bytes": 1951,
+      "sha256": "78a0fd2ba729ac6d7e8ac88f6a21bd7f80f4375a5862a29f0cb74c3dba41c876"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 5186,
+      "sha256": "f54059747ddb86885f937cc01eb70044653e813fd649a810b7e78dda65445597"
+    },
+    {
+      "path": "verify_metastasis_aliases.py",
+      "bytes": 16472,
+      "sha256": "45e6cbdf0dd42e6dcb297c416f6b5f62960d876fb8bfd7dbd1bd9f665abd737d"
+    }
+  ]
+}

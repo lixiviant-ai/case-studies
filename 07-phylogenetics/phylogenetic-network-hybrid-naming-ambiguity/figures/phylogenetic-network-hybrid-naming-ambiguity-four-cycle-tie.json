@@ -1,0 +1,21 @@
+{
+  "title": "Same 9,355 gene trees, opposite hybrid calls",
+  "alt": "Square dark-plate diagram pairing two four-cycle networks with a horizontal bar chart contrasting Heliconius autosomes (9,355 trees) and Z chromosome chr21 (481 trees) from Edelman et al. (2019). Top schematics compare Candidate 1 (Hpar hybrid with 28.5% HmelRef and 71.5% Hbes reticulation edges) against Candidate 2 (Hbes hybrid with 71.5% Hpar and 28.5% Etal-stem edges) around the same circular order on (HmelRef, Hbes, Hpar, Etal); both predict identical quartet concordance factors (53.3%, 30.8%, 15.9%) and log-pseudolikelihood of -9,263.98 (max |Delta CF| = 0.000000, Delta logL = 0.000000). Bottom paired bars cross a dashed 50% majority line: inside the four-cycle, split (HmelRef, Hpar | Hbes, Etal) flips from 30.8% on autosomes to 51.1% on chr21, whereas dropping Hpar from the five-port cycle leaves (HmelRef, Etal | Hbes, Hnum) at 59.4% autosomal and 83.0% chr21 support (pure-tree deviance 0.05); all 7 of 7 majority-topology flips across 35 quartets include Hpar (0 of 15 without Hpar).",
+  "caption": "Placing the hybrid node on Hpar or on Hbes around the same four-cycle circular order predicts the exact same quartet concordance factors (53.3%, 30.8%, 15.9%) and multinomial log-pseudolikelihood (-9,263.98) across all 9,355 autosomal 50 kb gene trees. Contrasting autosomes against Z chromosome chr21 (481 trees) and adding fifth port Hnum breaks the tie: (HmelRef, Hpar | Hbes, Etal) flips minor to major (30.8% to 51.1%) while dropping Hpar recovers pure tree (HmelRef, Etal | Hbes, Hnum) at 83.0% support (deviance 0.05).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "phylogenetic-network-hybrid-naming-ambiguity-four-cycle-tie.png": "b3a1e86b9b70162216afe5997c99ecc3b913165e32b3f9bdacae9b1263782fb0",
+    "phylogenetic-network-hybrid-naming-ambiguity-four-cycle-tie.svg": "15c9997616d53dd3127731838107a49aec46180f2f83db15018215a2f6eab537"
+  },
+  "inputs": {
+    "quartet_counts_exact_35.csv": "68e8ef159621e9592d2811165d4d971507221ec8544062c39b2ac528427d23ed",
+    "quartet_concordance_factors_35.csv": "41dfcf1c3a1b1fd7080f16d810aa39a4ac2b4d6934a5ae0e7fb8137435294147"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

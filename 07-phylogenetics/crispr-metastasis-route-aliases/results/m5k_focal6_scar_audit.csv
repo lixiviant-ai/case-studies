@@ -1,0 +1,7 @@
+cohort,clone_id,focal_6_subset,cells,cas9_cut_sites,missing_entries,dropout_pct,candidate_clade_intervals,supported_clade_intervals_alpha_0_05,crossing_conflicts,distinct_supported_core_clades,intra_organ_supported_intervals,cross_organ_supported_intervals,distinct_intra_organ_cores,distinct_cross_organ_cores,verified
+5k,m5k_lg70,true,48,27,259,20.0,44,7,0,3,7,0,3,0,true
+5k,m5k_lg83,true,39,27,333,31.6,59,25,5,15,20,5,11,4,true
+5k,m5k_lg84,true,37,23,353,41.5,36,19,0,13,17,2,11,2,true
+5k,m5k_lg95,true,28,27,156,20.6,42,8,0,2,8,0,2,0,true
+5k,m5k_lg97,true,27,34,265,28.9,44,14,0,9,12,2,7,2,true
+5k,m5k_lg99,true,27,24,143,22.1,29,8,0,6,6,2,4,2,true

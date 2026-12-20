@@ -1,0 +1,36 @@
+{
+  "positive_control": {
+    "job_id": "synthetic_scar_positive",
+    "ok": true,
+    "verified": true,
+    "cells": 12,
+    "sites": 6,
+    "missing_entries": 0,
+    "dropout_pct": 0.0,
+    "candidate_clade_intervals": 2,
+    "supported_clade_intervals": 1,
+    "crossing_conflicts": 0,
+    "distinct_supported_core_clades": 1,
+    "intra_organ_supported_intervals": 1,
+    "cross_organ_supported_intervals": 0,
+    "distinct_intra_organ_cores": 1,
+    "distinct_cross_organ_cores": 0
+  },
+  "null_control": {
+    "job_id": "synthetic_scar_null",
+    "ok": true,
+    "verified": true,
+    "cells": 12,
+    "sites": 6,
+    "missing_entries": 0,
+    "dropout_pct": 0.0,
+    "candidate_clade_intervals": 1,
+    "supported_clade_intervals": 0,
+    "crossing_conflicts": 0,
+    "distinct_supported_core_clades": 0,
+    "intra_organ_supported_intervals": 0,
+    "cross_organ_supported_intervals": 0,
+    "distinct_intra_organ_cores": 0,
+    "distinct_cross_organ_cores": 0
+  }
+}

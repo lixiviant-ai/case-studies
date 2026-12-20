@@ -1,0 +1,7014 @@
+{
+  "m5k_lg70": {
+    "clone_id": "m5k_lg70",
+    "primary_site": "LL",
+    "raw_cells": 48,
+    "contracted_clades": 9,
+    "L_star": 6,
+    "feature_tested": "metastasis_to_metastasis",
+    "status": "aliased",
+    "v0_without_feature": 6,
+    "v1_with_feature": 6,
+    "hierarchy": {
+      "cells": [
+        "LL.ACGAGGATCCACTCCA-1",
+        "LL.CTACGTCGTGGTCTCG-1",
+        "LL.GAACATCAGCCCTAAT-1",
+        "Liv.TTAGTTCTCGCCGTGA-1",
+        "M1.CAAGTTGCATGTCCTC-1",
+        "M1.GGTGCGTCATCGATTG-1",
+        "RE.ACCAGTATCGCAGGCT-1",
+        "RE.GTAACTGCAAAGGCGT-1",
+        "RW.ACACCGGAGCACACAG-1"
+      ],
+      "clades": [
+        [
+          "LL.CTACGTCGTGGTCTCG-1",
+          "M1.GGTGCGTCATCGATTG-1"
+        ],
+        [
+          "LL.GAACATCAGCCCTAAT-1",
+          "RW.ACACCGGAGCACACAG-1"
+        ],
+        [
+          "LL.GAACATCAGCCCTAAT-1",
+          "M1.CAAGTTGCATGTCCTC-1",
+          "RW.ACACCGGAGCACACAG-1"
+        ],
+        [
+          "LL.ACGAGGATCCACTCCA-1",
+          "LL.CTACGTCGTGGTCTCG-1",
+          "LL.GAACATCAGCCCTAAT-1",
+          "M1.CAAGTTGCATGTCCTC-1",
+          "M1.GGTGCGTCATCGATTG-1",
+          "RE.ACCAGTATCGCAGGCT-1",
+          "RW.ACACCGGAGCACACAG-1"
+        ]
+      ],
+      "organ_labels": {
+        "LL.ACGAGGATCCACTCCA-1": "LL",
+        "LL.CTACGTCGTGGTCTCG-1": "LL",
+        "LL.GAACATCAGCCCTAAT-1": "LL",
+        "Liv.TTAGTTCTCGCCGTGA-1": "Liv",
+        "M1.CAAGTTGCATGTCCTC-1": "M",
+        "M1.GGTGCGTCATCGATTG-1": "M",
+        "RE.ACCAGTATCGCAGGCT-1": "RL",
+        "RE.GTAACTGCAAAGGCGT-1": "RL",
+        "RW.ACACCGGAGCACACAG-1": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without metastasis_to_metastasis (L*=6)",
+      "root": 16,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.GTAACTGCAAAGGCGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "Liv.TTAGTTCTCGCCGTGA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 2,
+          "leaf": "RE.ACCAGTATCGCAGGCT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 3,
+          "leaf": "LL.ACGAGGATCCACTCCA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "M1.GGTGCGTCATCGATTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "leaf": "LL.CTACGTCGTGGTCTCG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            4,
+            5
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "leaf": "M1.CAAGTTGCATGTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "RW.ACACCGGAGCACACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 9,
+          "leaf": "LL.GAACATCAGCCCTAAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 10,
+          "children": [
+            8,
+            9
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "children": [
+            7,
+            10
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            6,
+            11
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            3,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            2,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            1,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            0,
+            15
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with metastasis_to_metastasis (L*=6)",
+      "root": 16,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.GTAACTGCAAAGGCGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "Liv.TTAGTTCTCGCCGTGA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 2,
+          "children": [
+            0,
+            1
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 3,
+          "leaf": "RE.ACCAGTATCGCAGGCT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 4,
+          "leaf": "LL.ACGAGGATCCACTCCA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "leaf": "M1.GGTGCGTCATCGATTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "LL.CTACGTCGTGGTCTCG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "children": [
+            5,
+            6
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.CAAGTTGCATGTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "RW.ACACCGGAGCACACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "leaf": "LL.GAACATCAGCCCTAAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "children": [
+            9,
+            10
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            8,
+            11
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            7,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            4,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            3,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            2,
+            15
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg95": {
+    "clone_id": "m5k_lg95",
+    "primary_site": "LL",
+    "raw_cells": 28,
+    "contracted_clades": 12,
+    "L_star": 5,
+    "feature_tested": "metastasis_to_metastasis",
+    "status": "aliased",
+    "v0_without_feature": 5,
+    "v1_with_feature": 5,
+    "hierarchy": {
+      "cells": [
+        "LL.AACACGTTCTGCTGTC-1",
+        "LL.AAGTCTGTCCTAGTGA-1",
+        "LL.ACACCGGCACCAGATT-1",
+        "LL.ATTATCCAGTACGATA-1",
+        "LL.ATTTCTGGTGAAATCA-1",
+        "LL.GAACATCCACGTTGGC-1",
+        "LL.GCGCAACAGGTAGCTG-1",
+        "M1.TTAACTCGTAGCGTCC-1",
+        "M2.CCCAATCGTTGCGTTA-1",
+        "RE.AGGGTGAAGATAGGAG-1",
+        "RE.GAATGAAAGATGTCGG-1",
+        "RW.TGAGCCGGTTGTACAC-1"
+      ],
+      "clades": [
+        [
+          "LL.ATTATCCAGTACGATA-1",
+          "RE.GAATGAAAGATGTCGG-1"
+        ],
+        [
+          "LL.GCGCAACAGGTAGCTG-1",
+          "RW.TGAGCCGGTTGTACAC-1"
+        ],
+        [
+          "LL.AAGTCTGTCCTAGTGA-1",
+          "LL.ATTATCCAGTACGATA-1",
+          "RE.GAATGAAAGATGTCGG-1"
+        ],
+        [
+          "LL.ATTTCTGGTGAAATCA-1",
+          "LL.GAACATCCACGTTGGC-1",
+          "M1.TTAACTCGTAGCGTCC-1"
+        ],
+        [
+          "LL.GCGCAACAGGTAGCTG-1",
+          "M2.CCCAATCGTTGCGTTA-1",
+          "RW.TGAGCCGGTTGTACAC-1"
+        ],
+        [
+          "LL.AACACGTTCTGCTGTC-1",
+          "LL.ACACCGGCACCAGATT-1",
+          "LL.ATTTCTGGTGAAATCA-1",
+          "LL.GAACATCCACGTTGGC-1",
+          "M1.TTAACTCGTAGCGTCC-1"
+        ],
+        [
+          "LL.AAGTCTGTCCTAGTGA-1",
+          "LL.ATTATCCAGTACGATA-1",
+          "LL.GCGCAACAGGTAGCTG-1",
+          "M2.CCCAATCGTTGCGTTA-1",
+          "RE.AGGGTGAAGATAGGAG-1",
+          "RE.GAATGAAAGATGTCGG-1",
+          "RW.TGAGCCGGTTGTACAC-1"
+        ]
+      ],
+      "organ_labels": {
+        "LL.AACACGTTCTGCTGTC-1": "LL",
+        "LL.AAGTCTGTCCTAGTGA-1": "LL",
+        "LL.ACACCGGCACCAGATT-1": "LL",
+        "LL.ATTATCCAGTACGATA-1": "LL",
+        "LL.ATTTCTGGTGAAATCA-1": "LL",
+        "LL.GAACATCCACGTTGGC-1": "LL",
+        "LL.GCGCAACAGGTAGCTG-1": "LL",
+        "M1.TTAACTCGTAGCGTCC-1": "M",
+        "M2.CCCAATCGTTGCGTTA-1": "M",
+        "RE.AGGGTGAAGATAGGAG-1": "RL",
+        "RE.GAATGAAAGATGTCGG-1": "RL",
+        "RW.TGAGCCGGTTGTACAC-1": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without metastasis_to_metastasis (L*=5)",
+      "root": 22,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "LL.ACACCGGCACCAGATT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 1,
+          "leaf": "LL.AACACGTTCTGCTGTC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.TTAACTCGTAGCGTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "LL.GAACATCCACGTTGGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "LL.ATTTCTGGTGAAATCA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "children": [
+            0,
+            7
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "leaf": "RE.AGGGTGAAGATAGGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "leaf": "LL.AAGTCTGTCCTAGTGA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "leaf": "RE.GAATGAAAGATGTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 12,
+          "leaf": "LL.ATTATCCAGTACGATA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            10,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "leaf": "M2.CCCAATCGTTGCGTTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "leaf": "RW.TGAGCCGGTTGTACAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 17,
+          "leaf": "LL.GCGCAACAGGTAGCTG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 18,
+          "children": [
+            16,
+            17
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 19,
+          "children": [
+            15,
+            18
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 20,
+          "children": [
+            14,
+            19
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 21,
+          "children": [
+            9,
+            20
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 22,
+          "children": [
+            8,
+            21
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with metastasis_to_metastasis (L*=5)",
+      "root": 22,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "LL.ACACCGGCACCAGATT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 1,
+          "leaf": "LL.AACACGTTCTGCTGTC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.TTAACTCGTAGCGTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "LL.GAACATCCACGTTGGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "LL.ATTTCTGGTGAAATCA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "children": [
+            0,
+            7
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "leaf": "RE.AGGGTGAAGATAGGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "leaf": "RW.TGAGCCGGTTGTACAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 11,
+          "leaf": "LL.GCGCAACAGGTAGCTG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            10,
+            11
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 13,
+          "leaf": "M2.CCCAATCGTTGCGTTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            12,
+            13
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 15,
+          "children": [
+            9,
+            14
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 16,
+          "leaf": "LL.AAGTCTGTCCTAGTGA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 17,
+          "leaf": "RE.GAATGAAAGATGTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 18,
+          "leaf": "LL.ATTATCCAGTACGATA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 19,
+          "children": [
+            17,
+            18
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 20,
+          "children": [
+            16,
+            19
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 21,
+          "children": [
+            15,
+            20
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 22,
+          "children": [
+            8,
+            21
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg83_M_to_Liv": {
+    "clone_id": "m5k_lg83",
+    "primary_site": "LL",
+    "raw_cells": 39,
+    "contracted_clades": 14,
+    "L_star": 8,
+    "feature_tested": "M->Liv",
+    "status": "aliased",
+    "v0_without_feature": 8,
+    "v1_with_feature": 8,
+    "hierarchy": {
+      "cells": [
+        "LL.CAGCTAACAAGCGAGT-1",
+        "LL.CTCGAAACAAAGGTGC-1",
+        "Liv.CTTCTCTTCCCAAGTA-1",
+        "Liv.TGCTACCAGGTCATCT-1",
+        "M1.ACGGAGAAGAAAGTGG-1",
+        "M1.CAACCTCAGGCTCTTA-1",
+        "M1.CCCTCCTAGTAGGTGC-1",
+        "M1.TCTCATAGTATGGTTC-1",
+        "M1.TGCCCTAAGAATCTCC-1",
+        "M2.ACACTGAAGTGTTTGC-1",
+        "M2.ATCTGCCAGGGTGTGT-1",
+        "M2.CAACCTCAGTTTAGGA-1",
+        "RE.CTACATTTCACCCGAG-1",
+        "RW.CATCCACAGTGGAGAA-1"
+      ],
+      "clades": [
+        [
+          "LL.CAGCTAACAAGCGAGT-1",
+          "Liv.TGCTACCAGGTCATCT-1"
+        ],
+        [
+          "LL.CTCGAAACAAAGGTGC-1",
+          "M1.TCTCATAGTATGGTTC-1"
+        ],
+        [
+          "LL.CAGCTAACAAGCGAGT-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "M2.ATCTGCCAGGGTGTGT-1"
+        ],
+        [
+          "LL.CTCGAAACAAAGGTGC-1",
+          "M1.CCCTCCTAGTAGGTGC-1",
+          "M1.TCTCATAGTATGGTTC-1"
+        ],
+        [
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M1.CAACCTCAGGCTCTTA-1",
+          "RE.CTACATTTCACCCGAG-1"
+        ],
+        [
+          "LL.CAGCTAACAAGCGAGT-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "RW.CATCCACAGTGGAGAA-1"
+        ],
+        [
+          "LL.CTCGAAACAAAGGTGC-1",
+          "M1.CCCTCCTAGTAGGTGC-1",
+          "M1.TCTCATAGTATGGTTC-1",
+          "M2.ACACTGAAGTGTTTGC-1"
+        ],
+        [
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M1.CAACCTCAGGCTCTTA-1",
+          "M2.CAACCTCAGTTTAGGA-1",
+          "RE.CTACATTTCACCCGAG-1"
+        ],
+        [
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "M1.CAACCTCAGGCTCTTA-1",
+          "M1.TGCCCTAAGAATCTCC-1",
+          "M2.CAACCTCAGTTTAGGA-1",
+          "RE.CTACATTTCACCCGAG-1"
+        ],
+        [
+          "LL.CAGCTAACAAGCGAGT-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "M1.CAACCTCAGGCTCTTA-1",
+          "M1.TGCCCTAAGAATCTCC-1",
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "M2.CAACCTCAGTTTAGGA-1",
+          "RE.CTACATTTCACCCGAG-1",
+          "RW.CATCCACAGTGGAGAA-1"
+        ],
+        [
+          "LL.CAGCTAACAAGCGAGT-1",
+          "Liv.CTTCTCTTCCCAAGTA-1",
+          "Liv.TGCTACCAGGTCATCT-1",
+          "M1.ACGGAGAAGAAAGTGG-1",
+          "M1.CAACCTCAGGCTCTTA-1",
+          "M1.TGCCCTAAGAATCTCC-1",
+          "M2.ATCTGCCAGGGTGTGT-1",
+          "M2.CAACCTCAGTTTAGGA-1",
+          "RE.CTACATTTCACCCGAG-1",
+          "RW.CATCCACAGTGGAGAA-1"
+        ]
+      ],
+      "organ_labels": {
+        "LL.CAGCTAACAAGCGAGT-1": "LL",
+        "LL.CTCGAAACAAAGGTGC-1": "LL",
+        "Liv.CTTCTCTTCCCAAGTA-1": "Liv",
+        "Liv.TGCTACCAGGTCATCT-1": "Liv",
+        "M1.ACGGAGAAGAAAGTGG-1": "M",
+        "M1.CAACCTCAGGCTCTTA-1": "M",
+        "M1.CCCTCCTAGTAGGTGC-1": "M",
+        "M1.TCTCATAGTATGGTTC-1": "M",
+        "M1.TGCCCTAAGAATCTCC-1": "M",
+        "M2.ACACTGAAGTGTTTGC-1": "M",
+        "M2.ATCTGCCAGGGTGTGT-1": "M",
+        "M2.CAACCTCAGTTTAGGA-1": "M",
+        "RE.CTACATTTCACCCGAG-1": "RL",
+        "RW.CATCCACAGTGGAGAA-1": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without M->Liv (L*=8)",
+      "root": 26,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "M1.ACGGAGAAGAAAGTGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 1,
+          "leaf": "RW.CATCCACAGTGGAGAA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 2,
+          "leaf": "M2.ATCTGCCAGGGTGTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "Liv.TGCTACCAGGTCATCT-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 4,
+          "leaf": "LL.CAGCTAACAAGCGAGT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.TGCCCTAAGAATCTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "M2.CAACCTCAGTTTAGGA-1",
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "leaf": "M1.CAACCTCAGGCTCTTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "leaf": "RE.CTACATTTCACCCGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 12,
+          "leaf": "Liv.CTTCTCTTCCCAAGTA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 14,
+          "children": [
+            10,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "children": [
+            9,
+            14
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "children": [
+            8,
+            15
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 17,
+          "children": [
+            7,
+            16
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 18,
+          "children": [
+            0,
+            17
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "leaf": "M2.ACACTGAAGTGTTTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 20,
+          "leaf": "M1.CCCTCCTAGTAGGTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 21,
+          "leaf": "M1.TCTCATAGTATGGTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "leaf": "LL.CTCGAAACAAAGGTGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 23,
+          "children": [
+            21,
+            22
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 24,
+          "children": [
+            20,
+            23
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 25,
+          "children": [
+            19,
+            24
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 26,
+          "children": [
+            18,
+            25
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with M->Liv (L*=8)",
+      "root": 26,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "M1.ACGGAGAAGAAAGTGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 1,
+          "leaf": "RW.CATCCACAGTGGAGAA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 2,
+          "leaf": "M2.ATCTGCCAGGGTGTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "Liv.TGCTACCAGGTCATCT-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 4,
+          "leaf": "LL.CAGCTAACAAGCGAGT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.TGCCCTAAGAATCTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "M2.CAACCTCAGTTTAGGA-1",
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "leaf": "RE.CTACATTTCACCCGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 11,
+          "leaf": "M1.CAACCTCAGGCTCTTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "leaf": "Liv.CTTCTCTTCCCAAGTA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            10,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "children": [
+            9,
+            14
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "children": [
+            8,
+            15
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 17,
+          "children": [
+            7,
+            16
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 18,
+          "children": [
+            0,
+            17
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "leaf": "M2.ACACTGAAGTGTTTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 20,
+          "leaf": "M1.CCCTCCTAGTAGGTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 21,
+          "leaf": "M1.TCTCATAGTATGGTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "leaf": "LL.CTCGAAACAAAGGTGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 23,
+          "children": [
+            21,
+            22
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 24,
+          "children": [
+            20,
+            23
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 25,
+          "children": [
+            19,
+            24
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 26,
+          "children": [
+            18,
+            25
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg47_M_to_RL": {
+    "clone_id": "m5k_lg47",
+    "primary_site": "LL",
+    "raw_cells": 96,
+    "contracted_clades": 7,
+    "L_star": 5,
+    "feature_tested": "M->RL",
+    "status": "aliased",
+    "v0_without_feature": 5,
+    "v1_with_feature": 5,
+    "hierarchy": {
+      "cells": [
+        "M1.AACCATGCACTGTGTA-1",
+        "M1.CCACCTAAGTGAACAT-1",
+        "M1.TCCACACGTTAAAGAC-1",
+        "M2.CTAACTTAGAATCTCC-1",
+        "RE.AGCGGTCTCACGATGT-1",
+        "RE.ATCATGGAGAGAACAG-1",
+        "RW.AGTCTTTGTGGTACAG-1"
+      ],
+      "clades": [
+        [
+          "M1.CCACCTAAGTGAACAT-1",
+          "M1.TCCACACGTTAAAGAC-1",
+          "RW.AGTCTTTGTGGTACAG-1"
+        ],
+        [
+          "M1.CCACCTAAGTGAACAT-1",
+          "M1.TCCACACGTTAAAGAC-1",
+          "RE.AGCGGTCTCACGATGT-1",
+          "RW.AGTCTTTGTGGTACAG-1"
+        ],
+        [
+          "M1.CCACCTAAGTGAACAT-1",
+          "M1.TCCACACGTTAAAGAC-1",
+          "M2.CTAACTTAGAATCTCC-1",
+          "RE.AGCGGTCTCACGATGT-1",
+          "RW.AGTCTTTGTGGTACAG-1"
+        ]
+      ],
+      "organ_labels": {
+        "M1.AACCATGCACTGTGTA-1": "M",
+        "M1.CCACCTAAGTGAACAT-1": "M",
+        "M1.TCCACACGTTAAAGAC-1": "M",
+        "M2.CTAACTTAGAATCTCC-1": "M",
+        "RE.AGCGGTCTCACGATGT-1": "RL",
+        "RE.ATCATGGAGAGAACAG-1": "RL",
+        "RW.AGTCTTTGTGGTACAG-1": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without M->RL (L*=5)",
+      "root": 12,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.ATCATGGAGAGAACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "RE.AGCGGTCTCACGATGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 2,
+          "leaf": "RW.AGTCTTTGTGGTACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 3,
+          "leaf": "M1.TCCACACGTTAAAGAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 4,
+          "leaf": "M1.CCACCTAAGTGAACAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "children": [
+            2,
+            5
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 7,
+          "children": [
+            1,
+            6
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 8,
+          "leaf": "M2.CTAACTTAGAATCTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "children": [
+            7,
+            8
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "children": [
+            0,
+            9
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 11,
+          "leaf": "M1.AACCATGCACTGTGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "children": [
+            10,
+            11
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with M->RL (L*=5)",
+      "root": 12,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.ATCATGGAGAGAACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "M1.AACCATGCACTGTGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M2.CTAACTTAGAATCTCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "RE.AGCGGTCTCACGATGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 4,
+          "leaf": "RW.AGTCTTTGTGGTACAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 5,
+          "leaf": "M1.TCCACACGTTAAAGAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "M1.CCACCTAAGTGAACAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "children": [
+            5,
+            6
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "children": [
+            4,
+            7
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "children": [
+            3,
+            8
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "children": [
+            2,
+            9
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "children": [
+            1,
+            10
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "children": [
+            0,
+            11
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m100k_lg20_reseeding": {
+    "clone_id": "m100k_lg20",
+    "primary_site": "LL",
+    "raw_cells": 33,
+    "contracted_clades": 10,
+    "L_star": 5,
+    "feature_tested": "reseeding_primary",
+    "status": "aliased",
+    "v0_without_feature": 5,
+    "v1_with_feature": 5,
+    "hierarchy": {
+      "cells": [
+        "AAATGCCGTTGTCGCG-1",
+        "ATAAGAGCATCGGTTA-5",
+        "ATTCTACTCACAGTAC-1",
+        "CAACTAGTCGATCCCT-2",
+        "CCCAATCGTACTCAAC-2",
+        "CCCAATCGTGACGGTA-2",
+        "GTACTCCGTGACGCCT-2",
+        "TACAGTGGTCAGAAGC-1",
+        "TCATTACTCAACGAAA-2",
+        "TGGACGCGTTCGTGAT-1"
+      ],
+      "clades": [
+        [
+          "ATTCTACTCACAGTAC-1",
+          "GTACTCCGTGACGCCT-2"
+        ],
+        [
+          "AAATGCCGTTGTCGCG-1",
+          "CAACTAGTCGATCCCT-2",
+          "CCCAATCGTGACGGTA-2"
+        ],
+        [
+          "AAATGCCGTTGTCGCG-1",
+          "CAACTAGTCGATCCCT-2",
+          "CCCAATCGTACTCAAC-2",
+          "CCCAATCGTGACGGTA-2",
+          "TACAGTGGTCAGAAGC-1",
+          "TGGACGCGTTCGTGAT-1"
+        ],
+        [
+          "AAATGCCGTTGTCGCG-1",
+          "ATTCTACTCACAGTAC-1",
+          "CAACTAGTCGATCCCT-2",
+          "CCCAATCGTACTCAAC-2",
+          "CCCAATCGTGACGGTA-2",
+          "GTACTCCGTGACGCCT-2",
+          "TACAGTGGTCAGAAGC-1",
+          "TCATTACTCAACGAAA-2",
+          "TGGACGCGTTCGTGAT-1"
+        ]
+      ],
+      "organ_labels": {
+        "AAATGCCGTTGTCGCG-1": "LL",
+        "ATAAGAGCATCGGTTA-5": "SE",
+        "ATTCTACTCACAGTAC-1": "LL",
+        "CAACTAGTCGATCCCT-2": "MS",
+        "CCCAATCGTACTCAAC-2": "MS",
+        "CCCAATCGTGACGGTA-2": "MS",
+        "GTACTCCGTGACGCCT-2": "MS",
+        "TACAGTGGTCAGAAGC-1": "LL",
+        "TCATTACTCAACGAAA-2": "MS",
+        "TGGACGCGTTCGTGAT-1": "LL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without reseeding_primary (L*=5)",
+      "root": 18,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "ATAAGAGCATCGGTTA-5",
+          "organ": "SE"
+        },
+        {
+          "id": 1,
+          "leaf": "TCATTACTCAACGAAA-2",
+          "organ": "MS"
+        },
+        {
+          "id": 2,
+          "leaf": "CCCAATCGTACTCAAC-2",
+          "organ": "MS"
+        },
+        {
+          "id": 3,
+          "leaf": "TGGACGCGTTCGTGAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "leaf": "TACAGTGGTCAGAAGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 5,
+          "leaf": "CCCAATCGTGACGGTA-2",
+          "organ": "MS"
+        },
+        {
+          "id": 6,
+          "leaf": "CAACTAGTCGATCCCT-2",
+          "organ": "MS"
+        },
+        {
+          "id": 7,
+          "children": [
+            5,
+            6
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 8,
+          "leaf": "AAATGCCGTTGTCGCG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "children": [
+            7,
+            8
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 10,
+          "children": [
+            4,
+            9
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 11,
+          "children": [
+            3,
+            10
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 12,
+          "children": [
+            2,
+            11
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "leaf": "GTACTCCGTGACGCCT-2",
+          "organ": "MS"
+        },
+        {
+          "id": 14,
+          "leaf": "ATTCTACTCACAGTAC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            13,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            12,
+            15
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 17,
+          "children": [
+            1,
+            16
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 18,
+          "children": [
+            0,
+            17
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with reseeding_primary (L*=5)",
+      "root": 18,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "ATAAGAGCATCGGTTA-5",
+          "organ": "SE"
+        },
+        {
+          "id": 1,
+          "leaf": "TCATTACTCAACGAAA-2",
+          "organ": "MS"
+        },
+        {
+          "id": 2,
+          "leaf": "GTACTCCGTGACGCCT-2",
+          "organ": "MS"
+        },
+        {
+          "id": 3,
+          "leaf": "ATTCTACTCACAGTAC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 4,
+          "children": [
+            2,
+            3
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 5,
+          "children": [
+            1,
+            4
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 6,
+          "leaf": "CCCAATCGTACTCAAC-2",
+          "organ": "MS"
+        },
+        {
+          "id": 7,
+          "leaf": "TGGACGCGTTCGTGAT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 8,
+          "leaf": "TACAGTGGTCAGAAGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 9,
+          "leaf": "CCCAATCGTGACGGTA-2",
+          "organ": "MS"
+        },
+        {
+          "id": 10,
+          "leaf": "CAACTAGTCGATCCCT-2",
+          "organ": "MS"
+        },
+        {
+          "id": 11,
+          "children": [
+            9,
+            10
+          ],
+          "organ": "MS"
+        },
+        {
+          "id": 12,
+          "leaf": "AAATGCCGTTGTCGCG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 14,
+          "children": [
+            8,
+            13
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 15,
+          "children": [
+            7,
+            14
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 16,
+          "children": [
+            6,
+            15
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 17,
+          "children": [
+            5,
+            16
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 18,
+          "children": [
+            0,
+            17
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg19_reseeding_large": {
+    "clone_id": "m5k_lg19",
+    "primary_site": "LL",
+    "raw_cells": 323,
+    "contracted_clades": 43,
+    "L_star": 15,
+    "feature_tested": "reseeding_primary",
+    "status": "aliased",
+    "v0_without_feature": 15,
+    "v1_with_feature": 15,
+    "hierarchy": {
+      "cells": [
+        "LL.CACACAATCTTCGGTC-1",
+        "Liv.ACGATGTAGCTGCGAA-1",
+        "Liv.ACGGGCTAGAGCAATT-1",
+        "Liv.CCTTTCTGTCATATGC-1",
+        "Liv.GCGCCAAAGTACGCGA-1",
+        "Liv.GGTATTGAGAGGTACC-1",
+        "M1.AAAGCAACAGTCAGCC-1",
+        "M1.AAATGCCGTGCAGGTA-1",
+        "M1.AAGACCTGTGTTCTTT-1",
+        "M1.ACACCAACAAGCTGAG-1",
+        "M1.ACGCCGACAATCGAAA-1",
+        "M1.ACGTCAAAGTCTCCTC-1",
+        "M1.AGCATACGTCGAGTTT-1",
+        "M1.AGCTCTCTCGCAGGCT-1",
+        "M1.AGGTCCGCAAACGTGG-1",
+        "M1.AGTAGTCGTGGCCCTA-1",
+        "M1.AGTGGGATCATCTGCC-1",
+        "M1.CAAGTTGTCTGGGCCA-1",
+        "M1.CATATGGGTCCAGTTA-1",
+        "M1.CCGGTAGCACGGCTAC-1",
+        "M1.CCTAAAGTCAGGATCT-1",
+        "M1.GGATGTTTCAGAAATG-1",
+        "M1.GTCTCGTAGTGCGATG-1",
+        "M1.TCAGGTAAGCGCTTAT-1",
+        "M2.AACCGCGGTACCCAAT-1",
+        "M2.AACTCCCAGGCGATAC-1",
+        "M2.ACCGTAACACGTTGGC-1",
+        "M2.ACCTTTACATCGACGC-1",
+        "M2.ACGATACCATCTCCCA-1",
+        "M2.AGGCCGTAGTAGGTGC-1",
+        "M2.AGGGATGCAGGTGCCT-1",
+        "M2.CCTTACGTCACTGGGC-1",
+        "M2.CCTTCCCTCAGAGGTG-1",
+        "M2.GAACATCAGCACAGGT-1",
+        "RE.AAACGGGAGTAAGTAC-1",
+        "RE.ACGCAGCGTGAAAGAG-1",
+        "RE.ACTGTCCTCGGTTCGG-1",
+        "RE.AGACGTTTCAGCATGT-1",
+        "RE.CAAGTTGAGCTCCTTC-1",
+        "RE.CGGAGTCTCCACTGGG-1",
+        "RE.GACACGCGTTGGGACA-1",
+        "RW.GTAACTGCACAGATTC-1",
+        "RW.TGACGGCTCCACGTTC-1"
+      ],
+      "clades": [
+        [
+          "Liv.ACGATGTAGCTGCGAA-1",
+          "M1.AGTAGTCGTGGCCCTA-1"
+        ],
+        [
+          "Liv.CCTTTCTGTCATATGC-1",
+          "M1.CCTAAAGTCAGGATCT-1"
+        ],
+        [
+          "Liv.GCGCCAAAGTACGCGA-1",
+          "RE.CGGAGTCTCCACTGGG-1"
+        ],
+        [
+          "Liv.GGTATTGAGAGGTACC-1",
+          "M1.CATATGGGTCCAGTTA-1"
+        ],
+        [
+          "M1.AAATGCCGTGCAGGTA-1",
+          "RE.ACTGTCCTCGGTTCGG-1"
+        ],
+        [
+          "M1.AGCATACGTCGAGTTT-1",
+          "RE.AAACGGGAGTAAGTAC-1"
+        ],
+        [
+          "M1.GGATGTTTCAGAAATG-1",
+          "RE.ACGCAGCGTGAAAGAG-1"
+        ],
+        [
+          "M2.CCTTCCCTCAGAGGTG-1",
+          "RW.TGACGGCTCCACGTTC-1"
+        ],
+        [
+          "M1.AAATGCCGTGCAGGTA-1",
+          "M1.AAGACCTGTGTTCTTT-1",
+          "RE.ACTGTCCTCGGTTCGG-1"
+        ],
+        [
+          "M2.ACGATACCATCTCCCA-1",
+          "M2.CCTTCCCTCAGAGGTG-1",
+          "RW.TGACGGCTCCACGTTC-1"
+        ],
+        [
+          "Liv.GCGCCAAAGTACGCGA-1",
+          "M1.GGATGTTTCAGAAATG-1",
+          "RE.ACGCAGCGTGAAAGAG-1",
+          "RE.CGGAGTCTCCACTGGG-1"
+        ],
+        [
+          "M1.ACACCAACAAGCTGAG-1",
+          "M2.ACGATACCATCTCCCA-1",
+          "M2.CCTTCCCTCAGAGGTG-1",
+          "RW.TGACGGCTCCACGTTC-1"
+        ],
+        [
+          "M2.AACCGCGGTACCCAAT-1",
+          "M2.AGGCCGTAGTAGGTGC-1",
+          "M2.CCTTACGTCACTGGGC-1",
+          "RE.CAAGTTGAGCTCCTTC-1"
+        ],
+        [
+          "M1.ACACCAACAAGCTGAG-1",
+          "M2.ACCTTTACATCGACGC-1",
+          "M2.ACGATACCATCTCCCA-1",
+          "M2.CCTTCCCTCAGAGGTG-1",
+          "RW.TGACGGCTCCACGTTC-1"
+        ],
+        [
+          "M2.AACCGCGGTACCCAAT-1",
+          "M2.AGGCCGTAGTAGGTGC-1",
+          "M2.CCTTACGTCACTGGGC-1",
+          "RE.CAAGTTGAGCTCCTTC-1",
+          "RW.GTAACTGCACAGATTC-1"
+        ],
+        [
+          "Liv.ACGATGTAGCTGCGAA-1",
+          "M1.ACGCCGACAATCGAAA-1",
+          "M1.AGCTCTCTCGCAGGCT-1",
+          "M1.AGTAGTCGTGGCCCTA-1",
+          "M1.GTCTCGTAGTGCGATG-1",
+          "M2.AGGGATGCAGGTGCCT-1"
+        ],
+        [
+          "M1.AGGTCCGCAAACGTGG-1",
+          "M2.AACCGCGGTACCCAAT-1",
+          "M2.AGGCCGTAGTAGGTGC-1",
+          "M2.CCTTACGTCACTGGGC-1",
+          "RE.CAAGTTGAGCTCCTTC-1",
+          "RW.GTAACTGCACAGATTC-1"
+        ],
+        [
+          "LL.CACACAATCTTCGGTC-1",
+          "M1.ACACCAACAAGCTGAG-1",
+          "M1.TCAGGTAAGCGCTTAT-1",
+          "M2.ACCTTTACATCGACGC-1",
+          "M2.ACGATACCATCTCCCA-1",
+          "M2.CCTTCCCTCAGAGGTG-1",
+          "RW.TGACGGCTCCACGTTC-1"
+        ],
+        [
+          "Liv.GCGCCAAAGTACGCGA-1",
+          "M1.ACGTCAAAGTCTCCTC-1",
+          "M1.GGATGTTTCAGAAATG-1",
+          "M2.GAACATCAGCACAGGT-1",
+          "RE.ACGCAGCGTGAAAGAG-1",
+          "RE.CGGAGTCTCCACTGGG-1",
+          "RE.GACACGCGTTGGGACA-1"
+        ],
+        [
+          "Liv.GGTATTGAGAGGTACC-1",
+          "M1.AAATGCCGTGCAGGTA-1",
+          "M1.AAGACCTGTGTTCTTT-1",
+          "M1.AGCATACGTCGAGTTT-1",
+          "M1.CATATGGGTCCAGTTA-1",
+          "RE.AAACGGGAGTAAGTAC-1",
+          "RE.ACTGTCCTCGGTTCGG-1"
+        ],
+        [
+          "Liv.GCGCCAAAGTACGCGA-1",
+          "M1.ACGTCAAAGTCTCCTC-1",
+          "M1.AGGTCCGCAAACGTGG-1",
+          "M1.CCGGTAGCACGGCTAC-1",
+          "M1.GGATGTTTCAGAAATG-1",
+          "M2.AACCGCGGTACCCAAT-1",
+          "M2.AGGCCGTAGTAGGTGC-1",
+          "M2.CCTTACGTCACTGGGC-1",
+          "M2.GAACATCAGCACAGGT-1",
+          "RE.ACGCAGCGTGAAAGAG-1",
+          "RE.CAAGTTGAGCTCCTTC-1",
+          "RE.CGGAGTCTCCACTGGG-1",
+          "RE.GACACGCGTTGGGACA-1",
+          "RW.GTAACTGCACAGATTC-1"
+        ]
+      ],
+      "organ_labels": {
+        "LL.CACACAATCTTCGGTC-1": "LL",
+        "Liv.ACGATGTAGCTGCGAA-1": "Liv",
+        "Liv.ACGGGCTAGAGCAATT-1": "Liv",
+        "Liv.CCTTTCTGTCATATGC-1": "Liv",
+        "Liv.GCGCCAAAGTACGCGA-1": "Liv",
+        "Liv.GGTATTGAGAGGTACC-1": "Liv",
+        "M1.AAAGCAACAGTCAGCC-1": "M",
+        "M1.AAATGCCGTGCAGGTA-1": "M",
+        "M1.AAGACCTGTGTTCTTT-1": "M",
+        "M1.ACACCAACAAGCTGAG-1": "M",
+        "M1.ACGCCGACAATCGAAA-1": "M",
+        "M1.ACGTCAAAGTCTCCTC-1": "M",
+        "M1.AGCATACGTCGAGTTT-1": "M",
+        "M1.AGCTCTCTCGCAGGCT-1": "M",
+        "M1.AGGTCCGCAAACGTGG-1": "M",
+        "M1.AGTAGTCGTGGCCCTA-1": "M",
+        "M1.AGTGGGATCATCTGCC-1": "M",
+        "M1.CAAGTTGTCTGGGCCA-1": "M",
+        "M1.CATATGGGTCCAGTTA-1": "M",
+        "M1.CCGGTAGCACGGCTAC-1": "M",
+        "M1.CCTAAAGTCAGGATCT-1": "M",
+        "M1.GGATGTTTCAGAAATG-1": "M",
+        "M1.GTCTCGTAGTGCGATG-1": "M",
+        "M1.TCAGGTAAGCGCTTAT-1": "M",
+        "M2.AACCGCGGTACCCAAT-1": "M",
+        "M2.AACTCCCAGGCGATAC-1": "M",
+        "M2.ACCGTAACACGTTGGC-1": "M",
+        "M2.ACCTTTACATCGACGC-1": "M",
+        "M2.ACGATACCATCTCCCA-1": "M",
+        "M2.AGGCCGTAGTAGGTGC-1": "M",
+        "M2.AGGGATGCAGGTGCCT-1": "M",
+        "M2.CCTTACGTCACTGGGC-1": "M",
+        "M2.CCTTCCCTCAGAGGTG-1": "M",
+        "M2.GAACATCAGCACAGGT-1": "M",
+        "RE.AAACGGGAGTAAGTAC-1": "RL",
+        "RE.ACGCAGCGTGAAAGAG-1": "RL",
+        "RE.ACTGTCCTCGGTTCGG-1": "RL",
+        "RE.AGACGTTTCAGCATGT-1": "RL",
+        "RE.CAAGTTGAGCTCCTTC-1": "RL",
+        "RE.CGGAGTCTCCACTGGG-1": "RL",
+        "RE.GACACGCGTTGGGACA-1": "RL",
+        "RW.GTAACTGCACAGATTC-1": "RL",
+        "RW.TGACGGCTCCACGTTC-1": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without reseeding_primary (L*=15)",
+      "root": 84,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.AGACGTTTCAGCATGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "M1.CCGGTAGCACGGCTAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "RE.GACACGCGTTGGGACA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 3,
+          "leaf": "RE.CGGAGTCTCCACTGGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 4,
+          "leaf": "Liv.GCGCCAAAGTACGCGA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 5,
+          "children": [
+            3,
+            4
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 6,
+          "leaf": "RE.ACGCAGCGTGAAAGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 7,
+          "leaf": "M1.GGATGTTTCAGAAATG-1",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "children": [
+            6,
+            7
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 9,
+          "children": [
+            5,
+            8
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 10,
+          "children": [
+            2,
+            9
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 11,
+          "leaf": "M2.GAACATCAGCACAGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "leaf": "M1.ACGTCAAAGTCTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 13,
+          "children": [
+            11,
+            12
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            10,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "leaf": "M1.AGGTCCGCAAACGTGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "leaf": "RW.GTAACTGCACAGATTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 17,
+          "leaf": "RE.CAAGTTGAGCTCCTTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 18,
+          "leaf": "M2.CCTTACGTCACTGGGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "leaf": "M2.AGGCCGTAGTAGGTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 20,
+          "leaf": "M2.AACCGCGGTACCCAAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 21,
+          "children": [
+            19,
+            20
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "children": [
+            18,
+            21
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 23,
+          "children": [
+            17,
+            22
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 24,
+          "children": [
+            16,
+            23
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 25,
+          "children": [
+            15,
+            24
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 26,
+          "children": [
+            14,
+            25
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 27,
+          "children": [
+            1,
+            26
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 28,
+          "leaf": "M1.AGCTCTCTCGCAGGCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 29,
+          "leaf": "M1.GTCTCGTAGTGCGATG-1",
+          "organ": "M"
+        },
+        {
+          "id": 30,
+          "leaf": "M2.AGGGATGCAGGTGCCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 31,
+          "children": [
+            29,
+            30
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 32,
+          "children": [
+            28,
+            31
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 33,
+          "leaf": "M1.ACGCCGACAATCGAAA-1",
+          "organ": "M"
+        },
+        {
+          "id": 34,
+          "leaf": "M1.AGTAGTCGTGGCCCTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 35,
+          "leaf": "Liv.ACGATGTAGCTGCGAA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 36,
+          "children": [
+            34,
+            35
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 37,
+          "children": [
+            33,
+            36
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 38,
+          "children": [
+            32,
+            37
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 39,
+          "leaf": "M1.AAAGCAACAGTCAGCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 40,
+          "leaf": "M1.AGTGGGATCATCTGCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 41,
+          "leaf": "M1.CAAGTTGTCTGGGCCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 42,
+          "leaf": "M2.AACTCCCAGGCGATAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 43,
+          "leaf": "M2.ACCGTAACACGTTGGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 44,
+          "children": [
+            42,
+            43
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 45,
+          "children": [
+            41,
+            44
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 46,
+          "children": [
+            40,
+            45
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 47,
+          "children": [
+            39,
+            46
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 48,
+          "children": [
+            38,
+            47
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 49,
+          "children": [
+            27,
+            48
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 50,
+          "leaf": "M1.CATATGGGTCCAGTTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 51,
+          "leaf": "Liv.GGTATTGAGAGGTACC-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 52,
+          "children": [
+            50,
+            51
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 53,
+          "leaf": "M1.AAGACCTGTGTTCTTT-1",
+          "organ": "M"
+        },
+        {
+          "id": 54,
+          "leaf": "RE.ACTGTCCTCGGTTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 55,
+          "leaf": "M1.AAATGCCGTGCAGGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 56,
+          "children": [
+            54,
+            55
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 57,
+          "children": [
+            53,
+            56
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 58,
+          "leaf": "RE.AAACGGGAGTAAGTAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 59,
+          "leaf": "M1.AGCATACGTCGAGTTT-1",
+          "organ": "M"
+        },
+        {
+          "id": 60,
+          "children": [
+            58,
+            59
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 61,
+          "children": [
+            57,
+            60
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 62,
+          "children": [
+            52,
+            61
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 63,
+          "children": [
+            49,
+            62
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 64,
+          "leaf": "Liv.ACGGGCTAGAGCAATT-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 65,
+          "leaf": "M1.CCTAAAGTCAGGATCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 66,
+          "leaf": "Liv.CCTTTCTGTCATATGC-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 67,
+          "children": [
+            65,
+            66
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 68,
+          "children": [
+            64,
+            67
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 69,
+          "leaf": "M1.TCAGGTAAGCGCTTAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 70,
+          "leaf": "M2.ACCTTTACATCGACGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 71,
+          "leaf": "M1.ACACCAACAAGCTGAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 72,
+          "leaf": "M2.ACGATACCATCTCCCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 73,
+          "leaf": "RW.TGACGGCTCCACGTTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 74,
+          "leaf": "M2.CCTTCCCTCAGAGGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 75,
+          "children": [
+            73,
+            74
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 76,
+          "children": [
+            72,
+            75
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 77,
+          "children": [
+            71,
+            76
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 78,
+          "children": [
+            70,
+            77
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 79,
+          "children": [
+            69,
+            78
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 80,
+          "leaf": "LL.CACACAATCTTCGGTC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 81,
+          "children": [
+            79,
+            80
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 82,
+          "children": [
+            68,
+            81
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 83,
+          "children": [
+            63,
+            82
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 84,
+          "children": [
+            0,
+            83
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with reseeding_primary (L*=15)",
+      "root": 84,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.AGACGTTTCAGCATGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "M1.AGCTCTCTCGCAGGCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.GTCTCGTAGTGCGATG-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "M2.AGGGATGCAGGTGCCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 4,
+          "children": [
+            2,
+            3
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "children": [
+            1,
+            4
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "M1.ACGCCGACAATCGAAA-1",
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "leaf": "M1.AGTAGTCGTGGCCCTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "Liv.ACGATGTAGCTGCGAA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 9,
+          "children": [
+            7,
+            8
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "children": [
+            6,
+            9
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "children": [
+            5,
+            10
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "leaf": "M1.TCAGGTAAGCGCTTAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 13,
+          "leaf": "M2.ACCTTTACATCGACGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "leaf": "M1.ACACCAACAAGCTGAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "leaf": "M2.ACGATACCATCTCCCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "leaf": "RW.TGACGGCTCCACGTTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 17,
+          "leaf": "M2.CCTTCCCTCAGAGGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 18,
+          "children": [
+            16,
+            17
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "children": [
+            15,
+            18
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 20,
+          "children": [
+            14,
+            19
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 21,
+          "children": [
+            13,
+            20
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "leaf": "LL.CACACAATCTTCGGTC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 23,
+          "children": [
+            21,
+            22
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 24,
+          "children": [
+            12,
+            23
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 25,
+          "leaf": "M1.AAAGCAACAGTCAGCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 26,
+          "leaf": "M1.AGTGGGATCATCTGCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 27,
+          "leaf": "M1.CAAGTTGTCTGGGCCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 28,
+          "leaf": "M2.AACTCCCAGGCGATAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 29,
+          "leaf": "M2.ACCGTAACACGTTGGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 30,
+          "children": [
+            28,
+            29
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 31,
+          "children": [
+            27,
+            30
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 32,
+          "children": [
+            26,
+            31
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 33,
+          "children": [
+            25,
+            32
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 34,
+          "children": [
+            24,
+            33
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 35,
+          "children": [
+            11,
+            34
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 36,
+          "leaf": "M1.CCGGTAGCACGGCTAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 37,
+          "leaf": "RE.GACACGCGTTGGGACA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 38,
+          "leaf": "RE.CGGAGTCTCCACTGGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 39,
+          "leaf": "Liv.GCGCCAAAGTACGCGA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 40,
+          "children": [
+            38,
+            39
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 41,
+          "leaf": "RE.ACGCAGCGTGAAAGAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 42,
+          "leaf": "M1.GGATGTTTCAGAAATG-1",
+          "organ": "M"
+        },
+        {
+          "id": 43,
+          "children": [
+            41,
+            42
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 44,
+          "children": [
+            40,
+            43
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 45,
+          "children": [
+            37,
+            44
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 46,
+          "leaf": "M2.GAACATCAGCACAGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 47,
+          "leaf": "M1.ACGTCAAAGTCTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 48,
+          "children": [
+            46,
+            47
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 49,
+          "children": [
+            45,
+            48
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 50,
+          "leaf": "M1.AGGTCCGCAAACGTGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 51,
+          "leaf": "RW.GTAACTGCACAGATTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 52,
+          "leaf": "RE.CAAGTTGAGCTCCTTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 53,
+          "leaf": "M2.CCTTACGTCACTGGGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 54,
+          "leaf": "M2.AGGCCGTAGTAGGTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 55,
+          "leaf": "M2.AACCGCGGTACCCAAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 56,
+          "children": [
+            54,
+            55
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 57,
+          "children": [
+            53,
+            56
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 58,
+          "children": [
+            52,
+            57
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 59,
+          "children": [
+            51,
+            58
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 60,
+          "children": [
+            50,
+            59
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 61,
+          "children": [
+            49,
+            60
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 62,
+          "children": [
+            36,
+            61
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 63,
+          "leaf": "M1.CATATGGGTCCAGTTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 64,
+          "leaf": "Liv.GGTATTGAGAGGTACC-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 65,
+          "children": [
+            63,
+            64
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 66,
+          "leaf": "M1.AAGACCTGTGTTCTTT-1",
+          "organ": "M"
+        },
+        {
+          "id": 67,
+          "leaf": "RE.ACTGTCCTCGGTTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 68,
+          "leaf": "M1.AAATGCCGTGCAGGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 69,
+          "children": [
+            67,
+            68
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 70,
+          "children": [
+            66,
+            69
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 71,
+          "leaf": "RE.AAACGGGAGTAAGTAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 72,
+          "leaf": "M1.AGCATACGTCGAGTTT-1",
+          "organ": "M"
+        },
+        {
+          "id": 73,
+          "children": [
+            71,
+            72
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 74,
+          "children": [
+            70,
+            73
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 75,
+          "children": [
+            65,
+            74
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 76,
+          "children": [
+            62,
+            75
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 77,
+          "children": [
+            35,
+            76
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 78,
+          "leaf": "Liv.ACGGGCTAGAGCAATT-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 79,
+          "leaf": "M1.CCTAAAGTCAGGATCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 80,
+          "leaf": "Liv.CCTTTCTGTCATATGC-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 81,
+          "children": [
+            79,
+            80
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 82,
+          "children": [
+            78,
+            81
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 83,
+          "children": [
+            77,
+            82
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 84,
+          "children": [
+            0,
+            83
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  },
+  "m5k_lg12_LL_to_Liv_large": {
+    "clone_id": "m5k_lg12",
+    "primary_site": "LL",
+    "raw_cells": 510,
+    "contracted_clades": 116,
+    "L_star": 38,
+    "feature_tested": "LL->Liv",
+    "status": "aliased",
+    "v0_without_feature": 38,
+    "v1_with_feature": 38,
+    "hierarchy": {
+      "cells": [
+        "LL.AACTGGTTCCGCAAGC-1",
+        "LL.AGCGTATGTTATGTGC-1",
+        "LL.CCTACCAAGGTCATCT-1",
+        "LL.CTGAAGTTCGGAGCAA-1",
+        "LL.GTACTTTCAATGGAGC-1",
+        "LL.GTTCTCGTCGGTTCGG-1",
+        "LL.TACACGACAGCAGTTT-1",
+        "Liv.AAACGGGCATGGTAGG-1",
+        "Liv.ACGCCGACAGGGCATA-1",
+        "Liv.AGTGAGGAGTACGATA-1",
+        "Liv.GGGTCTGAGTTCCACA-1",
+        "M1.AAAGATGGTACGCACC-1",
+        "M1.AAAGCAAGTGGGTCAA-1",
+        "M1.AACCATGAGACAATAC-1",
+        "M1.AACCGCGGTCATATGC-1",
+        "M1.AAGACCTTCAGTGCAT-1",
+        "M1.AAGCCGCTCATGCAAC-1",
+        "M1.AAGGAGCGTCTCCCTA-1",
+        "M1.AAGGTTCGTCGAATCT-1",
+        "M1.ACCCACTCACAGCGTC-1",
+        "M1.ACGGCCAAGGTGACCA-1",
+        "M1.ACGGCCAGTCAACTGT-1",
+        "M1.ACGGGCTCAACACCCG-1",
+        "M1.ACTTACTAGCTAGTTC-1",
+        "M1.AGACGTTTCCATTCTA-1",
+        "M1.AGATCTGAGGCTCAGA-1",
+        "M1.AGCCTAAAGTGGTCCC-1",
+        "M1.AGCGTCGAGTGGAGTC-1",
+        "M1.AGCTCCTGTACCGCTG-1",
+        "M1.AGCTCTCTCTATGTGG-1",
+        "M1.ATAAGAGTCATAACCG-1",
+        "M1.ATCACGACAATCCGAT-1",
+        "M1.ATCCGAAAGCCATCGC-1",
+        "M1.ATCTACTTCTAGCACA-1",
+        "M1.ATGTGTGCAATTGCTG-1",
+        "M1.ATTACTCTCTGGCGTG-1",
+        "M1.ATTGGTGCATGTCCTC-1",
+        "M1.CAACCAAAGTTTGCGT-1",
+        "M1.CAAGATCCATGCTAGT-1",
+        "M1.CACATAGAGGTGCACA-1",
+        "M1.CAGAATCTCTGTCAAG-1",
+        "M1.CAGCTGGGTGGTAACG-1",
+        "M1.CATATGGCATGGTAGG-1",
+        "M1.CATCAAGGTAAGAGAG-1",
+        "M1.CATTATCCACCGCTAG-1",
+        "M1.CCTACACGTAGAGTGC-1",
+        "M1.CGATGTAAGTCGTTTG-1",
+        "M1.CGTGTCTGTGACCAAG-1",
+        "M1.CGTTGGGAGAATGTGT-1",
+        "M1.CTAAGACTCAGGCCCA-1",
+        "M1.CTCAGAATCCTTGGTC-1",
+        "M1.CTCGGAGGTATGAATG-1",
+        "M1.GAAGCAGAGTGTGGCA-1",
+        "M1.GACAGAGTCAACACAC-1",
+        "M1.GACCAATAGCGTAATA-1",
+        "M1.GACGGCTGTTGGAGGT-1",
+        "M1.GCTCCTACATAAAGGT-1",
+        "M1.GTATTCTCACTTAACG-1",
+        "M1.GTTAAGCAGGCATGGT-1",
+        "M1.TAAGCGTCAGCTGCAC-1",
+        "M1.TACACGACAATGTAAG-1",
+        "M1.TATTACCTCCTAAGTG-1",
+        "M1.TCGAGGCTCGGGAGTA-1",
+        "M1.TGCCCTATCATCGGAT-1",
+        "M1.TGGTTAGCAAGTCTGT-1",
+        "M1.TGTGGTAGTTGTGGAG-1",
+        "M1.TTCGAAGGTGGCGAAT-1",
+        "M1.TTCGGTCTCTACCTGC-1",
+        "M1.TTCTCCTGTCATATGC-1",
+        "M2.AACACGTCAATGTAAG-1",
+        "M2.AACTCTTCATTGTGCA-1",
+        "M2.ACCGTAAGTTCCACTC-1",
+        "M2.AGCGTCGCATATGAGA-1",
+        "M2.AGTCTTTTCACTGGGC-1",
+        "M2.ATTCTACCATGGGAAC-1",
+        "M2.CCGTGGAGTGATAAAC-1",
+        "M2.CGTCTACGTACAAGTA-1",
+        "M2.CTGAAGTCATGCAATC-1",
+        "M2.GGAACTTGTTTGTTTC-1",
+        "M2.GTAACTGTCTTGCCGT-1",
+        "M2.GTACTTTAGTCACGCC-1",
+        "M2.TACGGATCAAGGTGTG-1",
+        "M2.TGACAACCACGCGAAA-1",
+        "M2.TGATTTCAGCTCCCAG-1",
+        "M2.TGCCAAAAGAGCTGGT-1",
+        "M2.TGCCAAAAGATATACG-1",
+        "RE.AAAGATGTCAGGTTCA-1",
+        "RE.AAGACCTAGTGGACGT-1",
+        "RE.ACACCAACATGTCTCC-1",
+        "RE.ACAGCCGTCTTGAGGT-1",
+        "RE.ACGCCGACACGCTTTC-1",
+        "RE.ACGGCCAGTTAAGTAG-1",
+        "RE.AGTGTCAGTGTTTGTG-1",
+        "RE.ATCATCTAGAAGGGTA-1",
+        "RE.CATCGAAAGACCACGA-1",
+        "RE.CCGTACTCACTGTTAG-1",
+        "RE.CCTTCGAGTGTGACCC-1",
+        "RE.CGAGAAGCATGGGAAC-1",
+        "RE.CGAGCCATCCAATGGT-1",
+        "RE.CGATCGGAGTGACTCT-1",
+        "RE.CGATGTATCGTACGGC-1",
+        "RE.CGCCAAGAGTCGTACT-1",
+        "RE.CTACGTCGTGTATGGG-1",
+        "RE.CTGTTTAGTATTAGCC-1",
+        "RE.CTTAACTAGATGTGGC-1",
+        "RE.GATCTAGAGATGTAAC-1",
+        "RE.GCGACCATCCGAACGC-1",
+        "RE.GGCGACTGTCGAGTTT-1",
+        "RE.GTGCAGCGTACCAGTT-1",
+        "RW.ACTGAGTTCTAGCACA-1",
+        "RW.CCAGCGACACTGTCGG-1",
+        "RW.GCGCCAATCTCGCTTG-1",
+        "RW.GGACGTCAGTGGGTTG-1",
+        "RW.GTGTTAGAGCTATGCT-1",
+        "RW.TGCCCTAGTCCTCTTG-1",
+        "RW.TGGTTCCGTATGAAAC-1"
+      ],
+      "clades": [
+        [
+          "LL.AACTGGTTCCGCAAGC-1",
+          "RE.GCGACCATCCGAACGC-1"
+        ],
+        [
+          "LL.AGCGTATGTTATGTGC-1",
+          "Liv.AAACGGGCATGGTAGG-1"
+        ],
+        [
+          "LL.CCTACCAAGGTCATCT-1",
+          "M1.GAAGCAGAGTGTGGCA-1"
+        ],
+        [
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "M2.AGCGTCGCATATGAGA-1"
+        ],
+        [
+          "LL.GTACTTTCAATGGAGC-1",
+          "M2.TGCCAAAAGATATACG-1"
+        ],
+        [
+          "LL.TACACGACAGCAGTTT-1",
+          "RW.GTGTTAGAGCTATGCT-1"
+        ],
+        [
+          "Liv.ACGCCGACAGGGCATA-1",
+          "RE.CGCCAAGAGTCGTACT-1"
+        ],
+        [
+          "Liv.AGTGAGGAGTACGATA-1",
+          "M1.GTTAAGCAGGCATGGT-1"
+        ],
+        [
+          "Liv.GGGTCTGAGTTCCACA-1",
+          "RW.TGCCCTAGTCCTCTTG-1"
+        ],
+        [
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "RE.ACAGCCGTCTTGAGGT-1"
+        ],
+        [
+          "M1.ACTTACTAGCTAGTTC-1",
+          "RE.GTGCAGCGTACCAGTT-1"
+        ],
+        [
+          "M1.AGCTCCTGTACCGCTG-1",
+          "RE.AAGACCTAGTGGACGT-1"
+        ],
+        [
+          "M1.AGCTCTCTCTATGTGG-1",
+          "RE.ACGCCGACACGCTTTC-1"
+        ],
+        [
+          "M1.ATTACTCTCTGGCGTG-1",
+          "RW.GGACGTCAGTGGGTTG-1"
+        ],
+        [
+          "M1.CAACCAAAGTTTGCGT-1",
+          "RW.CCAGCGACACTGTCGG-1"
+        ],
+        [
+          "M1.CTAAGACTCAGGCCCA-1",
+          "RW.TGGTTCCGTATGAAAC-1"
+        ],
+        [
+          "M1.TCGAGGCTCGGGAGTA-1",
+          "RE.CCTTCGAGTGTGACCC-1"
+        ],
+        [
+          "M2.AACACGTCAATGTAAG-1",
+          "RE.GGCGACTGTCGAGTTT-1"
+        ],
+        [
+          "M2.CCGTGGAGTGATAAAC-1",
+          "RE.CATCGAAAGACCACGA-1"
+        ],
+        [
+          "M2.CTGAAGTCATGCAATC-1",
+          "RE.ATCATCTAGAAGGGTA-1"
+        ],
+        [
+          "M2.GGAACTTGTTTGTTTC-1",
+          "RE.GATCTAGAGATGTAAC-1"
+        ],
+        [
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.CTGTTTAGTATTAGCC-1"
+        ],
+        [
+          "LL.AGCGTATGTTATGTGC-1",
+          "Liv.AAACGGGCATGGTAGG-1",
+          "M1.ATAAGAGTCATAACCG-1"
+        ],
+        [
+          "LL.CCTACCAAGGTCATCT-1",
+          "M1.AAAGATGGTACGCACC-1",
+          "M1.GAAGCAGAGTGTGGCA-1"
+        ],
+        [
+          "LL.GTACTTTCAATGGAGC-1",
+          "M2.TGCCAAAAGATATACG-1",
+          "RE.CGAGAAGCATGGGAAC-1"
+        ],
+        [
+          "LL.TACACGACAGCAGTTT-1",
+          "M1.CATATGGCATGGTAGG-1",
+          "RW.GTGTTAGAGCTATGCT-1"
+        ],
+        [
+          "Liv.ACGCCGACAGGGCATA-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1"
+        ],
+        [
+          "Liv.GGGTCTGAGTTCCACA-1",
+          "M1.TGCCCTATCATCGGAT-1",
+          "RW.TGCCCTAGTCCTCTTG-1"
+        ],
+        [
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "M1.AGCTCTCTCTATGTGG-1",
+          "M1.ATCCGAAAGCCATCGC-1",
+          "RE.ACGCCGACACGCTTTC-1"
+        ],
+        [
+          "M1.ATTACTCTCTGGCGTG-1",
+          "M1.CAAGATCCATGCTAGT-1",
+          "RW.GGACGTCAGTGGGTTG-1"
+        ],
+        [
+          "M1.CGTTGGGAGAATGTGT-1",
+          "M1.CTAAGACTCAGGCCCA-1",
+          "RW.TGGTTCCGTATGAAAC-1"
+        ],
+        [
+          "M1.GACAGAGTCAACACAC-1",
+          "M2.CCGTGGAGTGATAAAC-1",
+          "RE.CATCGAAAGACCACGA-1"
+        ],
+        [
+          "M1.GACGGCTGTTGGAGGT-1",
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.CTGTTTAGTATTAGCC-1"
+        ],
+        [
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "RE.ATCATCTAGAAGGGTA-1"
+        ],
+        [
+          "LL.GTACTTTCAATGGAGC-1",
+          "M2.AACTCTTCATTGTGCA-1",
+          "M2.TGCCAAAAGATATACG-1",
+          "RE.CGAGAAGCATGGGAAC-1"
+        ],
+        [
+          "LL.TACACGACAGCAGTTT-1",
+          "M1.CATATGGCATGGTAGG-1",
+          "M2.TGATTTCAGCTCCCAG-1",
+          "RW.GTGTTAGAGCTATGCT-1"
+        ],
+        [
+          "Liv.AGTGAGGAGTACGATA-1",
+          "M1.CAGAATCTCTGTCAAG-1",
+          "M1.GTTAAGCAGGCATGGT-1",
+          "M1.TACACGACAATGTAAG-1"
+        ],
+        [
+          "M1.AGATCTGAGGCTCAGA-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CTACGTCGTGTATGGG-1"
+        ],
+        [
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "RE.ACGGCCAGTTAAGTAG-1"
+        ],
+        [
+          "M1.AGCTCTCTCTATGTGG-1",
+          "M1.ATCCGAAAGCCATCGC-1",
+          "M2.GTACTTTAGTCACGCC-1",
+          "RE.ACGCCGACACGCTTTC-1"
+        ],
+        [
+          "M1.ATTACTCTCTGGCGTG-1",
+          "M1.CAAGATCCATGCTAGT-1",
+          "RW.ACTGAGTTCTAGCACA-1",
+          "RW.GGACGTCAGTGGGTTG-1"
+        ],
+        [
+          "M1.CACATAGAGGTGCACA-1",
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "RE.ATCATCTAGAAGGGTA-1"
+        ],
+        [
+          "M1.GACAGAGTCAACACAC-1",
+          "M1.TTCTCCTGTCATATGC-1",
+          "M2.CCGTGGAGTGATAAAC-1",
+          "RE.CATCGAAAGACCACGA-1"
+        ],
+        [
+          "M1.AGACGTTTCCATTCTA-1",
+          "M1.AGATCTGAGGCTCAGA-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CTACGTCGTGTATGGG-1"
+        ],
+        [
+          "LL.GTACTTTCAATGGAGC-1",
+          "M1.AAGACCTTCAGTGCAT-1",
+          "M1.ATCTACTTCTAGCACA-1",
+          "M2.AACTCTTCATTGTGCA-1",
+          "M2.TGCCAAAAGATATACG-1",
+          "RE.CGAGAAGCATGGGAAC-1"
+        ],
+        [
+          "LL.GTTCTCGTCGGTTCGG-1",
+          "M1.CGTTGGGAGAATGTGT-1",
+          "M1.CTAAGACTCAGGCCCA-1",
+          "M1.TTCGAAGGTGGCGAAT-1",
+          "M2.TGACAACCACGCGAAA-1",
+          "RW.TGGTTCCGTATGAAAC-1"
+        ],
+        [
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "M1.CCTACACGTAGAGTGC-1",
+          "M1.TAAGCGTCAGCTGCAC-1",
+          "M1.TATTACCTCCTAAGTG-1",
+          "M1.TGGTTAGCAAGTCTGT-1",
+          "RE.ACAGCCGTCTTGAGGT-1"
+        ],
+        [
+          "M1.AGACGTTTCCATTCTA-1",
+          "M1.AGATCTGAGGCTCAGA-1",
+          "M1.GTATTCTCACTTAACG-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CTACGTCGTGTATGGG-1"
+        ],
+        [
+          "M1.GACGGCTGTTGGAGGT-1",
+          "M1.TGTGGTAGTTGTGGAG-1",
+          "M2.GGAACTTGTTTGTTTC-1",
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.CTGTTTAGTATTAGCC-1",
+          "RE.GATCTAGAGATGTAAC-1"
+        ],
+        [
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1"
+        ],
+        [
+          "M1.AACCATGAGACAATAC-1",
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "M1.CCTACACGTAGAGTGC-1",
+          "M1.TAAGCGTCAGCTGCAC-1",
+          "M1.TATTACCTCCTAAGTG-1",
+          "M1.TGGTTAGCAAGTCTGT-1",
+          "RE.ACAGCCGTCTTGAGGT-1"
+        ],
+        [
+          "M1.CAACCAAAGTTTGCGT-1",
+          "M1.CATCAAGGTAAGAGAG-1",
+          "M1.CGATGTAAGTCGTTTG-1",
+          "M1.GACCAATAGCGTAATA-1",
+          "M2.ATTCTACCATGGGAAC-1",
+          "RE.CGAGCCATCCAATGGT-1",
+          "RW.CCAGCGACACTGTCGG-1"
+        ],
+        [
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.AGCTCCTGTACCGCTG-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.AGCGTCGCATATGAGA-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.AAGACCTAGTGGACGT-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "M2.TACGGATCAAGGTGTG-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1"
+        ],
+        [
+          "M1.ATTACTCTCTGGCGTG-1",
+          "M1.CAAGATCCATGCTAGT-1",
+          "M1.GACAGAGTCAACACAC-1",
+          "M1.TTCTCCTGTCATATGC-1",
+          "M2.CCGTGGAGTGATAAAC-1",
+          "RE.CATCGAAAGACCACGA-1",
+          "RW.ACTGAGTTCTAGCACA-1",
+          "RW.GGACGTCAGTGGGTTG-1"
+        ],
+        [
+          "M1.CAGCTGGGTGGTAACG-1",
+          "M1.GACGGCTGTTGGAGGT-1",
+          "M1.GCTCCTACATAAAGGT-1",
+          "M1.TGTGGTAGTTGTGGAG-1",
+          "M2.GGAACTTGTTTGTTTC-1",
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.CTGTTTAGTATTAGCC-1",
+          "RE.GATCTAGAGATGTAAC-1"
+        ],
+        [
+          "M1.CAGCTGGGTGGTAACG-1",
+          "M1.CGTGTCTGTGACCAAG-1",
+          "M1.GACGGCTGTTGGAGGT-1",
+          "M1.GCTCCTACATAAAGGT-1",
+          "M1.TGTGGTAGTTGTGGAG-1",
+          "M2.GGAACTTGTTTGTTTC-1",
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.CTGTTTAGTATTAGCC-1",
+          "RE.GATCTAGAGATGTAAC-1"
+        ],
+        [
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M2.ACCGTAAGTTCCACTC-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "M2.TACGGATCAAGGTGTG-1",
+          "RE.ACACCAACATGTCTCC-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1"
+        ],
+        [
+          "M1.AAAGCAAGTGGGTCAA-1",
+          "M1.ACCCACTCACAGCGTC-1",
+          "M1.ATTACTCTCTGGCGTG-1",
+          "M1.CAAGATCCATGCTAGT-1",
+          "M1.GACAGAGTCAACACAC-1",
+          "M1.TCGAGGCTCGGGAGTA-1",
+          "M1.TTCTCCTGTCATATGC-1",
+          "M2.CCGTGGAGTGATAAAC-1",
+          "RE.CATCGAAAGACCACGA-1",
+          "RE.CCTTCGAGTGTGACCC-1",
+          "RW.ACTGAGTTCTAGCACA-1",
+          "RW.GGACGTCAGTGGGTTG-1"
+        ],
+        [
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.ACGGGCTCAACACCCG-1",
+          "M1.ACTTACTAGCTAGTTC-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M2.ACCGTAAGTTCCACTC-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "M2.TACGGATCAAGGTGTG-1",
+          "RE.ACACCAACATGTCTCC-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1",
+          "RE.GTGCAGCGTACCAGTT-1"
+        ],
+        [
+          "LL.AACTGGTTCCGCAAGC-1",
+          "M1.AACCATGAGACAATAC-1",
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "M1.AGACGTTTCCATTCTA-1",
+          "M1.AGATCTGAGGCTCAGA-1",
+          "M1.CCTACACGTAGAGTGC-1",
+          "M1.GTATTCTCACTTAACG-1",
+          "M1.TAAGCGTCAGCTGCAC-1",
+          "M1.TATTACCTCCTAAGTG-1",
+          "M1.TGGTTAGCAAGTCTGT-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.ACAGCCGTCTTGAGGT-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CTACGTCGTGTATGGG-1",
+          "RE.GCGACCATCCGAACGC-1"
+        ],
+        [
+          "LL.CCTACCAAGGTCATCT-1",
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "M1.AAAGATGGTACGCACC-1",
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.AGCTCCTGTACCGCTG-1",
+          "M1.CACATAGAGGTGCACA-1",
+          "M1.GAAGCAGAGTGTGGCA-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.AGCGTCGCATATGAGA-1",
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.AAGACCTAGTGGACGT-1",
+          "RE.ATCATCTAGAAGGGTA-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "LL.CCTACCAAGGTCATCT-1",
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "M1.AAAGATGGTACGCACC-1",
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.AGCTCCTGTACCGCTG-1",
+          "M1.ATCACGACAATCCGAT-1",
+          "M1.CACATAGAGGTGCACA-1",
+          "M1.GAAGCAGAGTGTGGCA-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.AGCGTCGCATATGAGA-1",
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.AAGACCTAGTGGACGT-1",
+          "RE.ATCATCTAGAAGGGTA-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "LL.GTTCTCGTCGGTTCGG-1",
+          "LL.TACACGACAGCAGTTT-1",
+          "Liv.GGGTCTGAGTTCCACA-1",
+          "M1.CATATGGCATGGTAGG-1",
+          "M1.CGTTGGGAGAATGTGT-1",
+          "M1.CTAAGACTCAGGCCCA-1",
+          "M1.CTCGGAGGTATGAATG-1",
+          "M1.TGCCCTATCATCGGAT-1",
+          "M1.TTCGAAGGTGGCGAAT-1",
+          "M2.TGACAACCACGCGAAA-1",
+          "M2.TGATTTCAGCTCCCAG-1",
+          "RE.CTTAACTAGATGTGGC-1",
+          "RW.GCGCCAATCTCGCTTG-1",
+          "RW.GTGTTAGAGCTATGCT-1",
+          "RW.TGCCCTAGTCCTCTTG-1",
+          "RW.TGGTTCCGTATGAAAC-1"
+        ],
+        [
+          "LL.CCTACCAAGGTCATCT-1",
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "M1.AAAGATGGTACGCACC-1",
+          "M1.AAGGTTCGTCGAATCT-1",
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.AGCTCCTGTACCGCTG-1",
+          "M1.ATCACGACAATCCGAT-1",
+          "M1.CACATAGAGGTGCACA-1",
+          "M1.GAAGCAGAGTGTGGCA-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.AGCGTCGCATATGAGA-1",
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "RE.AAGACCTAGTGGACGT-1",
+          "RE.ATCATCTAGAAGGGTA-1",
+          "RE.CCGTACTCACTGTTAG-1"
+        ],
+        [
+          "LL.AGCGTATGTTATGTGC-1",
+          "LL.GTTCTCGTCGGTTCGG-1",
+          "LL.TACACGACAGCAGTTT-1",
+          "Liv.AAACGGGCATGGTAGG-1",
+          "Liv.GGGTCTGAGTTCCACA-1",
+          "M1.ACGGCCAGTCAACTGT-1",
+          "M1.ATAAGAGTCATAACCG-1",
+          "M1.CATATGGCATGGTAGG-1",
+          "M1.CGTTGGGAGAATGTGT-1",
+          "M1.CTAAGACTCAGGCCCA-1",
+          "M1.CTCGGAGGTATGAATG-1",
+          "M1.TGCCCTATCATCGGAT-1",
+          "M1.TTCGAAGGTGGCGAAT-1",
+          "M2.TGACAACCACGCGAAA-1",
+          "M2.TGATTTCAGCTCCCAG-1",
+          "RE.CTTAACTAGATGTGGC-1",
+          "RW.GCGCCAATCTCGCTTG-1",
+          "RW.GTGTTAGAGCTATGCT-1",
+          "RW.TGCCCTAGTCCTCTTG-1",
+          "RW.TGGTTCCGTATGAAAC-1"
+        ],
+        [
+          "LL.CCTACCAAGGTCATCT-1",
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "M1.AAAGATGGTACGCACC-1",
+          "M1.AAGGTTCGTCGAATCT-1",
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.AGCTCCTGTACCGCTG-1",
+          "M1.ATCACGACAATCCGAT-1",
+          "M1.CACATAGAGGTGCACA-1",
+          "M1.CAGCTGGGTGGTAACG-1",
+          "M1.CGTGTCTGTGACCAAG-1",
+          "M1.GAAGCAGAGTGTGGCA-1",
+          "M1.GACGGCTGTTGGAGGT-1",
+          "M1.GCTCCTACATAAAGGT-1",
+          "M1.TGTGGTAGTTGTGGAG-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.AGCGTCGCATATGAGA-1",
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "M2.GGAACTTGTTTGTTTC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.AAGACCTAGTGGACGT-1",
+          "RE.ATCATCTAGAAGGGTA-1",
+          "RE.CCGTACTCACTGTTAG-1",
+          "RE.CTGTTTAGTATTAGCC-1",
+          "RE.GATCTAGAGATGTAAC-1"
+        ],
+        [
+          "LL.AACTGGTTCCGCAAGC-1",
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.AACCATGAGACAATAC-1",
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "M1.ACGGGCTCAACACCCG-1",
+          "M1.ACTTACTAGCTAGTTC-1",
+          "M1.AGACGTTTCCATTCTA-1",
+          "M1.AGATCTGAGGCTCAGA-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.ATGTGTGCAATTGCTG-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M1.CCTACACGTAGAGTGC-1",
+          "M1.CTCAGAATCCTTGGTC-1",
+          "M1.GTATTCTCACTTAACG-1",
+          "M1.TAAGCGTCAGCTGCAC-1",
+          "M1.TATTACCTCCTAAGTG-1",
+          "M1.TGGTTAGCAAGTCTGT-1",
+          "M2.ACCGTAAGTTCCACTC-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "M2.TACGGATCAAGGTGTG-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.ACACCAACATGTCTCC-1",
+          "RE.ACAGCCGTCTTGAGGT-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1",
+          "RE.CTACGTCGTGTATGGG-1",
+          "RE.GCGACCATCCGAACGC-1",
+          "RE.GTGCAGCGTACCAGTT-1"
+        ],
+        [
+          "LL.AACTGGTTCCGCAAGC-1",
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.AACCATGAGACAATAC-1",
+          "M1.AACCGCGGTCATATGC-1",
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "M1.ACGGGCTCAACACCCG-1",
+          "M1.ACTTACTAGCTAGTTC-1",
+          "M1.AGACGTTTCCATTCTA-1",
+          "M1.AGATCTGAGGCTCAGA-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.ATGTGTGCAATTGCTG-1",
+          "M1.ATTGGTGCATGTCCTC-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M1.CCTACACGTAGAGTGC-1",
+          "M1.CTCAGAATCCTTGGTC-1",
+          "M1.GTATTCTCACTTAACG-1",
+          "M1.TAAGCGTCAGCTGCAC-1",
+          "M1.TATTACCTCCTAAGTG-1",
+          "M1.TGGTTAGCAAGTCTGT-1",
+          "M2.ACCGTAAGTTCCACTC-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "M2.TACGGATCAAGGTGTG-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.ACACCAACATGTCTCC-1",
+          "RE.ACAGCCGTCTTGAGGT-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1",
+          "RE.CTACGTCGTGTATGGG-1",
+          "RE.GCGACCATCCGAACGC-1",
+          "RE.GTGCAGCGTACCAGTT-1"
+        ],
+        [
+          "LL.AGCGTATGTTATGTGC-1",
+          "LL.GTACTTTCAATGGAGC-1",
+          "LL.GTTCTCGTCGGTTCGG-1",
+          "LL.TACACGACAGCAGTTT-1",
+          "Liv.AAACGGGCATGGTAGG-1",
+          "Liv.GGGTCTGAGTTCCACA-1",
+          "M1.AAAGCAAGTGGGTCAA-1",
+          "M1.AAGACCTTCAGTGCAT-1",
+          "M1.ACCCACTCACAGCGTC-1",
+          "M1.ACGGCCAGTCAACTGT-1",
+          "M1.ATAAGAGTCATAACCG-1",
+          "M1.ATCTACTTCTAGCACA-1",
+          "M1.ATTACTCTCTGGCGTG-1",
+          "M1.CAAGATCCATGCTAGT-1",
+          "M1.CATATGGCATGGTAGG-1",
+          "M1.CGTTGGGAGAATGTGT-1",
+          "M1.CTAAGACTCAGGCCCA-1",
+          "M1.CTCGGAGGTATGAATG-1",
+          "M1.GACAGAGTCAACACAC-1",
+          "M1.TCGAGGCTCGGGAGTA-1",
+          "M1.TGCCCTATCATCGGAT-1",
+          "M1.TTCGAAGGTGGCGAAT-1",
+          "M1.TTCTCCTGTCATATGC-1",
+          "M2.AACTCTTCATTGTGCA-1",
+          "M2.CCGTGGAGTGATAAAC-1",
+          "M2.TGACAACCACGCGAAA-1",
+          "M2.TGATTTCAGCTCCCAG-1",
+          "M2.TGCCAAAAGATATACG-1",
+          "RE.CATCGAAAGACCACGA-1",
+          "RE.CCTTCGAGTGTGACCC-1",
+          "RE.CGAGAAGCATGGGAAC-1",
+          "RE.CTTAACTAGATGTGGC-1",
+          "RW.ACTGAGTTCTAGCACA-1",
+          "RW.GCGCCAATCTCGCTTG-1",
+          "RW.GGACGTCAGTGGGTTG-1",
+          "RW.GTGTTAGAGCTATGCT-1",
+          "RW.TGCCCTAGTCCTCTTG-1",
+          "RW.TGGTTCCGTATGAAAC-1"
+        ],
+        [
+          "LL.AACTGGTTCCGCAAGC-1",
+          "LL.CCTACCAAGGTCATCT-1",
+          "LL.CTGAAGTTCGGAGCAA-1",
+          "Liv.ACGCCGACAGGGCATA-1",
+          "M1.AAAGATGGTACGCACC-1",
+          "M1.AACCATGAGACAATAC-1",
+          "M1.AACCGCGGTCATATGC-1",
+          "M1.AAGGAGCGTCTCCCTA-1",
+          "M1.AAGGTTCGTCGAATCT-1",
+          "M1.ACGGGCTCAACACCCG-1",
+          "M1.ACTTACTAGCTAGTTC-1",
+          "M1.AGACGTTTCCATTCTA-1",
+          "M1.AGATCTGAGGCTCAGA-1",
+          "M1.AGCCTAAAGTGGTCCC-1",
+          "M1.AGCGTCGAGTGGAGTC-1",
+          "M1.AGCTCCTGTACCGCTG-1",
+          "M1.ATCACGACAATCCGAT-1",
+          "M1.ATGTGTGCAATTGCTG-1",
+          "M1.ATTGGTGCATGTCCTC-1",
+          "M1.CACATAGAGGTGCACA-1",
+          "M1.CAGCTGGGTGGTAACG-1",
+          "M1.CATTATCCACCGCTAG-1",
+          "M1.CCTACACGTAGAGTGC-1",
+          "M1.CGTGTCTGTGACCAAG-1",
+          "M1.CTCAGAATCCTTGGTC-1",
+          "M1.GAAGCAGAGTGTGGCA-1",
+          "M1.GACGGCTGTTGGAGGT-1",
+          "M1.GCTCCTACATAAAGGT-1",
+          "M1.GTATTCTCACTTAACG-1",
+          "M1.TAAGCGTCAGCTGCAC-1",
+          "M1.TATTACCTCCTAAGTG-1",
+          "M1.TGGTTAGCAAGTCTGT-1",
+          "M1.TGTGGTAGTTGTGGAG-1",
+          "M1.TTCGGTCTCTACCTGC-1",
+          "M2.ACCGTAAGTTCCACTC-1",
+          "M2.AGCGTCGCATATGAGA-1",
+          "M2.AGTCTTTTCACTGGGC-1",
+          "M2.CGTCTACGTACAAGTA-1",
+          "M2.CTGAAGTCATGCAATC-1",
+          "M2.GGAACTTGTTTGTTTC-1",
+          "M2.GTAACTGTCTTGCCGT-1",
+          "M2.TACGGATCAAGGTGTG-1",
+          "M2.TGCCAAAAGAGCTGGT-1",
+          "RE.AAAGATGTCAGGTTCA-1",
+          "RE.AAGACCTAGTGGACGT-1",
+          "RE.ACACCAACATGTCTCC-1",
+          "RE.ACAGCCGTCTTGAGGT-1",
+          "RE.ACGGCCAGTTAAGTAG-1",
+          "RE.ATCATCTAGAAGGGTA-1",
+          "RE.CCGTACTCACTGTTAG-1",
+          "RE.CGATCGGAGTGACTCT-1",
+          "RE.CGATGTATCGTACGGC-1",
+          "RE.CGCCAAGAGTCGTACT-1",
+          "RE.CTACGTCGTGTATGGG-1",
+          "RE.CTGTTTAGTATTAGCC-1",
+          "RE.GATCTAGAGATGTAAC-1",
+          "RE.GCGACCATCCGAACGC-1",
+          "RE.GTGCAGCGTACCAGTT-1"
+        ]
+      ],
+      "organ_labels": {
+        "LL.AACTGGTTCCGCAAGC-1": "LL",
+        "LL.AGCGTATGTTATGTGC-1": "LL",
+        "LL.CCTACCAAGGTCATCT-1": "LL",
+        "LL.CTGAAGTTCGGAGCAA-1": "LL",
+        "LL.GTACTTTCAATGGAGC-1": "LL",
+        "LL.GTTCTCGTCGGTTCGG-1": "LL",
+        "LL.TACACGACAGCAGTTT-1": "LL",
+        "Liv.AAACGGGCATGGTAGG-1": "Liv",
+        "Liv.ACGCCGACAGGGCATA-1": "Liv",
+        "Liv.AGTGAGGAGTACGATA-1": "Liv",
+        "Liv.GGGTCTGAGTTCCACA-1": "Liv",
+        "M1.AAAGATGGTACGCACC-1": "M",
+        "M1.AAAGCAAGTGGGTCAA-1": "M",
+        "M1.AACCATGAGACAATAC-1": "M",
+        "M1.AACCGCGGTCATATGC-1": "M",
+        "M1.AAGACCTTCAGTGCAT-1": "M",
+        "M1.AAGCCGCTCATGCAAC-1": "M",
+        "M1.AAGGAGCGTCTCCCTA-1": "M",
+        "M1.AAGGTTCGTCGAATCT-1": "M",
+        "M1.ACCCACTCACAGCGTC-1": "M",
+        "M1.ACGGCCAAGGTGACCA-1": "M",
+        "M1.ACGGCCAGTCAACTGT-1": "M",
+        "M1.ACGGGCTCAACACCCG-1": "M",
+        "M1.ACTTACTAGCTAGTTC-1": "M",
+        "M1.AGACGTTTCCATTCTA-1": "M",
+        "M1.AGATCTGAGGCTCAGA-1": "M",
+        "M1.AGCCTAAAGTGGTCCC-1": "M",
+        "M1.AGCGTCGAGTGGAGTC-1": "M",
+        "M1.AGCTCCTGTACCGCTG-1": "M",
+        "M1.AGCTCTCTCTATGTGG-1": "M",
+        "M1.ATAAGAGTCATAACCG-1": "M",
+        "M1.ATCACGACAATCCGAT-1": "M",
+        "M1.ATCCGAAAGCCATCGC-1": "M",
+        "M1.ATCTACTTCTAGCACA-1": "M",
+        "M1.ATGTGTGCAATTGCTG-1": "M",
+        "M1.ATTACTCTCTGGCGTG-1": "M",
+        "M1.ATTGGTGCATGTCCTC-1": "M",
+        "M1.CAACCAAAGTTTGCGT-1": "M",
+        "M1.CAAGATCCATGCTAGT-1": "M",
+        "M1.CACATAGAGGTGCACA-1": "M",
+        "M1.CAGAATCTCTGTCAAG-1": "M",
+        "M1.CAGCTGGGTGGTAACG-1": "M",
+        "M1.CATATGGCATGGTAGG-1": "M",
+        "M1.CATCAAGGTAAGAGAG-1": "M",
+        "M1.CATTATCCACCGCTAG-1": "M",
+        "M1.CCTACACGTAGAGTGC-1": "M",
+        "M1.CGATGTAAGTCGTTTG-1": "M",
+        "M1.CGTGTCTGTGACCAAG-1": "M",
+        "M1.CGTTGGGAGAATGTGT-1": "M",
+        "M1.CTAAGACTCAGGCCCA-1": "M",
+        "M1.CTCAGAATCCTTGGTC-1": "M",
+        "M1.CTCGGAGGTATGAATG-1": "M",
+        "M1.GAAGCAGAGTGTGGCA-1": "M",
+        "M1.GACAGAGTCAACACAC-1": "M",
+        "M1.GACCAATAGCGTAATA-1": "M",
+        "M1.GACGGCTGTTGGAGGT-1": "M",
+        "M1.GCTCCTACATAAAGGT-1": "M",
+        "M1.GTATTCTCACTTAACG-1": "M",
+        "M1.GTTAAGCAGGCATGGT-1": "M",
+        "M1.TAAGCGTCAGCTGCAC-1": "M",
+        "M1.TACACGACAATGTAAG-1": "M",
+        "M1.TATTACCTCCTAAGTG-1": "M",
+        "M1.TCGAGGCTCGGGAGTA-1": "M",
+        "M1.TGCCCTATCATCGGAT-1": "M",
+        "M1.TGGTTAGCAAGTCTGT-1": "M",
+        "M1.TGTGGTAGTTGTGGAG-1": "M",
+        "M1.TTCGAAGGTGGCGAAT-1": "M",
+        "M1.TTCGGTCTCTACCTGC-1": "M",
+        "M1.TTCTCCTGTCATATGC-1": "M",
+        "M2.AACACGTCAATGTAAG-1": "M",
+        "M2.AACTCTTCATTGTGCA-1": "M",
+        "M2.ACCGTAAGTTCCACTC-1": "M",
+        "M2.AGCGTCGCATATGAGA-1": "M",
+        "M2.AGTCTTTTCACTGGGC-1": "M",
+        "M2.ATTCTACCATGGGAAC-1": "M",
+        "M2.CCGTGGAGTGATAAAC-1": "M",
+        "M2.CGTCTACGTACAAGTA-1": "M",
+        "M2.CTGAAGTCATGCAATC-1": "M",
+        "M2.GGAACTTGTTTGTTTC-1": "M",
+        "M2.GTAACTGTCTTGCCGT-1": "M",
+        "M2.GTACTTTAGTCACGCC-1": "M",
+        "M2.TACGGATCAAGGTGTG-1": "M",
+        "M2.TGACAACCACGCGAAA-1": "M",
+        "M2.TGATTTCAGCTCCCAG-1": "M",
+        "M2.TGCCAAAAGAGCTGGT-1": "M",
+        "M2.TGCCAAAAGATATACG-1": "M",
+        "RE.AAAGATGTCAGGTTCA-1": "RL",
+        "RE.AAGACCTAGTGGACGT-1": "RL",
+        "RE.ACACCAACATGTCTCC-1": "RL",
+        "RE.ACAGCCGTCTTGAGGT-1": "RL",
+        "RE.ACGCCGACACGCTTTC-1": "RL",
+        "RE.ACGGCCAGTTAAGTAG-1": "RL",
+        "RE.AGTGTCAGTGTTTGTG-1": "RL",
+        "RE.ATCATCTAGAAGGGTA-1": "RL",
+        "RE.CATCGAAAGACCACGA-1": "RL",
+        "RE.CCGTACTCACTGTTAG-1": "RL",
+        "RE.CCTTCGAGTGTGACCC-1": "RL",
+        "RE.CGAGAAGCATGGGAAC-1": "RL",
+        "RE.CGAGCCATCCAATGGT-1": "RL",
+        "RE.CGATCGGAGTGACTCT-1": "RL",
+        "RE.CGATGTATCGTACGGC-1": "RL",
+        "RE.CGCCAAGAGTCGTACT-1": "RL",
+        "RE.CTACGTCGTGTATGGG-1": "RL",
+        "RE.CTGTTTAGTATTAGCC-1": "RL",
+        "RE.CTTAACTAGATGTGGC-1": "RL",
+        "RE.GATCTAGAGATGTAAC-1": "RL",
+        "RE.GCGACCATCCGAACGC-1": "RL",
+        "RE.GGCGACTGTCGAGTTT-1": "RL",
+        "RE.GTGCAGCGTACCAGTT-1": "RL",
+        "RW.ACTGAGTTCTAGCACA-1": "RL",
+        "RW.CCAGCGACACTGTCGG-1": "RL",
+        "RW.GCGCCAATCTCGCTTG-1": "RL",
+        "RW.GGACGTCAGTGGGTTG-1": "RL",
+        "RW.GTGTTAGAGCTATGCT-1": "RL",
+        "RW.TGCCCTAGTCCTCTTG-1": "RL",
+        "RW.TGGTTCCGTATGAAAC-1": "RL"
+      }
+    },
+    "history_without": {
+      "label": "History A: without LL->Liv (L*=38)",
+      "root": 230,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.AGTGTCAGTGTTTGTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "M1.ACGGCCAAGGTGACCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.AAGCCGCTCATGCAAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "M1.ATTGGTGCATGTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 4,
+          "leaf": "M1.AACCGCGGTCATATGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "leaf": "M1.CTCAGAATCCTTGGTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "M1.ATGTGTGCAATTGCTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "leaf": "M1.AACCATGAGACAATAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.TGGTTAGCAAGTCTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "M1.TATTACCTCCTAAGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "leaf": "M1.TAAGCGTCAGCTGCAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "leaf": "M1.CCTACACGTAGAGTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "leaf": "RE.ACAGCCGTCTTGAGGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 13,
+          "leaf": "M1.AAGGAGCGTCTCCCTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            12,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "children": [
+            11,
+            14
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "children": [
+            10,
+            15
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 17,
+          "children": [
+            9,
+            16
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 18,
+          "children": [
+            8,
+            17
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "children": [
+            7,
+            18
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 20,
+          "leaf": "M1.GTATTCTCACTTAACG-1",
+          "organ": "M"
+        },
+        {
+          "id": 21,
+          "leaf": "M1.AGACGTTTCCATTCTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "leaf": "RE.CTACGTCGTGTATGGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 23,
+          "leaf": "RE.CGATCGGAGTGACTCT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 24,
+          "leaf": "RE.AAAGATGTCAGGTTCA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 25,
+          "children": [
+            23,
+            24
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 26,
+          "children": [
+            22,
+            25
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 27,
+          "leaf": "M1.AGATCTGAGGCTCAGA-1",
+          "organ": "M"
+        },
+        {
+          "id": 28,
+          "children": [
+            26,
+            27
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 29,
+          "children": [
+            21,
+            28
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 30,
+          "children": [
+            20,
+            29
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 31,
+          "leaf": "RE.GCGACCATCCGAACGC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 32,
+          "leaf": "LL.AACTGGTTCCGCAAGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 33,
+          "children": [
+            31,
+            32
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 34,
+          "children": [
+            30,
+            33
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 35,
+          "children": [
+            19,
+            34
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 36,
+          "leaf": "M1.ACGGGCTCAACACCCG-1",
+          "organ": "M"
+        },
+        {
+          "id": 37,
+          "leaf": "RE.ACACCAACATGTCTCC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 38,
+          "leaf": "M2.ACCGTAAGTTCCACTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 39,
+          "leaf": "M2.TACGGATCAAGGTGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 40,
+          "leaf": "RE.CGATGTATCGTACGGC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 41,
+          "leaf": "RE.CGCCAAGAGTCGTACT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 42,
+          "leaf": "Liv.ACGCCGACAGGGCATA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 43,
+          "children": [
+            41,
+            42
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 44,
+          "children": [
+            40,
+            43
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 45,
+          "leaf": "RE.ACGGCCAGTTAAGTAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 46,
+          "leaf": "M2.CGTCTACGTACAAGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 47,
+          "leaf": "M1.CATTATCCACCGCTAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 48,
+          "leaf": "M1.AGCGTCGAGTGGAGTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 49,
+          "children": [
+            47,
+            48
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 50,
+          "children": [
+            46,
+            49
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 51,
+          "children": [
+            45,
+            50
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 52,
+          "children": [
+            44,
+            51
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 53,
+          "children": [
+            39,
+            52
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 54,
+          "children": [
+            38,
+            53
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 55,
+          "children": [
+            37,
+            54
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 56,
+          "leaf": "RE.GTGCAGCGTACCAGTT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 57,
+          "leaf": "M1.ACTTACTAGCTAGTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 58,
+          "children": [
+            56,
+            57
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 59,
+          "children": [
+            55,
+            58
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 60,
+          "children": [
+            36,
+            59
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 61,
+          "children": [
+            35,
+            60
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 62,
+          "children": [
+            6,
+            61
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 63,
+          "children": [
+            5,
+            62
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 64,
+          "children": [
+            4,
+            63
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 65,
+          "children": [
+            3,
+            64
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 66,
+          "leaf": "M1.AAGGTTCGTCGAATCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 67,
+          "leaf": "M1.ATCACGACAATCCGAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 68,
+          "leaf": "M1.AAAGATGGTACGCACC-1",
+          "organ": "M"
+        },
+        {
+          "id": 69,
+          "leaf": "M1.GAAGCAGAGTGTGGCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 70,
+          "leaf": "LL.CCTACCAAGGTCATCT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 71,
+          "children": [
+            69,
+            70
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 72,
+          "children": [
+            68,
+            71
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 73,
+          "leaf": "M2.AGCGTCGCATATGAGA-1",
+          "organ": "M"
+        },
+        {
+          "id": 74,
+          "leaf": "LL.CTGAAGTTCGGAGCAA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 75,
+          "children": [
+            73,
+            74
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 76,
+          "leaf": "M1.TTCGGTCTCTACCTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 77,
+          "leaf": "M1.AGCCTAAAGTGGTCCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 78,
+          "leaf": "RE.CCGTACTCACTGTTAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 79,
+          "leaf": "M2.GTAACTGTCTTGCCGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 80,
+          "children": [
+            78,
+            79
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 81,
+          "children": [
+            77,
+            80
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 82,
+          "children": [
+            76,
+            81
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 83,
+          "leaf": "RE.AAGACCTAGTGGACGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 84,
+          "leaf": "M1.AGCTCCTGTACCGCTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 85,
+          "children": [
+            83,
+            84
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 86,
+          "children": [
+            82,
+            85
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 87,
+          "children": [
+            75,
+            86
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 88,
+          "leaf": "M1.CACATAGAGGTGCACA-1",
+          "organ": "M"
+        },
+        {
+          "id": 89,
+          "leaf": "M2.AGTCTTTTCACTGGGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 90,
+          "leaf": "RE.ATCATCTAGAAGGGTA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 91,
+          "leaf": "M2.CTGAAGTCATGCAATC-1",
+          "organ": "M"
+        },
+        {
+          "id": 92,
+          "children": [
+            90,
+            91
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 93,
+          "children": [
+            89,
+            92
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 94,
+          "children": [
+            88,
+            93
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 95,
+          "children": [
+            87,
+            94
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 96,
+          "children": [
+            72,
+            95
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 97,
+          "children": [
+            67,
+            96
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 98,
+          "children": [
+            66,
+            97
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 99,
+          "leaf": "M1.CGTGTCTGTGACCAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 100,
+          "leaf": "M1.GCTCCTACATAAAGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 101,
+          "leaf": "M1.CAGCTGGGTGGTAACG-1",
+          "organ": "M"
+        },
+        {
+          "id": 102,
+          "leaf": "M1.TGTGGTAGTTGTGGAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 103,
+          "leaf": "M1.GACGGCTGTTGGAGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 104,
+          "leaf": "RE.CTGTTTAGTATTAGCC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 105,
+          "leaf": "M2.TGCCAAAAGAGCTGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 106,
+          "children": [
+            104,
+            105
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 107,
+          "children": [
+            103,
+            106
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 108,
+          "leaf": "RE.GATCTAGAGATGTAAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 109,
+          "leaf": "M2.GGAACTTGTTTGTTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 110,
+          "children": [
+            108,
+            109
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 111,
+          "children": [
+            107,
+            110
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 112,
+          "children": [
+            102,
+            111
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 113,
+          "children": [
+            101,
+            112
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 114,
+          "children": [
+            100,
+            113
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 115,
+          "children": [
+            99,
+            114
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 116,
+          "children": [
+            98,
+            115
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 117,
+          "children": [
+            65,
+            116
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 118,
+          "leaf": "M1.ACGGCCAGTCAACTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 119,
+          "leaf": "M1.ATAAGAGTCATAACCG-1",
+          "organ": "M"
+        },
+        {
+          "id": 120,
+          "leaf": "Liv.AAACGGGCATGGTAGG-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 121,
+          "leaf": "LL.AGCGTATGTTATGTGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 122,
+          "children": [
+            120,
+            121
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 123,
+          "children": [
+            119,
+            122
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 124,
+          "leaf": "RW.GCGCCAATCTCGCTTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 125,
+          "leaf": "RE.CTTAACTAGATGTGGC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 126,
+          "children": [
+            124,
+            125
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 127,
+          "leaf": "M1.CTCGGAGGTATGAATG-1",
+          "organ": "M"
+        },
+        {
+          "id": 128,
+          "leaf": "M2.TGACAACCACGCGAAA-1",
+          "organ": "M"
+        },
+        {
+          "id": 129,
+          "leaf": "M1.TTCGAAGGTGGCGAAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 130,
+          "leaf": "M1.CGTTGGGAGAATGTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 131,
+          "leaf": "RW.TGGTTCCGTATGAAAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 132,
+          "leaf": "M1.CTAAGACTCAGGCCCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 133,
+          "children": [
+            131,
+            132
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 134,
+          "children": [
+            130,
+            133
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 135,
+          "leaf": "LL.GTTCTCGTCGGTTCGG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 136,
+          "children": [
+            134,
+            135
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 137,
+          "children": [
+            129,
+            136
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 138,
+          "children": [
+            128,
+            137
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 139,
+          "leaf": "M2.TGATTTCAGCTCCCAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 140,
+          "leaf": "M1.CATATGGCATGGTAGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 141,
+          "leaf": "RW.GTGTTAGAGCTATGCT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 142,
+          "leaf": "LL.TACACGACAGCAGTTT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 143,
+          "children": [
+            141,
+            142
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 144,
+          "children": [
+            140,
+            143
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 145,
+          "children": [
+            139,
+            144
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 146,
+          "leaf": "M1.TGCCCTATCATCGGAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 147,
+          "leaf": "RW.TGCCCTAGTCCTCTTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 148,
+          "leaf": "Liv.GGGTCTGAGTTCCACA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 149,
+          "children": [
+            147,
+            148
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 150,
+          "children": [
+            146,
+            149
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 151,
+          "children": [
+            145,
+            150
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 152,
+          "children": [
+            138,
+            151
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 153,
+          "children": [
+            127,
+            152
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 154,
+          "children": [
+            126,
+            153
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 155,
+          "children": [
+            123,
+            154
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 156,
+          "children": [
+            118,
+            155
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 157,
+          "leaf": "M1.ATCTACTTCTAGCACA-1",
+          "organ": "M"
+        },
+        {
+          "id": 158,
+          "leaf": "M1.AAGACCTTCAGTGCAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 159,
+          "leaf": "M2.AACTCTTCATTGTGCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 160,
+          "leaf": "RE.CGAGAAGCATGGGAAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 161,
+          "leaf": "M2.TGCCAAAAGATATACG-1",
+          "organ": "M"
+        },
+        {
+          "id": 162,
+          "leaf": "LL.GTACTTTCAATGGAGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 163,
+          "children": [
+            161,
+            162
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 164,
+          "children": [
+            160,
+            163
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 165,
+          "children": [
+            159,
+            164
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 166,
+          "children": [
+            158,
+            165
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 167,
+          "children": [
+            157,
+            166
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 168,
+          "leaf": "M1.ACCCACTCACAGCGTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 169,
+          "leaf": "M1.AAAGCAAGTGGGTCAA-1",
+          "organ": "M"
+        },
+        {
+          "id": 170,
+          "leaf": "RW.ACTGAGTTCTAGCACA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 171,
+          "leaf": "M1.CAAGATCCATGCTAGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 172,
+          "leaf": "RW.GGACGTCAGTGGGTTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 173,
+          "leaf": "M1.ATTACTCTCTGGCGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 174,
+          "children": [
+            172,
+            173
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 175,
+          "children": [
+            171,
+            174
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 176,
+          "children": [
+            170,
+            175
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 177,
+          "leaf": "M1.TTCTCCTGTCATATGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 178,
+          "leaf": "M1.GACAGAGTCAACACAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 179,
+          "leaf": "RE.CATCGAAAGACCACGA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 180,
+          "leaf": "M2.CCGTGGAGTGATAAAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 181,
+          "children": [
+            179,
+            180
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 182,
+          "children": [
+            178,
+            181
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 183,
+          "children": [
+            177,
+            182
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 184,
+          "children": [
+            176,
+            183
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 185,
+          "leaf": "RE.CCTTCGAGTGTGACCC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 186,
+          "leaf": "M1.TCGAGGCTCGGGAGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 187,
+          "children": [
+            185,
+            186
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 188,
+          "children": [
+            184,
+            187
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 189,
+          "children": [
+            169,
+            188
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 190,
+          "children": [
+            168,
+            189
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 191,
+          "children": [
+            167,
+            190
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 192,
+          "children": [
+            156,
+            191
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 193,
+          "leaf": "M1.TACACGACAATGTAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 194,
+          "leaf": "M1.CAGAATCTCTGTCAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 195,
+          "leaf": "M1.GTTAAGCAGGCATGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 196,
+          "leaf": "Liv.AGTGAGGAGTACGATA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 197,
+          "children": [
+            195,
+            196
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 198,
+          "children": [
+            194,
+            197
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 199,
+          "children": [
+            193,
+            198
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 200,
+          "leaf": "M2.GTACTTTAGTCACGCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 201,
+          "leaf": "M1.ATCCGAAAGCCATCGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 202,
+          "leaf": "RE.ACGCCGACACGCTTTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 203,
+          "leaf": "M1.AGCTCTCTCTATGTGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 204,
+          "children": [
+            202,
+            203
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 205,
+          "children": [
+            201,
+            204
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 206,
+          "children": [
+            200,
+            205
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 207,
+          "leaf": "RE.CGAGCCATCCAATGGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 208,
+          "leaf": "M2.ATTCTACCATGGGAAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 209,
+          "leaf": "M1.GACCAATAGCGTAATA-1",
+          "organ": "M"
+        },
+        {
+          "id": 210,
+          "leaf": "M1.CGATGTAAGTCGTTTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 211,
+          "leaf": "M1.CATCAAGGTAAGAGAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 212,
+          "leaf": "RW.CCAGCGACACTGTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 213,
+          "leaf": "M1.CAACCAAAGTTTGCGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 214,
+          "children": [
+            212,
+            213
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 215,
+          "children": [
+            211,
+            214
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 216,
+          "children": [
+            210,
+            215
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 217,
+          "children": [
+            209,
+            216
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 218,
+          "children": [
+            208,
+            217
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 219,
+          "children": [
+            207,
+            218
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 220,
+          "leaf": "RE.GGCGACTGTCGAGTTT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 221,
+          "leaf": "M2.AACACGTCAATGTAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 222,
+          "children": [
+            220,
+            221
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 223,
+          "children": [
+            219,
+            222
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 224,
+          "children": [
+            206,
+            223
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 225,
+          "children": [
+            199,
+            224
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 226,
+          "children": [
+            192,
+            225
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 227,
+          "children": [
+            117,
+            226
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 228,
+          "children": [
+            2,
+            227
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 229,
+          "children": [
+            1,
+            228
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 230,
+          "children": [
+            0,
+            229
+          ],
+          "organ": "LL"
+        }
+      ]
+    },
+    "history_with": {
+      "label": "History B: with LL->Liv (L*=38)",
+      "root": 230,
+      "nodes": [
+        {
+          "id": 0,
+          "leaf": "RE.AGTGTCAGTGTTTGTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 1,
+          "leaf": "M1.ACGGCCAAGGTGACCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 2,
+          "leaf": "M1.AAGCCGCTCATGCAAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 3,
+          "leaf": "M1.ATTGGTGCATGTCCTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 4,
+          "leaf": "M1.AACCGCGGTCATATGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 5,
+          "leaf": "M1.CTCAGAATCCTTGGTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 6,
+          "leaf": "M1.ATGTGTGCAATTGCTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 7,
+          "leaf": "M1.AACCATGAGACAATAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 8,
+          "leaf": "M1.TGGTTAGCAAGTCTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 9,
+          "leaf": "M1.TATTACCTCCTAAGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 10,
+          "leaf": "M1.TAAGCGTCAGCTGCAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 11,
+          "leaf": "M1.CCTACACGTAGAGTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 12,
+          "leaf": "RE.ACAGCCGTCTTGAGGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 13,
+          "leaf": "M1.AAGGAGCGTCTCCCTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 14,
+          "children": [
+            12,
+            13
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 15,
+          "children": [
+            11,
+            14
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 16,
+          "children": [
+            10,
+            15
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 17,
+          "children": [
+            9,
+            16
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 18,
+          "children": [
+            8,
+            17
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 19,
+          "children": [
+            7,
+            18
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 20,
+          "leaf": "M1.GTATTCTCACTTAACG-1",
+          "organ": "M"
+        },
+        {
+          "id": 21,
+          "leaf": "M1.AGACGTTTCCATTCTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 22,
+          "leaf": "RE.CTACGTCGTGTATGGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 23,
+          "leaf": "RE.CGATCGGAGTGACTCT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 24,
+          "leaf": "RE.AAAGATGTCAGGTTCA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 25,
+          "children": [
+            23,
+            24
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 26,
+          "children": [
+            22,
+            25
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 27,
+          "leaf": "M1.AGATCTGAGGCTCAGA-1",
+          "organ": "M"
+        },
+        {
+          "id": 28,
+          "children": [
+            26,
+            27
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 29,
+          "children": [
+            21,
+            28
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 30,
+          "children": [
+            20,
+            29
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 31,
+          "leaf": "RE.GCGACCATCCGAACGC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 32,
+          "leaf": "LL.AACTGGTTCCGCAAGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 33,
+          "children": [
+            31,
+            32
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 34,
+          "children": [
+            30,
+            33
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 35,
+          "children": [
+            19,
+            34
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 36,
+          "leaf": "M1.ACGGGCTCAACACCCG-1",
+          "organ": "M"
+        },
+        {
+          "id": 37,
+          "leaf": "RE.ACACCAACATGTCTCC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 38,
+          "leaf": "M2.ACCGTAAGTTCCACTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 39,
+          "leaf": "M2.TACGGATCAAGGTGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 40,
+          "leaf": "RE.CGATGTATCGTACGGC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 41,
+          "leaf": "RE.CGCCAAGAGTCGTACT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 42,
+          "leaf": "Liv.ACGCCGACAGGGCATA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 43,
+          "children": [
+            41,
+            42
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 44,
+          "children": [
+            40,
+            43
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 45,
+          "leaf": "RE.ACGGCCAGTTAAGTAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 46,
+          "leaf": "M2.CGTCTACGTACAAGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 47,
+          "leaf": "M1.CATTATCCACCGCTAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 48,
+          "leaf": "M1.AGCGTCGAGTGGAGTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 49,
+          "children": [
+            47,
+            48
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 50,
+          "children": [
+            46,
+            49
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 51,
+          "children": [
+            45,
+            50
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 52,
+          "children": [
+            44,
+            51
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 53,
+          "children": [
+            39,
+            52
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 54,
+          "children": [
+            38,
+            53
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 55,
+          "children": [
+            37,
+            54
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 56,
+          "leaf": "RE.GTGCAGCGTACCAGTT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 57,
+          "leaf": "M1.ACTTACTAGCTAGTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 58,
+          "children": [
+            56,
+            57
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 59,
+          "children": [
+            55,
+            58
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 60,
+          "children": [
+            36,
+            59
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 61,
+          "children": [
+            35,
+            60
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 62,
+          "children": [
+            6,
+            61
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 63,
+          "children": [
+            5,
+            62
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 64,
+          "children": [
+            4,
+            63
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 65,
+          "children": [
+            3,
+            64
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 66,
+          "leaf": "M1.AAGGTTCGTCGAATCT-1",
+          "organ": "M"
+        },
+        {
+          "id": 67,
+          "leaf": "M1.ATCACGACAATCCGAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 68,
+          "leaf": "M1.AAAGATGGTACGCACC-1",
+          "organ": "M"
+        },
+        {
+          "id": 69,
+          "leaf": "M1.GAAGCAGAGTGTGGCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 70,
+          "leaf": "LL.CCTACCAAGGTCATCT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 71,
+          "children": [
+            69,
+            70
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 72,
+          "children": [
+            68,
+            71
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 73,
+          "leaf": "M2.AGCGTCGCATATGAGA-1",
+          "organ": "M"
+        },
+        {
+          "id": 74,
+          "leaf": "LL.CTGAAGTTCGGAGCAA-1",
+          "organ": "LL"
+        },
+        {
+          "id": 75,
+          "children": [
+            73,
+            74
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 76,
+          "leaf": "M1.TTCGGTCTCTACCTGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 77,
+          "leaf": "M1.AGCCTAAAGTGGTCCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 78,
+          "leaf": "RE.CCGTACTCACTGTTAG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 79,
+          "leaf": "M2.GTAACTGTCTTGCCGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 80,
+          "children": [
+            78,
+            79
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 81,
+          "children": [
+            77,
+            80
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 82,
+          "children": [
+            76,
+            81
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 83,
+          "leaf": "RE.AAGACCTAGTGGACGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 84,
+          "leaf": "M1.AGCTCCTGTACCGCTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 85,
+          "children": [
+            83,
+            84
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 86,
+          "children": [
+            82,
+            85
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 87,
+          "children": [
+            75,
+            86
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 88,
+          "leaf": "M1.CACATAGAGGTGCACA-1",
+          "organ": "M"
+        },
+        {
+          "id": 89,
+          "leaf": "M2.AGTCTTTTCACTGGGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 90,
+          "leaf": "RE.ATCATCTAGAAGGGTA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 91,
+          "leaf": "M2.CTGAAGTCATGCAATC-1",
+          "organ": "M"
+        },
+        {
+          "id": 92,
+          "children": [
+            90,
+            91
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 93,
+          "children": [
+            89,
+            92
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 94,
+          "children": [
+            88,
+            93
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 95,
+          "children": [
+            87,
+            94
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 96,
+          "children": [
+            72,
+            95
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 97,
+          "children": [
+            67,
+            96
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 98,
+          "children": [
+            66,
+            97
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 99,
+          "leaf": "M1.CGTGTCTGTGACCAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 100,
+          "leaf": "M1.GCTCCTACATAAAGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 101,
+          "leaf": "M1.CAGCTGGGTGGTAACG-1",
+          "organ": "M"
+        },
+        {
+          "id": 102,
+          "leaf": "M1.TGTGGTAGTTGTGGAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 103,
+          "leaf": "M1.GACGGCTGTTGGAGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 104,
+          "leaf": "RE.CTGTTTAGTATTAGCC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 105,
+          "leaf": "M2.TGCCAAAAGAGCTGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 106,
+          "children": [
+            104,
+            105
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 107,
+          "children": [
+            103,
+            106
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 108,
+          "leaf": "RE.GATCTAGAGATGTAAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 109,
+          "leaf": "M2.GGAACTTGTTTGTTTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 110,
+          "children": [
+            108,
+            109
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 111,
+          "children": [
+            107,
+            110
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 112,
+          "children": [
+            102,
+            111
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 113,
+          "children": [
+            101,
+            112
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 114,
+          "children": [
+            100,
+            113
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 115,
+          "children": [
+            99,
+            114
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 116,
+          "children": [
+            98,
+            115
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 117,
+          "children": [
+            65,
+            116
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 118,
+          "leaf": "M1.ACGGCCAGTCAACTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 119,
+          "leaf": "M1.ATAAGAGTCATAACCG-1",
+          "organ": "M"
+        },
+        {
+          "id": 120,
+          "leaf": "Liv.AAACGGGCATGGTAGG-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 121,
+          "leaf": "LL.AGCGTATGTTATGTGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 122,
+          "children": [
+            120,
+            121
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 123,
+          "children": [
+            119,
+            122
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 124,
+          "leaf": "RW.GCGCCAATCTCGCTTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 125,
+          "leaf": "RE.CTTAACTAGATGTGGC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 126,
+          "children": [
+            124,
+            125
+          ],
+          "organ": "RL"
+        },
+        {
+          "id": 127,
+          "leaf": "M1.CTCGGAGGTATGAATG-1",
+          "organ": "M"
+        },
+        {
+          "id": 128,
+          "leaf": "M2.TGACAACCACGCGAAA-1",
+          "organ": "M"
+        },
+        {
+          "id": 129,
+          "leaf": "M1.TTCGAAGGTGGCGAAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 130,
+          "leaf": "M1.CGTTGGGAGAATGTGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 131,
+          "leaf": "RW.TGGTTCCGTATGAAAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 132,
+          "leaf": "M1.CTAAGACTCAGGCCCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 133,
+          "children": [
+            131,
+            132
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 134,
+          "children": [
+            130,
+            133
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 135,
+          "leaf": "LL.GTTCTCGTCGGTTCGG-1",
+          "organ": "LL"
+        },
+        {
+          "id": 136,
+          "children": [
+            134,
+            135
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 137,
+          "children": [
+            129,
+            136
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 138,
+          "children": [
+            128,
+            137
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 139,
+          "leaf": "M2.TGATTTCAGCTCCCAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 140,
+          "leaf": "M1.CATATGGCATGGTAGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 141,
+          "leaf": "RW.GTGTTAGAGCTATGCT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 142,
+          "leaf": "LL.TACACGACAGCAGTTT-1",
+          "organ": "LL"
+        },
+        {
+          "id": 143,
+          "children": [
+            141,
+            142
+          ],
+          "organ": "LL"
+        },
+        {
+          "id": 144,
+          "children": [
+            140,
+            143
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 145,
+          "children": [
+            139,
+            144
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 146,
+          "leaf": "M1.TGCCCTATCATCGGAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 147,
+          "leaf": "RW.TGCCCTAGTCCTCTTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 148,
+          "leaf": "Liv.GGGTCTGAGTTCCACA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 149,
+          "children": [
+            147,
+            148
+          ],
+          "organ": "Liv"
+        },
+        {
+          "id": 150,
+          "children": [
+            146,
+            149
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 151,
+          "children": [
+            145,
+            150
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 152,
+          "children": [
+            138,
+            151
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 153,
+          "children": [
+            127,
+            152
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 154,
+          "children": [
+            126,
+            153
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 155,
+          "children": [
+            123,
+            154
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 156,
+          "children": [
+            118,
+            155
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 157,
+          "leaf": "M1.ATCTACTTCTAGCACA-1",
+          "organ": "M"
+        },
+        {
+          "id": 158,
+          "leaf": "M1.AAGACCTTCAGTGCAT-1",
+          "organ": "M"
+        },
+        {
+          "id": 159,
+          "leaf": "M2.AACTCTTCATTGTGCA-1",
+          "organ": "M"
+        },
+        {
+          "id": 160,
+          "leaf": "RE.CGAGAAGCATGGGAAC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 161,
+          "leaf": "M2.TGCCAAAAGATATACG-1",
+          "organ": "M"
+        },
+        {
+          "id": 162,
+          "leaf": "LL.GTACTTTCAATGGAGC-1",
+          "organ": "LL"
+        },
+        {
+          "id": 163,
+          "children": [
+            161,
+            162
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 164,
+          "children": [
+            160,
+            163
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 165,
+          "children": [
+            159,
+            164
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 166,
+          "children": [
+            158,
+            165
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 167,
+          "children": [
+            157,
+            166
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 168,
+          "leaf": "M1.ACCCACTCACAGCGTC-1",
+          "organ": "M"
+        },
+        {
+          "id": 169,
+          "leaf": "M1.AAAGCAAGTGGGTCAA-1",
+          "organ": "M"
+        },
+        {
+          "id": 170,
+          "leaf": "RW.ACTGAGTTCTAGCACA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 171,
+          "leaf": "M1.CAAGATCCATGCTAGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 172,
+          "leaf": "RW.GGACGTCAGTGGGTTG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 173,
+          "leaf": "M1.ATTACTCTCTGGCGTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 174,
+          "children": [
+            172,
+            173
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 175,
+          "children": [
+            171,
+            174
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 176,
+          "children": [
+            170,
+            175
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 177,
+          "leaf": "M1.TTCTCCTGTCATATGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 178,
+          "leaf": "M1.GACAGAGTCAACACAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 179,
+          "leaf": "RE.CATCGAAAGACCACGA-1",
+          "organ": "RL"
+        },
+        {
+          "id": 180,
+          "leaf": "M2.CCGTGGAGTGATAAAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 181,
+          "children": [
+            179,
+            180
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 182,
+          "children": [
+            178,
+            181
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 183,
+          "children": [
+            177,
+            182
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 184,
+          "children": [
+            176,
+            183
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 185,
+          "leaf": "RE.CCTTCGAGTGTGACCC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 186,
+          "leaf": "M1.TCGAGGCTCGGGAGTA-1",
+          "organ": "M"
+        },
+        {
+          "id": 187,
+          "children": [
+            185,
+            186
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 188,
+          "children": [
+            184,
+            187
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 189,
+          "children": [
+            169,
+            188
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 190,
+          "children": [
+            168,
+            189
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 191,
+          "children": [
+            167,
+            190
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 192,
+          "children": [
+            156,
+            191
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 193,
+          "leaf": "M1.TACACGACAATGTAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 194,
+          "leaf": "M1.CAGAATCTCTGTCAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 195,
+          "leaf": "M1.GTTAAGCAGGCATGGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 196,
+          "leaf": "Liv.AGTGAGGAGTACGATA-1",
+          "organ": "Liv"
+        },
+        {
+          "id": 197,
+          "children": [
+            195,
+            196
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 198,
+          "children": [
+            194,
+            197
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 199,
+          "children": [
+            193,
+            198
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 200,
+          "leaf": "M2.GTACTTTAGTCACGCC-1",
+          "organ": "M"
+        },
+        {
+          "id": 201,
+          "leaf": "M1.ATCCGAAAGCCATCGC-1",
+          "organ": "M"
+        },
+        {
+          "id": 202,
+          "leaf": "RE.ACGCCGACACGCTTTC-1",
+          "organ": "RL"
+        },
+        {
+          "id": 203,
+          "leaf": "M1.AGCTCTCTCTATGTGG-1",
+          "organ": "M"
+        },
+        {
+          "id": 204,
+          "children": [
+            202,
+            203
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 205,
+          "children": [
+            201,
+            204
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 206,
+          "children": [
+            200,
+            205
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 207,
+          "leaf": "RE.CGAGCCATCCAATGGT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 208,
+          "leaf": "M2.ATTCTACCATGGGAAC-1",
+          "organ": "M"
+        },
+        {
+          "id": 209,
+          "leaf": "M1.GACCAATAGCGTAATA-1",
+          "organ": "M"
+        },
+        {
+          "id": 210,
+          "leaf": "M1.CGATGTAAGTCGTTTG-1",
+          "organ": "M"
+        },
+        {
+          "id": 211,
+          "leaf": "M1.CATCAAGGTAAGAGAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 212,
+          "leaf": "RW.CCAGCGACACTGTCGG-1",
+          "organ": "RL"
+        },
+        {
+          "id": 213,
+          "leaf": "M1.CAACCAAAGTTTGCGT-1",
+          "organ": "M"
+        },
+        {
+          "id": 214,
+          "children": [
+            212,
+            213
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 215,
+          "children": [
+            211,
+            214
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 216,
+          "children": [
+            210,
+            215
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 217,
+          "children": [
+            209,
+            216
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 218,
+          "children": [
+            208,
+            217
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 219,
+          "children": [
+            207,
+            218
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 220,
+          "leaf": "RE.GGCGACTGTCGAGTTT-1",
+          "organ": "RL"
+        },
+        {
+          "id": 221,
+          "leaf": "M2.AACACGTCAATGTAAG-1",
+          "organ": "M"
+        },
+        {
+          "id": 222,
+          "children": [
+            220,
+            221
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 223,
+          "children": [
+            219,
+            222
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 224,
+          "children": [
+            206,
+            223
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 225,
+          "children": [
+            199,
+            224
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 226,
+          "children": [
+            192,
+            225
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 227,
+          "children": [
+            117,
+            226
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 228,
+          "children": [
+            2,
+            227
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 229,
+          "children": [
+            1,
+            228
+          ],
+          "organ": "M"
+        },
+        {
+          "id": 230,
+          "children": [
+            0,
+            229
+          ],
+          "organ": "LL"
+        }
+      ]
+    }
+  }
+}

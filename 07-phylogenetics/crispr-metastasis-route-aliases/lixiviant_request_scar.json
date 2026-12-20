@@ -1,0 +1,16 @@
+{
+  "workflow": "phylo.lineage.scar",
+  "version": "1",
+  "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/lineage-scar/",
+  "inputs": {
+    "source": "clone_character_matrix.tsv"
+  },
+  "options": {
+    "caller": {
+      "model": "EMPIRICAL_PRIOR_SCAR_V1",
+      "alpha": 0.05,
+      "min_clade_size": 2
+    }
+  },
+  "notes": "Accepts raw CRISPR-Cas9 character matrices (3 to 1,024 cells) with missing calls and indel allele states, returning scar-supported clade intervals and crossing-conflict counts."
+}

@@ -1,0 +1,134 @@
+tumor_id,cells_total,unique_profiles_all_cassettes,raw_physical_cassettes,edited_rows,spanning_excision_rows,spanning_excision_pct,in_live_384x48_scope,live_cassette_outcome,resolved_clades,distinct_excision_features,unique_overwrite_pairs,independent_replay_passed
+3430_NT_T1,1694,132,10,7180,3369,46.9,1,below_cassette_power_floor (0 resolved clades),0,3,1,yes
+3430_NT_T2,511,267,10,3743,7,0.2,1,below_cassette_power_floor (0 resolved clades),0,4,1,yes
+3430_NT_T3,1,1,4,4,2,50.0,0,excluded_lt3_profiles,,,,not_run
+3430_NT_T4,44,42,10,305,171,56.1,1,below_cassette_power_floor (0 resolved clades),0,15,3,yes
+3432_NT_T1,226,174,10,1763,457,25.9,1,below_cassette_power_floor (0 resolved clades),0,24,2,yes
+3432_NT_T2,197,120,10,1476,371,25.1,1,below_cassette_power_floor (0 resolved clades),0,18,5,yes
+3433_NT_T1,3,3,7,18,8,44.4,1,clears_power_floor_unresolved (0 resolved clades),0,5,0,yes
+3433_NT_T2,330,148,10,1776,653,36.8,1,below_cassette_power_floor (0 resolved clades),0,15,1,yes
+3434_NT_T1,2402,804,10,16881,4642,27.5,0,excluded_gt384_profiles,,,,not_run
+3434_NT_T2,1166,814,10,9705,1185,12.2,0,excluded_gt384_profiles,,,,not_run
+3434_NT_T3,2293,1185,10,13041,4386,33.6,0,excluded_gt384_profiles,,,,not_run
+3435_NT_T1,1124,975,10,7929,2188,27.6,0,excluded_gt384_profiles,,,,not_run
+3435_NT_T3,322,314,10,2193,727,33.2,1,below_cassette_power_floor (0 resolved clades),0,78,3,yes
+3435_NT_T4,294,220,10,2531,607,24.0,1,below_cassette_power_floor (0 resolved clades),0,27,4,yes
+3435_NT_T6,173,157,10,1270,532,41.9,1,below_cassette_power_floor (0 resolved clades),0,14,1,yes
+3451_Lkb1_K1,1302,286,9,8543,7,0.1,1,below_cassette_power_floor (0 resolved clades),0,4,0,yes
+3451_Lkb1_L1,139,27,8,938,0,0.0,1,below_cassette_power_floor (0 resolved clades),0,0,0,yes
+3451_Lkb1_PF,29,19,8,215,1,0.5,1,below_cassette_power_floor (0 resolved clades),0,1,0,yes
+3451_Lkb1_Rib3,11,11,8,75,0,0.0,1,below_cassette_power_floor (0 resolved clades),0,0,0,yes
+3451_Lkb1_S1,680,151,10,4375,13,0.3,1,below_cassette_power_floor (0 resolved clades),0,8,0,yes
+3451_Lkb1_S2,45,23,8,300,0,0.0,1,below_cassette_power_floor (0 resolved clades),0,0,0,yes
+3451_Lkb1_T1,216,79,10,1479,3,0.2,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3451_Lkb1_T2,45,24,10,283,56,19.8,1,below_cassette_power_floor (0 resolved clades),0,6,0,yes
+3451_Lkb1_T3,78,35,10,519,140,27.0,1,below_cassette_power_floor (0 resolved clades),0,7,0,yes
+3454_Lkb1_K1,1,1,5,5,2,40.0,0,excluded_lt3_profiles,,,,not_run
+3454_Lkb1_L1,470,284,10,3091,843,27.3,1,below_cassette_power_floor (0 resolved clades),0,6,0,yes
+3454_Lkb1_N1,584,194,10,3996,1147,28.7,1,below_cassette_power_floor (0 resolved clades),0,10,0,yes
+3454_Lkb1_Rib,10,4,9,68,28,41.2,1,clears_power_floor_unresolved (0 resolved clades),0,5,0,yes
+3454_Lkb1_T1,1119,549,10,8055,2238,27.8,0,excluded_gt384_profiles,,,,not_run
+3454_Lkb1_T2,135,70,10,803,137,17.1,1,below_cassette_power_floor (0 resolved clades),0,4,0,yes
+3454_Lkb1_T3,700,119,10,5037,2083,41.4,1,below_cassette_power_floor (0 resolved clades),0,10,3,yes
+3457_Apc_K1,138,22,9,981,120,12.2,1,below_cassette_power_floor (0 resolved clades),0,1,0,yes
+3457_Apc_L1,69,18,8,477,76,15.9,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3457_Apc_L2,15,5,9,112,21,18.8,1,clears_power_floor_unresolved (0 resolved clades),0,2,0,yes
+3457_Apc_N2,38,6,8,279,35,12.5,1,clears_power_floor_unresolved (0 resolved clades),0,1,0,yes
+3457_Apc_T1,714,221,10,5690,1050,18.5,1,below_cassette_power_floor (0 resolved clades),0,19,1,yes
+3457_Apc_T2,246,187,10,1628,744,45.7,1,below_cassette_power_floor (0 resolved clades),0,15,2,yes
+3457_Apc_T3,348,63,10,1972,1583,80.3,1,below_cassette_power_floor (0 resolved clades),0,14,0,yes
+3457_Apc_T4,346,49,10,2582,557,21.6,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3457_Apc_T5,248,124,9,1185,156,13.2,1,below_cassette_power_floor (0 resolved clades),0,9,3,yes
+3458_Apc_T1,462,142,10,2322,1156,49.8,1,below_cassette_power_floor (0 resolved clades),0,31,0,yes
+3458_Apc_T2,202,102,10,1268,441,34.8,1,below_cassette_power_floor (0 resolved clades),0,25,2,yes
+3460_Lkb1_N1,695,183,10,5714,1374,24.0,1,below_cassette_power_floor (0 resolved clades),0,10,1,yes
+3460_Lkb1_N2,44,29,10,350,81,23.1,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3460_Lkb1_N3,36,15,10,326,86,26.4,1,clears_power_floor_unresolved (0 resolved clades),0,3,0,yes
+3460_Lkb1_N4,23,13,10,197,38,19.3,1,clears_power_floor_unresolved (0 resolved clades),0,3,0,yes
+3460_Lkb1_N5,42,23,10,350,66,18.9,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3460_Lkb1_N6,140,90,10,1228,315,25.7,1,below_cassette_power_floor (0 resolved clades),0,4,0,yes
+3460_Lkb1_T1,564,355,10,4754,1194,25.1,1,below_cassette_power_floor (0 resolved clades),0,11,1,yes
+3460_Lkb1_T2,93,32,10,724,525,72.5,1,below_cassette_power_floor (0 resolved clades),0,9,0,yes
+3464_Lkb1_T1,124,23,10,590,238,40.3,1,below_cassette_power_floor (0 resolved clades),0,5,1,yes
+3465_Lkb1_B1,2,2,6,10,4,40.0,0,excluded_lt3_profiles,,,,not_run
+3465_Lkb1_DN1,372,41,10,1867,733,39.3,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3465_Lkb1_K1,302,38,10,1533,590,38.5,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3465_Lkb1_K2,4,3,7,21,8,38.1,1,clears_power_floor_unresolved (0 resolved clades),0,2,0,yes
+3465_Lkb1_K3,258,40,9,1305,508,38.9,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3465_Lkb1_K4,1,1,6,5,1,20.0,0,excluded_lt3_profiles,,,,not_run
+3465_Lkb1_K5,3,1,7,18,6,33.3,0,excluded_lt3_profiles,,,,not_run
+3465_Lkb1_L1,383,27,9,2056,761,37.0,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3465_Lkb1_Spl1,194,28,7,977,380,38.9,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3465_Lkb1_T1,126,27,8,637,249,39.1,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3466_Lkb1_N1,59,21,9,346,203,58.7,1,below_cassette_power_floor (0 resolved clades),0,9,1,yes
+3466_Lkb1_T1,301,110,10,2145,518,24.1,1,below_cassette_power_floor (0 resolved clades),0,11,1,yes
+3466_Lkb1_T2,306,170,10,1917,668,34.8,1,below_cassette_power_floor (0 resolved clades),0,14,3,yes
+3467_Lkb1_N1,177,95,10,1224,624,51.0,1,below_cassette_power_floor (0 resolved clades),0,16,0,yes
+3467_Lkb1_N2,32,21,9,213,93,43.7,1,below_cassette_power_floor (0 resolved clades),0,4,0,yes
+3467_Lkb1_PF,1,1,8,8,3,37.5,0,excluded_lt3_profiles,,,,not_run
+3467_Lkb1_Rib,105,49,10,720,303,42.1,1,below_cassette_power_floor (0 resolved clades),0,19,0,yes
+3467_Lkb1_T1,116,69,10,674,274,40.7,1,below_cassette_power_floor (0 resolved clades),0,40,1,yes
+3467_Lkb1_T2,610,365,10,3994,141,3.5,1,below_cassette_power_floor (0 resolved clades),0,31,3,yes
+3505_Lkb1_T1,31,25,11,280,120,42.9,1,clears_power_floor_unresolved (0 resolved clades),0,5,0,yes
+3505_Lkb1_T2,119,69,13,1320,304,23.0,1,clears_power_floor_unresolved (0 resolved clades),0,24,1,yes
+3505_Lkb1_T3,136,134,12,1319,668,50.6,1,below_cassette_power_floor (0 resolved clades),0,21,2,yes
+3507_Apc_T1,199,139,13,1610,753,46.8,1,below_cassette_power_floor (0 resolved clades),0,13,0,yes
+3507_Apc_T2,204,137,13,1620,445,27.5,1,below_cassette_power_floor (0 resolved clades),0,18,1,yes
+3508_Apc_N1,81,24,9,724,162,22.4,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_N2,22,7,9,197,44,22.3,1,clears_power_floor_unresolved (0 resolved clades),0,2,0,yes
+3508_Apc_N3,112,20,9,1002,224,22.4,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_N4,185,39,9,1650,370,22.4,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_N5,75,21,9,672,150,22.3,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_N6,104,25,9,934,208,22.3,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_PF,26,16,9,222,52,23.4,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_Rib,150,46,9,1320,298,22.6,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3508_Apc_T1,3731,682,10,31079,7611,24.5,0,excluded_gt384_profiles,,,,not_run
+3508_Apc_T2,312,95,10,2691,607,22.6,1,below_cassette_power_floor (0 resolved clades),0,5,0,yes
+3510_Apc_T1,921,306,10,8989,1781,19.8,1,below_cassette_power_floor (0 resolved clades),0,33,1,yes
+3510_Apc_T2,765,203,10,7247,2861,39.5,1,below_cassette_power_floor (0 resolved clades),0,12,1,yes
+3510_Apc_T3,649,420,10,4870,1740,35.7,0,excluded_gt384_profiles,,,,not_run
+3511_Lkb1_T1,112,67,10,891,228,25.6,1,below_cassette_power_floor (0 resolved clades),0,14,0,yes
+3513_NT_K1,15,10,10,89,17,19.1,1,clears_power_floor_unresolved (0 resolved clades),0,4,0,yes
+3513_NT_N1,243,46,6,1204,246,20.4,1,below_cassette_power_floor (0 resolved clades),0,3,0,yes
+3513_NT_T1,970,134,10,4949,993,20.1,1,below_cassette_power_floor (0 resolved clades),0,8,0,yes
+3513_NT_T2,2118,1083,10,18581,1430,7.7,0,excluded_gt384_profiles,,,,not_run
+3513_NT_T3,1457,410,10,12773,4341,34.0,0,excluded_gt384_profiles,,,,not_run
+3513_NT_T4,604,316,10,4743,642,13.5,1,below_cassette_power_floor (0 resolved clades),0,17,0,yes
+3513_NT_T5,347,248,10,2866,616,21.5,1,below_cassette_power_floor (0 resolved clades),0,30,2,yes
+3515_Lkb1_K1,66,47,10,584,66,11.3,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3515_Lkb1_K2,109,101,9,910,106,11.6,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3515_Lkb1_K3,348,180,10,3002,343,11.4,1,below_cassette_power_floor (0 resolved clades),0,1,0,yes
+3515_Lkb1_L1,60,59,9,504,61,12.1,1,below_cassette_power_floor (0 resolved clades),0,2,0,yes
+3515_Lkb1_L2,241,25,10,2183,238,10.9,1,below_cassette_power_floor (0 resolved clades),0,1,0,yes
+3515_Lkb1_N1,78,45,10,681,167,24.5,1,below_cassette_power_floor (0 resolved clades),0,12,1,yes
+3515_Lkb1_T1,710,528,10,6270,1582,25.2,0,excluded_gt384_profiles,,,,not_run
+3515_Lkb1_T2,213,180,10,1849,414,22.4,1,below_cassette_power_floor (0 resolved clades),0,74,4,yes
+3515_Lkb1_T3,118,51,10,1166,473,40.6,1,below_cassette_power_floor (0 resolved clades),0,10,0,yes
+3519_Lkb1_N1,15,10,10,114,14,12.3,1,clears_power_floor_unresolved (0 resolved clades),0,2,0,yes
+3519_Lkb1_T1,453,165,10,3044,176,5.8,1,below_cassette_power_floor (0 resolved clades),0,34,0,yes
+3519_Lkb1_T2,401,233,10,2620,412,15.7,1,below_cassette_power_floor (0 resolved clades),0,17,0,yes
+3519_Lkb1_T3,90,41,9,611,89,14.6,1,below_cassette_power_floor (0 resolved clades),0,1,0,yes
+3520_NT_T1,149,141,10,1192,417,35.0,1,below_cassette_power_floor (0 resolved clades),0,43,3,yes
+3522_Apc_T1,130,104,10,1069,300,28.1,1,below_cassette_power_floor (0 resolved clades),0,14,0,yes
+3522_Apc_T2,118,112,9,947,663,70.0,1,below_cassette_power_floor (0 resolved clades),0,11,1,yes
+3703_NT_T1,98,73,28,2004,752,37.5,1,clears_power_floor_unresolved (0 resolved clades),0,28,0,yes
+3703_NT_T2,106,103,26,1767,563,31.9,1,clears_power_floor_unresolved (0 resolved clades),0,13,1,yes
+3703_NT_T3,26,23,27,491,154,31.4,1,clears_power_floor_unresolved (0 resolved clades),0,26,0,yes
+3724_NT_L1,90,20,10,794,279,35.1,1,below_cassette_power_floor (0 resolved clades),0,5,0,yes
+3724_NT_L2,444,97,10,4039,1378,34.1,1,below_cassette_power_floor (0 resolved clades),0,6,0,yes
+3724_NT_L3,833,106,10,7539,2587,34.3,1,below_cassette_power_floor (0 resolved clades),0,8,3,yes
+3724_NT_S1,3788,728,10,34304,15153,44.2,0,excluded_gt384_profiles,,,,not_run
+3724_NT_T1,14852,1312,10,130614,54555,41.8,0,excluded_gt384_profiles,,,,not_run
+3726_NT_T1,772,389,10,6425,939,14.6,0,excluded_gt384_profiles,,,,not_run
+3726_NT_T2,854,808,10,7070,1745,24.7,0,excluded_gt384_profiles,,,,not_run
+3730_NT_T1,1226,835,10,8554,1849,21.6,0,excluded_gt384_profiles,,,,not_run
+3730_NT_T2,658,439,10,4230,1629,38.5,0,excluded_gt384_profiles,,,,not_run
+3732_Lkb1_T1,3404,589,10,26216,11232,42.8,0,excluded_gt384_profiles,,,,not_run
+3732_Lkb1_T2,693,238,10,6373,2137,33.5,1,below_cassette_power_floor (0 resolved clades),0,9,0,yes
+3754_Apc_T2,16,10,5,70,0,0.0,1,below_cassette_power_floor (0 resolved clades),0,0,0,yes
+3765_Apc_T1,1356,1041,15,14936,3740,25.0,0,excluded_gt384_profiles,,,,not_run
+3777_Apc_T1,536,317,10,3359,863,25.7,1,below_cassette_power_floor (0 resolved clades),0,31,2,yes
+3777_Apc_T2,215,47,10,1086,226,20.8,1,below_cassette_power_floor (0 resolved clades),0,17,1,yes
+3777_Apc_T4,550,363,10,3686,1557,42.2,1,below_cassette_power_floor (0 resolved clades),0,20,1,yes
+3777_Apc_T5,402,202,10,2784,796,28.6,1,below_cassette_power_floor (0 resolved clades),0,11,1,yes
+3777_Apc_T6,139,103,9,887,264,29.8,1,below_cassette_power_floor (0 resolved clades),0,13,1,yes
