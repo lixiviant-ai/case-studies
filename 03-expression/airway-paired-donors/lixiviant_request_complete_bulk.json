@@ -1,0 +1,50 @@
+{
+  "workflow": "expression.complete.bulk",
+  "version": "3",
+  "docs_url": "https://lixiviant.ai/docs/modules/expression/complete-bulk/",
+  "inputs": {
+    "counts": "counts.tsv",
+    "metadata": "metadata.tsv"
+  },
+  "options": {
+    "schema": "lixiviant.expression.request.v1",
+    "workflow": "bulk-differential",
+    "experiment": {
+      "format": "tsv",
+      "assay_type": "bulk_rnaseq",
+      "taxon_id": 9606,
+      "gene_namespace": "ensembl_gene",
+      "annotation_release": "airway-1.30.0",
+      "counts_orientation": "genes_x_observations",
+      "counts_path": "artifact://<counts_artifact_key>",
+      "metadata_path": "artifact://<metadata_artifact_key>",
+      "metadata_observation_id_column": "observation_id"
+    },
+    "design": {
+      "replication": "paired",
+      "terms": [
+        "donor_id",
+        "condition"
+      ],
+      "reference_levels": {
+        "donor_id": "N052611",
+        "condition": "untrt"
+      }
+    },
+    "contrasts": [
+      {
+        "contrast_id": "treated_vs_control",
+        "factor": "condition",
+        "control": "untrt",
+        "treatment": "trt"
+      }
+    ],
+    "options": {
+      "backend_engine": "PyDESeq2",
+      "alpha": "1/20",
+      "seed": 20261030,
+      "min_gene_count": 10,
+      "max_exact_permutations": 100000
+    }
+  }
+}

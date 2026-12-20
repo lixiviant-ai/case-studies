@@ -1,0 +1,9 @@
+run_mode,anchor_configuration,n_genes_evaluated,verified_increasing,verified_increasing_true_e85_and_rho,verified_increasing_rescuing_scvelo_dyn_reversal,verified_decreasing,multi_rate_murk_violation,sparsity_limited,structurally_aliased,murk_in_evaluated,murk_flagged_multi_rate,non_murk_in_evaluated,non_murk_flagged_multi_rate,multi_rate_murk_fisher_or,multi_rate_murk_fisher_p
+unanchored_569,h5ad only (no temporal anchor; 569 targets),569,0,0,0,0,0,0,569,89,0,480,0,,
+anchored_stage_569,h5ad + obs[stage] E7.0->E8.5 (569 targets),569,16,16,9,0,188,365,0,89,39,480,149,1.7328,0.0266991
+anchored_cohorts_569,h5ad + external cohorts TSV E7.0->E8.5 (569 targets),569,16,16,9,0,188,365,0,89,39,480,149,1.7328,0.0266991
+anchored_stage_2000,"h5ad + obs[stage] E7.0->E8.5 (default top 2,000 expressed of 53,801)",2000,21,21,6,0,583,1396,0,44,29,1956,554,4.8927,5.6924e-07
+anchored_stage_5000,"h5ad + obs[stage] E7.0->E8.5 (top 5,000 expressed of 53,801)",5000,23,23,8,0,1463,3514,0,70,37,4930,1426,2.7551,3.11158e-05
+anchored_murk89,"h5ad + obs[stage] E7.0->E8.5 (upstream var[MURK_gene], 89 MURK)",89,20,20,10,0,39,30,0,89,39,0,0,,
+null_perm_569,h5ad + permuted-stage cohorts TSV (seed=20261220; 569 targets),569,0,0,0,0,116,453,0,89,13,480,103,0.6261,0.154012
+null_perm_2000,"h5ad + permuted-stage cohorts TSV (seed=20261220; top 2,000)",2000,0,0,0,0,361,1639,0,44,8,1956,353,1.0091,1

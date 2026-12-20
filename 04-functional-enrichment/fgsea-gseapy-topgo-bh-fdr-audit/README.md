@@ -3,7 +3,7 @@
 **Series:** Airway Audit Series — Part 2 ([Part 1: Identifier-Mapping Enrichment Flips](https://lixiviant.ai/analyses/identifier-mapping-enrichment-flips/))  
 **Dataset:** Himes et al. (2014) human airway smooth muscle dexamethasone RNA-seq (`GSE52778`, Bioconductor `airway`, CC BY 4.0)  
 **Libraries:** MSigDB `2026.2.Hs` `C2:CP:PID` (176 pathways, size 15–500, CC BY 4.0) · Bioconductor 3.24 `GO.db` 3.24.0 + `org.Hs.eg.db` 3.24.6 (`GO:CC`, 661 terms, size 10–200, 493 child-to-parent edges)  
-**Lixiviant Workflows:** `functional.gsea-certified.v2`, `functional.rotation-pathways.v1`, and `functional.ora_conditional_dag.launch_v2` ([API documentation](https://lixiviant.ai/docs/modules/functional/)) · [Read the full analysis](https://lixiviant.ai/analyses/fgsea-gseapy-topgo-bh-fdr-audit/)
+**Lixiviant Workflows:** [`functional.gsea-certified.v2`](https://lixiviant.ai/docs/modules/functional/gsea-certified/), [`functional.rotation-pathways.v1`](https://lixiviant.ai/docs/modules/functional/rotation-pathways/), and [`functional.ora_conditional_dag.launch_v2`](https://lixiviant.ai/docs/modules/functional/ora-conditional-dag/) · [Read the full analysis](https://lixiviant.ai/analyses/fgsea-gseapy-topgo-bh-fdr-audit/)
 
 ## Quick Verification (Standalone Python)
 

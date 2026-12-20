@@ -1,0 +1,28 @@
+{
+  "workflow": "expression.audit.bulk",
+  "version": "1",
+  "docs_url": "https://lixiviant.ai/docs/modules/expression/audit-bulk/",
+  "inputs": {
+    "counts": "counts.tsv",
+    "metadata": "metadata.tsv"
+  },
+  "optional_inputs": {
+    "reported": "deseq2_reported.tsv"
+  },
+  "options": {
+    "schema": "lixiviant.expression.bulk-unified-audit.v1",
+    "mode": "unified_bulk_audit",
+    "sample_id_column": "sample_id",
+    "counts_orientation": "genes_x_observations",
+    "condition_column": "condition",
+    "control_level": "untrt",
+    "treated_level": "trt",
+    "donor_column": "donor_id",
+    "categorical_covariates": [
+      "donor_id"
+    ],
+    "alpha": 0.01,
+    "exposure_radius_log2": 0.2,
+    "max_lodo_genes": 500
+  }
+}

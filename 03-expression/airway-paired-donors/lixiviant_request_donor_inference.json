@@ -1,0 +1,20 @@
+{
+  "workflow": "expression.donor.inference",
+  "version": "2",
+  "docs_url": "https://lixiviant.ai/docs/modules/expression/donor-inference/",
+  "inputs": {
+    "counts": "counts.tsv",
+    "metadata": "metadata.tsv"
+  },
+  "options": {
+    "sample_id_column": "sample_id",
+    "donor_column": "donor_id",
+    "stratum_column": "donor_id",
+    "condition_column": "condition",
+    "control_level": "untrt",
+    "treated_level": "trt",
+    "normalization": "median_of_ratios",
+    "alpha": 0.05,
+    "counts_orientation": "genes_x_observations"
+  }
+}

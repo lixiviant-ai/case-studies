@@ -15,9 +15,9 @@ Expected exit code: `0`, ending with `ALL CHECKS PASSED`.
 
 ## Public Lixiviant Workflows Covered
 
-1. `functional.gsea-certified.v2` — Deterministic preranked GSEA across a declared ranked gene list and pathway library with exact BH and arbitrary-dependence BY false discovery control plus tie-order robustness auditing (`https://lixiviant.ai/docs/modules/functional/`).
-2. `functional.rotation-pathways.v1` — Covariate-adjusted sample-level pathway rotation testing directly on expression matrices and linear design contrasts (`https://lixiviant.ai/docs/modules/functional/`).
-3. `functional.ora_conditional_dag.launch_v2` — Conditional Gene Ontology DAG enrichment across a declared background, query gene list, term memberships, and child-to-parent edges with valid family-level 5% false discovery control (`https://lixiviant.ai/docs/modules/functional/`).
+1. `functional.gsea-certified.v2` — Deterministic preranked GSEA across a declared ranked gene list and pathway library with exact BH and arbitrary-dependence BY false discovery control plus tie-order robustness auditing (`https://lixiviant.ai/docs/modules/functional/gsea-certified/`).
+2. `functional.rotation-pathways.v1` — Covariate-adjusted sample-level pathway rotation testing directly on expression matrices and linear design contrasts (`https://lixiviant.ai/docs/modules/functional/rotation-pathways/`).
+3. `functional.ora_conditional_dag.launch_v2` — Conditional Gene Ontology DAG enrichment across a declared background, query gene list, term memberships, and child-to-parent edges with valid family-level 5% false discovery control (`https://lixiviant.ai/docs/modules/functional/ora-conditional-dag/`).
 
 ## Scope Boundaries
 

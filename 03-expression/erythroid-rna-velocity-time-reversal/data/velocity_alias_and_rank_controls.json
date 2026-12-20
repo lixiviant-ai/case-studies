@@ -15,13 +15,13 @@
   "audit_summary": {
     "finite_sample_raw_umi": {
       "n_tested": 569,
-      "IDENTIFIED_ORIENTATION": 0,
-      "INCONCLUSIVE": 569,
-      "MODEL_INCONSISTENT": 0
+      "orientation_identified": 0,
+      "inconclusive": 569,
+      "constant_rate_rejected": 0
     },
     "exact_empirical_moments": {
       "n_tested": 569,
-      "MODEL_INCONSISTENT_total": 28,
+      "constant_rate_rejected_total": 28,
       "murk_model_inconsistent": 11,
       "murk_total": 89,
       "non_murk_model_inconsistent": 17,
@@ -32,7 +32,7 @@
     }
   },
   "graph_curve_alias": {
-    "status": "ALIASED",
+    "status": "orientation_aliased",
     "curve_formula": "u = h(s) = 1.0 + 0.01 * s^2",
     "s_domain": [
       1.0,
@@ -55,20 +55,20 @@
     }
   },
   "graph_curve_positive_control": {
-    "status": "IDENTIFIED_ORIENTATION",
+    "status": "orientation_identified",
     "curve_formula": "u = h(s) = s^4",
     "s_domain": [
       1.0,
       2.0
     ],
     "beta": 1.0,
-    "certified_orientation": 1,
+    "verified_orientation": 1,
     "excluded_orientation": -1,
-    "certified_gamma_over_beta": 0.5,
-    "description": "Steep convex curve where any reverse traversal (ds/dt < 0) forces negative transcription alpha(t) < 0, certifying forward orientation (+1)."
+    "verified_gamma_over_beta": 0.5,
+    "description": "Steep convex curve where any reverse traversal (ds/dt < 0) forces negative transcription alpha(t) < 0, confirming forward orientation (+1)."
   },
-  "radial_alias_witness": {
-    "status": "ALIASED",
+  "radial_alias_pair": {
+    "status": "orientation_aliased",
     "duration": 2.0,
     "rate_k": 0.5,
     "genes": [
@@ -94,7 +94,7 @@
     "note": "Exact pooled Poisson count law is invariant under time reversal t -> T - t with strictly positive kinetic rates in both directions."
   },
   "stationary_rank_advisor": {
-    "repair": "ONE_ADDITIONAL_ROW_RESTORES_OPERATOR_RANK",
+    "repair": "one_additional_observation_restores_rank",
     "experimental_remedies": [
       "Metabolic RNA labeling (4sU / scNT-seq) separating new from pre-existing transcripts",
       "Chronological embryonic harvest-timepoint or physical lineage anchoring"
@@ -129,7 +129,7 @@
           "mean_cbdir": -0.2431,
           "frac_forward": 0.3386
         },
-        "OVERALL": {
+        "overall": {
           "n_boundary_cells": 3447,
           "mean_cbdir": 0.1454,
           "frac_forward": 0.5776
@@ -167,7 +167,7 @@
           "mean_cbdir": -0.5711,
           "frac_forward": 0.1429
         },
-        "OVERALL": {
+        "overall": {
           "n_boundary_cells": 3447,
           "mean_cbdir": -0.6122,
           "frac_forward": 0.1239
@@ -199,7 +199,7 @@
           "mean_cbdir": -0.6504,
           "frac_forward": 0.1005
         },
-        "OVERALL": {
+        "overall": {
           "n_boundary_cells": 3447,
           "mean_cbdir": -0.6091,
           "frac_forward": 0.13
@@ -218,6 +218,52 @@
       "dynamical_fit_likelihood_ge_02_subset": {
         "fitted_genes": 256,
         "spearman_lt_vs_stage_all": -0.8221
+      }
+    }
+  },
+  "wave2_anchored_summary": {
+    "workflow_id": "expression.kinetics.velocity-audit",
+    "workflow_version": "2",
+    "docs_url": "https://lixiviant.ai/docs/modules/expression/kinetics-velocity-audit/",
+    "full_h5ad_cells": 9815,
+    "full_h5ad_genes": 53801,
+    "unanchored_569": {
+      "structurally_aliased": 569,
+      "verified_increasing": 0,
+      "verified_decreasing": 0
+    },
+    "anchored_stage_569": {
+      "verified_increasing": 16,
+      "verified_decreasing": 0,
+      "multi_rate_boost_flagged": 188,
+      "sparsity_limited": 365,
+      "obs_vs_cohorts_tsv_byte_identical": true,
+      "verified_true_direction_accuracy": "16/16",
+      "scvelo_dyn_reversals_rescued": 9
+    },
+    "anchored_stage_2000": {
+      "verified_increasing": 21,
+      "verified_decreasing": 0,
+      "multi_rate_boost_flagged": 583,
+      "sparsity_limited": 1396,
+      "verified_true_direction_accuracy": "21/21",
+      "murk_multi_rate": "29/44",
+      "non_murk_multi_rate": "554/1956",
+      "fisher_odds_ratio": 4.8926,
+      "fisher_two_sided_p": 5.692e-07
+    },
+    "null_perm_seed20261220": {
+      "null_perm_569": {
+        "verified_increasing": 0,
+        "verified_decreasing": 0,
+        "multi_rate_boost_flagged": 116,
+        "sparsity_limited": 453
+      },
+      "null_perm_2000": {
+        "verified_increasing": 0,
+        "verified_decreasing": 0,
+        "multi_rate_boost_flagged": 361,
+        "sparsity_limited": 1639
       }
     }
   }

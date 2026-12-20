@@ -25,7 +25,7 @@ Every input file in `inputs/` derives from openly licensed public resources with
 
 - **Python:** 3.13.5 (`gseapy 1.3.2`, `numpy 2.5.5`, `scipy 1.18.1`, `pandas 3.1.2`, `matplotlib 3.11.2`).
 - **R / Bioconductor:** R 4.6.2 (2026-10-29), Bioconductor 3.24 (`fgsea 1.40.0`, `topGO 2.66.0`, `GO.db 3.24.0`, `org.Hs.eg.db 3.24.6`).
-- **Lixiviant Public Workflows:** `functional.gsea-certified.v2`, `functional.rotation-pathways.v1`, and `functional.ora_conditional_dag.launch_v2` (documented at `https://lixiviant.ai/docs/modules/functional/`).
+- **Lixiviant Public Workflows:** [`functional.gsea-certified.v2`](https://lixiviant.ai/docs/modules/functional/gsea-certified/), [`functional.rotation-pathways.v1`](https://lixiviant.ai/docs/modules/functional/rotation-pathways/), and [`functional.ora_conditional_dag.launch_v2`](https://lixiviant.ai/docs/modules/functional/ora-conditional-dag/).
 
 ## Frozen Input SHA-256 Digests
 

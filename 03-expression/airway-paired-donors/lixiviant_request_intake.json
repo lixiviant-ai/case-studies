@@ -1,0 +1,18 @@
+{
+  "workflow": "expression.intake",
+  "version": "1",
+  "docs_url": "https://lixiviant.ai/docs/modules/expression/intake/",
+  "inputs": {
+    "counts": "counts.tsv",
+    "metadata": "metadata.tsv"
+  },
+  "options": {
+    "schema": "lixiviant.expression.intake-preflight.v1",
+    "mode": "tximport_preflight",
+    "sample_id_column": "sample_id",
+    "counts_orientation": "genes_x_observations",
+    "condition_column": "condition",
+    "batch_column": "donor_id",
+    "allow_fractional_counts": true
+  }
+}

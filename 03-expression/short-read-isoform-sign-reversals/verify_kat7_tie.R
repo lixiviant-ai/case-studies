@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Standalone Base-R Verification Witness — KAT7 (ENST00000424009.6)
+# Standalone Base-R Verification Check — KAT7 (ENST00000424009.6)
 # Requires ZERO external R packages (base R only).
 #
 # Demonstrates that the exact same Illumina short-read equivalence-class counts

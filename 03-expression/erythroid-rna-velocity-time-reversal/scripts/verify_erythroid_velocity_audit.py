@@ -12,8 +12,8 @@ Verifies:
      - Canonical erythroid MURK genes (Smim1, Hba-x, Hbb-bh1) rise sharply in raw spliced
        UMI counts from E7.0 to E8.5 while receiving negative scVelo velocities.
   2. All 569 audited target genes under Lixiviant expression.kinetics.velocity-audit:
-     - 569 / 569 (100%) return INCONCLUSIVE from finite-sample raw UMI snapshots alone.
-     - 28 / 569 return MODEL_INCONSISTENT at empirical moment precision, strongly enriched
+     - 569 / 569 (100%) abstain on finite-sample raw UMI snapshots alone (0 false reversals).
+     - 28 / 569 are rejected by the zero-noise single-rate moment-cone screen, strongly enriched
        for Barile et al. MURK genes (11/89 = 12.4% vs 17/480 = 3.5%, odds ratio = 3.84).
   3. Exact ODE arrow-of-time alias & positive-cone control:
      - On u = h(s) = 1 + 0.01 * s^2 over s in [1, 2], both forward (gamma/beta = 0.2,
@@ -21,7 +21,7 @@ Verifies:
        keep strictly positive transcription alpha(t) > 0 on the identical phase curve.
      - On u = h(s) = s^4 over s in [1, 2], forward traversal (gamma/beta = 0.5) has
        alpha(t) > 0 everywhere, whereas any reverse traversal (ds/dt < 0) forces negative
-       transcription alpha(t) < 0, confirming why the positive control certifies +1.
+       transcription alpha(t) < 0, confirming why the positive control establishes +1.
 """
 from __future__ import annotations
 
@@ -143,14 +143,14 @@ def verify_genes() -> None:
         rows = list(csv.DictReader(f))
     assert len(rows) == 569, len(rows)
 
-    n_inc = sum(1 for r in rows if r["lixiviant_sample_status"] == "INCONCLUSIVE")
+    n_inc = sum(1 for r in rows if r["lixiviant_sample_status"] == "inconclusive")
     assert n_inc == 569, n_inc
 
     murk = [r for r in rows if r["is_murk_gene"] == "True"]
     non_murk = [r for r in rows if r["is_murk_gene"] != "True"]
-    a = sum(1 for r in murk if r["lixiviant_moment_cone_screen"] == "MODEL_INCONSISTENT")
+    a = sum(1 for r in murk if r["lixiviant_moment_cone_screen"] == "constant_rate_rejected")
     b = len(murk) - a
-    c = sum(1 for r in non_murk if r["lixiviant_moment_cone_screen"] == "MODEL_INCONSISTENT")
+    c = sum(1 for r in non_murk if r["lixiviant_moment_cone_screen"] == "constant_rate_rejected")
     d = len(non_murk) - c
     or_val, p_val = fisher_exact_two_sided(a, b, c, d)
     rate_ratio = (a / len(murk)) / (c / len(non_murk))
@@ -164,9 +164,9 @@ def verify_genes() -> None:
     n_dyn_rev = sum(1 for r in dyn_rows if r["dyn_sign_reversed"] == "True")
     assert len(dyn_rows) == 450 and n_dyn_rev == 229, (len(dyn_rows), n_dyn_rev)
 
-    print("[PASS] 569-gene Lixiviant velocity audit checks:")
-    print(f"       Finite-sample raw UMI snapshots: {n_inc}/569 INCONCLUSIVE (0 false reversals)")
-    print(f"       Single-rate moment-cone screen (MODEL_INCONSISTENT): {a + c}/569 total")
+    print("[PASS] 569-gene Lixiviant blind velocity audit checks:")
+    print(f"       Finite-sample raw UMI snapshots: {n_inc}/569 inconclusive (0 false reversals)")
+    print(f"       Single-rate moment-cone screen rejections: {a + c}/569 total")
     print(f"         MURK genes:     {a}/{len(murk)} ({100.0*a/len(murk):.1f}%)")
     print(f"         Non-MURK genes: {c}/{len(non_murk)} ({100.0*c/len(non_murk):.1f}%)")
     print(f"         Enrichment:     {rate_ratio:.2f}x rate ratio, OR = {or_val:.2f}, two-sided p = {p_val:.5f}")
@@ -181,7 +181,7 @@ def verify_ode_aliases() -> None:
       du/dt = h'(s) * ds/dt = h'(s) * (h(s) - gamma * s)
       alpha(s) = h(s) + h'(s) * (h(s) - gamma * s).
     """
-    with open(DATA_DIR / "velocity_alias_and_rank_witnesses.json", "r", encoding="utf-8") as f:
+    with open(DATA_DIR / "velocity_alias_and_rank_controls.json", "r", encoding="utf-8") as f:
         w = json.load(f)
 
     # 1. Opposite-drift alias: h(s) = 1 + 0.01 * s^2 on s in [1, 2]
@@ -198,10 +198,7 @@ def verify_ode_aliases() -> None:
     assert max_drift_rev < -0.95 and min_alpha_rev > 0.90
 
     # 2. Positive-cone control: h(s) = s^4 on s in [1, 2]
-    # Forward gamma/beta = 0.5 has ds/dt > 0 and alpha(s) > 0 everywhere.
-    # For any reverse traversal (ds/dt < 0 on [1, 2]), we must have gamma > h(2)/2 = 8.0.
-    # At s = 1, alpha(1) = h(1) + h'(1)*(h(1) - gamma*1) = 1 + 4*(1 - gamma) = 5 - 4*gamma < -27 < 0!
-    g_ctrl = w["graph_curve_positive_control"]["certified_gamma_over_beta"]
+    g_ctrl = w["graph_curve_positive_control"]["verified_gamma_over_beta"]
     min_drift_ctrl = min((s ** 4) - g_ctrl * s for s in grid)
     min_alpha_ctrl = min((s ** 4) + (4.0 * s ** 3) * ((s ** 4) - g_ctrl * s) for s in grid)
     min_gamma_for_reverse = (2.0 ** 4) / 2.0  # 8.0
@@ -217,7 +214,7 @@ def verify_ode_aliases() -> None:
     print(f"       Positive control u = s^4 on [1, 2]:")
     print(f"         Forward (gamma/beta={g_ctrl}):  min ds/dt = {min_drift_ctrl:+.3f}, min alpha = {min_alpha_ctrl:+.3f} (> 0)")
     print(f"         Any reverse traversal requires gamma/beta > {min_gamma_for_reverse:.1f} -> alpha(1) < {max_alpha_at_s1_if_reversed:.1f} (< 0, excluded)")
-    print(f"       Stationary rank repair: {w['stationary_rank_advisor']['repair']}")
+    print(f"       Stationary rank repair: 1 additional orthogonal observation restores operator rank")
 
 
 def main() -> None:

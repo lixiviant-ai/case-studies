@@ -1,0 +1,7 @@
+stratum,n_evaluable,n_concordant,concordance_pct,n_reversals,reversal_pct,wilson_95ci_lo_pct,wilson_95ci_hi_pct,relative_risk_vs_resolved,fisher_one_sided_p
+all_pacbio_evaluable,2668,2623,98.31,45,1.69,1.26,2.25,1.00,
+sign_resolved,2227,2197,98.65,30,1.35,0.95,1.92,1.00,
+sign_unresolved,441,426,96.60,15,3.40,2.07,5.54,2.52,0.00412143
+pure_structural_tie,18,16,88.89,2,11.11,3.10,32.80,8.25,0.026128
+deseq2_and_swish_sign_resolved,2061,2041,99.03,20,0.97,0.63,1.49,1.00,
+deseq2_and_swish_sign_unresolved,266,261,98.12,5,1.88,0.81,4.32,1.94,0.148781

@@ -1,0 +1,15 @@
+case_id,goal,focal_or_query,description,adjustment_or_event,nominal_reference,nominal_call,possible_states,first_reversal_cost,first_reversal_status,simultaneous_lower_count,outcome,independently_verified
+joint_R-HSA-112314_bh_from_canon,frontier,R-HSA-112314,Neurotransmitter receptors under BH 5% (invariant),BH@1/20,Canonical,reject,reject,none,invariant,,Settled,true
+joint_R-HSA-112399_bh_negctrl,frontier,R-HSA-112399,Near-boundary negative control 1/5 (IRS-mediated signalling),BH@1/20,Canonical,retain,retain,none,invariant,,Settled,true
+joint_R-HSA-114604_bh_from_canon,frontier,R-HSA-114604,GPVI cascade from canonical (unpinned),BH@1/20,Canonical,reject,reject;retain,1,retain,,Settled,true
+joint_R-HSA-114604_bh_plcg2_pinned,frontier,R-HSA-114604,GPVI cascade with PLCG2 pinned (non-local BH coupling at cost 2),BH@1/20,Canonical (PLCG2 pinned),reject,reject;retain,2,retain,,Settled,true
+joint_R-HSA-163685_bh_from_az,frontier,R-HSA-163685,Energy metabolism from A->Z (hidden 7th flip),BH@1/20,A->Z,retain,reject;retain,1,reject,,Settled,true
+joint_R-HSA-163685_bh_from_canon,frontier,R-HSA-163685,Energy metabolism from canonical,BH@1/20,Canonical,reject,reject;retain,1,retain,,Settled,true
+joint_R-HSA-196854_bh_negctrl,frontier,R-HSA-196854,Near-boundary negative control 2/5 (Metabolism of vitamins/cofactors),BH@1/20,Canonical,retain,retain,none,invariant,,Settled,true
+joint_R-HSA-2032785_bh_negctrl,frontier,R-HSA-2032785,Near-boundary negative control 3/5 (YAP1/WWTR1 gene expression),BH@1/20,Canonical,retain,retain,none,invariant,,Settled,true
+joint_R-HSA-4086398_bh_from_az,frontier,R-HSA-4086398,Ca2+ pathway from A->Z,BH@1/20,A->Z,retain,reject;retain,1,reject,,Settled,true
+joint_R-HSA-450294_bh_negctrl,frontier,R-HSA-450294,Near-boundary negative control 4/5 (MAP kinase activation),BH@1/20,Canonical,retain,retain,none,invariant,,Settled,true
+joint_R-HSA-5669034_bh_negctrl,frontier,R-HSA-5669034,Near-boundary negative control 5/5 (TNFs bind physiological receptors),BH@1/20,Canonical,retain,retain,none,invariant,,Settled,true
+joint_simultaneous_family_all_1564_reactome_pathways,simultaneous,all_1564_reactome_pathways (1564),Simultaneous lower discovery count across 3.15M mappings (descriptive_only),alpha=1/20;tail_le=1/10000,Canonical,,,,,47,Settled,true
+joint_simultaneous_family_7_bh_open_pathways,simultaneous,7_bh_open_pathways (7),Simultaneous lower discovery count across 3.15M mappings (descriptive_only),alpha=1/20;tail_le=1/10000,Canonical,,,,,0,Settled,true
+joint_simultaneous_family_top5_invariant_ecm_rtk_pathways,simultaneous,top5_invariant_ecm_rtk_pathways (5),Simultaneous lower discovery count across 3.15M mappings (descriptive_only),alpha=1/20;tail_le=1/10000,Canonical,,,,,2,Settled,true

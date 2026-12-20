@@ -1,0 +1,146 @@
+{
+  "study_slug": "airway-paired-donors",
+  "dataset": {
+    "source": "Himes et al. (PLOS ONE, 2014) via Bioconductor airway",
+    "doi": "10.1371/journal.pone.0099625",
+    "geo_series": "GSE52778",
+    "bioproject": "PRJNA229998",
+    "license": "CC BY 4.0 (original study, PLOS ONE) / LGPL (Bioconductor airway package)",
+    "filtering_rule": "rowSums(assay(airway) >= 10L) >= 4L (16,139 of 63,677 features across 8 libraries)",
+    "raw_counts_staged_publicly": false
+  },
+  "reconstructed_primary_inputs": {
+    "counts.tsv": {
+      "staged_publicly": false,
+      "reconstructed_by": "baseline/run_airway_baselines.R",
+      "bytes": 762994,
+      "sha256": "fbfdc13b2a17e16a33f152dcb1ac4ec4b384ad7359c7f3a9f9b8a65e4f5c9ff5"
+    },
+    "metadata.tsv": {
+      "staged_publicly": false,
+      "reconstructed_by": "baseline/run_airway_baselines.R",
+      "bytes": 322,
+      "sha256": "3e8001298b2b9b0e47a35be885cb9efffc2fce37432244102ef3b822fabd1bec"
+    }
+  },
+  "manifest_verified_accessions": [
+    {
+      "sample_id": "SRR1039508",
+      "donor_id": "N61311",
+      "condition": "untrt",
+      "srx": "SRX384345",
+      "gsm": "GSM1275862",
+      "geo_title": "N61311_untreated"
+    },
+    {
+      "sample_id": "SRR1039509",
+      "donor_id": "N61311",
+      "condition": "trt",
+      "srx": "SRX384346",
+      "gsm": "GSM1275863",
+      "geo_title": "N61311_Dex"
+    },
+    {
+      "sample_id": "SRR1039512",
+      "donor_id": "N052611",
+      "condition": "untrt",
+      "srx": "SRX384349",
+      "gsm": "GSM1275866",
+      "geo_title": "N052611_untreated"
+    },
+    {
+      "sample_id": "SRR1039513",
+      "donor_id": "N052611",
+      "condition": "trt",
+      "srx": "SRX384350",
+      "gsm": "GSM1275867",
+      "geo_title": "N052611_Dex"
+    },
+    {
+      "sample_id": "SRR1039516",
+      "donor_id": "N080611",
+      "condition": "untrt",
+      "srx": "SRX384353",
+      "gsm": "GSM1275870",
+      "geo_title": "N080611_untreated"
+    },
+    {
+      "sample_id": "SRR1039517",
+      "donor_id": "N080611",
+      "condition": "trt",
+      "srx": "SRX384354",
+      "gsm": "GSM1275871",
+      "geo_title": "N080611_Dex"
+    },
+    {
+      "sample_id": "SRR1039520",
+      "donor_id": "N061011",
+      "condition": "untrt",
+      "srx": "SRX384357",
+      "gsm": "GSM1275874",
+      "geo_title": "N061011_untreated"
+    },
+    {
+      "sample_id": "SRR1039521",
+      "donor_id": "N061011",
+      "condition": "trt",
+      "srx": "SRX384358",
+      "gsm": "GSM1275875",
+      "geo_title": "N061011_Dex"
+    }
+  ],
+  "companion_files": {
+    "baseline/run_airway_baselines.R": {
+      "bytes": 7564,
+      "sha256": "a9578ca850dbee8fd6fd1381e371e965dadc98801da550c66cae547e00a4d0e2"
+    },
+    "baseline/run_pydeseq2_baseline.py": {
+      "bytes": 3312,
+      "sha256": "3a1272835794e5e67f9138cf70ca4094637201034db201c3982ceb31cfc86e09"
+    },
+    "lixiviant_request_audit_bulk.json": {
+      "bytes": 740,
+      "sha256": "bf240cd8e1c98a68925ac8138464c05b0465c2e10a7fb00f0ec7ae877eba35c2"
+    },
+    "lixiviant_request_complete_bulk.json": {
+      "bytes": 1307,
+      "sha256": "7c39c8c387af98a4f5ce6ad3ec15f62cf7f04dc909450b691cc564ea476e546a"
+    },
+    "lixiviant_request_donor_inference.json": {
+      "bytes": 549,
+      "sha256": "8eed6a4e97f75f5bbf5ca9ee6f79a4a3e590ecbb1621bbda5784431667f74427"
+    },
+    "lixiviant_request_intake.json": {
+      "bytes": 508,
+      "sha256": "0d2f0a4b21f3f3213db09cb3240bdc7cdb804418f5bf8f85c90d1ee558d7dc2b"
+    },
+    "results/control_genes_donors.csv": {
+      "bytes": 1583,
+      "sha256": "b400a5492e7b2f7cac1f2db150583fe56a63db4ce4d28204aefddec2c0d03685"
+    },
+    "results/grem1_donors.csv": {
+      "bytes": 319,
+      "sha256": "abad0b4f3e3c3449d19d284ad2978122014896bccb3104e519d70429ec4df14a"
+    },
+    "results/headline_summary.csv": {
+      "bytes": 876,
+      "sha256": "6e021ba8b3d3bb5a0ebaf368678befb09d3b9a4c814c9bb76aef1483becafaf6"
+    },
+    "results/null_swaps_summary.csv": {
+      "bytes": 455,
+      "sha256": "6848ded647419819d318e9790fe0e6fd1edc68147cd3e5b710d66e29840f41fe"
+    },
+    "results/paired_model_comparison_16139.csv.gz": {
+      "bytes": 3504775,
+      "sha256": "c8a5d33c5cbac250354065f24977d8ed56da81fbf1d164bea715a30ea2af0701"
+    },
+    "results/sample_metadata_and_size_factors.csv": {
+      "bytes": 805,
+      "sha256": "f5c6a87722cf8e7935fdfcd6f14554ebc51b067806fa1cd0db42a89ffb0efdb2"
+    },
+    "results/spotlight_genes.csv": {
+      "bytes": 2974,
+      "sha256": "90ae0f48b035e045888c15dc9998345ae5c6f32c1e4ba94401e6d8de9f5b30c2"
+    }
+  }
+}

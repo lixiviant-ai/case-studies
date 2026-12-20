@@ -1,0 +1,21 @@
+{
+  "title": "Paired open-source leave-one-donor-out fragility in 4-donor airway RNA-seq",
+  "alt": "Two-panel square dark-plate chart of paired open-source leave-one-donor-out (LODO) fragility across 16,139 expressed genes in Himes et al. (2014) human airway smooth muscle RNA-seq (GSE52778, 4 paired donors, 1% BH FDR). Top panel (A): percentage of 1% BH calls failing at least one 3-donor LODO refit: 98.7% (547 of 554, coral) of DESeq2 calls flagged non-locked by Lixiviant expression.audit.bulk fail LODO, compared with 58.6% (1,573 of 2,686) in edgeR 5.0.0 QL-F, 52.9% (1,493 of 2,822) in limma-voom 4.0.0, 49.8% (1,462 of 2,934, cream) in DESeq2 1.54.1 Wald, 45.7% (1,281 of 2,802) in PyDESeq2 0.7.0, and 38.4% (915 of 2,380, teal) among DESeq2 calls locked in by expression.audit.bulk. Bottom panel (B): GREM1 paired DESeq2 BH-adjusted P on a log scale from 10^-12 to 1 against a dashed 1% BH line: full 4-donor cohort gives 0.00965 (cream, passes 1%); dropping discordant donor N080611 (+0.194) plunges padj to 1.30e-12 (teal); dropping any of the three downward donors pushes GREM1 above 5% BH (coral: drop N052611 0.0737, drop N61311 0.0966, drop N061011 0.129). A note confirms pre-declared positive control CRISPLD2 stays <= 2.52e-10 in DESeq2 LODO and <= 0.00123 across all 16 LODO refits (4 donors x 4 engines), while 0 of 16,139 genes reach 5% BH under exact 2^4 = 16 paired donor sign-flip randomization.",
+  "caption": "Open-source paired leave-one-donor-out (LODO) refits across all four airway donors (GSE52778) remove 45.7%–58.6% of 1% BH shortlists across four engines and 98.7% of DESeq2 calls flagged non-locked by expression.audit.bulk (Panel A), while GREM1 collapses to 0.074–0.129 whenever any agreeing donor is removed (Panel B).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "airway-fragility-square.png": "fe8cf378f717d764f91cee9155b6f6d94aee99b1bf84fd3d87ced08be677a742",
+    "airway-fragility-square.svg": "eae48d9b441569dc4290e0e9ff6b34593a1d98cfc3a4de3e4b067edaefbd3a17"
+  },
+  "inputs": {
+    "spotlight_genes.csv": "90ae0f48b035e045888c15dc9998345ae5c6f32c1e4ba94401e6d8de9f5b30c2",
+    "headline_summary.csv": "6e021ba8b3d3bb5a0ebaf368678befb09d3b9a4c814c9bb76aef1483becafaf6"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

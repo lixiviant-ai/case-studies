@@ -1,0 +1,10 @@
+method,background_N,tested_terms_M,query_symbols,multiplicity,significant_calls,notes
+Standard hypergeom + BH (A->Z first-row),14001,1564,3811,BH@0.05,145,"Drops PLCB1, PLCG2, RUNX1 to uncharacterized LOC symbols; keeps CACNA1C"
+Standard hypergeom + BH (Z->A last-row),14001,1564,3811,BH@0.05,151,"Restores PLCB1, PLCG2, RUNX1 (6 flips vs A->Z); drops CACNA1C to CACNA1C-IT2"
+Standard hypergeom + BH (uncollapsed bitr-style),14001,1564,3833,BH@0.05,151,Double/triple-counts 21 ambiguous DEGs (+22 extra symbols)
+Standard hypergeom + BH (canonical symbols),14001,1564,3811,BH@0.05,152,Keeps both CACNA1C & PLCB1 -> R-HSA-163685 passes at 0.03912
+Standard hypergeom + BH (4-row curated off A->Z),14001,1564,3811,BH@0.05,152,"Pins PLCB1, CACNA1C, RUNX1, PLCG2 -> R-HSA-163685 passes at 0.03968"
+clusterProfiler::enricher()-equiv (A->Z),7642,1552,2282,BH@0.05,79,Default clusterProfiler narrows background to GMT-annotated symbols & drops 12 zero-overlap terms
+clusterProfiler::enricher()-equiv (Z->A),7642,1552,2286,BH@0.05,82,"3 flips vs A->Z: R-HSA-112314, R-HSA-9662851, R-HSA-9664433"
+"Exact 3,145,728-mapping space (BH 5%)",14001,1564,3811,BH@0.05,145,"145 invariant Included, 7 Reversible, 1,412 invariant Excluded (exact 64-world lossless reduction)"
+"Exact 3,145,728-mapping space (BY 5%)",14001,1564,3811,BY@0.05,68,"68 invariant Included, 1 Reversible (R-HSA-112314: 0.04786-0.08347), 1,495 invariant Excluded"

@@ -1,0 +1,11 @@
+focal_term_id,description,study_role,levels,reference_calls,min_pin_price_lower,min_pin_price_upper,minimality,pin_count,pinned_source_ids,pinned_symbols,outcome,independently_verified
+R-HSA-112043,PLC beta mediated events,BH 5% sort flip,BH@0.05,reject,1,1,proved,1,ENSG00000182621,PLCB1,Settled,true
+R-HSA-112314,Neurotransmitter receptors and postsynaptic signal transmission,Multi-level BH+BY 5% (sole BY 5% flip),BH@0.05;BY@0.05,reject;reject,1,1,proved,1,ENSG00000182621,PLCB1,Settled,true
+R-HSA-112399,IRS-mediated signalling,Negative control (near-boundary BH Excluded),BH@0.05,retain,0,0,proved,0,none,none,Settled,true
+R-HSA-114604,GPVI-mediated activation cascade,BH 5% sort flip + non-local BH coupling,BH@0.05,reject,2,2,proved,2,ENSG00000159216;ENSG00000197943,RUNX1;PLCG2,Settled,true
+R-HSA-1474244,Extracellular matrix organization,Positive control (BH+BY invariant),BH@0.05;BY@0.05,reject;reject,0,0,proved,0,none,none,Settled,true
+R-HSA-163685,Integration of energy metabolism,Hidden 7th BH 5% flip (missed by both A->Z & Z->A),BH@0.05,reject,2,2,proved,2,ENSG00000151067;ENSG00000182621,CACNA1C;PLCB1,Settled,true
+R-HSA-4086398,Ca2+ pathway,BH 5% sort flip,BH@0.05,reject,1,1,proved,1,ENSG00000182621,PLCB1,Settled,true
+R-HSA-451326,Activation of kainate receptors upon glutamate binding,BH 5% sort flip,BH@0.05,reject,1,1,proved,1,ENSG00000182621,PLCB1,Settled,true
+R-HSA-8934593,Regulation of RUNX1 Expression and Activity,BH 5% sort flip,BH@0.05,reject,1,1,proved,1,ENSG00000159216,RUNX1,Settled,true
+R-HSA-9006335,Signaling by Erythropoietin,BH 5% sort flip,BH@0.05,reject,1,1,proved,1,ENSG00000197943,PLCG2,Settled,true

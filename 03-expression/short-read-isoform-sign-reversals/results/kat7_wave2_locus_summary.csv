@@ -1,0 +1,17 @@
+gene_name,transcript_id,locus_size,expression_isoform_status,expression_isoform_risk_tier,fpk_hesc_min,fpk_hesc_max,fpk_de_min,fpk_de_max,delta_fpk_min,delta_fpk_max
+KAT7,ENST00000424009.6,16,sign_unresolved,high_risk_divergent_or_tie,205.06,617.23,0.00,314.97,-617.23,109.91
+KAT7,ENST00000435742.2,16,sign_unresolved,high_risk_divergent_or_tie,0.00,354.22,0.00,314.97,-354.22,314.97
+KAT7,ENST00000454930.6,16,sign_unresolved,high_risk_divergent_or_tie,0.00,17.32,0.00,122.08,-17.32,122.08
+KAT7,ENST00000503101.1,16,sign_unresolved,high_risk_divergent_or_tie,0.00,139.04,0.00,22.58,-139.04,22.58
+KAT7,ENST00000506533.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,13.26,0.00,440.64,-13.26,440.64
+KAT7,ENST00000508594.1,16,sign_unresolved,high_risk_divergent_or_tie,0.00,388.68,0.00,111.30,-388.68,111.30
+KAT7,ENST00000509124.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,15.33,0.00,428.43,-15.33,428.43
+KAT7,ENST00000509773.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,14.29,0.00,73.83,-14.29,73.83
+KAT7,ENST00000509794.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,209.99,0.00,224.71,-209.99,224.71
+KAT7,ENST00000510819.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,18.34,0.00,102.91,-18.34,102.91
+KAT7,ENST00000512616.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,52.72,0.00,22.22,-52.72,22.22
+KAT7,ENST00000513171.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,291.22,0.00,110.82,-291.22,110.82
+KAT7,ENST00000513980.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,52.72,0.00,22.26,-52.72,22.26
+KAT7,ENST00000514540.5,16,sign_unresolved,high_risk_divergent_or_tie,0.00,271.30,0.00,224.39,-271.30,224.39
+KAT7,ENST00000259021.9,16,sign_resolved_down,sign_resolved,107.93,164.17,33.16,53.07,-131.00,-54.85
+KAT7,ENST00000675278.1,16,sign_resolved_up,sign_resolved,128.59,182.61,201.01,265.85,18.40,137.25

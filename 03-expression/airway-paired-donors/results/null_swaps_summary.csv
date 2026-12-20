@@ -1,0 +1,7 @@
+swap_id,bh_cutoff,tested_genes,deseq2_matched_calls,deseq2_default_calls,edger_ql_calls,limma_voom_calls,audit_bulk_all_4_models,audit_bulk_locked_in,audit_bulk_possible_degs
+swap1_N052611_N080611,0.01,16139,0,0,0,0,0,0,0
+swap1_N052611_N080611,0.05,16139,0,0,0,0,0,0,0
+swap2_N052611_N061011,0.01,16139,0,0,0,0,0,0,0
+swap2_N052611_N061011,0.05,16139,0,0,0,0,0,0,0
+swap3_N052611_N61311,0.01,16139,0,0,0,0,0,0,0
+swap3_N052611_N61311,0.05,16139,0,0,0,0,0,0,0

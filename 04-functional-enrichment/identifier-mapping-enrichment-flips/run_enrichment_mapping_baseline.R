@@ -87,7 +87,7 @@ print(data.frame(
 ), row.names = FALSE)
 
 # Direct two-mapping verification check:
-# Replace only the 4 priority placeholder/intronic mappings with their canonical HGNC symbols:
+# Replace only the 4 priority LOC/intronic mappings with their canonical HGNC symbols:
 #   ENSG00000182621 -> PLCB1, ENSG00000151067 -> CACNA1C, ENSG00000159216 -> RUNX1, ENSG00000197943 -> PLCG2
 curated_map <- setNames(m_az$entity_id, m_az$source_id)
 curated_map[c("ENSG00000182621", "ENSG00000151067", "ENSG00000159216", "ENSG00000197943")] <-

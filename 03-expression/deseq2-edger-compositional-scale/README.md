@@ -1,7 +1,8 @@
 # Compositional Scale Normalization Audit: Default `DESeq2` & `edgeR` vs. Pre-Lysis ERCC Spike-Ins (`GSE155000`)
 
 Companion reproduction repository for the Lixiviant analysis:
-**[https://lixiviant.ai/analyses/deseq2-edger-compositional-normalization-global-shift/](https://lixiviant.ai/analyses/deseq2-edger-compositional-normalization-global-shift/)**
+**[https://lixiviant.ai/analyses/deseq2-edger-compositional-normalization-global-shift/](https://lixiviant.ai/analyses/deseq2-edger-compositional-normalization-global-shift/)**  
+**Live Lixiviant Workflow:** [`expression.audit.bulk`](https://lixiviant.ai/docs/modules/expression/audit-bulk/)
 
 ## Question Answered
 

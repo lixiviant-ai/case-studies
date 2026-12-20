@@ -1,0 +1,21 @@
+{
+  "title": "Paired airway RNA-seq 1% BH audit across models, scale, and donor randomization",
+  "alt": "Two-panel dark-plate chart auditing paired differential expression in Himes et al. (2014) human airway smooth muscle RNA-seq (GSE52778, 4 paired donors, 16,139 expressed genes, 1% BH FDR). Left panel (A): BH-adjusted P values for GREM1 (ENSG00000166923) on a log scale from 0.001 to 1 against a dashed vertical 1% BH line. Three paired negative-binomial Wald fits pass 1%: PyDESeq2 0.7.0 (0.00249, teal), Lixiviant expression.complete.bulk v3 (0.00261, teal), and DESeq2 1.54.1 Wald (0.00965, cream). Four tests fail 1% (coral): DESeq2 1.54.1 LRT (0.01091), limma-voom 4.0.0 (0.02842), edgeR 5.0.0 QL-F (0.04767), and Lixiviant expression.donor.inference (BH 0.401, exact 2^4 = 16 sign-flip p = 4/16 = 0.25); an upper-right note reports that Lixiviant expression.audit.bulk flags GREM1 at 2 of 4 models and scale-sensitive (margin 0.187 <= 0.20). Right panel (B): horizontal bars showing 1% BH gene counts across 16,139 tested genes: DESeq2 Wald calls 2,934 (grey), expression.audit.bulk clears 2,693 across 4 of 4 models (blue) and locks in 2,480 (cream), 1,472 of 2,934 DESeq2 calls survive all four paired open-source leave-one-donor-out refits (49.8% lost, coral), and expression.donor.inference proves 0 of 16,139 genes reach distribution-free 5% or 1% BH (finite-sample floor p = 0.125).",
+  "caption": "GREM1 crosses the 1% Benjamini–Hochberg cutoff across paired model families and fails the exposure-scale horizon in expression.audit.bulk (Panel A), while cohort-wide auditing across 16,139 genes separates 2,480 locked-in calls from open-source leave-one-donor-out losses (49.8%) and the 0-call finite-sample floor of 4-donor sign-flip randomization (Panel B).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "airway-decisions.png": "152856b5ed6e88fd92675794be72c5c564516c5e8630d23d8469db733d83ccdc",
+    "airway-decisions.svg": "b732e5e8a0b008bb01d5fc56d554d4cbb19fdc66a4fae0b4743d47c9238aa27b"
+  },
+  "inputs": {
+    "spotlight_genes.csv": "90ae0f48b035e045888c15dc9998345ae5c6f32c1e4ba94401e6d8de9f5b30c2",
+    "headline_summary.csv": "6e021ba8b3d3bb5a0ebaf368678befb09d3b9a4c814c9bb76aef1483becafaf6"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}
