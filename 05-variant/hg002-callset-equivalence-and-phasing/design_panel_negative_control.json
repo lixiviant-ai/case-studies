@@ -1,0 +1,10 @@
+{
+  "workflow": "sequence.design-phasing-panel.v1",
+  "mode": "haplotype_window_panel",
+  "control_id": "GALT_non_bridging_300bp_menu",
+  "verified": true,
+  "status": "unresolvable_menu",
+  "resolvable": false,
+  "selected_assay_ids": [],
+  "minimum_total_cost": null
+}

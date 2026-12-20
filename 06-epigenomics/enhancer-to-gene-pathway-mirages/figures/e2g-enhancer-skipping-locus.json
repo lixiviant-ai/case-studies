@@ -1,0 +1,21 @@
+{
+  "title": "β-globin LCR HS2 Pleiotropy, Bystander Removal & Unsplit Controls (Reactome R99)",
+  "alt": "Two-panel square dark-plate chart separating multi-gene enhancer pleiotropy from non-regulatory bystander peaks across 214 active distal K562 enhancers on Reactome Release 99 (655 pathways). Panel A diagrams two nested benchmark elements at human beta-globin LCR HS2 on chromosome 11 regulating five globin genes across 10.6 to 53.7 kb: HBE1 (-86%), HBG2 (-74%), HBG1 (-47%), HBD (-7%), and HBB (-2%); solid cream arcs highlight HBG2 and HBB dropped by both 1-to-1 heuristics, while multi-target ABC >= 0.02 retains all five globins. Panel B plots -log10 BH q shifts after removing 95 non-regulatory bystanders (214 to 119 active enhancers) alongside the unsplit CRISPRi bundle positive control (3 of 655 true, 0 false positives) and DNA Repair negative control (q = 1.00; random 214-enhancer draw 0 of 655): removing bystanders eliminates all false positives for both Nearest-TSS (q = 0.153 to 0.267) and ABC >= 0.02 (0 of 3 false positives, 3 of 3 true: Hemostasis 0.003, Megakaryocyte 0.007, Nuclear Events 0.048), whereas Active-Only Nearest-TSS still misses Megakaryocyte/Platelet (q = 0.270) due to HS2 pleiotropy.",
+  "caption": "Top: Genomic layout of two nested ENCODE-rE2G elements spanning human beta-globin Locus Control Region HS2 (chr11:5,280,370-5,281,170 and chr11:5,280,486-5,280,986). Together they activate five globin genes across 10.6 to 53.7 kb; forcing one target per element drops HBG2 (-73.9%), HBB (-1.8%), and HBG1 (-47.1% under Top-1 ABC), collapsing Megakaryocyte/Platelet to q = 0.2395 (Nearest-TSS) and q = 0.5005 (Top-1 ABC), whereas multi-target ABC >= 0.02 retains all five globins (q = 0.0344). Bottom: Restricting to the 119 CRISPRi-active enhancers (removing all 95 non-regulatory bystanders) eliminates every false positive on Reactome R99 for both Nearest-TSS (q = 0.153-0.267) and multi-target ABC >= 0.02 (3/3 true, 0/3 false positives), matching the unsplit 2,037-enhancer CRISPRi bundle positive control (3/655 true, 0/652 false positives), while the pleiotropic Nearest-TSS miss on Megakaryocyte/Platelet persists (q = 0.2702) and negative controls remain null (DNA Repair q = 1.000; random 214-enhancer draw 0/655).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "e2g-enhancer-skipping-locus.png": "978adc66a42ad73d2736fec860f42ced5db03a2c5cb9e5d71d0711bae199787e",
+    "e2g-enhancer-skipping-locus.svg": "c6a784d9d39cf4ebfa7d45fa9ae05b6fde038d31ec27d0fb60cebe8b83e1f9bd"
+  },
+  "inputs": {
+    "enhancer_skipping_ledger.csv": "565ae236f03968a343a816bfef6f5affd112e155838acca54a7401bdb9b5470b",
+    "pathway_e2g_comparison_summary.csv": "83fa966d383062958ed72288940f78c3f50badd62671ff40e29b609a239e634a"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

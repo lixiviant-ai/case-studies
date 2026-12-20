@@ -1,0 +1,21 @@
+locus,scenario_id,orthogonal_evidence_supplied,cyclic_paths,linear_paths,topological_status,integrated_interpretation,verified
+GBM39EC_amplicon1,sequence_graph_only,Sequence breakpoint graph only (no orthogonal evidence),1,1,Aliased (ecDNA or HSR),Unresolved circular vs chromosomal HSR tie,true
+GBM39EC_amplicon1,orth_circular_sc_cn,"High single-cell CN dispersion (ratio = 4, 0 ectopic host junctions)",1,1,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+GBM39EC_amplicon1,orth_circular_circleseq,"Circle-seq enrichment (10x, 0 ectopic host junctions)",1,1,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+GBM39EC_amplicon1,orth_hsr_host_junctions,"Confirmed ectopic host-flanking junctions (12 reads, no circular enrichment)",1,1,Aliased (ecDNA or HSR),Chromosomal HSR supported by host-flanking junctions,true
+GBM39EC_amplicon1,orth_mixed_mosaic,Both ectopic host junctions (12 reads) and Circle-seq enrichment (10x),1,1,Aliased (ecDNA or HSR),Mixed or conflicting orthogonal evidence (possible mosaicism),true
+GBM39HSR_amplicon1,sequence_graph_only,Sequence breakpoint graph only (no orthogonal evidence),2,9,Aliased (ecDNA or HSR),Unresolved circular vs chromosomal HSR tie,true
+GBM39HSR_amplicon1,orth_circular_sc_cn,"High single-cell CN dispersion (ratio = 4, 0 ectopic host junctions)",2,9,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+GBM39HSR_amplicon1,orth_circular_circleseq,"Circle-seq enrichment (10x, 0 ectopic host junctions)",2,9,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+GBM39HSR_amplicon1,orth_hsr_host_junctions,"Confirmed ectopic host-flanking junctions (12 reads, no circular enrichment)",2,9,Aliased (ecDNA or HSR),Chromosomal HSR supported by host-flanking junctions,true
+GBM39HSR_amplicon1,orth_mixed_mosaic,Both ectopic host junctions (12 reads) and Circle-seq enrichment (10x),2,9,Aliased (ecDNA or HSR),Mixed or conflicting orthogonal evidence (possible mosaicism),true
+PC3HSR_mono_amplicon4,sequence_graph_only,Sequence breakpoint graph only (no orthogonal evidence),2,14,Aliased (ecDNA or HSR),Unresolved circular vs chromosomal HSR tie,true
+PC3HSR_mono_amplicon4,orth_circular_sc_cn,"High single-cell CN dispersion (ratio = 4, 0 ectopic host junctions)",2,14,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+PC3HSR_mono_amplicon4,orth_circular_circleseq,"Circle-seq enrichment (10x, 0 ectopic host junctions)",2,14,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+PC3HSR_mono_amplicon4,orth_hsr_host_junctions,"Confirmed ectopic host-flanking junctions (12 reads, no circular enrichment)",2,14,Aliased (ecDNA or HSR),Chromosomal HSR supported by host-flanking junctions,true
+PC3HSR_mono_amplicon4,orth_mixed_mosaic,Both ectopic host junctions (12 reads) and Circle-seq enrichment (10x),2,14,Aliased (ecDNA or HSR),Mixed or conflicting orthogonal evidence (possible mosaicism),true
+COLO320HSR_CoRAL_amplicon4,sequence_graph_only,Sequence breakpoint graph only (no orthogonal evidence),7,5,Aliased (ecDNA or HSR),Unresolved circular vs chromosomal HSR tie,true
+COLO320HSR_CoRAL_amplicon4,orth_circular_sc_cn,"High single-cell CN dispersion (ratio = 4, 0 ectopic host junctions)",7,5,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+COLO320HSR_CoRAL_amplicon4,orth_circular_circleseq,"Circle-seq enrichment (10x, 0 ectopic host junctions)",7,5,Aliased (ecDNA or HSR),Circular ecDNA supported by orthogonal evidence,true
+COLO320HSR_CoRAL_amplicon4,orth_hsr_host_junctions,"Confirmed ectopic host-flanking junctions (12 reads, no circular enrichment)",7,5,Aliased (ecDNA or HSR),Chromosomal HSR supported by host-flanking junctions,true
+COLO320HSR_CoRAL_amplicon4,orth_mixed_mosaic,Both ectopic host junctions (12 reads) and Circle-seq enrichment (10x),7,5,Aliased (ecDNA or HSR),Mixed or conflicting orthogonal evidence (possible mosaicism),true

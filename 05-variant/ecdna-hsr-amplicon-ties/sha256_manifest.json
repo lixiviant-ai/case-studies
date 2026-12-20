@@ -1,0 +1,284 @@
+{
+  "study_slug": "ecdna-hsr-amplicon-ties",
+  "generated_date": "2026-12-20",
+  "primary_archives_license": "CC BY 4.0 (AmpliconRepository.org)",
+  "primary_archives": [
+    {
+      "archive": "colo320_hg38_6af24d06ae2ff813c362ae2c.tar.gz",
+      "project_id": "6af24d06ae2ff813c362ae2c",
+      "project_version": 3,
+      "project_name": "COLO320 DM & HSR hg38",
+      "reference_genome": "GRCh38",
+      "tooling": "AmpliconArchitect 1.3.r5 / AmpliconClassifier 2.0.1",
+      "source_url": "https://ampliconrepository.org/project/6af24d06ae2ff813c362ae2c",
+      "bioproject": "PRJNA506071",
+      "license": "CC BY 4.0",
+      "bytes": 2946827,
+      "sha256": "1a1e285f73ec28a2d2bc42f62193b5a237d66931ac5b0b0b614b4664938ece27"
+    },
+    {
+      "archive": "coral_cell_lines_6af2505dcc6137830562b20e.tar.gz",
+      "project_id": "6af2505dcc6137830562b20e",
+      "project_version": 2,
+      "project_name": "CoRAL cell lines",
+      "reference_genome": "GRCh38",
+      "tooling": "CoRAL 2.2.0 / AmpliconClassifier 2.0.1",
+      "source_url": "https://ampliconrepository.org/project/6af2505dcc6137830562b20e",
+      "bioproject": "PRJNA1110283 (plus PRJNA670737, PRJNA622577, PRJNA506071)",
+      "license": "CC BY 4.0",
+      "bytes": 159546380,
+      "sha256": "12de4cf14a99b2190688dd7067e757c8a6279514eb9ba977dca6b50a83849d49"
+    },
+    {
+      "archive": "gbm39_aa_6af25db03dbb2718e0630ffa.tar.gz",
+      "project_id": "6af25db03dbb2718e0630ffa",
+      "project_version": 4,
+      "project_name": "GBM39",
+      "reference_genome": "hg19",
+      "tooling": "AmpliconArchitect 1.3.r2 / AmpliconClassifier 2.0.1",
+      "source_url": "https://ampliconrepository.org/project/6af25db03dbb2718e0630ffa",
+      "bioproject": "PRJNA338012",
+      "license": "CC BY 4.0",
+      "bytes": 96529,
+      "sha256": "53939c490c12b1bd3c79ca67b09b0b81895dc04583af3118638f4b7e3b178670"
+    }
+  ],
+  "companion_files_count": 47,
+  "companion_files": [
+    {
+      "relative_path": "AGENTS.md",
+      "bytes": 5752,
+      "sha256": "afdb3fc5027a7dbd5b5ca9ea9beab94b82af0bddb1022eee99a00fa5ef3a28ac"
+    },
+    {
+      "relative_path": "amplicon_audit_benchmark.csv",
+      "bytes": 47665,
+      "sha256": "dc90a3dfa4c192438f5abe5e9690c2d442aeaa96cad2177a1b5410b50dc48ebb"
+    },
+    {
+      "relative_path": "assay_design_summary.csv",
+      "bytes": 709,
+      "sha256": "aac55ecabf5754783a324c98981b529ea5a19f0d36dc5de0b72c471172aab2dd"
+    },
+    {
+      "relative_path": "citations_verified.json",
+      "bytes": 14602,
+      "sha256": "2f45d3bbf7059aaff77d1721d6f03aec3067f1ae3fcbe6f37471e87391199104"
+    },
+    {
+      "relative_path": "controls_verification_summary.csv",
+      "bytes": 2413,
+      "sha256": "c03cf700e82d146adc444d0a50071759534c7f4ba286bd20607da25ace681100"
+    },
+    {
+      "relative_path": "DATA_PROVENANCE.md",
+      "bytes": 8333,
+      "sha256": "22809e35e281ee558e84113767fb3996642e331bcb28b4f6e81139df9769f2d0"
+    },
+    {
+      "relative_path": "figures/ecdna-hsr-amplicon-ties-hero.json",
+      "bytes": 2288,
+      "sha256": "bd3d8e0af69cc26b06c9a4e8fb06dba2fdd58664a63802d0876666352d11f79e"
+    },
+    {
+      "relative_path": "figures/ecdna-hsr-amplicon-ties-hero.png",
+      "bytes": 199922,
+      "sha256": "9a8ed62fb9df31be661c5f9b3ba5c7adc3f2044cde9ef961dcc233ec56c2c4bc"
+    },
+    {
+      "relative_path": "figures/ecdna-hsr-amplicon-ties-hero.svg",
+      "bytes": 184811,
+      "sha256": "8f0ee04c515b35697ff274cb626420357dbe4472a997fc982002c932dd736c36"
+    },
+    {
+      "relative_path": "figures/ecdna-hsr-amplicon-ties-triage.json",
+      "bytes": 3008,
+      "sha256": "d1e56fa7df372eb7683c1fc2ae10e1ed65aa98d471950cfbc7618a565a9347c4"
+    },
+    {
+      "relative_path": "figures/ecdna-hsr-amplicon-ties-triage.png",
+      "bytes": 296169,
+      "sha256": "945b16d61158cf96f4fdd862a257b2a28890a9331402033233cadb712ce1dbc3"
+    },
+    {
+      "relative_path": "figures/ecdna-hsr-amplicon-ties-triage.svg",
+      "bytes": 254693,
+      "sha256": "d68453fa6c171373400baec3c220b39e66ec7fc9650e73df344dd29a80c5555f"
+    },
+    {
+      "relative_path": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "relative_path": "figures/README.md",
+      "bytes": 1790,
+      "sha256": "4ee0ab50dea879a47622c84ed991458f1ad1bef861f6ca7ca5d054a876b918a4"
+    },
+    {
+      "relative_path": "figures/render_figures.py",
+      "bytes": 29449,
+      "sha256": "31aa78ba52db3aff701fd8554f80742305bd081334a542bf5e09abf9fd40535a"
+    },
+    {
+      "relative_path": "inputs/BT474_amplicon1_cycles.txt",
+      "bytes": 439,
+      "sha256": "8f0409b1cadd20bc897a36e387872b894a82a1bcb76fc2797446e80d93ff7c0a"
+    },
+    {
+      "relative_path": "inputs/BT474_amplicon1_graph.txt",
+      "bytes": 739,
+      "sha256": "2cf256e6e7c74d52e23b1100de8f6f701268a93fad536fed5127c1270544a7bd"
+    },
+    {
+      "relative_path": "inputs/COLO320DM_amplicon4_cycles.txt",
+      "bytes": 2054,
+      "sha256": "8e51bf8c7714d28d302c144aa7e6a3aac5b8b9d547c2158e48b321c695e2c678"
+    },
+    {
+      "relative_path": "inputs/COLO320DM_amplicon4_graph.txt",
+      "bytes": 12750,
+      "sha256": "1d1e4d61886760716e047846d3b8ee9cd6a9d307fef8b6ce3a25fef4f4d99c05"
+    },
+    {
+      "relative_path": "inputs/COLO320HSR_amplicon1_cycles.txt",
+      "bytes": 148,
+      "sha256": "7038043dea5fffd53d591ebb151f59536dcab10aa1581afd54b6158bf75fad14"
+    },
+    {
+      "relative_path": "inputs/COLO320HSR_amplicon1_graph.txt",
+      "bytes": 2566,
+      "sha256": "7e46ed767920fb74e90820911c78004955165c5bfffae66e126022fc837f72b7"
+    },
+    {
+      "relative_path": "inputs/COLO320HSR_amplicon4_cycles.txt",
+      "bytes": 2726,
+      "sha256": "ba7210e71226ddd5900b6eb0636529c262d7d6a826974d88c17d6b256a195022"
+    },
+    {
+      "relative_path": "inputs/COLO320HSR_amplicon4_graph.txt",
+      "bytes": 9594,
+      "sha256": "332fb7439ab9e900277214922d5451782d57a2af7674bde51c9a582dda81a87d"
+    },
+    {
+      "relative_path": "inputs/COLO320HSR_CoRAL_amplicon4_cycles.txt",
+      "bytes": 23543,
+      "sha256": "8cd3bda5fdd79805079aad0800874d2cae71beb40ecba0d0292633c81524310a"
+    },
+    {
+      "relative_path": "inputs/COLO320HSR_CoRAL_amplicon4_graph.txt",
+      "bytes": 32601,
+      "sha256": "5388be70604c500cab6c45d9e2b86a5b87a4377e6a130517f24da99ca20c14a4"
+    },
+    {
+      "relative_path": "inputs/GBM39_AA_hg19_amplicon1_cycles.txt",
+      "bytes": 288,
+      "sha256": "79b80558fed8b735963c63649520fd66ed2330153ab8a098aa31becc7b3c2b66"
+    },
+    {
+      "relative_path": "inputs/GBM39_AA_hg19_amplicon1_graph.txt",
+      "bytes": 2062,
+      "sha256": "7c1dcd6f6545b5c5c54ffdae7e477e1486b9b034c27535cc1480941a2c9adc4c"
+    },
+    {
+      "relative_path": "inputs/GBM39EC_amplicon1_cycles.txt",
+      "bytes": 678,
+      "sha256": "028032198acbd510bf5ca7799c8dabd2218f8b63f7f61baf11e313a6aec8f53c"
+    },
+    {
+      "relative_path": "inputs/GBM39EC_amplicon1_graph.txt",
+      "bytes": 1475,
+      "sha256": "0241f7f1863ec2010947dd5df0d5580173199ee9eadfb918706529bfc546f75b"
+    },
+    {
+      "relative_path": "inputs/GBM39HSR_amplicon1_cycles.txt",
+      "bytes": 10770,
+      "sha256": "4a0b534d0620d3ee5728dcceae89a27c978b05a402341b7193e32b29c9830d5e"
+    },
+    {
+      "relative_path": "inputs/GBM39HSR_amplicon1_graph.txt",
+      "bytes": 18057,
+      "sha256": "c5ba695c5fce3fed8330399aec6c52822c195a37ccc979fc52b638ac89f24218"
+    },
+    {
+      "relative_path": "inputs/HCC827_amplicon2_cycles.txt",
+      "bytes": 9568,
+      "sha256": "f8e457b68e1b1c257b2f324ee139cd9a0097b1e9e192ef740605d5ffe1fc1f58"
+    },
+    {
+      "relative_path": "inputs/HCC827_amplicon2_graph.txt",
+      "bytes": 19452,
+      "sha256": "9bcb1744489f5ce0daf4db25e2fc6f5189f95d97d29db1e26bb4619fd6247af0"
+    },
+    {
+      "relative_path": "inputs/MANIFEST_PUBLIC_SOURCES.tsv",
+      "bytes": 8642,
+      "sha256": "f8a94470c43031055e5fd1ab6270a860c357ddcb6d4f81c417923f5f259d2396"
+    },
+    {
+      "relative_path": "inputs/PC3DM_mono_amplicon4_cycles.txt",
+      "bytes": 20349,
+      "sha256": "09e328fa1678199cbbb95b796a977a6eca4af268175f38cdef08d43a1c212bb6"
+    },
+    {
+      "relative_path": "inputs/PC3DM_mono_amplicon4_graph.txt",
+      "bytes": 31581,
+      "sha256": "b08624ecfb9b70c62e887282814ab411c960439f7feb6c34b61c25a7a57e6c41"
+    },
+    {
+      "relative_path": "inputs/PC3HSR_mono_amplicon4_cycles.txt",
+      "bytes": 22960,
+      "sha256": "6f6d8e017e00c39195b7949b5811749651363498d108feeb50d1e74b00b10f1c"
+    },
+    {
+      "relative_path": "inputs/PC3HSR_mono_amplicon4_graph.txt",
+      "bytes": 35044,
+      "sha256": "a083f28c67e8fbb3c3037bc3064c9dae456b6494dea03f74db9c85511756e5ba"
+    },
+    {
+      "relative_path": "inputs/PC3HSR_mono_amplicon7_cycles.txt",
+      "bytes": 2049,
+      "sha256": "cf9b9367c6c82b3f941bca226842b0036b56a6e778dc50115415fee131abbdf7"
+    },
+    {
+      "relative_path": "inputs/PC3HSR_mono_amplicon7_graph.txt",
+      "bytes": 3626,
+      "sha256": "78b14a9acb3a723bccf0dbd00c9e0baf8b57e110efb53c36867f1525f20822ff"
+    },
+    {
+      "relative_path": "noisy_assay_design_summary.csv",
+      "bytes": 1373,
+      "sha256": "5dff1553db65b0ffc8e20f86828cfa6d8afc5370c15631fcce8b1a6f4946ada7"
+    },
+    {
+      "relative_path": "orthogonal_evidence_audit.csv",
+      "bytes": 3974,
+      "sha256": "c091b87fa471e072217c5ecb1885af6eb5de497b9a1dc614d774d40417d7c9ed"
+    },
+    {
+      "relative_path": "README.md",
+      "bytes": 8381,
+      "sha256": "371d80847cbae8fe5d5a1e1ad77a4a15ceaf59519b113f9aeadcedf5e9fc0af4"
+    },
+    {
+      "relative_path": "resolution_curves_summary.csv",
+      "bytes": 1329,
+      "sha256": "c2703d96ea1be733541693c5c5d571acf428e73a90cb7bfa9e9960b001122d4d"
+    },
+    {
+      "relative_path": "SKILL.md",
+      "bytes": 5697,
+      "sha256": "f19b359f295b7b73c1018ab68d41c9da050ca27424685389e6f228d25ad92b3c"
+    },
+    {
+      "relative_path": "upstream_tools_verified.json",
+      "bytes": 3927,
+      "sha256": "65abe4619560c7dc90deaad394a42686c23092a1f86148fb366125d037a0ebf3"
+    },
+    {
+      "relative_path": "verify_ecdna_hsr_tie.py",
+      "bytes": 18291,
+      "sha256": "58cf437fa3a342ecb1990b07a5c6fbd5a281e6981006d66fa0afb93e3e8ebf53"
+    }
+  ]
+}

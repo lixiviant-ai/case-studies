@@ -1,4 +1,5 @@
-scenario,clinical_context,design_status,selected_assays,minimum_relative_cost
-viable_cells_menu,Viable dividing cells / cell lines (metaphase FISH available),OPTIMAL_DESIGN,obs_metaphase_fish,5
-frozen_biopsy_menu,Frozen tumor biopsy / PDX (no metaphase spreads),OPTIMAL_DESIGN,obs_crispr_catch_pfge,8
-sequencing_only_menu,Short-read + standard 20-50 kb long-read sequencing only,UNRESOLVABLE_WITH_MENU,,INFEASIBLE
+scenario,clinical_context,design_status,selected_assays,minimum_relative_cost,verified
+viable_cells_menu,Viable dividing cells / cell lines (metaphase FISH available; 22 cyclic ecDNA ties),Optimal separating assay,obs_metaphase_fish,5,true
+frozen_biopsy_menu,Frozen tumor biopsy / PDX (no metaphase spreads; 22 cyclic ecDNA ties),Optimal separating assay,obs_crispr_catch_pfge,8,true
+sequencing_only_menu,Sequencing-only laboratory menu (150 bp WGS through 100 kb UL-ONT; 22 cyclic ecDNA ties),Unresolvable with menu,,Unresolvable,true
+short_monomer_hcc827_positive_control,Positive control: HCC827_amplicon2 (6.5 kb monomer where >=20 kb long reads resolve tie),Optimal separating assay,obs_20kb_hifi,2,true

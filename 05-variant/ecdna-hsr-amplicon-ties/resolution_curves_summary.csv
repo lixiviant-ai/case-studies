@@ -1,0 +1,17 @@
+denominator_cohort,total_cyclic_amplicons,assay_modality,span_bp,resolved_homologous_mapped,resolved_homologous_pct,resolved_ectopic_monomer,resolved_ectopic_pct
+cyclic_ecDNA_called_22,22,150 bp short-read WGS,150,0,0.0,0,0.0
+cyclic_ecDNA_called_22,22,20 kb PacBio HiFi,20000,0,0.0,0,0.0
+cyclic_ecDNA_called_22,22,50 kb standard ONT,50000,0,0.0,0,0.0
+cyclic_ecDNA_called_22,22,100 kb ultra-long ONT,100000,0,0.0,0,0.0
+cyclic_ecDNA_called_22,22,500 kb optical mapping,500000,7,31.8,3,13.6
+cyclic_ecDNA_called_22,22,1.5 Mb optical mapping,1500000,22,100.0,12,54.5
+cyclic_ecDNA_called_22,22,4.0 Mb optical mapping,4000000,22,100.0,18,81.8
+cyclic_ecDNA_called_22,22,Metaphase FISH or CRISPR-CATCH PFGE,,22,100.0,22,100.0
+all_unique_cyclic_GRCh38_34,34,150 bp short-read WGS,150,0,0.0,0,0.0
+all_unique_cyclic_GRCh38_34,34,20 kb PacBio HiFi,20000,2,5.9,2,5.9
+all_unique_cyclic_GRCh38_34,34,50 kb standard ONT,50000,2,5.9,2,5.9
+all_unique_cyclic_GRCh38_34,34,100 kb ultra-long ONT,100000,2,5.9,2,5.9
+all_unique_cyclic_GRCh38_34,34,500 kb optical mapping,500000,13,38.2,6,17.6
+all_unique_cyclic_GRCh38_34,34,1.5 Mb optical mapping,1500000,33,97.1,22,64.7
+all_unique_cyclic_GRCh38_34,34,4.0 Mb optical mapping,4000000,34,100.0,30,88.2
+all_unique_cyclic_GRCh38_34,34,Metaphase FISH or CRISPR-CATCH PFGE,,34,100.0,34,100.0

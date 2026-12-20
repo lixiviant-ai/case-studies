@@ -2,7 +2,7 @@
 """Reproduce baseline comparisons on fetched public archives (HGSOC + longitudinal B-ALL).
 
 Requires:
-  - Public data fetched via `./fetch_public_data.sh ./raw_public_data`
+  - Public data fetched via `bash fetch_public_data.sh ./raw_public_data`
   - Python packages: numpy, pandas
   - Optional: `pyclone-vi` (v0.2.0+) on PATH for fresh PyClone-VI clustering runs
 
@@ -10,10 +10,10 @@ Usage:
   python3 run_baseline.py --data-dir ./raw_public_data/extracted
 """
 import argparse
-import csv
 import json
 import shutil
 import subprocess
+import tarfile
 import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -37,6 +37,16 @@ def adjusted_rand_index(labels_true, labels_pred):
     exp = (sc * sk) / tot
     den = 0.5 * (sc + sk) - exp
     return 1.0 if den == 0 else float((s - exp) / den)
+
+
+def ensure_nested_hgsoc_extracted(hgsoc_root: Path):
+    for nested in sorted(hgsoc_root.glob("*.tar.gz")):
+        stem = nested.name[:-len(".tar.gz")]
+        target = hgsoc_root / stem
+        if not (target / "data_archive").is_dir():
+            target.mkdir(parents=True, exist_ok=True)
+            with tarfile.open(nested, "r:gz") as tf:
+                tf.extractall(target)
 
 
 def build_tree_lookup(tree_dict):
@@ -79,7 +89,13 @@ def pair_majority(tree_dict, snvs_a, snvs_b):
 
 
 def audit_hgsoc_tools(hgsoc_root: Path):
-    tools = [("CONIPHER", "conipher"), ("Pairtree", "pairtree"), ("Orchard", "orchard"), ("PhyClone", "phyclone_outliers")]
+    ensure_nested_hgsoc_extracted(hgsoc_root)
+    tools = [
+        ("CONIPHER", "conipher"),
+        ("Pairtree", "pairtree"),
+        ("Orchard", "orchard"),
+        ("PhyClone", "phyclone_outliers"),
+    ]
     for mode in ("wgs_t", "wgs"):
         correct = Counter()
         total = Counter()
@@ -88,7 +104,10 @@ def audit_hgsoc_tools(hgsoc_root: Path):
         for pat in ("p2", "p3", "p9"):
             root = hgsoc_root / f"{pat}_{mode}" / "data_archive" / pat
             gt_d = json.loads((root / "ground_truth" / "tree.json").read_text(encoding="utf-8"))
-            t_jsons = {lbl: json.loads((root / "program_outputs" / fld / "tree.json").read_text(encoding="utf-8")) for lbl, fld in tools}
+            t_jsons = {
+                lbl: json.loads((root / "program_outputs" / fld / "tree.json").read_text(encoding="utf-8"))
+                for lbl, fld in tools
+            }
             gt_nodes = {str(nd["id"]): nd.get("snvs") or [] for nd in gt_d["nodes"] if nd.get("snvs")}
             gnames = sorted(gt_nodes.keys())
             _, gt_anc = build_tree_lookup(gt_d)
@@ -106,9 +125,12 @@ def audit_hgsoc_tools(hgsoc_root: Path):
                     n_pairs += 1
                     if len(calls) > 1:
                         disagree += 1
-        print(f"\n[HGSOC {mode}] {n_pairs} ground-truth clone pairs | tools disagree on {disagree}/{n_pairs} ({100*disagree/n_pairs:.1f}%)")
+        print(
+            f"\n[HGSOC {mode}] {n_pairs} ground-truth clone pairs | "
+            f"tools disagree on {disagree}/{n_pairs} ({100 * disagree / n_pairs:.1f}%)"
+        )
         for lbl, _ in tools:
-            print(f"  {lbl:10s}: {correct[lbl]:2d}/{total[lbl]:2d} ({100*correct[lbl]/total[lbl]:.1f}%)")
+            print(f"  {lbl:10s}: {correct[lbl]:2d}/{total[lbl]:2d} ({100 * correct[lbl] / total[lbl]:.1f}%)")
 
 
 def audit_ball_cohort(ball_root: Path):
@@ -154,14 +176,17 @@ def audit_ball_cohort(ball_root: Path):
         by_par = defaultdict(list)
         for ci in range(1, len(parents) + 1):
             by_par[parents[ci - 1]].append(ci)
-        for p, kids in by_par.items():
+        for _, kids in by_par.items():
             for i in range(len(kids)):
                 for j in range(i + 1, len(kids)):
                     a, b = kids[i], kids[j]
                     if max(cl_phi[a]) < 0.05 or max(cl_phi[b]) < 0.05:
                         continue
                     tot_br_p += 1
-                    if all(cl_phi[a][s] >= cl_phi[b][s] for s in range(len(pt_idx))) or all(cl_phi[b][s] >= cl_phi[a][s] for s in range(len(pt_idx))):
+                    if (
+                        all(cl_phi[a][s] >= cl_phi[b][s] for s in range(len(pt_idx)))
+                        or all(cl_phi[b][s] >= cl_phi[a][s] for s in range(len(pt_idx)))
+                    ):
                         br_t += 1
                         tot_br_t += 1
         if lin_t + br_t > 0:
@@ -174,30 +199,46 @@ def audit_ball_cohort(ball_root: Path):
 def run_pyclone_vi_hgsoc(hgsoc_root: Path):
     exe = shutil.which("pyclone-vi")
     if not exe:
-        print("\n[PyClone-VI] `pyclone-vi` not found on PATH; skipping fresh PyClone-VI refit (pre-computed table in summary_tables/pyclone_vi_summary.csv).")
+        print(
+            "\n[PyClone-VI] `pyclone-vi` not found on PATH; skipping fresh PyClone-VI refit "
+            "(pre-computed default vs. beta-binomial table in summary_tables/pyclone_vi_default_vs_recommended.csv)."
+        )
         return
     cols = ["mutation_id", "sample_id", "ref_counts", "alt_counts", "major_cn", "minor_cn", "normal_cn", "tumour_content"]
+    modes = [
+        ("cli_default_binomial", ["-c", "10", "-d", "binomial", "-r", "1", "--seed", "42"]),
+        ("recommended_beta_binomial", ["-c", "15", "-d", "beta-binomial", "-r", "10", "--seed", "42"]),
+    ]
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         for pat in ("p2", "p3", "p9"):
             df_in = pd.read_csv(hgsoc_root / f"{pat}_wgs_t/data_archive/{pat}/ground_truth/data.tsv", sep="\t")
             in_p = td / f"{pat}.tsv"
-            h5_p = td / f"{pat}.h5"
-            out_p = td / f"{pat}_out.tsv"
             df_in[cols].to_csv(in_p, sep="\t", index=False)
-            subprocess.run([exe, "fit", "-i", str(in_p), "-o", str(h5_p), "-c", "15", "-d", "beta-binomial", "-r", "10", "--seed", "42"], check=True)
-            subprocess.run([exe, "write-results-file", "-i", str(h5_p), "-o", str(out_p)], check=True)
-            df_res = pd.read_csv(out_p, sep="\t")
-            gt = df_in.drop_duplicates("mutation_id").set_index("mutation_id")["cluster_id"].to_dict()
-            pr = df_res.drop_duplicates("mutation_id").set_index("mutation_id")["cluster_id"].to_dict()
-            mids = sorted(set(gt) & set(pr))
-            ari = adjusted_rand_index([str(gt[m]) for m in mids], [int(pr[m]) for m in mids])
-            print(f"[PyClone-VI] HGSOC {pat}_wgs_t: {len(set(gt.values()))} GT clones -> {len(set(pr.values()))} clusters, ARI={ari:.4f}")
+            for label, flags in modes:
+                h5_p = td / f"{pat}_{label}.h5"
+                out_p = td / f"{pat}_{label}_out.tsv"
+                subprocess.run([exe, "fit", "-i", str(in_p), "-o", str(h5_p)] + flags, check=True)
+                subprocess.run([exe, "write-results-file", "-i", str(h5_p), "-o", str(out_p)], check=True)
+                df_res = pd.read_csv(out_p, sep="\t")
+                gt = df_in.drop_duplicates("mutation_id").set_index("mutation_id")["cluster_id"].to_dict()
+                pr = df_res.drop_duplicates("mutation_id").set_index("mutation_id")["cluster_id"].to_dict()
+                mids = sorted(set(gt) & set(pr))
+                ari = adjusted_rand_index([str(gt[m]) for m in mids], [int(pr[m]) for m in mids])
+                print(
+                    f"[PyClone-VI {label}] HGSOC {pat}_wgs_t: "
+                    f"{len(set(gt.values()))} GT clones -> {len(set(pr.values()))} clusters, ARI={ari:.4f}"
+                )
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data-dir", type=Path, required=True, help="Path to extracted public archives directory containing hgsoc/ and ball/")
+    ap.add_argument(
+        "--data-dir",
+        type=Path,
+        required=True,
+        help="Path to extracted public archives directory containing hgsoc/ and ball/",
+    )
     args = ap.parse_args()
     audit_hgsoc_tools(args.data_dir / "hgsoc")
     audit_ball_cohort(args.data_dir / "ball")

@@ -1,0 +1,20 @@
+{
+  "title": "K562 E2G Pathway Audit vs CRISPRi Ground Truth (Reactome R99)",
+  "alt": "Two-panel dark-plate chart benchmarking Reactome Release 99 pathway enrichment (655 pathways) across 214 active distal K562 enhancers (>= 5 kb, max ABC >= 0.03) against 10,356 ENCODE-rE2G CRISPRi perturbations. Panel A compares -log10 BH q across 9 disputed pathways: Nearest-TSS flags 6 of 8 false positives (75.0%, including Signal Transduction q = 0.015 and Signaling by NTRKs q = 0.016) and misses Megakaryocyte/Platelet (q = 0.239 vs. CRISPRi 0.021); Top-1 ABC flags 2 of 3 false positives (66.7%) and misses Hemostasis (0.084) and Megakaryocyte/Platelet (0.500); default multi-target ABC >= 0.02 rescues all 3 true pathways yet still flags 3 of 6 false positives (50.0%, including NTRKs 0.011). Panel B compares full-catalogue pre-audit p-value ranges (0 of 655 called; Signal Transduction spans 3.28e-32 to 1.00) against resolving 58 pathway-touching enhancers, locking all 3 true K562 pathways past the 12-pathway 5% BH cutoff (worst BH q = 0.026, 0.026, and 0.049) while every false positive's worst-case bound stays left of threshold (DNA Repair strictly null).",
+  "caption": "Left: 655-pathway Reactome Release 99 over-representation analysis (BH-adjusted q) on 214 active distal K562 enhancers (>= 5 kb from nearest tested TSS, unsupervised max ABC >= 0.03) under Nearest-TSS (175 genes), Top-1 ABC (175 genes), upstream default multi-target ABC >= 0.02 (236 genes), and K562 CRISPRi ground truth (122 genes). Nearest-TSS flags 6/8 false positives and misses Megakaryocyte/Platelet; Top-1 ABC flags 2/3 false positives and misses both Hemostasis and Megakaryocyte/Platelet; default ABC >= 0.02 recovers all 3 true pathways yet still flags 3/6 false positives. Right: full-catalogue Reactome R99 hypergeometric p-value ranges (epigenomics.e2g.robustness-audit.v1, 2,037-enhancer distal background) hold all disputed calls open before perturbation (including Signal Transduction, spanning 3.28e-32 to 1.000) while keeping Megakaryocyte/Platelet reachable; resolving 58 pathway-touching enhancers locks all three true K562 pathways past the 12-pathway 5% BH cutoff (worst-case p <= 0.0123, 12-pathway BH q <= 0.0493) while every false positive and DNA Repair control remains non-significant.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "e2g-pathway-audit-hero.png": "7a3728a82e6801f65e16e3b58e432ea1fca13b541e75f8cb1145c2ba37a74571",
+    "e2g-pathway-audit-hero.svg": "b7f19249ef01a1be6d1a95ee397a3dd9d15a9cb13e55d8c3412cac7c0d6b7d0e"
+  },
+  "inputs": {
+    "pathway_e2g_comparison_summary.csv": "83fa966d383062958ed72288940f78c3f50badd62671ff40e29b609a239e634a"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

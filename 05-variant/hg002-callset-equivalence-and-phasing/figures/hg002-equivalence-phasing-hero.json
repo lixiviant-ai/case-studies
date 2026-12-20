@@ -1,0 +1,20 @@
+{
+  "title": "Same DNA called discordant; cis/trans ties concordant.",
+  "alt": "Two-panel dark chart of NIST GIAB HG002 across 273 Challenging Medically Relevant Genes. Left: genomic coordinate tracks across PRKCG (chr19:53,892,727-53,892,817) compare 5 homozygous DeepVariant 1.5.0 SNVs against a GATK 4.2.5.0 4-bp deletion, SNV, and 4-bp insertion with 0 shared rows after bcftools norm, yet both reconstruct the identical 91-bp diploid DNA string (SHA-256 2f469f79) confirmed by T2T-HG002-Q100. Right: diverging bar chart of PacBio HiFi 48x spanning reads for three 100% row-concordant 0/1 coding pairs that have 0 bridging 30x Illumina reads, resolving GALT (1,024 bp, p.Leu218= + p.Asn314Asp) to 46 cis reads (25 00, 21 11; Los Angeles D1), ZNF469 (2,232 bp, p.Leu2698Gln + p.Arg3442Thr) to 23 trans reads (13 10, 10 01), and ECHS1 (2,680 bp, p.Thr75Ile + p.Val11Ala) to 15 cis reads (10 00, 5 11).",
+  "caption": "Row-by-row VCF matching fails in opposite directions on HG002. Left: inside PRKCG (chr19:53,892,727-53,892,817), DeepVariant 1.5.0 (circles, 5 homozygous SNVs) and GATK 4.2.5.0 (square 4-bp deletion, diamond SNV, triangle 4-bp insertion) share 0 rows after bcftools norm yet reconstruct the exact same 91-bp diploid sequence confirmed by T2T-HG002-Q100 v5.0q. Right: across three autosomal-recessive coding pairs with 100% row-concordant 0/1 calls and 0 bridging 30x Illumina fragments (cream diamonds at 0), single-molecule PacBio HiFi 48x reads resolve GALT (46 cis, Los Angeles D1 haplotype) and ECHS1 (15 cis) on the same homolog against ZNF469 (23 trans) on opposite homologs.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "hg002-equivalence-phasing-hero.png": "5620254aa7adfed2231ef4207326c2fb7c7565089418f51346084f355a34309b",
+    "hg002-equivalence-phasing-hero.svg": "617d1ea6ef1ff6bf913919c59f7713db0bbb89c500ff47b0d451dfa6b5791d66"
+  },
+  "inputs": {
+    "hg002_showcase_loci.json": "394a5fbeb5f4c8b882fe1366ab568567bfcdbe9fea8984d068dc5dc3579c121a"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

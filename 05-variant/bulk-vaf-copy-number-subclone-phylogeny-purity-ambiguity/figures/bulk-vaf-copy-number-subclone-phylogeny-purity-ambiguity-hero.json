@@ -1,0 +1,21 @@
+{
+  "title": "HGSOC caller concordance and live phylo.tumor.clones CCF radii",
+  "alt": "Two-panel dark-plate comparison of bulk tumor phylogeny inference on multi-region HGSOC (patients p2, p3, and p9; 13 biopsies, 9,956 SNVs; McPherson et al. 2016, Zenodo 15065504, CC BY 4.0) and longitudinal pediatric B-ALL (SJBALL022611; Waanders et al. 2020, morrislab/orchard, MIT). Panel A compares four published callers across 24 HGSOC ground-truth clone pairs at ultra-deep targeted coverage (1,500x to 90,000x, cream circles) and standard WGS (teal open diamonds): PhyClone recovers 24 of 24 on both, CONIPHER 23 of 24 on both, Pairtree 14 of 24 targeted and 12 of 24 WGS, and Orchard 13 of 24 targeted and 11 of 24 WGS, with all four callers unanimous on 10 of 24 pairs and split on 14 of 24 (58.3%). Panel B plots live phylo.tumor.clones minimum separating cancer cell fraction (CCF) radii for linear ancestry (teal circles) versus parallel branching (coral triangles) against the zero feasibility line: p2 ESRRG versus GLIS3 with multiplicity in 1 to 2, SJBALL022611 raw clinical reads for cl5 versus cl6, and the synthetic symmetric null all tie at 0.000 for both relations; fixing ESRRG multiplicity to 1 raises the branching radius to 0.128; and spatial positive controls force parallel branching with linear radii of 0.144 for p2 Clone B versus C (4 of 4 sites) and 0.186 for p9 Clone B versus C (5 of 5 sites).",
+  "caption": "Bulk callers split 14 of 24 multi-region HGSOC clone pairs (58.3%) even at 1,500x to 90,000x depth, while live phylo.tumor.clones audits separate spatially forced branches from exact bulk ties. Panel A shows ground-truth clone-pair accuracy across patients p2, p3, and p9 (24 informative pairs; upper cream circles, ultra-deep targeted wgs_t; lower teal open diamonds, standard wgs; dashed line at 10 of 24 unanimous pairs). Panel B shows minimum separating CCF radii from live phylo.tumor.clones runs (upper teal circles, linear ancestry; lower coral triangles, parallel branching; radius 0 indicates a feasible fit inside observed read-count 95% Clopper-Pearson intervals, positive radius indicates exclusion). Data: McPherson et al. (2016) / Hurtado et al. (2025), Zenodo 15065504 (CC BY 4.0), and Waanders et al. (2020) / Kulman et al. (2024), morrislab/orchard (MIT).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity-hero.png": "a80425fe1e265f52c7ee0b5baae4117fae9266ab0ef52e7da99150e897054b43",
+    "bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity-hero.svg": "26b0d8521898a9766805f9e6bd91f937ab557a4f8e4aa841dfc01587ef8d9b18"
+  },
+  "inputs": {
+    "hgsoc_tool_concordance.csv": "759a9124e34a9d7a85ccd8039a1f7cf0366f551d5eb03ab84107eff20025b73d",
+    "phylo_tumor_clones_summary.csv": "aea05a4b3e3c8040334e7309805df3edb7378c0099cb93e0b503267e87ea27c4"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

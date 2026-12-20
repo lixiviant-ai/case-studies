@@ -1,0 +1,23 @@
+{
+  "title": "Long reads clear 0 of 22 cyclic ecDNA ties; FISH and PFGE clear every locus",
+  "alt": "Three-panel square dark-plate figure auditing 103 unique classified GRCh38 amplicon graphs (107 features across 24 cell lines from AmpliconRepository.org, CC BY 4.0) and reflex assay triage via Lixiviant variant.analyze_tumor_cna and variant.design_distinguishing_assay. Top panel (A): proportional cohort breakdown showing 51 strictly acyclic graphs excluded (49.5%), 11 foldback-only linear graphs (10.7%), 7 open-path embedded-loop graphs (6.8%, including PC3HSR amplicon 7), 12 cyclic non-ecDNA graphs (11.7%, including HCC827 amplicons 2 and 3), and 22 cyclic ecDNA-called graphs (21.4%). Middle panel (B): cumulative resolution across the 22 cyclic ecDNA ties from 150 bp WGS through 100 kb ultra-long ONT resolves 0 of 22 under both ectopic-monomer and mapped-anchor models (while 2 of 34 all cyclic graphs, HCC827 amplicons 2 and 3 at 6.1 to 6.5 kb, resolve at 20 to 100 kb); 500 kb optical mapping resolves 3 ectopic and 7 mapped, 1.5 Mb resolves 12 ectopic and 22 mapped, 4.0 Mb resolves 18 ectopic and 22 mapped, and metaphase FISH or CRISPR-CATCH PFGE resolves all 22 of 22. Bottom panel (C): minimum-cost reflex routing under illustrative 1 to 10 weights comparing deterministic single-run assays and noisy 95% channels capped at 1% worst-case error; positive control HCC827 amplicon 2 selects 20 kb HiFi (cost 2 deterministic; 3x cost 6, 0.725% error), viable cells select metaphase FISH (cost 5; 3x cost 15, 0.725% error), frozen biopsies select CRISPR-CATCH PFGE (cost 8; 3x cost 24, 0.725% error), and a sequencing-only menu up to 100 kb is unresolvable with an exact 50.0% minimax error floor.",
+  "caption": "Full-cohort structural audit of 103 unique GRCh38 amplicon graphs (Panel A), cumulative resolution curves across all 22 cyclic ecDNA ties versus the 34-graph cyclic set (Panel B), and minimum-cost reflex routing comparing deterministic assays with noisy 95% channels capped at 1% worst-case error under illustrative 1 to 10 weights (Panel C). Source: AmpliconRepository.org GRCh38 cohorts (Wu et al., 2019; Zhu et al., 2024; CC BY 4.0).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "ecdna-hsr-amplicon-ties-triage.png": "945b16d61158cf96f4fdd862a257b2a28890a9331402033233cadb712ce1dbc3",
+    "ecdna-hsr-amplicon-ties-triage.svg": "d68453fa6c171373400baec3c220b39e66ec7fc9650e73df344dd29a80c5555f"
+  },
+  "inputs": {
+    "amplicon_audit_benchmark.csv": "dc90a3dfa4c192438f5abe5e9690c2d442aeaa96cad2177a1b5410b50dc48ebb",
+    "resolution_curves_summary.csv": "c2703d96ea1be733541693c5c5d571acf428e73a90cb7bfa9e9960b001122d4d",
+    "assay_design_summary.csv": "aac55ecabf5754783a324c98981b529ea5a19f0d36dc5de0b72c471172aab2dd",
+    "noisy_assay_design_summary.csv": "5dff1553db65b0ffc8e20f86828cfa6d8afc5370c15631fcce8b1a6f4946ada7"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

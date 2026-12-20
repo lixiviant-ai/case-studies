@@ -1,0 +1,164 @@
+{
+  "study_slug": "hg002-callset-equivalence-and-phasing",
+  "generated_utc": "2026-12-20",
+  "upstream_inputs": [
+    {
+      "file": "HG002_DV_BWA_SNV.vcf.gz",
+      "bytes": 139687753,
+      "sha256": "686595c5bf56baf8b0bec13bb58b4687a16b0c7a107113973506cd9d90bbee9c",
+      "license": "CC BY 4.0",
+      "source_url": "https://doi.org/10.5281/zenodo.10428664"
+    },
+    {
+      "file": "HG002_GATK_BWA_SNV.vcf.gz",
+      "bytes": 277234550,
+      "sha256": "8bb3efe1ca18710bf6e657bfd5e80cff2de73685744f0384c5679b509c80ea6e",
+      "license": "CC BY 4.0",
+      "source_url": "https://doi.org/10.5281/zenodo.10428664"
+    },
+    {
+      "file": "HG002_GRCh38_CMRG_smallvar_v1.00.bed",
+      "bytes": 61538,
+      "sha256": "dc77803bb474802fd3213d2f3649076dc14675d3b3c0ae3284036be09d2813f7",
+      "license": "CC0 / Public Domain",
+      "source_url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/CMRG_v1.00/GRCh38/SmallVariant/HG002_GRCh38_CMRG_smallvar_v1.00.bed"
+    },
+    {
+      "file": "GRCh38_CMRG_benchmark_gene_coordinates.bed",
+      "bytes": 8034,
+      "sha256": "67ce028e3acc0f4946104b8a6e0b76ce1ba9da8eb8457e3d7185bd1e81cbf203",
+      "license": "CC0 / Public Domain",
+      "source_url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/CMRG_v1.00/GRCh38/SupplementaryFiles/GRCh38_CMRG_benchmark_gene_coordinates.bed"
+    },
+    {
+      "file": "hg38_ncbiRefSeqSelect.txt.gz",
+      "bytes": 2521395,
+      "sha256": "c57ad06a75bf02c48a69ea233fa814e9f7d653b9b586d7f81435729cc1f49828",
+      "license": "Public Domain",
+      "source_url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeqSelect.txt.gz"
+    },
+    {
+      "file": "HG002.GRCh38.60x.1.bam.bai",
+      "bytes": 9265912,
+      "sha256": "33e3f74ec299c035a7d9a6cce9f12591816056e2fb28682f9e3f2406866185b4",
+      "license": "CC0 / Public Domain",
+      "source_url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/AshkenazimTrio/HG002_NA24385_son/NIST_HiSeq_HG002_Homogeneity-10953946/NHGRI_Illumina300X_AJtrio_novoalign_bams/HG002.GRCh38.60x.1.bam.bai"
+    },
+    {
+      "file": "HG002_GRCh38_v5.0q_cmrg.vcf.gz",
+      "bytes": 131086,
+      "sha256": "c1d078bde67dadc55d7e850be35a3f805b97c6d5437bc312dafd9bf894fda786",
+      "license": "CC0 / Public Domain",
+      "source_url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.vcf.gz"
+    },
+    {
+      "file": "HG002_GRCh38_CMRG_smallvar_v1.00.vcf.gz",
+      "bytes": 231237,
+      "sha256": "80f18efa283d953cfc615d30dd01b1ff80debcc46f52042b942da783acd48da2",
+      "license": "CC0 / Public Domain",
+      "source_url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/CMRG_v1.00/GRCh38/SmallVariant/HG002_GRCh38_CMRG_smallvar_v1.00.vcf.gz"
+    }
+  ],
+  "companion_files": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 5142,
+      "sha256": "c4cbce64dce56cfac2159288b11d775ff59964a543c097a6b06f42d97b51e1f3"
+    },
+    {
+      "file": "amplicon_design_summary.csv",
+      "bytes": 1941,
+      "sha256": "6dc0ef2a4814bf9a4e0217d0655a1a0f74a1e6d13a2cb7212e2de2ec2c731995"
+    },
+    {
+      "file": "callset_window_comparison.csv",
+      "bytes": 40987,
+      "sha256": "3dc9e3845ea838dfb55e78773f8a79a837087f24d9e67d2755299d04e68e2466"
+    },
+    {
+      "file": "cmrg_phasing_audit_summary.csv",
+      "bytes": 34163,
+      "sha256": "05bb92bfe7e03b930ffcbeaf92aea535e7b205b37fe6cf8299f58d976450aee9"
+    },
+    {
+      "file": "DATA_PROVENANCE.md",
+      "bytes": 7596,
+      "sha256": "722ee7e22113486025512bf090baf60f619d3ccadb550e523c2de5a6bd2290a3"
+    },
+    {
+      "file": "design_panel_negative_control.json",
+      "bytes": 279,
+      "sha256": "cf1918261b4ad0d1228ed05b352e910752276bca2059c3383464ec6b7a6e4b64"
+    },
+    {
+      "file": "figures/hg002-cmrg-audit-summary.json",
+      "bytes": 2183,
+      "sha256": "4a4191d01ecd4be57ba659849a207c0ad7312ee5784131d787b2a15fd9177f77"
+    },
+    {
+      "file": "figures/hg002-cmrg-audit-summary.png",
+      "bytes": 231707,
+      "sha256": "dc4ecfe2f69f00c5151401b309a8df92419d2e8f4d0d96af1c0f56a7d124f1e7"
+    },
+    {
+      "file": "figures/hg002-cmrg-audit-summary.svg",
+      "bytes": 181380,
+      "sha256": "812d4306227f2c10b60272cc29122ecbabb061d53a9bdbe0a9a3548fbdcb270b"
+    },
+    {
+      "file": "figures/hg002-equivalence-phasing-hero.json",
+      "bytes": 2125,
+      "sha256": "3300207b383fbb05f51c87cfa5548c03d8cef713a65e6bde05d2ad9e9054fcf4"
+    },
+    {
+      "file": "figures/hg002-equivalence-phasing-hero.png",
+      "bytes": 154681,
+      "sha256": "5620254aa7adfed2231ef4207326c2fb7c7565089418f51346084f355a34309b"
+    },
+    {
+      "file": "figures/hg002-equivalence-phasing-hero.svg",
+      "bytes": 156732,
+      "sha256": "617d1ea6ef1ff6bf913919c59f7713db0bbb89c500ff47b0d451dfa6b5791d66"
+    },
+    {
+      "file": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "file": "figures/make_figures.py",
+      "bytes": 16902,
+      "sha256": "68c0be5fdf96d361b60a9e7ee4aa2a01a39753b695aaffc114626e970bae04b1"
+    },
+    {
+      "file": "figures/README.md",
+      "bytes": 1412,
+      "sha256": "040333f7a3a6ad7ebe3e314e755849ef9e091ea6430ade054bcd66046d722f85"
+    },
+    {
+      "file": "inputs/hg002_showcase_loci.json",
+      "bytes": 14435,
+      "sha256": "394a5fbeb5f4c8b882fe1366ab568567bfcdbe9fea8984d068dc5dc3579c121a"
+    },
+    {
+      "file": "phasing_audit_summary_stats.json",
+      "bytes": 2449,
+      "sha256": "6d136422657ecce597fe5c5adebed16f7f57e954e8bac1b932e3de076bd18d96"
+    },
+    {
+      "file": "README.md",
+      "bytes": 8276,
+      "sha256": "65a0faca97a68a97c7a040a9dba7e8afb9bdd5de47a85834f11c8560e6d2b1d9"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 4698,
+      "sha256": "dd603814e9f28f3db7fd8d08cfd79d0195eaaa5dce3a9a2323102efc45df0984"
+    },
+    {
+      "file": "verify_hg002_equivalence.py",
+      "bytes": 14420,
+      "sha256": "7ed30a24a328fef2be824103fb575fba71ce9815d849aa9b35f5a574f634e3c8"
+    }
+  ]
+}

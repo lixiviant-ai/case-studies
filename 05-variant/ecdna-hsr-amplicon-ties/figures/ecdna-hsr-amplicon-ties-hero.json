@@ -1,0 +1,20 @@
+{
+  "title": "Same breakpoint data fit circular ecDNA and chromosomal HSRs",
+  "alt": "Two-panel dark-plate figure explaining why sequence callers label metaphase-FISH chromosomal HSRs as circular ecDNA across 103 unique GRCh38 amplicon graphs from AmpliconRepository.org (CC BY 4.0). Left panel (A): topology equivalence schematic for GBM39HSR (EGFR, CoRAL GRCh38, 1.26 Mb monomer, 95x) showing Topology A (95 copies of a detached 1.26 Mb circular ecDNA plus 1x chr7 backbone) and Topology B (0 autonomous circles; 95 tandem 1.26 Mb copies integrated along a 525 kb shared chr7 anchor), both yielding zero difference in segment copy numbers, breakpoint junctions, and reads up to 100 kb. Right panel (B): log-scale minimum molecule span barriers comparing three metaphase-FISH chromosomal HSR lines called ecDNA against two real-data short-monomer positive controls; all three HSR lines sit well above the 100 kb ultra-long ONT cutoff (COLO320HSR 372 kb mapped anchor and 1.16 Mb ectopic monomer; GBM39HSR 525 kb and 1.26 Mb; PC3HSR 570 kb and 3.13 Mb; 0 of 22 cyclic ecDNA calls resolved at 100 kb or less), whereas HCC827 amplicon 3 (6.1 kb) and amplicon 2 (6.5 kb) sit below the 20 kb HiFi cutoff and resolve cleanly.",
+  "caption": "Detached circular ecDNA (Topology A) and zero-circle chromosomal tandem HSRs (Topology B) match every segment copy number, breakpoint junction, and subwalk up to 100 kb on GBM39HSR (Panel A), while all three metaphase-FISH HSR lines called ecDNA sit 3.7x to 31.3x above the 100 kb ultra-long ONT cutoff and short-monomer controls HCC827 amplicons 2 and 3 (6.1 to 6.5 kb) sit below the 20 kb HiFi cutoff and resolve cleanly (Panel B). Source: AmpliconRepository.org GRCh38 cohorts (Wu et al., 2019; Zhu et al., 2024; CC BY 4.0).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "ecdna-hsr-amplicon-ties-hero.png": "9a8ed62fb9df31be661c5f9b3ba5c7adc3f2044cde9ef961dcc233ec56c2c4bc",
+    "ecdna-hsr-amplicon-ties-hero.svg": "8f0ee04c515b35697ff274cb626420357dbe4472a997fc982002c932dd736c36"
+  },
+  "inputs": {
+    "amplicon_audit_benchmark.csv": "dc90a3dfa4c192438f5abe5e9690c2d442aeaa96cad2177a1b5410b50dc48ebb"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

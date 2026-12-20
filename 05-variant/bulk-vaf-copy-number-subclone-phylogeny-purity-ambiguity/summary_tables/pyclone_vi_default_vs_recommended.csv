@@ -1,0 +1,19 @@
+cohort,dataset_id,pyclone_vi_version,parameter_mode,cli_flags,n_snvs,n_samples,ground_truth_clones,pyclone_vi_clusters,adjusted_rand_index,key_note
+HGSOC (Zenodo 15065504),p2_wgs_t,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,5060,4,6,7,0.7802,Clone E (606 SNVs) merged into Clone C cluster 4: 271/606 (44.7%)
+HGSOC (Zenodo 15065504),p2_wgs_t,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,5060,4,6,5,0.85,Clone E (606 SNVs) merged into Clone C cluster 0: 217/606 (35.8%)
+HGSOC (Zenodo 15065504),p2_wgs,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,5060,4,6,6,0.8654,Clone E (609 SNVs) merged into Clone C cluster 1: 176/609 (28.9%)
+HGSOC (Zenodo 15065504),p2_wgs,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,5060,4,6,4,0.837,Clone E (609 SNVs) merged into Clone C cluster 1: 235/609 (38.6%)
+HGSOC (Zenodo 15065504),p3_wgs_t,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,2882,4,8,8,0.5498,
+HGSOC (Zenodo 15065504),p3_wgs_t,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,2882,4,8,7,0.5839,
+HGSOC (Zenodo 15065504),p3_wgs,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,2882,4,8,6,0.5004,
+HGSOC (Zenodo 15065504),p3_wgs,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,2882,4,8,7,0.5802,
+HGSOC (Zenodo 15065504),p9_wgs_t,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,2014,5,3,8,0.8806,
+HGSOC (Zenodo 15065504),p9_wgs_t,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,2014,5,3,4,0.9655,
+HGSOC (Zenodo 15065504),p9_wgs,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,2014,5,3,9,0.8853,
+HGSOC (Zenodo 15065504),p9_wgs,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,2014,5,3,4,0.9643,
+HGSOC (Zenodo 15065504),p2_wgs_t_alt_purity_ro2_0.27,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,5060,4,6,6,0.8292,ro2 purity 0.458->0.270: 272/606 (44.9%) Clone E SNVs merged into Clone C
+HGSOC (Zenodo 15065504),p2_wgs_t_alt_purity_ro2_0.27,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,5060,4,6,5,0.8281,ro2 purity 0.458->0.270: 277/606 (45.7%) Clone E SNVs merged into Clone C
+B-ALL (morrislab/orchard),SJBALL022611,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,84,3,8,5,0.9656,"Relapse cl5/cl6/cl7 assigned clusters: {5: [3], 6: [3], 7: [3]}"
+B-ALL (morrislab/orchard),SJBALL022611,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,84,3,8,5,0.9656,"Relapse cl5/cl6/cl7 assigned clusters: {5: [0], 6: [0], 7: [0]}"
+B-ALL (morrislab/orchard),SJMLL026,0.2.0,cli_default_binomial,-c 10 -d binomial -r 1 --seed 42,25,2,7,4,0.359,"Relapse cl5/cl6/cl7 assigned clusters: {5: [1], 6: [1], 7: [1]}"
+B-ALL (morrislab/orchard),SJMLL026,0.2.0,recommended_beta_binomial,-c 15 -d beta-binomial -r 10 --seed 42,25,2,7,5,0.3629,"Relapse cl5/cl6/cl7 assigned clusters: {5: [0], 6: [0], 7: [0]}"

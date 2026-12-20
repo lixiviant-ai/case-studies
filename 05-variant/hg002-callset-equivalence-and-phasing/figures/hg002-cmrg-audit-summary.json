@@ -1,0 +1,21 @@
+{
+  "title": "42 discordant windows match DNA; 56.7% of coding pairs remain unbridged.",
+  "alt": "Two-row dark horizontal bar chart summarizing the 273-gene NIST GIAB HG002 CMRG audit. Top: across 120 mutually discordant DeepVariant 1.5.0 vs. GATK 4.2.5.0 windows after bcftools norm, 51 (42.5%) are disjoint conflicts, 42 (35.0%, 39/42 matching T2T-HG002-Q100) are exact diploid DNA equivalents, 20 (16.7%, 19/20 T2T-Q100) are partial overlaps, and 7 (5.8%, 7/7 T2T-Q100) are strict subsets, with 27 of 70 binary rtg vcfeval matches hiding subsets or overlaps plus 1 partial-record DEAF1 window. Bottom: across all 372 row-concordant 0/1 coding pairs in 70 CMRG genes (48/48 components audited, 0 capped including GCSH NM_004483.5), 152 (40.9%) lock above Q30 at 100.0% T2T-Q100 accuracy (130 cis, 22 trans), 121 (32.5%) are unbridged true cis ties, 90 (24.2%) are unbridged true trans ties, and 9 (2.4%) are fragile bridges at or below Q30.",
+  "caption": "Full 273-gene HG002 CMRG audit without row caps. Top: exact set-theoretic callset equivalence across all 120 mutually discordant post-normalization windows (394/394 disjoint windows across the full 463-window set scored against T2T-HG002-Q100 v5.0q with 0 unenumerated). Bottom: 30x Illumina short-read phasing identifiability across all 372 row-concordant coding heterozygote pairs in 70 CMRG genes (48/48 connected components, 0 capped, resolving all 3 GCSH NM_004483.5 pairs in cis), separating Q30-locked calls (152/152 T2T-Q100 accurate) from 9 fragile bridges and 211 unbridged cis/trans ties.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "hg002-cmrg-audit-summary.png": "dc4ecfe2f69f00c5151401b309a8df92419d2e8f4d0d96af1c0f56a7d124f1e7",
+    "hg002-cmrg-audit-summary.svg": "812d4306227f2c10b60272cc29122ecbabb061d53a9bdbe0a9a3548fbdcb270b"
+  },
+  "inputs": {
+    "callset_window_comparison.csv": "3dc9e3845ea838dfb55e78773f8a79a837087f24d9e67d2755299d04e68e2466",
+    "cmrg_phasing_audit_summary.csv": "05bb92bfe7e03b930ffcbeaf92aea535e7b205b37fe6cf8299f58d976450aee9"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

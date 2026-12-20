@@ -1,0 +1,4 @@
+case_id,workflow,audit_role,candidate_menu,ambiguity_premise,resolvable_with_menu,selected_assays,minimum_relative_cost
+assay_bulk_only_unresolvable,variant.design_distinguishing_assay,Unresolvable control,"Bulk-only menu (500x WGS cost 1; 5,000x targeted cost 2)",Both linear/branching and het/cnLOH open,no,none (menu cannot separate alternatives),infeasible
+assay_full_menu_optimal,variant.design_distinguishing_assay,Optimal multi-assay design,4-assay menu (+ scDNA co-occurrence cost 2; + BAF/phased CN cost 3),Both linear/branching and het/cnLOH open,yes,targeted_scdna_cooccurrence; allele_specific_baf_phased_cn,5
+assay_post_baf_scdna_only,variant.design_distinguishing_assay,Positive control (post-BAF cost drop),"4-assay menu after BAF locks diploid (1,1)",Only linear/branching open,yes,targeted_scdna_cooccurrence,2

@@ -38,5 +38,14 @@ verify_sha "$OUT_DIR/BALL.zip" "$BALL_SHA"
 
 mkdir -p "$OUT_DIR/extracted/hgsoc" "$OUT_DIR/extracted/ball"
 tar -xzf "$OUT_DIR/HGSOC.tar.gz" -C "$OUT_DIR/extracted/hgsoc"
+
+# Unpack nested per-patient/per-mode HGSOC tarballs (p2/p3/p9 x wgs/wgs_t)
+for nested in "$OUT_DIR/extracted/hgsoc"/*.tar.gz; do
+  [ -e "$nested" ] || continue
+  stem="$(basename "$nested" .tar.gz)"
+  mkdir -p "$OUT_DIR/extracted/hgsoc/$stem"
+  tar -xzf "$nested" -C "$OUT_DIR/extracted/hgsoc/$stem"
+done
+
 unzip -oq "$OUT_DIR/BALL.zip" -d "$OUT_DIR/extracted/ball"
 echo "Extraction complete in $OUT_DIR/extracted/"
