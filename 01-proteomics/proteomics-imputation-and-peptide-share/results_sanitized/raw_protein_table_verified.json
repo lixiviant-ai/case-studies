@@ -1,0 +1,26 @@
+{
+  "hye124_lfq": {
+    "source_file": "proteinGroups.txt",
+    "quantity_semantics": "LFQ intensity",
+    "verified": true,
+    "total_records": 6896,
+    "excluded_reverse_decoy": 333,
+    "excluded_potential_contaminant": 62,
+    "excluded_only_identified_by_site": 47,
+    "excluded_all_zero_or_missing_rows": 1797,
+    "retained_non_zero_records": 4657,
+    "retained_entity_sample_observations": 27942
+  },
+  "foll_intensity": {
+    "source_file": "foll_MaxQuant_Protein_Groups.tabular",
+    "quantity_semantics": "Intensity",
+    "verified": true,
+    "total_records": 2512,
+    "excluded_reverse_decoy": 30,
+    "excluded_potential_contaminant": 69,
+    "excluded_only_identified_by_site": 11,
+    "excluded_all_zero_or_missing_rows": 51,
+    "retained_non_zero_records": 2351,
+    "retained_entity_sample_observations": 44669
+  }
+}

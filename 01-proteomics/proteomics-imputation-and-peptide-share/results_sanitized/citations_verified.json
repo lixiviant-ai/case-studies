@@ -1,0 +1,477 @@
+{
+  "VanPuyvelde2022": {
+    "doi": "10.1038/s41597-022-01216-6",
+    "url": "https://doi.org/10.1038/s41597-022-01216-6",
+    "title": "A comprehensive LFQ benchmark dataset on modern day acquisition strategies in proteomics",
+    "authors": [
+      "Van Puyvelde, Bart",
+      "Daled, Simon",
+      "Willems, Sander",
+      "Gabriels, Ralf",
+      "Gonzalez de Peredo, Anne",
+      "Chaoui, Karima",
+      "Mouton-Barbosa, Emmanuelle",
+      "Bouyssié, David",
+      "Boonen, Kurt",
+      "Hughes, Christopher J.",
+      "Gethings, Lee A.",
+      "Perez-Riverol, Yasset",
+      "Bloomfield, Nic",
+      "Tate, Stephen",
+      "Schiltz, Odile",
+      "Martens, Lennart",
+      "Deforce, Dieter",
+      "Dhaenens, Maarten"
+    ],
+    "author_count": 18,
+    "first_author": "Van Puyvelde, Bart",
+    "journal": "Scientific Data",
+    "volume": "9",
+    "issue": "1",
+    "page": "126",
+    "published_print": [
+      null
+    ],
+    "published_online": [
+      2022,
+      3,
+      30
+    ],
+    "issued": [
+      2022,
+      3,
+      30
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Navarro2016": {
+    "doi": "10.1038/nbt.3685",
+    "url": "https://doi.org/10.1038/nbt.3685",
+    "title": "A multicenter study benchmarks software tools for label-free proteome quantification",
+    "authors": [
+      "Navarro, Pedro",
+      "Kuharev, Jörg",
+      "Gillet, Ludovic C",
+      "Bernhardt, Oliver M",
+      "MacLean, Brendan",
+      "Röst, Hannes L",
+      "Tate, Stephen A",
+      "Tsou, Chih-Chiang",
+      "Reiter, Lukas",
+      "Distler, Ute",
+      "Rosenberger, George",
+      "Perez-Riverol, Yasset",
+      "Nesvizhskii, Alexey I",
+      "Aebersold, Ruedi",
+      "Tenzer, Stefan"
+    ],
+    "author_count": 15,
+    "first_author": "Navarro, Pedro",
+    "journal": "Nature Biotechnology",
+    "volume": "34",
+    "issue": "11",
+    "page": "1130-1136",
+    "published_print": [
+      2016,
+      11
+    ],
+    "published_online": [
+      2016,
+      10,
+      3
+    ],
+    "issued": [
+      2016,
+      10,
+      3
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Foll2018": {
+    "doi": "10.1016/j.matbio.2017.11.004",
+    "url": "https://doi.org/10.1016/j.matbio.2017.11.004",
+    "title": "Identification of tissue damage, extracellular matrix remodeling and bacterial challenge as common mechanisms associated with high-risk cutaneous squamous cell carcinomas",
+    "authors": [
+      "Föll, Melanie C.",
+      "Fahrner, Matthias",
+      "Gretzmeier, Christine",
+      "Thoma, Käthe",
+      "Biniossek, Martin L.",
+      "Kiritsi, Dimitra",
+      "Meiss, Frank",
+      "Schilling, Oliver",
+      "Nyström, Alexander",
+      "Kern, Johannes S."
+    ],
+    "author_count": 10,
+    "first_author": "Föll, Melanie C.",
+    "journal": "Matrix Biology",
+    "volume": "66",
+    "issue": null,
+    "page": "1-21",
+    "published_print": [
+      2018,
+      3
+    ],
+    "published_online": [
+      null
+    ],
+    "issued": [
+      2018,
+      3
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Tyanova2016": {
+    "doi": "10.1038/nmeth.3901",
+    "url": "https://doi.org/10.1038/nmeth.3901",
+    "title": "The Perseus computational platform for comprehensive analysis of (prote)omics data",
+    "authors": [
+      "Tyanova, Stefka",
+      "Temu, Tikira",
+      "Sinitcyn, Pavel",
+      "Carlson, Arthur",
+      "Hein, Marco Y",
+      "Geiger, Tamar",
+      "Mann, Matthias",
+      "Cox, Jürgen"
+    ],
+    "author_count": 8,
+    "first_author": "Tyanova, Stefka",
+    "journal": "Nature Methods",
+    "volume": "13",
+    "issue": "9",
+    "page": "731-740",
+    "published_print": [
+      2016,
+      9
+    ],
+    "published_online": [
+      2016,
+      6,
+      27
+    ],
+    "issued": [
+      2016,
+      6,
+      27
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Cox2008": {
+    "doi": "10.1038/nbt.1511",
+    "url": "https://doi.org/10.1038/nbt.1511",
+    "title": "MaxQuant enables high peptide identification rates, individualized p.p.b.-range mass accuracies and proteome-wide protein quantification",
+    "authors": [
+      "Cox, Jürgen",
+      "Mann, Matthias"
+    ],
+    "author_count": 2,
+    "first_author": "Cox, Jürgen",
+    "journal": "Nature Biotechnology",
+    "volume": "26",
+    "issue": "12",
+    "page": "1367-1372",
+    "published_print": [
+      2008,
+      12
+    ],
+    "published_online": [
+      2008,
+      11,
+      30
+    ],
+    "issued": [
+      2008,
+      11,
+      30
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Smyth2004": {
+    "doi": "10.2202/1544-6115.1027",
+    "url": "https://doi.org/10.2202/1544-6115.1027",
+    "title": "Linear Models and Empirical Bayes Methods for Assessing Differential Expression in Microarray Experiments",
+    "authors": [
+      "Smyth, Gordon K"
+    ],
+    "author_count": 1,
+    "first_author": "Smyth, Gordon K",
+    "journal": "Statistical Applications in Genetics and Molecular Biology",
+    "volume": "3",
+    "issue": "1",
+    "page": "1-25",
+    "published_print": [
+      2004,
+      1,
+      12
+    ],
+    "published_online": [
+      null
+    ],
+    "issued": [
+      2004,
+      1,
+      12
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Ritchie2015": {
+    "doi": "10.1093/nar/gkv007",
+    "url": "https://doi.org/10.1093/nar/gkv007",
+    "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies",
+    "authors": [
+      "Ritchie, Matthew E.",
+      "Phipson, Belinda",
+      "Wu, Di",
+      "Hu, Yifang",
+      "Law, Charity W.",
+      "Shi, Wei",
+      "Smyth, Gordon K."
+    ],
+    "author_count": 7,
+    "first_author": "Ritchie, Matthew E.",
+    "journal": "Nucleic Acids Research",
+    "volume": "43",
+    "issue": "7",
+    "page": "e47-e47",
+    "published_print": [
+      2015,
+      4,
+      20
+    ],
+    "published_online": [
+      2015,
+      1,
+      20
+    ],
+    "issued": [
+      2015,
+      1,
+      20
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Lazar2016": {
+    "doi": "10.1021/acs.jproteome.5b00981",
+    "url": "https://doi.org/10.1021/acs.jproteome.5b00981",
+    "title": "Accounting for\nthe Multiple Natures of Missing Values\nin Label-Free Quantitative Proteomics Data Sets to Compare Imputation\nStrategies",
+    "authors": [
+      "Lazar, Cosmin",
+      "Gatto, Laurent",
+      "Ferro, Myriam",
+      "Bruley, Christophe",
+      "Burger, Thomas"
+    ],
+    "author_count": 5,
+    "first_author": "Lazar, Cosmin",
+    "journal": "Journal of Proteome Research",
+    "volume": "15",
+    "issue": "4",
+    "page": "1116-1125",
+    "published_print": [
+      2016,
+      4,
+      1
+    ],
+    "published_online": [
+      2016,
+      2,
+      23
+    ],
+    "issued": [
+      2016,
+      2,
+      23
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Nesvizhskii2005": {
+    "doi": "10.1074/mcp.r500012-mcp200",
+    "url": "https://doi.org/10.1074/mcp.r500012-mcp200",
+    "title": "Interpretation of Shotgun Proteomic Data",
+    "authors": [
+      "Nesvizhskii, Alexey I.",
+      "Aebersold, Ruedi"
+    ],
+    "author_count": 2,
+    "first_author": "Nesvizhskii, Alexey I.",
+    "journal": "Molecular & Cellular Proteomics",
+    "volume": "4",
+    "issue": "10",
+    "page": "1419-1440",
+    "published_print": [
+      2005,
+      10
+    ],
+    "published_online": [
+      null
+    ],
+    "issued": [
+      2005,
+      10
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Milacic2024": {
+    "doi": "10.1093/nar/gkad1025",
+    "url": "https://doi.org/10.1093/nar/gkad1025",
+    "title": "The Reactome Pathway Knowledgebase 2024",
+    "authors": [
+      "Milacic, Marija",
+      "Beavers, Deidre",
+      "Conley, Patrick",
+      "Gong, Chuqiao",
+      "Gillespie, Marc",
+      "Griss, Johannes",
+      "Haw, Robin",
+      "Jassal, Bijay",
+      "Matthews, Lisa",
+      "May, Bruce",
+      "Petryszak, Robert",
+      "Ragueneau, Eliot",
+      "Rothfels, Karen",
+      "Sevilla, Cristoffer",
+      "Shamovsky, Veronica",
+      "Stephan, Ralf",
+      "Tiwari, Krishna",
+      "Varusai, Thawfeek",
+      "Weiser, Joel",
+      "Wright, Adam",
+      "Wu, Guanming",
+      "Stein, Lincoln",
+      "Hermjakob, Henning",
+      "D’Eustachio, Peter"
+    ],
+    "author_count": 24,
+    "first_author": "Milacic, Marija",
+    "journal": "Nucleic Acids Research",
+    "volume": "52",
+    "issue": "D1",
+    "page": "D672-D678",
+    "published_print": [
+      2024,
+      1,
+      5
+    ],
+    "published_online": [
+      2023,
+      11,
+      6
+    ],
+    "issued": [
+      2023,
+      11,
+      6
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Kohler2023_MSstats": {
+    "doi": "10.1021/acs.jproteome.2c00834",
+    "url": "https://doi.org/10.1021/acs.jproteome.2c00834",
+    "title": "MSstats Version 4.0: Statistical Analyses of Quantitative Mass Spectrometry-Based Proteomic Experiments with Chromatography-Based Quantification at Scale",
+    "authors": [
+      "Kohler, Devon",
+      "Staniak, Mateusz",
+      "Tsai, Tsung-Heng",
+      "Huang, Ting",
+      "Shulman, Nicholas",
+      "Bernhardt, Oliver M.",
+      "MacLean, Brendan X.",
+      "Nesvizhskii, Alexey I.",
+      "Reiter, Lukas",
+      "Sabido, Eduard",
+      "Choi, Meena",
+      "Vitek, Olga"
+    ],
+    "author_count": 12,
+    "first_author": "Kohler, Devon",
+    "journal": "Journal of Proteome Research",
+    "volume": "22",
+    "issue": "5",
+    "page": "1466-1482",
+    "published_print": [
+      2023,
+      5,
+      5
+    ],
+    "published_online": [
+      2023,
+      4,
+      5
+    ],
+    "issued": [
+      2023,
+      4,
+      5
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Demichev2020_DIANN": {
+    "doi": "10.1038/s41592-019-0638-x",
+    "url": "https://doi.org/10.1038/s41592-019-0638-x",
+    "title": "DIA-NN: neural networks and interference correction enable deep proteome coverage in high throughput",
+    "authors": [
+      "Demichev, Vadim",
+      "Messner, Christoph B.",
+      "Vernardis, Spyros I.",
+      "Lilley, Kathryn S.",
+      "Ralser, Markus"
+    ],
+    "author_count": 5,
+    "first_author": "Demichev, Vadim",
+    "journal": "Nature Methods",
+    "volume": "17",
+    "issue": "1",
+    "page": "41-44",
+    "published_print": [
+      2020,
+      1
+    ],
+    "published_online": [
+      2019,
+      11,
+      25
+    ],
+    "issued": [
+      2019,
+      11,
+      25
+    ],
+    "verified_status": "verified_crossref"
+  },
+  "Yu2023_FragPipe": {
+    "doi": "10.1038/s41467-023-39869-5",
+    "url": "https://doi.org/10.1038/s41467-023-39869-5",
+    "title": "Analysis of DIA proteomics data using MSFragger-DIA and FragPipe computational platform",
+    "authors": [
+      "Yu, Fengchao",
+      "Teo, Guo Ci",
+      "Kong, Andy T.",
+      "Fröhlich, Klemens",
+      "Li, Ginny Xiaohe",
+      "Demichev, Vadim",
+      "Nesvizhskii, Alexey I."
+    ],
+    "author_count": 7,
+    "first_author": "Yu, Fengchao",
+    "journal": "Nature Communications",
+    "volume": "14",
+    "issue": "1",
+    "page": "4154",
+    "published_print": [
+      null
+    ],
+    "published_online": [
+      2023,
+      7,
+      12
+    ],
+    "issued": [
+      2023,
+      7,
+      12
+    ],
+    "verified_status": "verified_crossref"
+  }
+}

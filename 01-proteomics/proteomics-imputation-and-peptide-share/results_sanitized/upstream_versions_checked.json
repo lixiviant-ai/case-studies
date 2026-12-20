@@ -1,0 +1,262 @@
+{
+  "reactome": {
+    "version": "99",
+    "source_url": "https://reactome.org/ContentService/data/database/version",
+    "download_url": "https://reactome.org/download/current/ReactomePathways.gmt.zip"
+  },
+  "limma": {
+    "version": "4.0.1",
+    "bioconductor_release": "3.24",
+    "source_url": "https://bioconductor.org/packages/release/bioc/html/limma.html",
+    "packages_index_url": "https://bioconductor.org/packages/release/bioc/src/contrib/PACKAGES",
+    "notes": "Empirical Bayes moderated t-test (Smyth 2004 eBayes) unchanged in closed form; limma 4.0 added native voomLmFit from edgeR. Native lmFit supports per-row NA observations when both arms have >=1 valid value, but drops one-arm-all-missing proteins (307/4,552 on HYE124 including 39.4% of filtered E. coli; 222/2,257 on Foll cSCC including SAA1 0/13 vs 6/6)."
+  },
+  "MSstats": {
+    "version": "4.22.0",
+    "bioconductor_release": "3.24",
+    "source_url": "https://bioconductor.org/packages/release/bioc/html/MSstats.html",
+    "notes": "Peptide/feature-level linear mixed-effects modeling with AFT censored-intensity handling; avoids naive protein-level Gaussian imputation."
+  },
+  "FragPipe": {
+    "releases_url": "https://github.com/Nesvilab/FragPipe/releases",
+    "recent_releases": [
+      {
+        "tag": "25.0",
+        "name": "FragPipe v25.0",
+        "published_at": "2026-12-16T03:50:07Z",
+        "prerelease": false,
+        "html_url": "https://github.com/Nesvilab/FragPipe/releases/tag/25.0",
+        "latest_assets_sample": []
+      },
+      {
+        "tag": "24.0",
+        "name": "FragPipe v24.0",
+        "published_at": "2025-12-24T21:21:33Z",
+        "prerelease": false,
+        "html_url": "https://github.com/Nesvilab/FragPipe/releases/tag/24.0",
+        "latest_assets_sample": [
+          "FragPipe-24.0-installer.exe",
+          "FragPipe-24.0-linux.zip"
+        ]
+      },
+      {
+        "tag": "23.1",
+        "name": "FragPipe v23.1",
+        "published_at": "2025-06-30T17:40:30Z",
+        "prerelease": false,
+        "html_url": "https://github.com/Nesvilab/FragPipe/releases/tag/23.1",
+        "latest_assets_sample": [
+          "FragPipe-23.1-installer.exe",
+          "FragPipe-23.1-linux.zip"
+        ]
+      },
+      {
+        "tag": "23.0",
+        "name": "FragPipe v23.0",
+        "published_at": "2025-05-03T23:04:03Z",
+        "prerelease": false,
+        "html_url": "https://github.com/Nesvilab/FragPipe/releases/tag/23.0",
+        "latest_assets_sample": [
+          "FragPipe-23.0-installer.exe",
+          "FragPipe-23.0-linux.zip"
+        ]
+      },
+      {
+        "tag": "22.0",
+        "name": "FragPipe v22.0",
+        "published_at": "2024-05-30T01:18:51Z",
+        "prerelease": false,
+        "html_url": "https://github.com/Nesvilab/FragPipe/releases/tag/22.0",
+        "latest_assets_sample": [
+          "FragPipe-22.0.zip",
+          "FragPipe-jre-22.0.zip"
+        ]
+      }
+    ]
+  },
+  "DIA-NN": {
+    "releases_url": "https://github.com/vdemichev/DiaNN/releases",
+    "recent_releases": [
+      {
+        "tag": "2.0",
+        "name": "DIA-NN 2.0",
+        "published_at": "2025-01-29T08:46:11Z",
+        "prerelease": false,
+        "html_url": "https://github.com/vdemichev/DiaNN/releases/tag/2.0",
+        "latest_assets_sample": [
+          "DIA-NN-2.5.0-Academia.msi",
+          "DIA-NN-2.5.1-Academia-Linux.zip",
+          "DIA-NN-2.5.1-Academia.msi",
+          "DIA-NN-2.6.0-Academia-Linux.zip",
+          "DIA-NN-2.6.0-Academia.msi",
+          "DIA-NN-2.6.1-Academia-Linux.zip",
+          "DIA-NN-2.6.1-Academia.msi",
+          "DIA-NN-2.7.0-Academia-Linux.zip",
+          "DIA-NN-2.7.0-Academia.msi",
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "tag": "1.9.2",
+        "name": "DIA-NN 1.9.2",
+        "published_at": "2024-10-21T08:03:11Z",
+        "prerelease": false,
+        "html_url": "https://github.com/vdemichev/DiaNN/releases/tag/1.9.2",
+        "latest_assets_sample": [
+          "DIA-NN-1_9_2-binaries.zip",
+          "DIA-NN.1_9_2.Setup.exe",
+          "diann-1.9.2.Linux.zip",
+          "diann-1.9.2.Linux_update_2024-10-31.zip"
+        ]
+      },
+      {
+        "tag": "1.9.1",
+        "name": "DIA-NN 1.9.1",
+        "published_at": "2024-07-15T15:22:04Z",
+        "prerelease": true,
+        "html_url": "https://github.com/vdemichev/DiaNN/releases/tag/1.9.1",
+        "latest_assets_sample": [
+          "DIA-NN.1.9.1.binaries.zip",
+          "DIA-NN.1_9_1.Setup.exe",
+          "diann-1.9.1.Linux.zip"
+        ]
+      },
+      {
+        "tag": "1.9",
+        "name": "DIA-NN 1.9",
+        "published_at": "2024-06-09T18:26:54Z",
+        "prerelease": false,
+        "html_url": "https://github.com/vdemichev/DiaNN/releases/tag/1.9",
+        "latest_assets_sample": [
+          "DIA-NN.1.9.binaries.zip",
+          "DIA-NN.1_9.Setup.exe"
+        ]
+      },
+      {
+        "tag": "1.8.1",
+        "name": "DIA-NN 1.8.1",
+        "published_at": "2022-04-15T13:36:50Z",
+        "prerelease": false,
+        "html_url": "https://github.com/vdemichev/DiaNN/releases/tag/1.8.1",
+        "latest_assets_sample": [
+          "DIA-NN.1_8_1.Setup.exe",
+          "diann_1.8.1.deb",
+          "diann_1.8.1.tar.gz"
+        ]
+      }
+    ]
+  },
+  "Perseus": {
+    "latest_major_branch": "3.0.x (e.g., 3.0.1.0; 2.x branch up to 2.1.4.x)",
+    "source_url": "https://maxquant.net/perseus/",
+    "notes": "maxquant.net returned HTTP 502 during automated check on 2026-12-20; default left-shifted Gaussian imputation parameters (width=0.3, downshift=1.8 per column, Tyanova et al. 2016) remain standard."
+  },
+  "MaxQuant": {
+    "hye124_export_version": "2.0.1.0 (per Zenodo 24418695 provenance.json)",
+    "source_url": "https://maxquant.net/maxquant/",
+    "notes": "maxquant.net returned HTTP 502 during automated check on 2026-12-20."
+  },
+  "zenodo_24418695": {
+    "doi": "10.5281/zenodo.24418695",
+    "title": "APB quantitative proteomics example datasets",
+    "publication_date": "2026-11-21",
+    "license": {
+      "id": "apache2.0"
+    },
+    "files": [
+      {
+        "key": "metamorpheus_ionstar.zip",
+        "size": 80377992,
+        "checksum": "md5:57a3ffb70970de7cfd93713c25f6300b"
+      },
+      {
+        "key": "maxquant_dda_astral.zip",
+        "size": 25031827,
+        "checksum": "md5:d3044e200a4cc148eb3d524bc3ca2c04"
+      },
+      {
+        "key": "maxquant_dda_qexactive.zip",
+        "size": 57611570,
+        "checksum": "md5:291aba0c7bff3492add889d06ac5f540"
+      },
+      {
+        "key": "proteobench_zenotof_alphadia_0d6d0437.zip",
+        "size": 109952686,
+        "checksum": "md5:e31bee87a7a796a0fcd969ef66b38fb4"
+      },
+      {
+        "key": "proteobench_zenotof_diann_51d66907.zip",
+        "size": 76549050,
+        "checksum": "md5:c0f232835d306e31b45dc335dabe65ab"
+      },
+      {
+        "key": "manifest.tsv",
+        "size": 715,
+        "checksum": "md5:e4680f51cd699969c5d7506233cd1e3b"
+      },
+      {
+        "key": "DESCRIPTION.md",
+        "size": 8973,
+        "checksum": "md5:016954639f94b5f857c4714c6b9f8de9"
+      }
+    ]
+  },
+  "zenodo_17177151": {
+    "doi": "10.5281/zenodo.17177151",
+    "title": "Training data for MaxQuant and Msstats label-free analysis in Galaxy",
+    "publication_date": "2025-09-22",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "files": [
+      {
+        "key": "input_protein_database.fasta",
+        "size": 13606829,
+        "checksum": "md5:c49667f05cbbd7adf296c42377b7cedd"
+      },
+      {
+        "key": "input_annotation_file.tabular",
+        "size": 775,
+        "checksum": "md5:bfae4be145e13fa7cc54a3697d441c82"
+      },
+      {
+        "key": "input_comparison_matrix.tabular",
+        "size": 34,
+        "checksum": "md5:5e1fa68ca4cf71a20e1fccb90f50d1ef"
+      },
+      {
+        "key": "MaxQuant Evidence.tabular",
+        "size": 110771235,
+        "checksum": "md5:17d13c6597089231e7e51ecac9144b41"
+      },
+      {
+        "key": "PTXQC report.pdf",
+        "size": 1132752,
+        "checksum": "md5:18e531f7a93b2a9a536209763eca069f"
+      },
+      {
+        "key": "MaxQuant Protein Groups.tabular",
+        "size": 5684577,
+        "checksum": "md5:fdbe0f8af53dbe45eed9309ee9cf9def"
+      }
+    ]
+  },
+  "audit_date": "2026-12-20",
+  "bioconductor_release": "3.24",
+  "msqrob2": {
+    "version": "1.22.0",
+    "bioconductor_release": "3.24",
+    "source_url": "https://bioconductor.org/packages/release/bioc/html/msqrob2.html",
+    "notes": "Peptide-level robust ridge/hurdle regression modeling without protein-level imputation."
+  },
+  "DEP": {
+    "version": "4.0.0",
+    "bioconductor_release": "3.24",
+    "source_url": "https://bioconductor.org/packages/release/bioc/html/DEP.html"
+  },
+  "MsCoreUtils": {
+    "version": "1.26.0",
+    "bioconductor_release": "3.24",
+    "source_url": "https://bioconductor.org/packages/release/bioc/html/MsCoreUtils.html"
+  }
+}

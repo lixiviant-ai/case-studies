@@ -1,0 +1,22 @@
+{
+  "title": "Raw-count boxes close 118 of 119 pairs and isolate 4 fitness-robust interactions",
+  "alt": "Three-panel square dark-plate figure auditing single-batch raw-count closure, fitness-selection triage, and four-cut clustering resolution invariance for perturb.compose-stationary.v1 on Norman et al. (Science 2019; GSE133344, CC BY 4.0). Top panel (A): raw-count Wilson-Goodman 95% box closure rates across the 119 evaluable pairs (N >= 100) compared with distinct-source-only uniform bands (which cannot bound shared-source pairs, 0 of 72); raw-count Wilson-Goodman boxes close all 72 of 72 shared-source pairs (100.0%), close distinct-source pairs on 46 of 47 (97.9%, leaving only LHX1+ELMSAN1 unresolved), and reach 118 of 119 total closure (99.2%; 130 of 131 = 99.2% across all doubles with 0 of 12 false calls on pairs below 100 cells). Middle panel (B): fitness-selection triage of the 16 non-additive pairs at max_log_growth_shift rho = 0 across four growth-shift tolerances, separating transcriptional epistasis (solid bars) from fitness-explainable deviations (hatched grey bars): 16 robust and 0 fitness-explainable at rho = 0, 13 and 3 at rho = 0.1, 9 and 7 at rho = 0.2, and 4 robust versus 12 fitness-explainable at rho = 0.5 (with DUSP9+KLF1 remaining the sole survivor under global FWER or per-combination Bernstein boxes). Bottom panel (C): four-cut nested clustering resolution audit from 12 states down to 9, 8, and 7 states (cut_7_prog_stress differs from cut_8_prog_all on 17 of 17 queries) plotting distinct marker shapes per cut (circle 12, square 9, triangle 8, diamond 7) against measured double-guide shares and observed Wilson-Goodman 95% intervals (cream circles with whiskers). All four canonical fitness-robust pairs stay strictly separated from measured occupancy across every cut: DUSP9+MAPK1 (36.5% to 52.4% predicted vs. 1.4% measured), DUSP9+KLF1 (59.9% to 72.7% vs. 15.8%), IGDCC3+MAPK1 (40.6% to 51.7% vs. 4.6%), and MAPK1+PRTG (38.0% to 50.7% vs. 3.4%), whereas pool-saturation controls CEBPE+CEBPA (75.9% to 77.7% vs. 66.1%) and CEBPB+MAPK1 (59.6% to 62.2% vs. 58.0%) remain additive-consistent across all four cuts (alongside 9 of 9 negative and four-way disjoint hypergeometric control splits).",
+  "caption": "Single-batch raw-count Wilson-Goodman count boxes close 118 of 119 pre-declared pairs (99.2%, covering all 72 of 72 shared-source pairs where distinct-source-only uniform bands cannot apply; Panel A), filter 12 of 16 non-additive hits as fitness-explainable by max_log_growth_shift rho = 0.5 (Panel B), and verify that all four canonical fitness-robust epistatic pairs remain strictly separated from measured occupancy across four nested state cuts from 12 down to 7 states while pool-saturation controls stay additive-consistent (Panel C). Data: Norman et al. (Science 2019, GSE133344) via scPerturb (Peidli et al., Nature Methods 2024; Zenodo 13350497, CC BY 4.0).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "norman-epistasis-square.png": "95fc7839a8403817abbc90de6d7a5379f9c0be30a7bca6ec198c15179fa85a62",
+    "norman-epistasis-square.svg": "56f291cef8b63493ada9331d5b76f17c9b948e10bca3912713420f2177bbf359"
+  },
+  "inputs": {
+    "count_box_methods_and_fitness_sweep.csv": "530cfc4c184ce9797361a5d3efb696025645c32c7487a2c638678f94bbf20697",
+    "resolution_and_controls_audit.csv": "2ba3799057bca80036a7fdcb264ae91fe81f1d3e84356acb7e291a675cd7f87a",
+    "norman_double_crispr_comparison.csv": "1cb9bd3f371a01a46e5d571bbab4ebbda7b0d3b99aedd3d2d403003669b04221"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

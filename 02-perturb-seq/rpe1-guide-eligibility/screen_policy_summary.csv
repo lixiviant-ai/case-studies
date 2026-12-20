@@ -1,0 +1,7 @@
+pass_id,count_mode,inference_mode,multi_guide_policy,n_min,genes_tested,targets_requested,pairs_requested,file_cells,selected_cell_visits,targets_ge1_batch,targets_all56_batches,targets_zero_batches,pairs_resolved,bh_fdr05_rejects,by_fdr05_rejects,fwer05_rejects
+paired_2target_exclude_nmin24,paired_unspliced_spliced,stratified_meta,exclude,24,2,2,4,167119,0,0,0,2,0,0,0,0
+paired_2target_include_nmin24,paired_unspliced_spliced,stratified_meta,include_declared_single_target,24,2,2,4,167119,16815,2,1,0,4,0,0,0
+paired_2target_include_nmin4,paired_unspliced_spliced,stratified_meta,include_declared_single_target,4,2,2,4,167119,16815,2,2,0,4,0,0,0
+full985_totalX_exclude_nmin4,total_counts,covariate_crt,exclude,4,120,985,118200,167119,0,0,0,985,0,0,0,0
+full985_totalX_include_nmin24,total_counts,covariate_crt,include_declared_single_target,24,120,985,118200,167119,167119,15,1,970,1800,30,18,14
+full985_totalX_include_nmin4,total_counts,covariate_crt,include_declared_single_target,4,120,985,118200,167119,167119,985,20,0,118200,1762,861,414

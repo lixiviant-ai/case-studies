@@ -1,0 +1,170 @@
+{
+  "study_slug": "combinatorial-crispr-epistasis-without-training",
+  "generated_date": "2026-12-20",
+  "primary_upstream_inputs": [
+    {
+      "name": "NormanWeissman2019_filtered.h5ad",
+      "source": "scPerturb Zenodo record 13350497 (Norman et al., Science 2019, GEO GSE133344; Peidli et al., Nature Methods 2024)",
+      "url": "https://zenodo.org/records/13350497",
+      "license": "CC BY 4.0",
+      "bytes": 698680199,
+      "md5": "c870e6967d91c017d9da827bab183cd6",
+      "redistributed_in_companion": false,
+      "note": "Zero raw H5AD bytes staged publicly; frozen derived 237 x 12 integer count table staged in inputs/state_counts.tsv."
+    },
+    {
+      "name": "regr_fits_final.csv",
+      "source": "Norman et al. (2019) Perturbseq_GI companion repository",
+      "url": "https://github.com/thomasmaxwellnorman/Perturbseq_GI",
+      "license": "Open public research companion (Science 2019)",
+      "bytes": 127987,
+      "sha256": "664331b7374e1dd22dd42c8a7b3f97aecf01dfb034701818101574fca4441ff3",
+      "redistributed_in_companion": false,
+      "note": "Matched pooled-growth genetic interaction e-map scores joined into sanitized results/norman_pair_summary.csv."
+    }
+  ],
+  "accessions_verified": {
+    "geo": "GSE133344",
+    "zenodo_record": "13350497",
+    "cell_line": "K562",
+    "total_cells": 111445,
+    "control_cells": 11855,
+    "single_guide_cells": 57831,
+    "double_guide_cells": 41759,
+    "unique_single_guides": 105,
+    "unique_double_combinations": 131,
+    "n_min_100_combinations": 119
+  },
+  "companion_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6334,
+      "sha256": "9582481690d25ec284994f1ffd6d12772cc60f4543edb8d41ccc19001bf29df3"
+    },
+    {
+      "path": "citations_verified.json",
+      "bytes": 8082,
+      "sha256": "da87610584087e7f67ca6ef8e797330b3df87be7a12b420c1ca749b638df641b"
+    },
+    {
+      "path": "DATA_PROVENANCE.md",
+      "bytes": 8095,
+      "sha256": "a418198059923aa38dbb730e01df98684ec09d7bb195a8f383d82c889328ae2e"
+    },
+    {
+      "path": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "path": "figures/norman-epistasis-hero.json",
+      "bytes": 3918,
+      "sha256": "2a74475d0305329e54c0861807ac9bc7f38515fba977dfbffabd5630610393af"
+    },
+    {
+      "path": "figures/norman-epistasis-hero.png",
+      "bytes": 206723,
+      "sha256": "980d801f388204ad3355fc048e56e6603c3eb94ceb8052ee62361232ab29657f"
+    },
+    {
+      "path": "figures/norman-epistasis-hero.svg",
+      "bytes": 172303,
+      "sha256": "855caf24d4b8847f2e6a746b9eb114dbbb738ab9eb891cd288aa51879ea58ec0"
+    },
+    {
+      "path": "figures/norman-epistasis-square.json",
+      "bytes": 3672,
+      "sha256": "f45f2b09402ca264eac8c856640a44a7bda1981b14a08a65885718fc119d8e57"
+    },
+    {
+      "path": "figures/norman-epistasis-square.png",
+      "bytes": 379130,
+      "sha256": "95fc7839a8403817abbc90de6d7a5379f9c0be30a7bca6ec198c15179fa85a62"
+    },
+    {
+      "path": "figures/norman-epistasis-square.svg",
+      "bytes": 283493,
+      "sha256": "56f291cef8b63493ada9331d5b76f17c9b948e10bca3912713420f2177bbf359"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 2365,
+      "sha256": "07ffdc0cb2085c21fadc7a63df4dfe983628f1aa83612126e5c1db03a82f76ed"
+    },
+    {
+      "path": "figures/render_figures.py",
+      "bytes": 31481,
+      "sha256": "40e29d97fe9ff501264cf41f556f6159f23c4bce84acbdd1e3066a9ad0144de8"
+    },
+    {
+      "path": "inputs/requests/norman_119_batch_wilson_goodman_fit050.json",
+      "bytes": 51040,
+      "sha256": "75602d23a49b3784999cd03ac54716c9a42bf9b3ab62b627a5468df4b7412f7a"
+    },
+    {
+      "path": "inputs/requests/norman_131_batch_wilson_goodman_fit020.json",
+      "bytes": 55846,
+      "sha256": "fbbac39bb49f4de0edbb43875e6ed1db27efe3bd7200a5ab9c8cf915878673b9"
+    },
+    {
+      "path": "inputs/requests/norman_null_hypergeom_split.json",
+      "bytes": 2266,
+      "sha256": "f0c2f8545a27d10a0d368846e7faf10ae1bf8196a4e1c79c984606c15d196d53"
+    },
+    {
+      "path": "inputs/requests/norman_resolution_audit_4cuts.json",
+      "bytes": 35270,
+      "sha256": "b33c11a9a4643eb71566400be2b16a84089d143d155e12fcff658e81d1da5abd"
+    },
+    {
+      "path": "inputs/state_counts.tsv",
+      "bytes": 11720,
+      "sha256": "f69ceff0daefa7de34e22b4315bb64fca6c18fd9322699b01267b7c396ed7c48"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8567,
+      "sha256": "dad16cc465dcbea593e8f984c35674170eeaaf525d305387bbec1497144b4572"
+    },
+    {
+      "path": "results/band_radius_sizing_119.csv",
+      "bytes": 704,
+      "sha256": "5d0cd2ae2847dc20aa3928e26967ad4ba87dcec15fe562765a363cc94cb9e04a"
+    },
+    {
+      "path": "results/count_box_methods_and_fitness_sweep.csv",
+      "bytes": 1843,
+      "sha256": "530cfc4c184ce9797361a5d3efb696025645c32c7487a2c638678f94bbf20697"
+    },
+    {
+      "path": "results/norman_double_crispr_comparison.csv",
+      "bytes": 446366,
+      "sha256": "1cb9bd3f371a01a46e5d571bbab4ebbda7b0d3b99aedd3d2d403003669b04221"
+    },
+    {
+      "path": "results/norman_pair_summary.csv",
+      "bytes": 53245,
+      "sha256": "2791aeac62760f29a730ea473a3314888315ffe8a7c13e80fa21fff3f89d6f59"
+    },
+    {
+      "path": "results/resolution_and_controls_audit.csv",
+      "bytes": 5892,
+      "sha256": "2ba3799057bca80036a7fdcb264ae91fe81f1d3e84356acb7e291a675cd7f87a"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 5730,
+      "sha256": "a758462fb1dd9266a7a2bb2658d0b6aec09e01d5c68b38fb5a559107029032ac"
+    },
+    {
+      "path": "upstream_versions.json",
+      "bytes": 3344,
+      "sha256": "99a2154bd855837b0f85b12b4b6793ecd280e4c869cd0a9b208cf43adc77e552"
+    },
+    {
+      "path": "verify_norman_epistasis.py",
+      "bytes": 19216,
+      "sha256": "7dbaa4161ffd30c25bda6878f8d98ac09c7589d5432c2affc06e2fdf005734cb"
+    }
+  ]
+}

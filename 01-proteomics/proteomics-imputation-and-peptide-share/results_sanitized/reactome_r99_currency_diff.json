@@ -1,0 +1,11 @@
+{
+  "live_reactome_release": 99,
+  "live_gmt_total_pathways": 2888,
+  "live_active_foll_pathways_10_to_500": 1638,
+  "prior_published_active_foll_pathways": 1630,
+  "prior_cached_gmt_total_pathways": 2874,
+  "prior_cached_active_foll_pathways_10_to_500": 1630,
+  "delta_active_pathways_vs_published": 8,
+  "headline_invariance_preserved": true,
+  "key_shift": "R-HSA-1428517 pass rate shifted 22/100 -> 21/100 across 100 Perseus seeds due to 1,638 vs 1,630 BH family denominator; 0/7 pathways invariant and 60/100 seeds return 0 hits remain unchanged."
+}

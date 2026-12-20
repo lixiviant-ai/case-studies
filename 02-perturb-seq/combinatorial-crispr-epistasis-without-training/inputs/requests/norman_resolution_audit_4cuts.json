@@ -1,0 +1,2057 @@
+{
+  "schema": "perturb.stationary-composition.request.v2",
+  "states": [
+    "Progenitor_G1",
+    "Progenitor_S",
+    "Progenitor_G2M_Early",
+    "Primed_Baseline",
+    "Erythroid_Early",
+    "G1_Arrest_Diff",
+    "Progenitor_G2M_Mitotic",
+    "Granulocytic_MAPK",
+    "Immediate_Early_Stress",
+    "Erythroid_KLF1",
+    "SET_Erythroid",
+    "TBX_Program"
+  ],
+  "baseline": [
+    "2778/11867",
+    "2545/11867",
+    "1759/11867",
+    "1739/11867",
+    "731/11867",
+    "443/11867",
+    "1499/11867",
+    "97/11867",
+    "223/11867",
+    "38/11867",
+    "7/11867",
+    "8/11867"
+  ],
+  "guide_library": [
+    {
+      "id": "CBL",
+      "source": 1,
+      "law": [
+        "151/675",
+        "49/675",
+        "7/45",
+        "16/225",
+        "169/675",
+        "26/225",
+        "52/675",
+        "2/225",
+        "4/225",
+        "2/675",
+        "2/675",
+        "1/675"
+      ]
+    },
+    {
+      "id": "CDKN1A",
+      "source": 1,
+      "law": [
+        "27/124",
+        "35/372",
+        "7/62",
+        "19/372",
+        "35/186",
+        "23/93",
+        "17/372",
+        "1/124",
+        "2/93",
+        "1/124",
+        "1/372",
+        "1/372"
+      ]
+    },
+    {
+      "id": "CDKN1B",
+      "source": 1,
+      "law": [
+        "46/281",
+        "34/281",
+        "69/562",
+        "49/562",
+        "41/281",
+        "141/562",
+        "21/281",
+        "7/562",
+        "3/281",
+        "3/562",
+        "1/562",
+        "1/281"
+      ]
+    },
+    {
+      "id": "CDKN1C",
+      "source": 1,
+      "law": [
+        "37/242",
+        "9/121",
+        "1/11",
+        "10/121",
+        "20/121",
+        "75/242",
+        "7/121",
+        "2/121",
+        "9/242",
+        "1/242",
+        "1/242",
+        "1/242"
+      ]
+    },
+    {
+      "id": "CEBPA",
+      "source": 0,
+      "law": [
+        "19/236",
+        "5/59",
+        "2/59",
+        "21/472",
+        "3/236",
+        "3/236",
+        "17/472",
+        "317/472",
+        "1/59",
+        "1/472",
+        "1/472",
+        "1/472"
+      ]
+    },
+    {
+      "id": "CEBPB",
+      "source": 1,
+      "law": [
+        "11/100",
+        "41/500",
+        "17/250",
+        "21/250",
+        "21/500",
+        "12/125",
+        "27/500",
+        "217/500",
+        "9/500",
+        "1/125",
+        "1/500",
+        "1/500"
+      ]
+    },
+    {
+      "id": "CEBPE",
+      "source": 0,
+      "law": [
+        "20/249",
+        "32/415",
+        "29/415",
+        "94/1245",
+        "19/1245",
+        "9/415",
+        "62/1245",
+        "733/1245",
+        "7/415",
+        "4/1245",
+        "1/1245",
+        "1/1245"
+      ]
+    },
+    {
+      "id": "CNN1",
+      "source": 1,
+      "law": [
+        "62/259",
+        "79/777",
+        "104/777",
+        "9/259",
+        "250/777",
+        "61/777",
+        "47/777",
+        "2/777",
+        "2/111",
+        "1/259",
+        "1/777",
+        "1/259"
+      ]
+    },
+    {
+      "id": "DUSP9",
+      "source": 1,
+      "law": [
+        "173/743",
+        "32/743",
+        "85/743",
+        "15/743",
+        "285/743",
+        "111/743",
+        "18/743",
+        "5/743",
+        "15/743",
+        "2/743",
+        "1/743",
+        "1/743"
+      ]
+    },
+    {
+      "id": "FOXA1",
+      "source": 1,
+      "law": [
+        "202/863",
+        "126/863",
+        "117/863",
+        "97/863",
+        "102/863",
+        "109/863",
+        "83/863",
+        "7/863",
+        "14/863",
+        "3/863",
+        "1/863",
+        "2/863"
+      ]
+    },
+    {
+      "id": "FOXF1",
+      "source": 1,
+      "law": [
+        "197/886",
+        "149/886",
+        "105/886",
+        "157/886",
+        "28/443",
+        "93/886",
+        "51/443",
+        "3/443",
+        "7/443",
+        "2/443",
+        "1/443",
+        "1/886"
+      ]
+    },
+    {
+      "id": "IGDCC3",
+      "source": 1,
+      "law": [
+        "138/625",
+        "54/625",
+        "71/625",
+        "23/625",
+        "6/25",
+        "128/625",
+        "38/625",
+        "6/625",
+        "12/625",
+        "3/625",
+        "1/625",
+        "1/625"
+      ]
+    },
+    {
+      "id": "KLF1",
+      "source": 0,
+      "law": [
+        "26/493",
+        "73/1972",
+        "67/1972",
+        "25/986",
+        "18/493",
+        "57/1972",
+        "57/1972",
+        "2/493",
+        "23/986",
+        "359/493",
+        "1/1972",
+        "1/1972"
+      ]
+    },
+    {
+      "id": "MAPK1",
+      "source": 0,
+      "law": [
+        "53/777",
+        "7/111",
+        "32/259",
+        "2/21",
+        "2/111",
+        "34/777",
+        "10/259",
+        "136/259",
+        "5/259",
+        "2/777",
+        "1/777",
+        "1/777"
+      ]
+    },
+    {
+      "id": "PRTG",
+      "source": 1,
+      "law": [
+        "146/697",
+        "55/697",
+        "90/697",
+        "10/697",
+        "212/697",
+        "135/697",
+        "24/697",
+        "4/697",
+        "15/697",
+        "4/697",
+        "1/697",
+        "1/697"
+      ]
+    },
+    {
+      "id": "PTPN12",
+      "source": 1,
+      "law": [
+        "111/457",
+        "39/457",
+        "70/457",
+        "37/457",
+        "124/457",
+        "21/457",
+        "31/457",
+        "5/457",
+        "14/457",
+        "3/457",
+        "1/457",
+        "1/457"
+      ]
+    },
+    {
+      "id": "SET",
+      "source": 1,
+      "law": [
+        "161/998",
+        "37/998",
+        "99/998",
+        "36/499",
+        "59/998",
+        "20/499",
+        "24/499",
+        "4/499",
+        "23/998",
+        "1/499",
+        "224/499",
+        "1/998"
+      ]
+    },
+    {
+      "id": "SNAI1",
+      "source": 1,
+      "law": [
+        "86/479",
+        "63/479",
+        "61/479",
+        "98/479",
+        "19/479",
+        "75/479",
+        "54/479",
+        "5/479",
+        "12/479",
+        "4/479",
+        "1/479",
+        "1/479"
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "id": "CBL_CNN1",
+      "members": [
+        "CBL",
+        "CNN1"
+      ]
+    },
+    {
+      "id": "CDKN1B_CDKN1A",
+      "members": [
+        "CDKN1B",
+        "CDKN1A"
+      ]
+    },
+    {
+      "id": "CDKN1C_CDKN1B",
+      "members": [
+        "CDKN1C",
+        "CDKN1B"
+      ]
+    },
+    {
+      "id": "CEBPB_MAPK1",
+      "members": [
+        "CEBPB",
+        "MAPK1"
+      ]
+    },
+    {
+      "id": "CEBPE_CEBPA",
+      "members": [
+        "CEBPE",
+        "CEBPA"
+      ]
+    },
+    {
+      "id": "CEBPE_CNN1",
+      "members": [
+        "CEBPE",
+        "CNN1"
+      ]
+    },
+    {
+      "id": "CEBPE_PTPN12",
+      "members": [
+        "CEBPE",
+        "PTPN12"
+      ]
+    },
+    {
+      "id": "CNN1_MAPK1",
+      "members": [
+        "CNN1",
+        "MAPK1"
+      ]
+    },
+    {
+      "id": "DUSP9_KLF1",
+      "members": [
+        "DUSP9",
+        "KLF1"
+      ]
+    },
+    {
+      "id": "DUSP9_MAPK1",
+      "members": [
+        "DUSP9",
+        "MAPK1"
+      ]
+    },
+    {
+      "id": "DUSP9_SNAI1",
+      "members": [
+        "DUSP9",
+        "SNAI1"
+      ]
+    },
+    {
+      "id": "FOXA1_FOXF1",
+      "members": [
+        "FOXA1",
+        "FOXF1"
+      ]
+    },
+    {
+      "id": "IGDCC3_MAPK1",
+      "members": [
+        "IGDCC3",
+        "MAPK1"
+      ]
+    },
+    {
+      "id": "MAPK1_PRTG",
+      "members": [
+        "MAPK1",
+        "PRTG"
+      ]
+    },
+    {
+      "id": "SET_CEBPE",
+      "members": [
+        "SET",
+        "CEBPE"
+      ]
+    },
+    {
+      "id": "SET_KLF1",
+      "members": [
+        "SET",
+        "KLF1"
+      ]
+    }
+  ],
+  "law_assurance": {
+    "kind": "exact_population"
+  },
+  "queries": [
+    {
+      "id": "res_DUSP9_MAPK1_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "DUSP9_MAPK1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "2/145",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_DUSP9_KLF1_Erythroid_KLF1",
+      "kind": "resolution",
+      "combination": "DUSP9_KLF1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "29/183",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_IGDCC3_MAPK1_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "IGDCC3_MAPK1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "17/368",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_MAPK1_PRTG_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "MAPK1_PRTG",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "17/500",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_DUSP9_KLF1_G1_Arrest_Diff",
+      "kind": "resolution",
+      "combination": "DUSP9_KLF1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "44/183",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CEBPE_CNN1_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "CEBPE_CNN1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "13/79",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CEBPE_PTPN12_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "CEBPE_PTPN12",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "51/415",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CNN1_MAPK1_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "CNN1_MAPK1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "30/199",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_SET_CEBPE_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "SET_CEBPE",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "57/658",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_SET_KLF1_Erythroid_Early",
+      "kind": "resolution",
+      "combination": "SET_KLF1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "128/667",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CBL_CNN1_G1_Arrest_Diff",
+      "kind": "resolution",
+      "combination": "CBL_CNN1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "47/174",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_DUSP9_SNAI1_G1_Arrest_Diff",
+      "kind": "resolution",
+      "combination": "DUSP9_SNAI1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "94/183",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_FOXA1_FOXF1_G1_Arrest_Diff",
+      "kind": "resolution",
+      "combination": "FOXA1_FOXF1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "91/272",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CEBPE_CEBPA_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "CEBPE_CEBPA",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "119/180",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CEBPB_MAPK1_Granulocytic_MAPK",
+      "kind": "resolution",
+      "combination": "CEBPB_MAPK1",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "239/412",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CDKN1B_CDKN1A_G1_Arrest_Diff",
+      "kind": "resolution",
+      "combination": "CDKN1B_CDKN1A",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "43/134",
+      "domain": "require_all_admissible"
+    },
+    {
+      "id": "res_CDKN1C_CDKN1B_G1_Arrest_Diff",
+      "kind": "resolution",
+      "combination": "CDKN1C_CDKN1B",
+      "cuts": [
+        {
+          "id": "cut_12_full",
+          "blocks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "cut_9_prog_cycle",
+          "blocks": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            0,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "cut_8_prog_all",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "cut_7_prog_stress",
+          "blocks": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            3,
+            0,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "reference": "cut_12_full",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantity": "level",
+      "threshold": "39/107",
+      "domain": "require_all_admissible"
+    }
+  ]
+}

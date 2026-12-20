@@ -1,0 +1,415 @@
+{
+  "audit_date": "2026-12-20",
+  "total_citations": 13,
+  "verified_count": 13,
+  "unverified_count": 0,
+  "citations": [
+    {
+      "key": "replogle_2022_cell",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1016/j.cell.2022.05.013",
+      "url": "https://doi.org/10.1016/j.cell.2022.05.013",
+      "title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq",
+      "journal": "Cell",
+      "volume": "185",
+      "issue": "14",
+      "page_or_article": "2559-2575.e28",
+      "citation_year": 2022,
+      "published_print": [
+        2022,
+        7
+      ],
+      "published_online": null,
+      "author_count": 17,
+      "authors": [
+        "Joseph M. Replogle",
+        "Reuben A. Saunders",
+        "Angela N. Pogson",
+        "Jeffrey A. Hussmann",
+        "Alexander Lenail",
+        "Alina Guna",
+        "Lauren Mascibroda",
+        "Eric J. Wagner",
+        "Karen Adelman",
+        "Gila Lithwick-Yanai",
+        "Nika Iremadze",
+        "Florian Oberstrass",
+        "Doron Lipson",
+        "Jessica L. Bonnar",
+        "Marco Jost",
+        "Thomas M. Norman",
+        "Jonathan S. Weissman"
+      ]
+    },
+    {
+      "key": "lederer_2024_natmeth",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1038/s41592-024-02471-8",
+      "url": "https://doi.org/10.1038/s41592-024-02471-8",
+      "title": "Statistical inference with a manifold-constrained RNA velocity model uncovers cell cycle speed modulations",
+      "journal": "Nature Methods",
+      "volume": "21",
+      "issue": "12",
+      "page_or_article": "2271-2286",
+      "citation_year": 2024,
+      "published_print": [
+        2024,
+        12
+      ],
+      "published_online": [
+        2024,
+        10,
+        31
+      ],
+      "author_count": 14,
+      "authors": [
+        "Alex R. Lederer",
+        "Maxine Leonardi",
+        "Lorenzo Talamanca",
+        "Daniil M. Bobrovskiy",
+        "Antonio Herrera",
+        "Colas Droin",
+        "Irina Khven",
+        "Hugo J. F. Carvalho",
+        "Alessandro Valente",
+        "Albert Dominguez Mantes",
+        "Pau Mulet Arab\u00ed",
+        "Luca Pinello",
+        "Felix Naef",
+        "Gioele La Manno"
+      ]
+    },
+    {
+      "key": "barry_2021_sceptre",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1186/s13059-021-02545-2",
+      "url": "https://doi.org/10.1186/s13059-021-02545-2",
+      "title": "SCEPTRE improves calibration and sensitivity in single-cell CRISPR screen analysis",
+      "journal": "Genome Biology",
+      "volume": "22",
+      "issue": "1",
+      "page_or_article": "344",
+      "citation_year": 2021,
+      "published_print": [
+        2021,
+        12
+      ],
+      "published_online": [
+        2021,
+        12,
+        20
+      ],
+      "author_count": 5,
+      "authors": [
+        "Timothy Barry",
+        "Xuran Wang",
+        "John A. Morris",
+        "Kathryn Roeder",
+        "Eugene Katsevich"
+      ]
+    },
+    {
+      "key": "barry_2024_sceptre",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1186/s13059-024-03254-2",
+      "url": "https://doi.org/10.1186/s13059-024-03254-2",
+      "title": "Robust differential expression testing for single-cell CRISPR screens at low multiplicity of infection",
+      "journal": "Genome Biology",
+      "volume": "25",
+      "issue": "1",
+      "page_or_article": "124",
+      "citation_year": 2024,
+      "published_print": null,
+      "published_online": [
+        2024,
+        5,
+        17
+      ],
+      "author_count": 4,
+      "authors": [
+        "Timothy Barry",
+        "Kaishu Mason",
+        "Kathryn Roeder",
+        "Eugene Katsevich"
+      ]
+    },
+    {
+      "key": "wolf_2018_scanpy",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1186/s13059-017-1382-0",
+      "url": "https://doi.org/10.1186/s13059-017-1382-0",
+      "title": "SCANPY: large-scale single-cell gene expression data analysis",
+      "journal": "Genome Biology",
+      "volume": "19",
+      "issue": "1",
+      "page_or_article": "15",
+      "citation_year": 2018,
+      "published_print": [
+        2018,
+        12
+      ],
+      "published_online": [
+        2018,
+        2,
+        6
+      ],
+      "author_count": 3,
+      "authors": [
+        "F. Alexander Wolf",
+        "Philipp Angerer",
+        "Fabian J. Theis"
+      ]
+    },
+    {
+      "key": "heumos_2026_pertpy",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1038/s41592-025-02909-7",
+      "url": "https://doi.org/10.1038/s41592-025-02909-7",
+      "title": "Pertpy: an end-to-end framework for perturbation analysis",
+      "journal": "Nature Methods",
+      "volume": "23",
+      "issue": "2",
+      "page_or_article": "350-359",
+      "citation_year": 2026,
+      "published_print": [
+        2026,
+        2
+      ],
+      "published_online": [
+        2025,
+        12,
+        31
+      ],
+      "author_count": 29,
+      "authors": [
+        "Lukas Heumos",
+        "Yuge Ji",
+        "Lilly May",
+        "Tessa D. Green",
+        "Stefan Peidli",
+        "Xinyue Zhang",
+        "Xichen Wu",
+        "Johannes Ostner",
+        "Antonia Schumacher",
+        "Karin Hrovatin",
+        "Michaela M\u00fcller",
+        "Faye Chong",
+        "Gregor Sturm",
+        "Alejandro Tejada",
+        "Emma Dann",
+        "Mingze Dong",
+        "Gon\u00e7alo Pinto",
+        "Mojtaba Bahrami",
+        "Ilan Gold",
+        "Sergei Rybakov",
+        "Altana Namsaraeva",
+        "Amir Ali Moinfar",
+        "Zihe Zheng",
+        "Eljas Roellin",
+        "Isra Mekki",
+        "Chris Sander",
+        "Mohammad Lotfollahi",
+        "Herbert B. Schiller",
+        "Fabian J. Theis"
+      ]
+    },
+    {
+      "key": "papalexi_2021_mixscape",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1038/s41588-021-00778-2",
+      "url": "https://doi.org/10.1038/s41588-021-00778-2",
+      "title": "Characterizing the molecular regulation of inhibitory immune checkpoints with multimodal single-cell screens",
+      "journal": "Nature Genetics",
+      "volume": "53",
+      "issue": "3",
+      "page_or_article": "322-331",
+      "citation_year": 2021,
+      "published_print": [
+        2021,
+        3
+      ],
+      "published_online": [
+        2021,
+        3,
+        1
+      ],
+      "author_count": 11,
+      "authors": [
+        "Efthymia Papalexi",
+        "Eleni P. Mimitou",
+        "Andrew W. Butler",
+        "Samantha Foster",
+        "Bernadette Bracken",
+        "William M. Mauck",
+        "Hans-Hermann Wessels",
+        "Yuhan Hao",
+        "Bertrand Z. Yeung",
+        "Peter Smibert",
+        "Rahul Satija"
+      ]
+    },
+    {
+      "key": "love_2014_deseq2",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1186/s13059-014-0550-8",
+      "url": "https://doi.org/10.1186/s13059-014-0550-8",
+      "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "journal": "Genome Biology",
+      "volume": "15",
+      "issue": "12",
+      "page_or_article": "550",
+      "citation_year": 2014,
+      "published_print": null,
+      "published_online": [
+        2014,
+        12,
+        5
+      ],
+      "author_count": 3,
+      "authors": [
+        "Michael I Love",
+        "Wolfgang Huber",
+        "Simon Anders"
+      ]
+    },
+    {
+      "key": "muzellec_2023_pydeseq2",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1093/bioinformatics/btad547",
+      "url": "https://doi.org/10.1093/bioinformatics/btad547",
+      "title": "PyDESeq2: a python package for bulk RNA-seq differential expression analysis",
+      "journal": "Bioinformatics",
+      "volume": "39",
+      "issue": "9",
+      "page_or_article": "btad547",
+      "citation_year": 2023,
+      "published_print": [
+        2023,
+        9,
+        2
+      ],
+      "published_online": [
+        2023,
+        9,
+        5
+      ],
+      "author_count": 4,
+      "authors": [
+        "Boris Muzellec",
+        "Maria Tele\u0144czuk",
+        "Vincent Cabeli",
+        "Mathieu Andreux"
+      ]
+    },
+    {
+      "key": "dersimonian_1986",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1016/0197-2456(86)90046-2",
+      "url": "https://doi.org/10.1016/0197-2456(86)90046-2",
+      "title": "Meta-analysis in clinical trials",
+      "journal": "Controlled Clinical Trials",
+      "volume": "7",
+      "issue": "3",
+      "page_or_article": "177-188",
+      "citation_year": 1986,
+      "published_print": [
+        1986,
+        9
+      ],
+      "published_online": null,
+      "author_count": 2,
+      "authors": [
+        "Rebecca DerSimonian",
+        "Nan Laird"
+      ]
+    },
+    {
+      "key": "benjamini_1995",
+      "verification_source": "Crossref REST API",
+      "verified": true,
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+      "url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+      "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "volume": "57",
+      "issue": "1",
+      "page_or_article": "289-300",
+      "citation_year": 1995,
+      "published_print": [
+        1995,
+        1,
+        1
+      ],
+      "published_online": [
+        2018,
+        12,
+        5
+      ],
+      "author_count": 2,
+      "authors": [
+        "Yoav Benjamini",
+        "Yosef Hochberg"
+      ]
+    },
+    {
+      "key": "lederer_2024_zenodo",
+      "verification_source": "DataCite REST API + Zenodo API",
+      "verified": true,
+      "doi": "10.5281/zenodo.12517650",
+      "url": "https://zenodo.org/records/12517650",
+      "title": "Statistical inference with a manifold-constrained RNA velocity model uncovers cell cycle speed modulations",
+      "journal": "Zenodo (record 12517650, v1)",
+      "volume": null,
+      "issue": null,
+      "page_or_article": "12517650",
+      "citation_year": 2024,
+      "published_print": null,
+      "published_online": [
+        2024,
+        7,
+        29
+      ],
+      "author_count": 2,
+      "authors": [
+        "Alex R. Lederer",
+        "Gioele La Manno"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "key": "replogle_2022_figshare",
+      "verification_source": "DataCite REST API + Figshare API",
+      "verified": true,
+      "doi": "10.25452/figshare.plus.20029387.v1",
+      "url": "https://figshare.com/articles/dataset/20029387",
+      "title": "\"Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq\" Replogle et al. 2022 processed Perturb-seq datasets",
+      "journal": "Figshare Plus (article 20029387, v1)",
+      "volume": null,
+      "issue": null,
+      "page_or_article": "20029387",
+      "citation_year": 2022,
+      "published_print": null,
+      "published_online": [
+        2022
+      ],
+      "author_count": 2,
+      "authors": [
+        "Joseph Replogle",
+        "Jonathan Weissman"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

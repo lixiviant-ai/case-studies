@@ -1,0 +1,106 @@
+{
+  "audit_date": "2026-12-20",
+  "python_runtime": "3.13.5",
+  "upstream_tools": [
+    {
+      "name": "Scanpy",
+      "registry": "PyPI",
+      "latest_version": "1.13.1",
+      "release_date": "2026-12-14",
+      "executed_locally": true,
+      "executed_version": "1.13.1",
+      "url": "https://scanpy.readthedocs.io/",
+      "notes": "Executed default pooled Wilcoxon rank-sum (normalize_total=1e4 + log1p + rank_genes_groups(method='wilcoxon', tie_correct=True)) on X (spliced) and layers/matrix (total counts)."
+    },
+    {
+      "name": "AnnData",
+      "registry": "PyPI",
+      "latest_version": "0.14.0",
+      "release_date": "2026-12-04",
+      "executed_locally": true,
+      "executed_version": "0.14.0",
+      "url": "https://anndata.readthedocs.io/",
+      "notes": "Upgraded from 0.12.19 used in the Dec 2026 study."
+    },
+    {
+      "name": "PyDESeq2",
+      "registry": "PyPI",
+      "latest_version": "0.7.0",
+      "release_date": "2026-11-25",
+      "executed_locally": true,
+      "executed_version": "0.7.0",
+      "url": "https://pydeseq2.readthedocs.io/",
+      "notes": "Executed GEM-group pseudobulk (~ gem_group + condition) in both default mode (independent_filtering=True, cooks_filter=True) and full-panel parity mode (independent_filtering=False, cooks_filter=False)."
+    },
+    {
+      "name": "DESeq2 (Bioconductor)",
+      "registry": "Bioconductor Release",
+      "latest_version": "1.54.2",
+      "release_date": "2026-12-17",
+      "executed_locally": false,
+      "executed_version": null,
+      "url": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+      "notes": "Latest Bioconductor release confirmed 2026-12-17; Python equivalent PyDESeq2 0.7.0 executed locally for GEM-group pseudobulk NB GLM comparison."
+    },
+    {
+      "name": "statsmodels",
+      "registry": "PyPI",
+      "latest_version": "0.15.0",
+      "release_date": "2026-08-27",
+      "executed_locally": true,
+      "executed_version": "0.15.0",
+      "url": "https://www.statsmodels.org/",
+      "notes": "DerSimonian-Laird random-effects meta-analysis (combine_effects, method_re='chi2') matching the prior spliced log-fold continuity baseline."
+    },
+    {
+      "name": "pertpy",
+      "registry": "PyPI",
+      "latest_version": "1.6.0",
+      "release_date": "2026-12-17",
+      "executed_locally": false,
+      "executed_version": null,
+      "url": "https://pertpy.readthedocs.io/",
+      "notes": "Latest scverse perturbation framework (Heumos et al., Nature Methods 2026); supports Mixscape perturbation classification and pseudobulk/Wilcoxon wrappers."
+    },
+    {
+      "name": "SCEPTRE",
+      "registry": "GitHub (Katsevich-Lab/sceptre)",
+      "latest_version": "v0.10.3",
+      "release_date": "2025-09-03",
+      "executed_locally": false,
+      "executed_version": null,
+      "url": "https://github.com/Katsevich-Lab/sceptre",
+      "notes": "R/C++ conditional randomization test for single-cell CRISPR screens (Barry et al., Genome Biology 2021, 2024); explicitly documents multi-guide vector import and multi-assignment filtering in sceptre-book (https://timothy-barry.github.io/sceptre-book/import-data.html)."
+    },
+    {
+      "name": "Seurat / Mixscape",
+      "registry": "CRAN (Seurat)",
+      "latest_version": "6.0.1",
+      "release_date": "2026-11-26",
+      "executed_locally": false,
+      "executed_version": null,
+      "url": "https://satijalab.org/seurat/",
+      "notes": "Mixscape (Papalexi et al., Nature Genetics 2021) ships inside Seurat 6.0.1 and focuses on separating escaped/unperturbed cells from perturbed cells via local perturbation signatures."
+    },
+    {
+      "name": "h5py",
+      "registry": "PyPI",
+      "latest_version": "3.16.0",
+      "release_date": "2026-03-06",
+      "executed_locally": true,
+      "executed_version": "3.16.0",
+      "url": "https://www.h5py.org/",
+      "notes": "Used for direct HDF5/H5AD streaming inspection and exact cell-count enumeration."
+    },
+    {
+      "name": "SciPy",
+      "registry": "PyPI",
+      "latest_version": "1.18.1",
+      "release_date": "2026-08-21",
+      "executed_locally": true,
+      "executed_version": "1.18.1",
+      "url": "https://scipy.org/",
+      "notes": "Used for sparse matrix operations and chi-squared / Mann-Whitney statistics."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Guide and batch eligibility across 985 targets in Replogle RPE1 Perturb-seq",
+  "alt": "Two-panel dark-plate chart of guide and batch eligibility across 167,119 cells, 985 targets, 120 genes, and 56 GEM groups in Replogle RPE1 Perturb-seq (Zenodo 12517650). Panel A uses horizontal bars of eligible targets out of 985 across four policies: single-guide filtering retains 0 of 985 targets (0 cells, 0 BH hits); paired-guide retention at n_min = 24 keeps 15 of 985 targets (970 dropped, 98.48%, 30 BH hits across 118,200 pairs); naive gene-prefix matching at n_min = 4 keeps 965 of 985 targets (dropping 20 HGNC-alias targets and 3,629 cells); and declared single-target pairs at n_min = 4 retain all 985 of 985 targets (167,119 cells, 1,762 BH and 414 FWER hits across 413 targets, a 58.7x discovery gain). Panel B plots SLC1A5 cells per GEM group (range 17 to 51; controls 119 to 260) against dashed cutoffs at 24 and 4 cells per arm: 50 qualifying batches appear as grey circles and 6 batches below 24 (GEM groups 4, 18, 23, 30, 45, and 48) appear as cream diamonds, with a callout to GEM 18 at 23 cells (one short of 24; all 56 qualify at n_min = 4).",
+  "caption": "Left: Eligible targets out of 985 across four guide and batch policies on the 167,119-cell, 120-gene, 56-GEM-group Replogle RPE1 screen (118,200 gene-target pairs, covariate_crt with median_ratio normalization on X spliced counts). Single-guide filtering drops every cell (0/985 targets); requiring n_min = 24 cells per arm drops 970/985 targets (98.48%, 30 BH hits); naive guide-prefix matching drops 20 HGNC-renamed targets (3,629 cells); declared single-target pairs at n_min = 4 retain all 985 targets (1,762 BH and 414 FWER hits across 413 targets, 58.7x more BH discoveries than n_min = 24). Right: SLC1A5 cell counts in each of 56 GEM groups (controls range 119 to 260, clearing both cutoffs). Fifty groups meet n_min = 24 (grey circles), while 6 fall below 24 (cream diamonds: GEM 4, 18, 23, 30, 45, and 48; GEM 18 has 23 SLC1A5 cells, one short of 24). All 56 groups qualify at n_min = 4.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "rpe1-guide-eligibility.png": "6d3ec6186abb4d842d3570ea14128094874a21cdf66d04a5e4f3149b27f4acfe",
+    "rpe1-guide-eligibility.svg": "404bcb5dbb6afece394697c88cd2ff3f34d4bb3ad939ac6005851b3b14c9a9eb"
+  },
+  "inputs": {
+    "screen_policy_summary.csv": "07845dfaa4406bf0f3891daa7e905f68cf45beb69b97892d2283dd047452aa1b",
+    "screen_target_eligibility_985.csv": "dadb0f5935bb581dfa5ca5aa3e30b4f57b86b37ddb1f23e2918d57cf15c8632e",
+    "hgnc_alias_20_targets.csv": "a9492cab6d0de27c46b03b4157f730aad3855e76f7d6699457ffc331eff6b61c",
+    "batch_coverage_56.csv": "36a7739f673beb955b40ff0043abfa9aa7b2bfaf74b16a6a5756c7cff7ea5ab2"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

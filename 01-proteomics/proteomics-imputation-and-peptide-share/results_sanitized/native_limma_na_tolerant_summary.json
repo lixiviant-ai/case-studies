@@ -1,0 +1,29 @@
+{
+  "hye124": {
+    "cohort": "HYE124 (PXD028735, 3 vs 3)",
+    "method": "Native NA-tolerant limma (no imputation, va>=1 & vb>=1)",
+    "tested_proteins": 4245,
+    "dropped_one_arm_zero_proteins": 307,
+    "partial_rows_tested": 767,
+    "imputed_cells": 0,
+    "sig_proteins": 1070,
+    "human_1to1_fp": 21,
+    "global_fdp_pct": 1.96,
+    "partial_row_sig": 179,
+    "partial_row_human_fp": 15,
+    "partial_row_fdp_pct": 8.38,
+    "yeast_tp": 880,
+    "ecoli_tp": 153,
+    "ecoli_discarded_of_277": 109,
+    "ecoli_discarded_pct_filtered": 39.4,
+    "d0": 1000000.0,
+    "ebayes_prior_note": "d0=1000000.0 encodes df.prior=Inf (Smyth 2004 fitFDist homoscedastic pooled prior when empirical excess log-variance evar < 0 on tight technical replicates under limma default trend=FALSE, robust=FALSE)."
+  },
+  "foll_cscc": {
+    "tested_proteins": 2035,
+    "dropped_one_arm_zero_proteins": 222,
+    "dropped_pct": 9.8,
+    "sig_proteins": 96,
+    "reactome_r99_sig_pathways": 0
+  }
+}

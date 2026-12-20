@@ -1,0 +1,274 @@
+{
+  "study_slug": "proteomics-imputation-and-peptide-share",
+  "audit_date": "2026-12-20",
+  "verified_accessions": {
+    "hye124_pride": "PXD028735",
+    "hye124_zenodo_mirror": "10.5281/zenodo.24418695",
+    "hye124_raw_files": [
+      "LFQ_Orbitrap_DDA_Condition_A_Sample_Alpha_01",
+      "LFQ_Orbitrap_DDA_Condition_A_Sample_Alpha_02",
+      "LFQ_Orbitrap_DDA_Condition_A_Sample_Alpha_03",
+      "LFQ_Orbitrap_DDA_Condition_B_Sample_Alpha_01",
+      "LFQ_Orbitrap_DDA_Condition_B_Sample_Alpha_02",
+      "LFQ_Orbitrap_DDA_Condition_B_Sample_Alpha_03"
+    ],
+    "foll2018_zenodo": "10.5281/zenodo.17177151",
+    "foll2018_donor_runs": [
+      "metast_cSCC1.raw.thermo",
+      "metast_cSCC2.raw.thermo",
+      "metast_cSCC3.raw.thermo",
+      "metast_cSCC4.raw.thermo",
+      "metast_cSCC5.raw.thermo",
+      "metast_cSCC6.raw.thermo",
+      "metast_cSCC7.raw.thermo",
+      "metast_cSCC8.raw.thermo",
+      "metast_cSCC9.raw.thermo",
+      "metast_cSCC10.raw.thermo",
+      "metast_cSCC11.raw.thermo",
+      "metast_cSCC12.raw.thermo",
+      "metast_cSCC13.raw.thermo",
+      "RDEB_cSCC1.raw.thermo",
+      "RDEB_cSCC2.raw.thermo",
+      "RDEB_cSCC3.raw.thermo",
+      "RDEB_cSCC4.raw.thermo",
+      "RDEB_cSCC5.raw.thermo",
+      "RDEB_cSCC6.raw.thermo"
+    ],
+    "reactome_release": 99
+  },
+  "primary_public_inputs": [
+    {
+      "file": "HYE124_proteinGroups.txt",
+      "source": "PRIDE PXD028735 / Zenodo 24418695",
+      "license": "CC0 (source) / Apache-2.0 (Zenodo mirror)",
+      "bytes": 8788837,
+      "sha256": "a97f61e473b66cc7915cfcd8ff2d4b6ec20e90aaf2d8274fb8aa2cbf65db91f8",
+      "matches_upstream_provenance": true
+    },
+    {
+      "file": "HYE124_peptides.txt",
+      "source": "PRIDE PXD028735 / Zenodo 24418695",
+      "license": "CC0 (source) / Apache-2.0 (Zenodo mirror)",
+      "bytes": 22783700,
+      "sha256": "7f7478aa0652ca5d6fbc352d0be2a3be415893813474aaed14bc6a2d2593d1f2",
+      "matches_upstream_provenance": true
+    },
+    {
+      "file": "HYE124_TripleProteome.fasta",
+      "source": "PRIDE PXD028735 / Zenodo 24418695",
+      "license": "CC0 (source) / Apache-2.0 (Zenodo mirror)",
+      "bytes": 16920220,
+      "sha256": "78fe8f25c251ea82ac0cc94660a457c8449da0f1def4f4bee69b858086bdf7d1",
+      "matches_upstream_provenance": true
+    },
+    {
+      "file": "Foll2018_MaxQuant_Protein_Groups.tabular",
+      "source": "Zenodo 17177151 (doi:10.5281/zenodo.17177151)",
+      "license": "CC BY 4.0",
+      "bytes": 5684577,
+      "sha256": "42baa724297e2d98f4afef9deda3a8004984e5cadee34ba3f7aca61095800f5b",
+      "matches_upstream_provenance": null
+    },
+    {
+      "file": "Foll2018_input_annotation_file.tabular",
+      "source": "Zenodo 17177151 (doi:10.5281/zenodo.17177151)",
+      "license": "CC BY 4.0",
+      "bytes": 775,
+      "sha256": "f7be76a5c57a07b45c9dcd10be9c308d40e8324af29208ac4f6cd8961d7d9f58",
+      "matches_upstream_provenance": null
+    },
+    {
+      "file": "ReactomePathways_R99.gmt.zip",
+      "source": "https://reactome.org/download/current/ReactomePathways.gmt.zip (Release 99)",
+      "license": "CC0",
+      "bytes": 303347,
+      "sha256": "417d34232f689fbfcd9c6f292eaf4acc6d4b3c94da1151652fbb33a4024f4c36",
+      "matches_upstream_provenance": null
+    },
+    {
+      "file": "ReactomePathways_R99.gmt",
+      "source": "Reactome Release 99 (extracted)",
+      "license": "CC0",
+      "bytes": 1048701,
+      "sha256": "f017ebad3ddbf801b5abba06cb16b7339120415022332d0581c108ec90cac31b",
+      "matches_upstream_provenance": null
+    }
+  ],
+  "companion_files": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 7941,
+      "sha256": "a7deb9507520650104788132c1b1c00a89d15587f10f613f97ae86e9a33e70cc"
+    },
+    {
+      "file": "DATA_PROVENANCE.md",
+      "bytes": 7216,
+      "sha256": "6b4071467cefe208be79e6cece120a41389e7af3387f4591a6902f4fd0efe5db"
+    },
+    {
+      "file": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "file": "figures/proteomics-imputation-and-peptide-share-hero.json",
+      "bytes": 2509,
+      "sha256": "2490c3a21ccc2ae841115ac6348978ce2024cf73f475a54916ca701d91628fd5"
+    },
+    {
+      "file": "figures/proteomics-imputation-and-peptide-share-hero.png",
+      "bytes": 162104,
+      "sha256": "2a814ab8d23f2086a7a4036c701a16925735012f9d22672412699ac9fd62fc46"
+    },
+    {
+      "file": "figures/proteomics-imputation-and-peptide-share-hero.svg",
+      "bytes": 170428,
+      "sha256": "a54b676a54b5c94b2151e9d9256f412ef768cd2f3d055734b308d4fb19c910a9"
+    },
+    {
+      "file": "figures/proteomics-seed-flip-waterfall.json",
+      "bytes": 2737,
+      "sha256": "fe76dedf059c1b5e3ce2f560b0ba4183e87e6082c3087a5f7d800d1a2ec14b14"
+    },
+    {
+      "file": "figures/proteomics-seed-flip-waterfall.png",
+      "bytes": 234804,
+      "sha256": "8b9801e3b9a3fa9ca9dfcd5752f9b1613d8a0b45d3e98ef45a2ce23ae6b2a862"
+    },
+    {
+      "file": "figures/proteomics-seed-flip-waterfall.svg",
+      "bytes": 202064,
+      "sha256": "877234660b6b49427ce19feb1b6bfc77ddc4847a60fdb4e8f6043da3269a79cf"
+    },
+    {
+      "file": "figures/README.md",
+      "bytes": 1930,
+      "sha256": "6ef6550d8a7242a758d4bedd6a91dfb663939c7a922b4db066d449de766f29b3"
+    },
+    {
+      "file": "figures/render_figures.py",
+      "bytes": 23883,
+      "sha256": "98ec826bc9f254433b8f5e205896e9f56346e7ad0eeb18a8e8c616df16e098fd"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7830,
+      "sha256": "96a2e2e129a16d7f91874fb18fd2bd0e45e34678b958b5b69c4f0578b9253ff2"
+    },
+    {
+      "file": "requests/audit_quantification_csk21_yeast_a1_gain3.json",
+      "bytes": 863,
+      "sha256": "ed648b0656c11b14836f7dca7c35963fb4527ae67f97f159da84302e14574607"
+    },
+    {
+      "file": "requests/audit_quantification_stat5a_a1_gain5.json",
+      "bytes": 1546,
+      "sha256": "9880784b62d6d0bfd741db4fc184d994b40aa52170eb243f4701cf428f65a68e"
+    },
+    {
+      "file": "requests/mnar_sign_test_foll_5marker_functional_context.json",
+      "bytes": 870,
+      "sha256": "3ec7a22de6ef9156ff601ad5cdf15ff7c25785b08bd52a82d75767379c1a25fa"
+    },
+    {
+      "file": "requests/ora_batch_foll_mnar5_handoff.json",
+      "bytes": 2642,
+      "sha256": "f64f6a9c009e547661ae9ee643eca5acd3082c9cf4f45730d84df0254ed797ab"
+    },
+    {
+      "file": "requests/raw_table_foll_intensity.json",
+      "bytes": 363,
+      "sha256": "e9dfd8acfe86e83f340c0c4ffaa69d8ae6c8f8b43d035276513389a3329f1ad2"
+    },
+    {
+      "file": "requests/raw_table_hye124_lfq.json",
+      "bytes": 367,
+      "sha256": "79d6d87e94e021260ca0ddcc677724d8579b297966b54526cf9b8f068e50fffe"
+    },
+    {
+      "file": "results_sanitized/citations_verified.json",
+      "bytes": 11648,
+      "sha256": "adabdbec91ed17a7c81a7a493ae98b0a8bc0d22b0705a6518287c5e67a02cce0"
+    },
+    {
+      "file": "results_sanitized/foll_permuted_null_baseline.json",
+      "bytes": 857,
+      "sha256": "abd3f0c6e834c98a219f5802bd4840811c3a1ef8063e7f878ca6e3b86ddb7d63"
+    },
+    {
+      "file": "results_sanitized/foll_r99_ora_batch_verified.json",
+      "bytes": 14718,
+      "sha256": "e9f9eb6f86929b1e50cf67bd3a00d6c0b26d2b9eb06c3f59f641f1d0ef899d9f"
+    },
+    {
+      "file": "results_sanitized/foll_seed3_mapping_audit_r99.json",
+      "bytes": 1163,
+      "sha256": "47a89fc6e523be706435f6300217a2143a5d8569f8708e5021adce4d8e4bf3d3"
+    },
+    {
+      "file": "results_sanitized/hye124_false_positive_humans.csv",
+      "bytes": 6626,
+      "sha256": "26777b9f07f16983609d786e36985ea34af30ed105f9c7d8dad5917ad61a95cb"
+    },
+    {
+      "file": "results_sanitized/imputation_100seeds_summary.csv",
+      "bytes": 1837,
+      "sha256": "4f00c20e4c0e45f7c43561a00369fda3a8485a6c551291a71f688f935ddd441b"
+    },
+    {
+      "file": "results_sanitized/mnar_full_proteome_verified.json",
+      "bytes": 10151,
+      "sha256": "ee0784cd615686b187804cba213a44ae6cee982e5bba592f6482c7f9f4754edb"
+    },
+    {
+      "file": "results_sanitized/native_limma_na_tolerant_summary.json",
+      "bytes": 1014,
+      "sha256": "b4edf1cd905e73b70bfd6e8a0db465b5059025dd98a2f771dfa201a226dec00d"
+    },
+    {
+      "file": "results_sanitized/pathway_seed_barcode_r99.csv",
+      "bytes": 1272,
+      "sha256": "508e3963387d0e52401ee049f9175619fc204610a0d1a3d3f44176f4636dd79b"
+    },
+    {
+      "file": "results_sanitized/pathway_seed_flips_summary.csv",
+      "bytes": 829,
+      "sha256": "013ebcd4cebc51e9fc2e16554a1b946d01eaff238615c6e49d4796bb6e4f6ada"
+    },
+    {
+      "file": "results_sanitized/peptide_group_share_summary.csv",
+      "bytes": 12163,
+      "sha256": "0675fce3bd695065bcae510687cf60b98bfa6e369d3a87ff18bdb34193fa68d3"
+    },
+    {
+      "file": "results_sanitized/raw_protein_table_verified.json",
+      "bytes": 867,
+      "sha256": "1d67418c873fc01068a024eca7edcfe9d9d440cb8ecb9682b4d823d17e020e62"
+    },
+    {
+      "file": "results_sanitized/reactome_r99_currency_diff.json",
+      "bytes": 564,
+      "sha256": "9a9ff2b87680d0faff2ca4bb9de6ab09904dc1d8ed3f0a5e3c9fcc53be7e0e05"
+    },
+    {
+      "file": "results_sanitized/upstream_versions_checked.json",
+      "bytes": 9129,
+      "sha256": "49a6295e094dc2ee0c7730a99ae1447c623112656f344dcec2641075fbd89e8e"
+    },
+    {
+      "file": "run_proteomics_imputation_baseline.py",
+      "bytes": 28515,
+      "sha256": "46535cf0b9c3b5b5ee3e682330e2f30e6fe5aaca22c4938bb7ac48674f009a27"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 6678,
+      "sha256": "2aa58cb35eeae3ab8ad1bff3e3d4537884e53dcf92da9254f7320a6b48b89b8e"
+    },
+    {
+      "file": "verify_peptide_share.py",
+      "bytes": 17264,
+      "sha256": "6efad9c6074897641100da7b66bd7c801b0ed789007ac774af3b989866ab6d3f"
+    }
+  ]
+}

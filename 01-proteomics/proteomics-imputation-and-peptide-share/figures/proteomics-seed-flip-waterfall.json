@@ -1,0 +1,22 @@
+{
+  "title": "Every Perseus Reactome pathway flips with seed; imputation-free testing confirms SAA1",
+  "alt": "Three-panel square dark chart of the Föll et al. (2018) 19-donor human cSCC cohort (13 metastatic vs. 6 RDEB donors, 2,257 filtered proteins, Reactome Release 99 with 1,638 active pathways). Panel A shows a 100-seed Perseus barcode across all 7 Reactome pathways reaching 5% BH FDR: 0 of 7 survive all 100 seeds (pass rates 35%, 21%, 10%, 4%, 3%, 1%, and 1%), 60 of 100 seeds return zero pathways, Seed 3 flags 3 mitochondrial pathways (all 3 mapping-invariant across 129 multi-gene protein groups), and the 167-gene seed-invariant core leaves all 7 non-significant (BH q = 0.28 to 0.85; 0.73 for fatty acid pathways). Panel B compares protein-level calls: 505 seed-unstable vs. 167 always-significant proteins under Perseus, alongside 96 calls from native NA-tolerant limma, which drops 222 one-arm-zero proteins including SAA1. Panel C shows the pre-declared 5-marker imputation-free MNAR test (0 imputed cells, minimum upper-boundary detection probability 0.5): SAA1 (detected in 0 of 13 metastatic vs. 6 of 6 RDEB donors) reaches evidence ratio 141.71 above the family-wise cutoff of 100 (p <= 0.036), while CRP (3.00), PI3 (2.73), TIMP3 (2.27, 12 of 13 vs. 0 of 6), and COL7A1 (0.001) remain below cutoff.",
+  "caption": "Across 100 Perseus imputation seeds on the 19-donor Föll et al. (2018) cSCC cohort (Reactome Release 99, 1,638 active pathways), all 7 enriched pathways flip with the random seed (0 of 7 invariant; 60 of 100 seeds return zero pathways; the 167-gene seed-invariant core leaves every pathway at BH q = 0.28 to 0.85), while 505 proteins flip between calls and native NA-tolerant limma drops 222 one-arm-zero proteins including SAA1. Imputation-free MNAR testing on the pre-declared 5-marker panel confirms SAA1 up in RDEB-cSCC (evidence ratio 141.71 vs. cutoff 100, family-wise p <= 0.036, zero imputed cells) and abstains on CRP, PI3, TIMP3, and COL7A1.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "proteomics-seed-flip-waterfall.png": "8b9801e3b9a3fa9ca9dfcd5752f9b1613d8a0b45d3e98ef45a2ce23ae6b2a862",
+    "proteomics-seed-flip-waterfall.svg": "877234660b6b49427ce19feb1b6bfc77ddc4847a60fdb4e8f6043da3269a79cf"
+  },
+  "inputs": {
+    "pathway_seed_barcode_r99.csv": "508e3963387d0e52401ee049f9175619fc204610a0d1a3d3f44176f4636dd79b",
+    "imputation_100seeds_summary.csv": "4f00c20e4c0e45f7c43561a00369fda3a8485a6c551291a71f688f935ddd441b",
+    "mnar_full_proteome_verified.json": "ee0784cd615686b187804cba213a44ae6cee982e5bba592f6482c7f9f4754edb"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

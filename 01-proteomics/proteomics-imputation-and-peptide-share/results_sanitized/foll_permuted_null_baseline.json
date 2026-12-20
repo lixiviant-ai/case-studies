@@ -1,0 +1,32 @@
+{
+  "control": "Balanced label-permuted null on Foll et al. (2018) cSCC (13 vs 6 donors)",
+  "null_arm_a_composition": "10 metast_cSCC + 3 RDEB_cSCC (n=13)",
+  "null_arm_b_composition": "3 metast_cSCC + 3 RDEB_cSCC (n=6)",
+  "filtered_proteins": 2249,
+  "perseus_100seeds_mean_false_positives": 0.01,
+  "perseus_100seeds_min_false_positives": 0,
+  "perseus_100seeds_max_false_positives": 1,
+  "perseus_100seeds_ever_flagged_distinct_proteins": 1,
+  "panel5_null_detection_counts": {
+    "CRP": {
+      "arm_a_of_13": 3,
+      "arm_b_of_6": 2
+    },
+    "SAA1": {
+      "arm_a_of_13": 3,
+      "arm_b_of_6": 3
+    },
+    "PI3": {
+      "arm_a_of_13": 4,
+      "arm_b_of_6": 2
+    },
+    "TIMP3": {
+      "arm_a_of_13": 9,
+      "arm_b_of_6": 3
+    },
+    "COL7A1": {
+      "arm_a_of_13": 12,
+      "arm_b_of_6": 5
+    }
+  }
+}

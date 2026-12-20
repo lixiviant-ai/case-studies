@@ -1,0 +1,139 @@
+{
+  "schema": "perturb.stationary-composition.request.v1",
+  "model": "disjoint_single_source_additive_ctmc",
+  "states": [
+    "Progenitor_G1",
+    "Progenitor_S",
+    "Progenitor_G2M_Early",
+    "Primed_Baseline",
+    "Erythroid_Early",
+    "G1_Arrest_Diff",
+    "Progenitor_G2M_Mitotic",
+    "Granulocytic_MAPK",
+    "Immediate_Early_Stress",
+    "Erythroid_KLF1",
+    "SET_Erythroid",
+    "TBX_Program"
+  ],
+  "baseline_counts": [
+    700,
+    634,
+    456,
+    428,
+    159,
+    106,
+    398,
+    22,
+    52,
+    8,
+    1,
+    0
+  ],
+  "guide_library": {
+    "CTRL_HG_A_SRC0": {
+      "source": 0,
+      "counts": [
+        721,
+        626,
+        421,
+        446,
+        187,
+        114,
+        355,
+        22,
+        60,
+        11,
+        0,
+        1
+      ]
+    },
+    "CTRL_HG_B_SRC1": {
+      "source": 1,
+      "counts": [
+        678,
+        655,
+        435,
+        416,
+        186,
+        110,
+        382,
+        28,
+        56,
+        10,
+        3,
+        5
+      ]
+    },
+    "CTRL_HG_B_SRC0": {
+      "source": 0,
+      "counts": [
+        678,
+        655,
+        435,
+        416,
+        186,
+        110,
+        382,
+        28,
+        56,
+        10,
+        3,
+        5
+      ]
+    }
+  },
+  "combinations": [
+    {
+      "id": "CTRL_HYPERGEOM_DISTINCT",
+      "guides": [
+        "CTRL_HG_A_SRC0",
+        "CTRL_HG_B_SRC1"
+      ],
+      "observed_counts": [
+        678,
+        629,
+        446,
+        448,
+        198,
+        112,
+        363,
+        24,
+        54,
+        8,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "CTRL_HYPERGEOM_SHARED",
+      "guides": [
+        "CTRL_HG_A_SRC0",
+        "CTRL_HG_B_SRC0"
+      ],
+      "observed_counts": [
+        678,
+        629,
+        446,
+        448,
+        198,
+        112,
+        363,
+        24,
+        54,
+        8,
+        2,
+        1
+      ]
+    }
+  ],
+  "fitness_sensitivity": {
+    "max_log_growth_shift": "1/5"
+  },
+  "law_assurance": {
+    "kind": "multinomial_count_boxes",
+    "method": "wilson_goodman",
+    "alpha": "1/20",
+    "overdispersion": 1,
+    "per_combination_family": true
+  }
+}

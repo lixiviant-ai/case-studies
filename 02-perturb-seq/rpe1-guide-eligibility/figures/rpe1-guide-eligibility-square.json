@@ -1,0 +1,20 @@
+{
+  "title": "Leave-one-out non-targeting control calibration across 3,840 contrasts in Replogle RPE1",
+  "alt": "Two-panel square dark-plate chart of leave-one-out non-targeting control calibration across 32 constructs and 120 genes (3,840 null contrasts) in Replogle RPE1 Perturb-seq (Zenodo 12517650). Panel A compares empirical false-positive rates at p < 0.01 against the 1.00% nominal dashed line using horizontal bars (solid for X spliced counts, hatched for layers/matrix total counts): Lixiviant covariate_crt holds 1.07% on X (5.49% at p < 0.05) and 1.43% on matrix (5.47% at p < 0.05); PyDESeq2 0.7.0 GEM-group pseudobulk holds 0.81% on X (4.06% at p < 0.05, 0 BH false positives, requiring at least 2 batches); default pooled Scanpy 1.13.1 Wilcoxon inflates tail false positives to 2.21% on X (6.95% at p < 0.05, 7 BH false positives) and 2.55% on matrix (7.63% at p < 0.05, 9 BH false positives). Panel B shows genomic inflation factor (lambda_GC) relative to the 1.00 ideal dashed line using method-shaped lollipops: Lixiviant covariate_crt sits near unity at 0.985 on X (cream circle) and 1.041 on matrix (grey square); PyDESeq2 0.7.0 is conservative at 0.900 (blue triangle); Scanpy 1.13.1 Wilcoxon is inflated at 1.054 on X (filled coral diamond) and 1.149 on matrix (open coral diamond).",
+  "caption": "Empirical null calibration across 32 non-targeting dual-sgRNA constructs tested leave-one-out against the remaining controls across all 120 panel genes (3,840 null contrasts) in Replogle RPE1 Perturb-seq. Top: empirical tail false-positive rate at p < 0.01 versus the 1.00% nominal rate (solid bars for X spliced counts, hatched bars for layers/matrix total counts). Default unstratified Scanpy 1.13.1 Wilcoxon doubles tail false positives (2.21% on X with 7 BH false positives; 2.55% on matrix with 9 BH false positives). PyDESeq2 0.7.0 GEM-group pseudobulk is conservative (0.81%, 0 BH false positives) but requires at least 2 matched batches per target. Lixiviant perturb.analyze-screen.v1 (covariate_crt with median_ratio normalization) holds 1.07% on X (5.49% at p < 0.05) and 1.43% on matrix (5.47% at p < 0.05). Bottom: median chi-squared genomic inflation factor (lambda_GC, ideal = 1.00) with distinct marker shapes by method.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "rpe1-guide-eligibility-square.png": "993b1e605ab913c6a236bf973f82a525bd76e0ab7b6a655bc405ea3bce1933dc",
+    "rpe1-guide-eligibility-square.svg": "21b8589e0764e33e2c26c605b97050e4e8880503d30813814c27dadd52758131"
+  },
+  "inputs": {
+    "ntc_calibration_comparison.csv": "d86c2678d1bd73924460efea71e8a6ba35c0580d618ef7cc5acf90362f81d7b0"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.2"
+  }
+}

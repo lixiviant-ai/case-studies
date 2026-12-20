@@ -1,0 +1,17 @@
+cohort,count_box_method,family_scope,alpha,overdispersion,max_log_growth_shift,pairs_total,pairs_closed,distinct_closed,distinct_total,shared_closed,shared_total,resolved_state_directions,total_state_directions,additive_consistent,non_additive_or_transcriptional_epistasis,fitness_explainable,unresolved_envelope
+119_n_min_100,wilson_goodman,per_combination,0.05,1,0,119,118,46,47,72,72,212,1428,102,16,0,1
+119_n_min_100,wilson_goodman,per_combination,0.05,1,0.10,119,118,46,47,72,72,212,1428,102,13,3,1
+119_n_min_100,wilson_goodman,per_combination,0.05,1,0.20,119,118,46,47,72,72,212,1428,102,9,7,1
+119_n_min_100,wilson_goodman,per_combination,0.05,1,0.50,119,118,46,47,72,72,212,1428,102,4,12,1
+119_n_min_100,wilson_goodman,per_combination,0.05,2,0.20,119,111,39,47,72,72,92,1428,110,0,1,8
+119_n_min_100,wilson_goodman,global_batch,0.05,1,0.20,119,112,40,47,72,72,119,1428,111,1,0,7
+119_n_min_100,bernstein,per_combination,0.05,1,0.20,119,99,40,47,59,72,93,1428,97,1,1,20
+119_n_min_100,bernstein,global_batch,0.05,1,0.20,119,72,31,47,41,72,37,1428,72,0,0,47
+131_all_doubles,wilson_goodman,per_combination,0.05,1,0,131,130,52,53,78,78,222,1572,114,16,0,1
+131_all_doubles,wilson_goodman,per_combination,0.05,1,0.10,131,130,52,53,78,78,222,1572,114,13,3,1
+131_all_doubles,wilson_goodman,per_combination,0.05,1,0.20,131,130,52,53,78,78,222,1572,114,9,7,1
+131_all_doubles,wilson_goodman,per_combination,0.05,1,0.50,131,130,52,53,78,78,222,1572,114,4,12,1
+131_all_doubles,wilson_goodman,per_combination,0.05,2,0.20,131,119,41,53,78,78,99,1572,118,0,1,12
+131_all_doubles,wilson_goodman,global_batch,0.05,1,0.20,131,122,44,53,78,78,125,1572,121,1,0,9
+131_all_doubles,bernstein,per_combination,0.05,1,0.20,131,105,44,53,61,78,95,1572,103,1,1,26
+131_all_doubles,bernstein,global_batch,0.05,1,0.20,131,72,31,53,41,78,37,1572,72,0,0,59

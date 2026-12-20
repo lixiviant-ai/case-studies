@@ -1,0 +1,6 @@
+entrywise_radius,fraction_radius,pairs_total,pairs_closed,distinct_closed,distinct_total,shared_closed,shared_total,resolved_directions_all_119,total_directions_all_119,resolved_directions_distinct_47,total_directions_distinct_47,resolved_directions_shared_72,total_directions_shared_72,non_additive_pairs,approx_cells_per_guide_1se,approx_cells_per_guide_95ci
+0.050,50/1000,119,70,9,47,61,72,47,1428,0,564,47,864,0,100,385
+0.040,40/1000,119,93,24,47,69,72,83,1428,0,564,83,864,0,157,601
+0.030,30/1000,119,114,42,47,72,72,126,1428,2,564,124,864,5,278,1068
+0.020,20/1000,119,119,47,47,72,72,225,1428,36,564,189,864,40,625,2401
+0.010,10/1000,119,119,47,47,72,72,553,1428,230,564,323,864,91,2500,9604

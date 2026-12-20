@@ -1,0 +1,519 @@
+{
+  "reactome_release": 99,
+  "universe_genes": 2257,
+  "active_pathways": 1638,
+  "contrasts": [
+    {
+      "contrast": "core_100pct",
+      "query_size": 167,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.44754,
+          "bh_q_upper": 0.44754
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.849952,
+          "bh_q_upper": 0.849952
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.728414,
+          "bh_q_upper": 0.728414
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.44754,
+          "bh_q_upper": 0.44754
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.278029,
+          "bh_q_upper": 0.278029
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.278029,
+          "bh_q_upper": 0.278029
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.728414,
+          "bh_q_upper": 0.728414
+        }
+      }
+    },
+    {
+      "contrast": "na_tolerant_limma",
+      "query_size": 96,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.629331,
+          "bh_q_upper": 0.629331
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.629331,
+          "bh_q_upper": 0.629331
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.629331,
+          "bh_q_upper": 0.629331
+        }
+      }
+    },
+    {
+      "contrast": "mindet_limma",
+      "query_size": 292,
+      "significant_count": 2,
+      "significant_pathways": [
+        {
+          "reactome_id": "R-HSA-1428517",
+          "pathway_name": "Aerobic respiration and respiratory electron transport",
+          "bh_q_upper": 0.043942
+        },
+        {
+          "reactome_id": "R-HSA-611105",
+          "pathway_name": "Respiratory electron transport",
+          "bh_q_upper": 0.043942
+        }
+      ],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "significant",
+          "bh_q_lower": 0.043942,
+          "bh_q_upper": 0.043942
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.883514,
+          "bh_q_upper": 0.883514
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.883514,
+          "bh_q_upper": 0.883514
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.807753,
+          "bh_q_upper": 0.807753
+        },
+        "R-HSA-611105": {
+          "decision": "significant",
+          "bh_q_lower": 0.043942,
+          "bh_q_upper": 0.043942
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.807753,
+          "bh_q_upper": 0.807753
+        }
+      }
+    },
+    {
+      "contrast": "seed_0",
+      "query_size": 265,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.085755,
+          "bh_q_upper": 0.085755
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.257113,
+          "bh_q_upper": 0.257113
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.486026,
+          "bh_q_upper": 0.486026
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.486026,
+          "bh_q_upper": 0.486026
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.064005,
+          "bh_q_upper": 0.064005
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.798595,
+          "bh_q_upper": 0.798595
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.486026,
+          "bh_q_upper": 0.486026
+        }
+      }
+    },
+    {
+      "contrast": "seed_1",
+      "query_size": 286,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.362815,
+          "bh_q_upper": 0.362815
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.794987,
+          "bh_q_upper": 0.794987
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.291761,
+          "bh_q_upper": 0.291761
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.634405,
+          "bh_q_upper": 0.634405
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.291761,
+          "bh_q_upper": 0.291761
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.962706,
+          "bh_q_upper": 0.962706
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.634405,
+          "bh_q_upper": 0.634405
+        }
+      }
+    },
+    {
+      "contrast": "seed_2",
+      "query_size": 285,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.255995,
+          "bh_q_upper": 0.255995
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.405214,
+          "bh_q_upper": 0.405214
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.542629,
+          "bh_q_upper": 0.542629
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.62292,
+          "bh_q_upper": 0.62292
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.152712,
+          "bh_q_upper": 0.152712
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.804146,
+          "bh_q_upper": 0.804146
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.62292,
+          "bh_q_upper": 0.62292
+        }
+      }
+    },
+    {
+      "contrast": "seed_3",
+      "query_size": 280,
+      "significant_count": 3,
+      "significant_pathways": [
+        {
+          "reactome_id": "R-HSA-1428517",
+          "pathway_name": "Aerobic respiration and respiratory electron transport",
+          "bh_q_upper": 0.021511
+        },
+        {
+          "reactome_id": "R-HSA-6799198",
+          "pathway_name": "Complex I biogenesis",
+          "bh_q_upper": 0.042645
+        },
+        {
+          "reactome_id": "R-HSA-611105",
+          "pathway_name": "Respiratory electron transport",
+          "bh_q_upper": 0.005585
+        }
+      ],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "significant",
+          "bh_q_lower": 0.021511,
+          "bh_q_upper": 0.021511
+        },
+        "R-HSA-6799198": {
+          "decision": "significant",
+          "bh_q_lower": 0.042645,
+          "bh_q_upper": 0.042645
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.121676,
+          "bh_q_upper": 0.121676
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.121676,
+          "bh_q_upper": 0.121676
+        },
+        "R-HSA-611105": {
+          "decision": "significant",
+          "bh_q_lower": 0.005585,
+          "bh_q_upper": 0.005585
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.890257,
+          "bh_q_upper": 0.890257
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.581083,
+          "bh_q_upper": 0.581083
+        }
+      }
+    },
+    {
+      "contrast": "seed_7",
+      "query_size": 282,
+      "significant_count": 1,
+      "significant_pathways": [
+        {
+          "reactome_id": "R-HSA-1428517",
+          "pathway_name": "Aerobic respiration and respiratory electron transport",
+          "bh_q_upper": 0.048624
+        }
+      ],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "significant",
+          "bh_q_lower": 0.048624,
+          "bh_q_upper": 0.048624
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.284548,
+          "bh_q_upper": 0.284548
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.180475,
+          "bh_q_upper": 0.180475
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.530683,
+          "bh_q_upper": 0.530683
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.067379,
+          "bh_q_upper": 0.067379
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.837803,
+          "bh_q_upper": 0.837803
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.530683,
+          "bh_q_upper": 0.530683
+        }
+      }
+    },
+    {
+      "contrast": "seed_13",
+      "query_size": 274,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.403646,
+          "bh_q_upper": 0.403646
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.397334,
+          "bh_q_upper": 0.397334
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        }
+      }
+    },
+    {
+      "contrast": "seed_42",
+      "query_size": 265,
+      "significant_count": 0,
+      "significant_pathways": [],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.375831,
+          "bh_q_upper": 0.375831
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.40287,
+          "bh_q_upper": 0.40287
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.40287,
+          "bh_q_upper": 0.40287
+        },
+        "R-HSA-611105": {
+          "decision": "not significant",
+          "bh_q_lower": 0.375831,
+          "bh_q_upper": 0.375831
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.375831,
+          "bh_q_upper": 0.375831
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 1.0,
+          "bh_q_upper": 1.0
+        }
+      }
+    },
+    {
+      "contrast": "seed_99",
+      "query_size": 282,
+      "significant_count": 1,
+      "significant_pathways": [
+        {
+          "reactome_id": "R-HSA-611105",
+          "pathway_name": "Respiratory electron transport",
+          "bh_q_upper": 0.030322
+        }
+      ],
+      "seven_pathway_details": {
+        "R-HSA-1428517": {
+          "decision": "not significant",
+          "bh_q_lower": 0.199871,
+          "bh_q_upper": 0.199871
+        },
+        "R-HSA-6799198": {
+          "decision": "not significant",
+          "bh_q_lower": 0.199871,
+          "bh_q_upper": 0.199871
+        },
+        "R-HSA-8978868": {
+          "decision": "not significant",
+          "bh_q_lower": 0.280341,
+          "bh_q_upper": 0.280341
+        },
+        "R-HSA-77289": {
+          "decision": "not significant",
+          "bh_q_lower": 0.199871,
+          "bh_q_upper": 0.199871
+        },
+        "R-HSA-611105": {
+          "decision": "significant",
+          "bh_q_lower": 0.030322,
+          "bh_q_upper": 0.030322
+        },
+        "R-HSA-1834941": {
+          "decision": "not significant",
+          "bh_q_lower": 0.913967,
+          "bh_q_upper": 0.913967
+        },
+        "R-HSA-77286": {
+          "decision": "not significant",
+          "bh_q_lower": 0.130166,
+          "bh_q_upper": 0.130166
+        }
+      }
+    }
+  ]
+}

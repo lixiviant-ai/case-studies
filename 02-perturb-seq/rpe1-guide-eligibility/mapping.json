@@ -1,1 +1,10 @@
-{"obs_columns": {"stratum": "gene", "perturbation_target": "gene", "batch": "gem_group", "guide_id": "sgID_AB"}}
+{
+  "count_mode": "total_counts",
+  "counts_layer": "X",
+  "obs_columns": {
+    "stratum": "gene",
+    "perturbation_target": "gene",
+    "batch": "gem_group",
+    "guide_id": "sgID_AB"
+  }
+}

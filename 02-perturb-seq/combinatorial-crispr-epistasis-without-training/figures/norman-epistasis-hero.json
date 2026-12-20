@@ -1,0 +1,21 @@
+{
+  "title": "Zero-training Markov bounds separate pool saturation from true epistasis",
+  "alt": "Two-panel dark-plate figure benchmarking zero-training combinatorial CRISPRa epistasis prediction across 119 evaluable K562 double perturbations (N >= 100 per arm) from Norman et al. (Science 2019; GSE133344, scPerturb Zenodo 13350497, CC BY 4.0). Left panel (A): target-state occupancy shares across seven representative pairs spanning three regimes, comparing Raw Linear addition (open coral diamonds), Lixiviant perturb.compose-stationary.v1 nominal Laplace +1 prediction (filled teal squares), raw-count Wilson-Goodman 95% additive boxes (horizontal teal bars, with fitness-widened rho = 0.5 lower extensions for suppression), and measured double-guide shares with observed Wilson-Goodman 95% intervals (cream circles with whiskers) against the 100% physical ceiling. Under pool saturation, Raw Linear predicts an impossible 127.3% for CEBPE+CEBPA (Lixiviant 75.9%, measured 66.1%), 96.7% for CEBPB+MAPK1 (59.6% vs. 58.0%), and 47.0% for CDKN1B+CDKN1A (31.8% vs. 32.1%). On shared-source synergies, CBL+CNN1 (27.0% measured vs. 11.6% nominal) and DUSP9+SNAI1 (51.4% vs. 17.1%) exceed nominal predictions yet overlap their finite-sample Wilson-Goodman boxes (2.7% to 46.8% and 3.8% to 78.4%). Under fitness-robust suppression, measured shares fall strictly below both additive and rho = 0.5 fitness-adjusted lower bounds on DUSP9+MAPK1 (1.4%, observed upper 6.0% vs. additive lower 29.8% and rho = 0.5 lower 13.5%) and DUSP9+KLF1 (15.8%, observed upper 23.1% vs. additive lower 58.5% and rho = 0.5 lower 34.2%). Right panel (B): paired horizontal bar chart of Laplace +1 median Total Variation error across all 111 matched pairs (solid bars) and 24 low-GI non-interacting pairs (hatched bars). Lixiviant reaches 0.177 overall and 0.115 on low-GI pairs versus Clipped Linear (0.219 and 0.226), Softmax / CLR (0.226 and 0.291), and Raw Linear (0.246 and 0.251; two-sided paired Wilcoxon p <= 1.03e-4 for N = 111 and p <= 5.0e-4 for N = 24), with 0 of 111 out-of-simplex predictions versus 99 of 111 (107 of 119 overall) for Raw Linear, while on the 22 of 119 raw unsmoothed valid pairs Lixiviant (0.191) and Clipped Linear (0.193) are statistically tied (p = 0.85).",
+  "caption": "Zero-training Markov composition separates finite-pool saturation from fitness-robust epistasis across 119 evaluable Norman et al. (2019) K562 double-CRISPRa pairs (N >= 100 per arm). Left (A): target-state occupancy across pool saturation, shared-source synergy, and fitness-robust suppression showing Raw Linear (open coral diamonds), Lixiviant nominal Laplace +1 predictions (teal squares), raw-count Wilson-Goodman 95% additive boxes (teal bars; dashed extension to rho = 0.5 lower bound on suppression pairs), and measured shares with observed Wilson-Goodman 95% intervals (cream circles with whiskers). Right (B): Laplace +1 median Total Variation error across all 111 matched pairs (solid) and 24 low-GI non-interacting pairs (hatched; two-sided paired Wilcoxon p <= 1.03e-4 and p <= 5.0e-4), with raw unsmoothed parity disclosed on the 22 of 119 valid pairs (0.191 vs. 0.193, p = 0.85). Data: Norman et al. (Science 2019, GSE133344) via scPerturb (Peidli et al., Nature Methods 2024; Zenodo 13350497, CC BY 4.0).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "norman-epistasis-hero.png": "980d801f388204ad3355fc048e56e6603c3eb94ceb8052ee62361232ab29657f",
+    "norman-epistasis-hero.svg": "855caf24d4b8847f2e6a746b9eb114dbbb738ab9eb891cd288aa51879ea58ec0"
+  },
+  "inputs": {
+    "norman_double_crispr_comparison.csv": "1cb9bd3f371a01a46e5d571bbab4ebbda7b0d3b99aedd3d2d403003669b04221",
+    "norman_pair_summary.csv": "2791aeac62760f29a730ea473a3314888315ffe8a7c13e80fa21fff3f89d6f59"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

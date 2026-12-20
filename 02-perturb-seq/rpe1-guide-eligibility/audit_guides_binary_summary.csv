@@ -1,0 +1,7 @@
+target,in_var_panel,readout,response_rate_band,residual_tv,routing_cap_pct,max_excuses,sign_decision,contrast_lower,contrast_upper,first_adverse_extra_tv_fraction,first_adverse_extra_tv_decimal,caveat_note
+CCDC130,0,G1_phase_fraction,3/4..1,1/20,1,0,positive,0.263238322580014,0.367651096773352,unattainable,,non-panel concordant positive control (2 guides: G1 57.1%/57.5% vs NTC 31.0%)
+POGLUT3,0,G1_phase_fraction,3/4..1,1/20,1,0,incompatible,,,unattainable,,"non-panel HGNC-alias target (3 guides: 1 baseline 29.3%, 2 G1-arrested 45.7%/54.0%)"
+POGLUT3,0,G1_phase_fraction,3/4..1,1/20,1,1,positive,0.21961637942072781,0.2250053299078598,372815/744228,0.5009419156495053,non-panel HGNC-alias target (excusing 1 dud guide resolves positive G1 shift)
+EPS8L1,0,G1_phase_fraction,3/4..1,1/20,1,0,incompatible,,,unattainable,,non-panel 5-guide discordant outlier panel (1 guide 47.2% vs 4 guides 17.2%-34.2%)
+EPS8L1,0,G1_phase_fraction,3/4..1,1/20,1,1,incompatible,,,4113/17980,0.22875417130144604,non-panel 5-guide discordant outlier panel (remains incompatible at max_excuses=1)
+RCC1,1,G1_phase_fraction,3/4..1,1/20,1,0,positive,0.4862572462937928,0.665009661725057,unattainable,,in-panel target with upstream is_real_KO pre-filter (RCC1_KO G1 79.6% exceeds NTC[RCC1==0] 38.0%)

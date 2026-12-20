@@ -1,0 +1,6 @@
+method,layer,ntc_constructs,null_tests,lambda_gc,fpr_at_0_05,fpr_at_0_01,bh_fdr05_false_positives,notes
+Lixiviant perturb.analyze-screen.v1 (covariate_crt + median_ratio),X (spliced),32,3840,0.9853036031113175,0.054947916666666666,0.010677083333333334,,Exact leave-one-out NTC-vs-control within matched GEM groups; calibration status well calibrated.
+Lixiviant perturb.analyze-screen.v1 (covariate_crt + median_ratio),layers/matrix (total),32,3840,1.0411041049568137,0.0546875,0.014322916666666666,,Exact leave-one-out NTC-vs-control on total counts layer.
+Scanpy 1.13.1 Wilcoxon (default pooled normalize_total+log1p),X (spliced),32,3840,1.0539026777143954,0.06953125,0.022135416666666668,7.0,Default unstratified cell-level rank-sum test; 2.21x nominal FPR at 0.01 and 7 BH false positives.
+Scanpy 1.13.1 Wilcoxon (default pooled normalize_total+log1p),layers/matrix (total),32,3840,1.149036703862464,0.07630208333333334,0.025520833333333333,9.0,Default unstratified cell-level rank-sum test on total counts; 2.55x nominal FPR at 0.01 and 9 BH false positives.
+PyDESeq2 0.7.0 GEM-group pseudobulk (~ gem_group + condition),X (spliced),32,3840,0.8997105981904517,0.040625,0.008072916666666667,0.0,Properly blocks on GEM group; slightly conservative (lambda_GC = 0.900); requires >=2 matched batches per construct.

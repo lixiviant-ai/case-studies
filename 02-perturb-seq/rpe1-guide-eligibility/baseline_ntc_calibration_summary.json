@@ -1,0 +1,63 @@
+{
+  "scanpy_1_13_1_wilcoxon_X_spliced": {
+    "layer": "X_spliced",
+    "n_ntc_constructs": 32,
+    "n_null_tests": 3840,
+    "lambda_gc": 1.0539026777143954,
+    "fpr_at_0_05": 0.06953125,
+    "fpr_at_0_01": 0.022135416666666668,
+    "bh_fdr05_false_positives": 7
+  },
+  "scanpy_1_13_1_wilcoxon_matrix_total": {
+    "layer": "matrix_total",
+    "n_ntc_constructs": 32,
+    "n_null_tests": 3840,
+    "lambda_gc": 1.149036703862464,
+    "fpr_at_0_05": 0.07630208333333334,
+    "fpr_at_0_01": 0.025520833333333333,
+    "bh_fdr05_false_positives": 9
+  },
+  "pydeseq2_0_7_0_pseudobulk_X_spliced": {
+    "n_ntc_constructs_tested": 32,
+    "median_batches_per_ntc": 13.5,
+    "n_null_tests": 3840,
+    "lambda_gc": 0.8997105981904517,
+    "fpr_at_0_05": 0.040625,
+    "fpr_at_0_01": 0.008072916666666667,
+    "bh_fdr05_false_positives": 0
+  },
+  "top32_ntc_constructs": [
+    "non-targeting_00204|non-targeting_00553",
+    "non-targeting_02766|non-targeting_01799",
+    "non-targeting_02684|non-targeting_03653",
+    "non-targeting_03518|non-targeting_02527",
+    "non-targeting_03135|non-targeting_02838",
+    "non-targeting_00821|non-targeting_00394",
+    "non-targeting_00426|non-targeting_01970",
+    "non-targeting_01636|non-targeting_02405",
+    "non-targeting_00672|non-targeting_01993",
+    "non-targeting_00664|non-targeting_02503",
+    "non-targeting_03181|non-targeting_01276",
+    "non-targeting_03468|non-targeting_01711",
+    "non-targeting_03324|non-targeting_02161",
+    "non-targeting_00693|non-targeting_02043",
+    "non-targeting_00483|non-targeting_03391",
+    "non-targeting_00164|non-targeting_00374",
+    "non-targeting_03052|non-targeting_02210",
+    "non-targeting_01826|non-targeting_03083",
+    "non-targeting_03758|non-targeting_00493",
+    "non-targeting_01376|non-targeting_00354",
+    "non-targeting_03035|non-targeting_03777",
+    "non-targeting_00318|non-targeting_00877",
+    "non-targeting_00218|non-targeting_00004",
+    "non-targeting_01813|non-targeting_00122",
+    "non-targeting_00216|non-targeting_00857",
+    "non-targeting_03426|non-targeting_02982",
+    "non-targeting_02520|non-targeting_01428",
+    "non-targeting_02855|non-targeting_01051",
+    "non-targeting_03467|non-targeting_01317",
+    "non-targeting_01607|non-targeting_01052",
+    "non-targeting_03044|non-targeting_00667",
+    "non-targeting_00288|non-targeting_00845"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "GEARS": {
+    "package": "cell-gears",
+    "repo_url": "https://github.com/snap-stanford/GEARS",
+    "pypi_url": "https://pypi.org/project/cell-gears/",
+    "latest_version": "0.1.2",
+    "upload_time": "2023-12-13T10:41:46.413482Z",
+    "requires_python": "",
+    "home_page": "https://github.com/snap-stanford/GEARS",
+    "status": "ok",
+    "github_latest_release_note": "HTTP Error 404: Not Found"
+  },
+  "CPA": {
+    "package": "cpa-tools",
+    "repo_url": "https://github.com/theislab/cpa",
+    "pypi_url": "https://pypi.org/project/cpa-tools/",
+    "latest_version": "0.8.8",
+    "upload_time": "2024-08-14T11:24:29.583399Z",
+    "requires_python": "<3.11,>=3.9",
+    "home_page": null,
+    "status": "ok",
+    "github_latest_release": {
+      "tag": "v0.5.0",
+      "published_at": "2023-06-09T05:34:44Z",
+      "html_url": "https://github.com/theislab/cpa/releases/tag/v0.5.0"
+    }
+  },
+  "scGPT": {
+    "package": "scgpt",
+    "repo_url": "https://github.com/bowang-lab/scGPT",
+    "pypi_url": "https://pypi.org/project/scgpt/",
+    "latest_version": "0.2.4",
+    "upload_time": "2025-03-31T00:29:56.434670Z",
+    "requires_python": "<4,>=3.7.12",
+    "home_page": "https://github.com/bowang-lab/scGPT",
+    "status": "ok",
+    "github_latest_release": {
+      "tag": "v0.2.4",
+      "published_at": "2025-03-31T01:36:52Z",
+      "html_url": "https://github.com/bowang-lab/scGPT/releases/tag/v0.2.4"
+    }
+  },
+  "Geneformer": {
+    "package": "geneformer (Hugging Face / git)",
+    "repo_url": "https://huggingface.co/ctheodoris/Geneformer",
+    "latest_version": "Geneformer-V2-104M / V2-316M (HF main)",
+    "last_modified": "2026-09-12T07:56:11.000Z",
+    "hf_sha": "1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5",
+    "note": "Distributed via Hugging Face repository (not PyPI); evaluated in Ahlmann-Eltze et al. (Nature Methods 2025).",
+    "status": "ok"
+  },
+  "pertpy": {
+    "package": "pertpy",
+    "repo_url": "https://github.com/scverse/pertpy",
+    "pypi_url": "https://pypi.org/project/pertpy/",
+    "latest_version": "1.6.0",
+    "upload_time": "2026-12-17T08:18:41.700545Z",
+    "requires_python": ">=3.13",
+    "home_page": "https://github.com/scverse/pertpy",
+    "status": "ok",
+    "github_latest_release": {
+      "tag": "1.6.0",
+      "published_at": "2026-12-17T08:18:18Z",
+      "html_url": "https://github.com/scverse/pertpy/releases/tag/1.6.0"
+    }
+  },
+  "Scanpy": {
+    "package": "scanpy",
+    "repo_url": "https://github.com/scverse/scanpy",
+    "pypi_url": "https://pypi.org/project/scanpy/",
+    "latest_version": "1.13.1",
+    "upload_time": "2026-12-14T12:22:59.005584Z",
+    "requires_python": ">=3.13",
+    "home_page": "https://github.com/scverse/scanpy",
+    "status": "ok",
+    "github_latest_release": {
+      "tag": "1.13.1",
+      "published_at": "2026-12-14T12:18:24Z",
+      "html_url": "https://github.com/scverse/scanpy/releases/tag/1.13.1"
+    }
+  },
+  "AnnData": {
+    "package": "anndata",
+    "repo_url": "https://github.com/scverse/anndata",
+    "pypi_url": "https://pypi.org/project/anndata/",
+    "latest_version": "0.14.0",
+    "upload_time": "2026-12-04T17:18:22.459814Z",
+    "requires_python": ">=3.13",
+    "home_page": "https://github.com/scverse/anndata",
+    "status": "ok"
+  }
+}

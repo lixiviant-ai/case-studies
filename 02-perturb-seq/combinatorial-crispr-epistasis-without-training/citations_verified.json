@@ -1,0 +1,358 @@
+{
+  "norman_2019": {
+    "doi": "10.1126/science.aax4438",
+    "title": "Exploring genetic interaction manifolds constructed from rich single-cell phenotypes",
+    "authors": [
+      "Norman, Thomas M.",
+      "Horlbeck, Max A.",
+      "Replogle, Joseph M.",
+      "Ge, Alex Y.",
+      "Xu, Albert",
+      "Jost, Marco",
+      "Gilbert, Luke A.",
+      "Weissman, Jonathan S."
+    ],
+    "container_title": "Science",
+    "volume": "365",
+    "issue": "6455",
+    "page": "786-793",
+    "published_print": [
+      2019,
+      8,
+      23
+    ],
+    "published_online": [
+      null
+    ],
+    "issued": [
+      2019,
+      8,
+      23
+    ],
+    "url": "https://doi.org/10.1126/science.aax4438",
+    "verified": true
+  },
+  "peidli_2024_scperturb": {
+    "doi": "10.1038/s41592-023-02144-y",
+    "title": "scPerturb: harmonized single-cell perturbation data",
+    "authors": [
+      "Peidli, Stefan",
+      "Green, Tessa D.",
+      "Shen, Ciyue",
+      "Gross, Torsten",
+      "Min, Joseph",
+      "Garda, Samuele",
+      "Yuan, Bo",
+      "Schumacher, Linus J.",
+      "Taylor-King, Jake P.",
+      "Marks, Debora S.",
+      "Luna, Augustin",
+      "Blüthgen, Nils",
+      "Sander, Chris"
+    ],
+    "container_title": "Nature Methods",
+    "volume": "21",
+    "issue": "3",
+    "page": "531-540",
+    "published_print": [
+      2024,
+      3
+    ],
+    "published_online": [
+      2024,
+      1,
+      26
+    ],
+    "issued": [
+      2024,
+      1,
+      26
+    ],
+    "url": "https://doi.org/10.1038/s41592-023-02144-y",
+    "verified": true
+  },
+  "ahlmann_eltze_2025": {
+    "doi": "10.1038/s41592-025-02772-6",
+    "title": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+    "authors": [
+      "Ahlmann-Eltze, Constantin",
+      "Huber, Wolfgang",
+      "Anders, Simon"
+    ],
+    "container_title": "Nature Methods",
+    "volume": "22",
+    "issue": "8",
+    "page": "1657-1661",
+    "published_print": [
+      2025,
+      8
+    ],
+    "published_online": [
+      2025,
+      8,
+      4
+    ],
+    "issued": [
+      2025,
+      8
+    ],
+    "url": "https://doi.org/10.1038/s41592-025-02772-6",
+    "verified": true
+  },
+  "roohani_2024_gears": {
+    "doi": "10.1038/s41587-023-01905-6",
+    "title": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS",
+    "authors": [
+      "Roohani, Yusuf",
+      "Huang, Kexin",
+      "Leskovec, Jure"
+    ],
+    "container_title": "Nature Biotechnology",
+    "volume": "42",
+    "issue": "6",
+    "page": "927-935",
+    "published_print": [
+      2024,
+      6
+    ],
+    "published_online": [
+      2023,
+      8,
+      17
+    ],
+    "issued": [
+      2023,
+      8,
+      17
+    ],
+    "url": "https://doi.org/10.1038/s41587-023-01905-6",
+    "verified": true
+  },
+  "lotfollahi_2023_cpa": {
+    "doi": "10.15252/msb.202211517",
+    "title": "Predicting cellular responses to complex perturbations in high‐throughput screens",
+    "authors": [
+      "Lotfollahi, Mohammad",
+      "Klimovskaia Susmelj, Anna",
+      "De Donno, Carlo",
+      "Hetzel, Leon",
+      "Ji, Yuge",
+      "Ibarra, Ignacio L",
+      "Srivatsan, Sanjay R",
+      "Naghipourfar, Mohsen",
+      "Daza, Riza M",
+      "Martin, Beth",
+      "Shendure, Jay",
+      "McFaline‐Figueroa, Jose L",
+      "Boyeau, Pierre",
+      "Wolf, F Alexander",
+      "Yakubova, Nafissa",
+      "Günnemann, Stephan",
+      "Trapnell, Cole",
+      "Lopez‐Paz, David",
+      "Theis, Fabian J"
+    ],
+    "container_title": "Molecular Systems Biology",
+    "volume": "19",
+    "issue": "6",
+    "page": "MSB202211517",
+    "published_print": [
+      2023,
+      6,
+      12
+    ],
+    "published_online": [
+      2023,
+      5,
+      8
+    ],
+    "issued": [
+      2023,
+      5,
+      8
+    ],
+    "url": "https://doi.org/10.15252/msb.202211517",
+    "verified": true
+  },
+  "cui_2024_scgpt": {
+    "doi": "10.1038/s41592-024-02201-0",
+    "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+    "authors": [
+      "Cui, Haotian",
+      "Wang, Chloe",
+      "Maan, Hassaan",
+      "Pang, Kuan",
+      "Luo, Fengning",
+      "Duan, Nan",
+      "Wang, Bo"
+    ],
+    "container_title": "Nature Methods",
+    "volume": "21",
+    "issue": "8",
+    "page": "1470-1480",
+    "published_print": [
+      2024,
+      8
+    ],
+    "published_online": [
+      2024,
+      2,
+      26
+    ],
+    "issued": [
+      2024,
+      2,
+      26
+    ],
+    "url": "https://doi.org/10.1038/s41592-024-02201-0",
+    "verified": true
+  },
+  "theodoris_2023_geneformer": {
+    "doi": "10.1038/s41586-023-06139-9",
+    "title": "Transfer learning enables predictions in network biology",
+    "authors": [
+      "Theodoris, Christina V.",
+      "Xiao, Ling",
+      "Chopra, Anant",
+      "Chaffin, Mark D.",
+      "Al Sayed, Zeina R.",
+      "Hill, Matthew C.",
+      "Mantineo, Helene",
+      "Brydon, Elizabeth M.",
+      "Zeng, Zexian",
+      "Liu, X. Shirley",
+      "Ellinor, Patrick T."
+    ],
+    "container_title": "Nature",
+    "volume": "618",
+    "issue": "7965",
+    "page": "616-624",
+    "published_print": [
+      2023,
+      6,
+      15
+    ],
+    "published_online": [
+      2023,
+      5,
+      31
+    ],
+    "issued": [
+      2023,
+      5,
+      31
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06139-9",
+    "verified": true
+  },
+  "wolf_2018_scanpy": {
+    "doi": "10.1186/s13059-017-1382-0",
+    "title": "SCANPY: large-scale single-cell gene expression data analysis",
+    "authors": [
+      "Wolf, F. Alexander",
+      "Angerer, Philipp",
+      "Theis, Fabian J."
+    ],
+    "container_title": "Genome Biology",
+    "volume": "19",
+    "issue": "1",
+    "page": "15",
+    "published_print": [
+      2018,
+      12
+    ],
+    "published_online": [
+      2018,
+      2,
+      6
+    ],
+    "issued": [
+      2018,
+      2,
+      6
+    ],
+    "url": "https://doi.org/10.1186/s13059-017-1382-0",
+    "verified": true
+  },
+  "goodman_1965": {
+    "doi": "10.1080/00401706.1965.10490252",
+    "title": "On Simultaneous Confidence Intervals for Multinomial Proportions",
+    "authors": [
+      "Goodman, Leo A."
+    ],
+    "container_title": "Technometrics",
+    "volume": "7",
+    "issue": "2",
+    "page": "247-254",
+    "published_print": [
+      1965,
+      5
+    ],
+    "published_online": [
+      2012,
+      4,
+      30
+    ],
+    "issued": [
+      1965,
+      5
+    ],
+    "url": "https://doi.org/10.1080/00401706.1965.10490252",
+    "verified": true
+  },
+  "heumos_2026_pertpy": {
+    "doi": "10.1038/s41592-025-02909-7",
+    "title": "Pertpy: an end-to-end framework for perturbation analysis",
+    "authors": [
+      "Heumos, Lukas",
+      "Ji, Yuge",
+      "May, Lilly",
+      "Green, Tessa D.",
+      "Peidli, Stefan",
+      "Zhang, Xinyue",
+      "Wu, Xichen",
+      "Ostner, Johannes",
+      "Schumacher, Antonia",
+      "Hrovatin, Karin",
+      "Müller, Michaela",
+      "Chong, Faye",
+      "Sturm, Gregor",
+      "Tejada, Alejandro",
+      "Dann, Emma",
+      "Dong, Mingze",
+      "Pinto, Gonçalo",
+      "Bahrami, Mojtaba",
+      "Gold, Ilan",
+      "Rybakov, Sergei",
+      "Namsaraeva, Altana",
+      "Moinfar, Amir Ali",
+      "Zheng, Zihe",
+      "Roellin, Eljas",
+      "Mekki, Isra",
+      "Sander, Chris",
+      "Lotfollahi, Mohammad",
+      "Schiller, Herbert B.",
+      "Theis, Fabian J."
+    ],
+    "container_title": "Nature Methods",
+    "volume": "23",
+    "issue": "2",
+    "page": "350-359",
+    "published_print": [
+      2026,
+      2
+    ],
+    "published_online": [
+      2025,
+      12,
+      31
+    ],
+    "issued": [
+      2025,
+      12,
+      31
+    ],
+    "url": "https://doi.org/10.1038/s41592-025-02909-7",
+    "verified": true
+  }
+}

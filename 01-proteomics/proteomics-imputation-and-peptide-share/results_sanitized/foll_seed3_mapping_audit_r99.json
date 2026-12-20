@@ -1,0 +1,31 @@
+{
+  "cohort": "Foll et al. (2018) cSCC Seed 3 Perseus+limma hits",
+  "reactome_release": 99,
+  "filtered_protein_groups": 2257,
+  "multi_gene_protein_groups_total": 129,
+  "seed3_selected_protein_groups": 280,
+  "seed3_selected_multi_gene_groups": 12,
+  "candidate_gene_universe": 2393,
+  "audited_reactome_pathways": 1645,
+  "summary_counts": {
+    "invariant non-significant across all multi-gene protein-group mappings": 1642,
+    "invariant significant across all multi-gene protein-group mappings": 3
+  },
+  "notable_pathways": [
+    {
+      "reactome_id": "R-HSA-1428517",
+      "pathway_name": "Aerobic respiration and respiratory electron transport",
+      "outcome": "invariant significant across all multi-gene protein-group mappings"
+    },
+    {
+      "reactome_id": "R-HSA-611105",
+      "pathway_name": "Respiratory electron transport",
+      "outcome": "invariant significant across all multi-gene protein-group mappings"
+    },
+    {
+      "reactome_id": "R-HSA-6799198",
+      "pathway_name": "Complex I biogenesis",
+      "outcome": "invariant significant across all multi-gene protein-group mappings"
+    }
+  ]
+}

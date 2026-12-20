@@ -1,0 +1,367 @@
+{
+  "hye124_full4552_two_sided_fdr": {
+    "run_label": "hye124_full4552_two_sided_fdr",
+    "verified": true,
+    "mode": "two-sided finite-sample FDR discovery",
+    "feature_count": 4552,
+    "selected_count": 0,
+    "selected_ids": [],
+    "possible_count": 0,
+    "human_1to1_false_discoveries": 0,
+    "max_evidence_ratio": 0.6046,
+    "top5_features": [
+      {
+        "id": "sp|P38882|UTP9_YEAST",
+        "evidence_ratio": 0.6046
+      },
+      {
+        "id": "sp|P52488|UBA2_YEAST",
+        "evidence_ratio": 0.5855
+      },
+      {
+        "id": "sp|Q5R3I4|TTC38_HUMAN",
+        "evidence_ratio": 0.583
+      },
+      {
+        "id": "sp|P32474|EUG1_YEAST",
+        "evidence_ratio": 0.5818
+      },
+      {
+        "id": "sp|P43569|CAF16_YEAST",
+        "evidence_ratio": 0.5817
+      }
+    ],
+    "external_grid": "5-center uniform (1/6, 1/3, 1/2, 2/3, 5/6)",
+    "external_lambda": "1/5"
+  },
+  "foll_full2351_two_sided_fdr": {
+    "run_label": "foll_full2351_two_sided_fdr",
+    "verified": true,
+    "mode": "two-sided finite-sample FDR discovery",
+    "feature_count": 2351,
+    "selected_count": 0,
+    "selected_ids": [],
+    "possible_count": 0,
+    "human_1to1_false_discoveries": null,
+    "max_evidence_ratio": 0.8093,
+    "top5_features": [
+      {
+        "id": "sp|P09467|F16P1_HUMAN",
+        "evidence_ratio": 0.8093
+      },
+      {
+        "id": "sp|P15502|ELN_HUMAN",
+        "evidence_ratio": 0.7512
+      },
+      {
+        "id": "sp|Q9BQA1|MEP50_HUMAN",
+        "evidence_ratio": 0.7366
+      },
+      {
+        "id": "sp|Q02978|M2OM_HUMAN",
+        "evidence_ratio": 0.7292
+      },
+      {
+        "id": "sp|Q9NRW7|VPS45_HUMAN",
+        "evidence_ratio": 0.7231
+      }
+    ],
+    "external_grid": "5-center uniform (1/6, 1/3, 1/2, 2/3, 5/6)",
+    "external_lambda": "1/8"
+  },
+  "foll_filt2257_two_sided_fdr": {
+    "run_label": "foll_filt2257_two_sided_fdr",
+    "verified": true,
+    "mode": "two-sided finite-sample FDR discovery",
+    "feature_count": 2257,
+    "selected_count": 0,
+    "selected_ids": [],
+    "possible_count": 0,
+    "human_1to1_false_discoveries": null,
+    "max_evidence_ratio": 0.8093,
+    "top5_features": [
+      {
+        "id": "sp|P09467|F16P1_HUMAN",
+        "evidence_ratio": 0.8093
+      },
+      {
+        "id": "sp|P15502|ELN_HUMAN",
+        "evidence_ratio": 0.7512
+      },
+      {
+        "id": "sp|Q9BQA1|MEP50_HUMAN",
+        "evidence_ratio": 0.7366
+      },
+      {
+        "id": "sp|Q02978|M2OM_HUMAN",
+        "evidence_ratio": 0.7292
+      },
+      {
+        "id": "sp|Q9NRW7|VPS45_HUMAN",
+        "evidence_ratio": 0.7231
+      }
+    ],
+    "external_grid": "5-center uniform (1/6, 1/3, 1/2, 2/3, 5/6)",
+    "external_lambda": "1/8"
+  },
+  "foll_permuted_null2249_two_sided_fdr": {
+    "run_label": "foll_permuted_null2249_two_sided_fdr",
+    "verified": true,
+    "mode": "two-sided finite-sample FDR discovery",
+    "feature_count": 2249,
+    "selected_count": 0,
+    "selected_ids": [],
+    "possible_count": 0,
+    "human_1to1_false_discoveries": null,
+    "max_evidence_ratio": 0.795,
+    "top5_features": [
+      {
+        "id": "sp|Q8NBF2|NHLC2_HUMAN",
+        "evidence_ratio": 0.795
+      },
+      {
+        "id": "sp|Q9NRW7|VPS45_HUMAN",
+        "evidence_ratio": 0.7679
+      },
+      {
+        "id": "sp|P49354|FNTA_HUMAN",
+        "evidence_ratio": 0.7157
+      },
+      {
+        "id": "sp|P20592|MX2_HUMAN",
+        "evidence_ratio": 0.6983
+      },
+      {
+        "id": "sp|O60568|PLOD3_HUMAN",
+        "evidence_ratio": 0.6905
+      }
+    ],
+    "external_grid": "5-center uniform (1/6, 1/3, 1/2, 2/3, 5/6)",
+    "external_lambda": "1/8"
+  },
+  "foll_5marker_positive_control": {
+    "run_label": "foll_5marker_positive_control",
+    "verified": true,
+    "feature_count": 5,
+    "confirmed_count": 1,
+    "confirmed_features": [
+      {
+        "id": "sp|P0DJI8|SAA1_HUMAN",
+        "species": "HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 141.7114
+      }
+    ],
+    "human_1to1_false_discoveries": null,
+    "max_evidence_ratio_at_eps_half": 141.7114,
+    "top_feature_id": "sp|P0DJI8|SAA1_HUMAN",
+    "top5_evidence_ratios": [
+      {
+        "id": "sp|P0DJI8|SAA1_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 141.7114,
+        "confirmed": true
+      },
+      {
+        "id": "sp|P02741|CRP_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 3.0046,
+        "confirmed": false
+      },
+      {
+        "id": "sp|P19957|ELAF_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 2.7345,
+        "confirmed": false
+      },
+      {
+        "id": "sp|P35625|TIMP3_HUMAN",
+        "direction": "down",
+        "evidence_ratio_eps_half": 2.2723,
+        "confirmed": false
+      },
+      {
+        "id": "sp|Q02388|CO7A1_HUMAN",
+        "direction": "down",
+        "evidence_ratio_eps_half": 0.0012,
+        "confirmed": false
+      }
+    ],
+    "markers": [
+      {
+        "gene": "SAA1",
+        "protein_id": "sp|P0DJI8|SAA1_HUMAN",
+        "direction_tested": "up",
+        "detected_metast_of_13": 0,
+        "detected_rdeb_of_6": 6,
+        "evidence_ratio_eps_0_5": 141.7114,
+        "evidence_ratio_eps_0_25": 6.9006,
+        "threshold_fwer_0_05": 100.0,
+        "outcome": "confirmed up in RDEB-cSCC"
+      },
+      {
+        "gene": "CRP",
+        "protein_id": "sp|P02741|CRP_HUMAN",
+        "direction_tested": "up",
+        "detected_metast_of_13": 0,
+        "detected_rdeb_of_6": 5,
+        "evidence_ratio_eps_0_5": 3.0046,
+        "evidence_ratio_eps_0_25": null,
+        "threshold_fwer_0_05": 100.0,
+        "outcome": "unconfirmed"
+      },
+      {
+        "gene": "PI3",
+        "protein_id": "sp|P19957|ELAF_HUMAN",
+        "direction_tested": "up",
+        "detected_metast_of_13": 1,
+        "detected_rdeb_of_6": 5,
+        "evidence_ratio_eps_0_5": 2.7345,
+        "evidence_ratio_eps_0_25": null,
+        "threshold_fwer_0_05": 100.0,
+        "outcome": "unconfirmed"
+      },
+      {
+        "gene": "TIMP3",
+        "protein_id": "sp|P35625|TIMP3_HUMAN",
+        "direction_tested": "down",
+        "detected_metast_of_13": 12,
+        "detected_rdeb_of_6": 0,
+        "evidence_ratio_eps_0_5": 2.2723,
+        "evidence_ratio_eps_0_25": null,
+        "threshold_fwer_0_05": 100.0,
+        "outcome": "unconfirmed"
+      },
+      {
+        "gene": "COL7A1",
+        "protein_id": "sp|Q02388|CO7A1_HUMAN",
+        "direction_tested": "down",
+        "detected_metast_of_13": 13,
+        "detected_rdeb_of_6": 4,
+        "evidence_ratio_eps_0_5": 0.0012,
+        "evidence_ratio_eps_0_25": null,
+        "threshold_fwer_0_05": 100.0,
+        "outcome": "unconfirmed"
+      }
+    ]
+  },
+  "foll_5marker_ora_handoff_r99": {
+    "verified": true,
+    "upstream_bound": true,
+    "reactome_release": 99,
+    "universe": [
+      "COL7A1",
+      "CRP",
+      "PI3",
+      "SAA1",
+      "TIMP3"
+    ],
+    "confirmed_query": [
+      "SAA1"
+    ],
+    "overlapping_reactome_terms": 58,
+    "significant_terms": 0
+  },
+  "foll_5marker_permuted_null": {
+    "run_label": "foll_5marker_permuted_null",
+    "verified": true,
+    "feature_count": 5,
+    "confirmed_count": 0,
+    "confirmed_features": [],
+    "human_1to1_false_discoveries": null,
+    "max_evidence_ratio_at_eps_half": 0.0078,
+    "top_feature_id": "sp|P35625|TIMP3_HUMAN",
+    "top5_evidence_ratios": [
+      {
+        "id": "sp|P35625|TIMP3_HUMAN",
+        "direction": "down",
+        "evidence_ratio_eps_half": 0.0078,
+        "confirmed": false
+      },
+      {
+        "id": "sp|Q02388|CO7A1_HUMAN",
+        "direction": "down",
+        "evidence_ratio_eps_half": 0.0002,
+        "confirmed": false
+      },
+      {
+        "id": "sp|P0DJI8|SAA1_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 0.0001,
+        "confirmed": false
+      },
+      {
+        "id": "sp|P02741|CRP_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 0.0,
+        "confirmed": false
+      },
+      {
+        "id": "sp|P19957|ELAF_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 0.0,
+        "confirmed": false
+      }
+    ]
+  },
+  "hye124_70_stress_continuity": {
+    "run_label": "hye124_70_stress_continuity",
+    "verified": true,
+    "feature_count": 70,
+    "confirmed_count": 0,
+    "confirmed_features": [],
+    "human_1to1_false_discoveries": 0,
+    "max_evidence_ratio_at_eps_half": 4.7743,
+    "top_feature_id": "sp|Q15276|RABE1_HUMAN",
+    "top5_evidence_ratios": [
+      {
+        "id": "sp|Q15276|RABE1_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 4.7743,
+        "confirmed": false
+      },
+      {
+        "id": "sp|Q8IYD1|ERF3B_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 3.716,
+        "confirmed": false
+      },
+      {
+        "id": "sp|P0A7J3|RL10_ECOLI",
+        "direction": "up",
+        "evidence_ratio_eps_half": 3.716,
+        "confirmed": false
+      },
+      {
+        "id": "sp|Q9H1A7|RPB1C_HUMAN",
+        "direction": "down",
+        "evidence_ratio_eps_half": 3.1912,
+        "confirmed": false
+      },
+      {
+        "id": "sp|Q96NC0|ZMAT2_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 3.1912,
+        "confirmed": false
+      }
+    ]
+  },
+  "hye124_rabe1_1to1_null_control": {
+    "run_label": "hye124_rabe1_1to1_null_control",
+    "verified": true,
+    "feature_count": 1,
+    "confirmed_count": 0,
+    "confirmed_features": [],
+    "human_1to1_false_discoveries": 0,
+    "max_evidence_ratio_at_eps_half": 4.7743,
+    "top_feature_id": "sp|Q15276|RABE1_HUMAN",
+    "top5_evidence_ratios": [
+      {
+        "id": "sp|Q15276|RABE1_HUMAN",
+        "direction": "up",
+        "evidence_ratio_eps_half": 4.7743,
+        "confirmed": false
+      }
+    ]
+  }
+}

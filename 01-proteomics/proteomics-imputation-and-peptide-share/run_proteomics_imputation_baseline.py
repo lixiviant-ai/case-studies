@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
 """
-Reproducible 100-seed label-free proteomics imputation and pathway benchmark.
+Reproducible 100-seed label-free proteomics imputation and Reactome Release 99
+pathway benchmark.
 
 Reproduces the imputation stability audit on two open, un-imputed MaxQuant tables:
-  1. HYE124 triple-proteome spike-in benchmark (PRIDE PXD028735 / Zenodo 24418695;
-     Van Puyvelde et al., Scientific Data 2022): 3 vs. 3 Q-Exactive DDA runs with
-     known ratios Human 1:1 (log2FC = 0.0), Yeast 2:1 (log2FC = -1.0), and
-     E. coli 1:4 (log2FC = +2.0).
+  1. HYE124 triple-proteome spike-in benchmark (Navarro et al., Nature Biotechnology
+     2016; Van Puyvelde et al., Scientific Data 2022; PRIDE PXD028735 / Zenodo
+     24418695): 3 vs. 3 Q-Exactive DDA runs with known ratios Human 1:1
+     (log2FC = 0.0), Yeast 2:1 (log2FC = -1.0), and E. coli 1:4 (log2FC = +2.0).
   2. Foll et al. (2018) human cutaneous squamous cell carcinoma (cSCC) cohort
      (Zenodo 17177151): 13 metast_cSCC vs. 6 RDEB_cSCC independent biological donors,
-     with downstream Reactome over-representation analysis (BH <= 0.05) across 100
-     Perseus random seeds.
+     with downstream Reactome Release 99 over-representation analysis (BH <= 0.05)
+     across 100 Perseus random seeds.
 
 Compares:
-  - Perseus normal imputation (width = 0.3, downshift = 1.8) across 100 seeds
-  - Deterministic MinDet (1st percentile per column)
   - Complete-case analysis (na.omit; zero imputation)
-under both exact Smyth (2004) empirical Bayes moderated t-tests (limma) and
-unmoderated two-sample Welch t-tests (BH <= 0.05).
+  - Native NA-tolerant limma (no imputation, va >= 1 & vb >= 1 & df >= 1)
+  - Deterministic MinDet (1st percentile per column)
+  - Perseus normal imputation (width = 0.3, downshift = 1.8) across 100 seeds
+under exact Smyth (2004) empirical Bayes moderated t-tests (limma 4.0.1 closed form)
+and unmoderated two-sample Welch t-tests (BH <= 0.05).
 
 Dependencies: numpy, scipy (standard scientific Python stack; no R installation required).
 """
@@ -25,43 +27,44 @@ from __future__ import annotations
 
 import argparse
 import csv
-import json
 import math
 import re
 from pathlib import Path
 
 import numpy as np
-from scipy import stats
-from scipy.special import digamma, polygamma
+from scipy import optimize, special, stats
 
 GN_RE = re.compile(r"\bGN=([A-Za-z0-9_.-]+)")
 
 
 def smyth_eb_moderated_t(Xa: np.ndarray, Xb: np.ndarray) -> tuple[np.ndarray, np.ndarray, float]:
-    """Exact Smyth (2004) empirical Bayes moderated two-sample t-test (limma)."""
-    na, nb = Xa.shape[1], Xb.shape[1]
-    df = na + nb - 2
-    ma, mb = Xa.mean(axis=1), Xb.mean(axis=1)
-    s2 = (((Xa - ma[:, None]) ** 2).sum(axis=1) + ((Xb - mb[:, None]) ** 2).sum(axis=1)) / df
-    s2 = np.maximum(s2, 1e-12)
+    """Exact Smyth (2004) empirical Bayes moderated two-sample t-test (limma), supporting per-row NAs."""
+    na = np.sum(~np.isnan(Xa), axis=1).astype(float)
+    nb = np.sum(~np.isnan(Xb), axis=1).astype(float)
+    df = na + nb - 2.0
+    ma = np.nanmean(Xa, axis=1)
+    mb = np.nanmean(Xb, axis=1)
+    ss_a = np.nansum((Xa - ma[:, None]) ** 2, axis=1)
+    ss_b = np.nansum((Xb - mb[:, None]) ** 2, axis=1)
+    s2 = np.maximum((ss_a + ss_b) / np.maximum(df, 1.0), 1e-12)
     z = np.log(s2)
-    e = z - digamma(df / 2.0) + math.log(df / 2.0)
+    e = z - special.digamma(0.5 * df) + np.log(0.5 * df)
     emean = float(np.mean(e))
-    evar = float(np.var(e, ddof=1) - polygamma(1, df / 2.0))
-    if evar <= 0.0:
+    evar = float(np.var(e, ddof=1) - np.mean(special.polygamma(1, 0.5 * df)))
+    if evar <= 1e-8:
         d0 = 1e6
-        s2_post = np.full_like(s2, math.exp(emean))
+        s02 = float(math.exp(emean))
     else:
-        d0 = 2.0 / evar
-        for _ in range(40):
-            f = float(polygamma(1, d0 / 2.0)) - evar
-            fp = 0.5 * float(polygamma(2, d0 / 2.0))
-            step = f / fp
-            d0 = max(1e-4, d0 - step)
-            if abs(step) < 1e-11:
-                break
-        s02 = math.exp(emean + float(digamma(d0 / 2.0)) - math.log(d0 / 2.0))
-        s2_post = (d0 * s02 + df * s2) / (d0 + df)
+        def f(x: float) -> float:
+            return float(special.polygamma(1, 0.5 * x) - evar)
+        lo, hi = 1e-4, 1e4
+        while f(lo) < 0:
+            lo *= 0.1
+        while f(hi) > 0:
+            hi *= 10.0
+        d0 = float(optimize.brentq(f, lo, hi, xtol=1e-11))
+        s02 = float(math.exp(emean + float(special.digamma(0.5 * d0)) - math.log(0.5 * d0)))
+    s2_post = (d0 * s02 + df * s2) / (d0 + df)
     se = np.sqrt(s2_post * (1.0 / na + 1.0 / nb))
     tstat = (mb - ma) / se
     pvals = 2.0 * stats.t.sf(np.abs(tstat), df=df + d0)
@@ -80,7 +83,11 @@ def welch_t(Xa: np.ndarray, Xb: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     num = np.maximum(v_sum, 1e-24) ** 2
     den = (va / na) ** 2 / (na - 1) + (vb / nb) ** 2 / (nb - 1)
     df = np.where(den > 0, num / np.maximum(den, 1e-30), na + nb - 2)
-    pvals = np.where(v_sum > 1e-20, 2.0 * stats.t.sf(np.abs(tstat), df=df), np.where(np.abs(mb - ma) > 1e-12, 0.0, 1.0))
+    pvals = np.where(
+        v_sum > 1e-20,
+        2.0 * stats.t.sf(np.abs(tstat), df=df),
+        np.where(np.abs(mb - ma) > 1e-12, 0.0, 1.0),
+    )
     return mb - ma, pvals
 
 
@@ -100,7 +107,7 @@ def bh_adjust(pvals: np.ndarray) -> np.ndarray:
 
 
 def load_fasta_gene_map(fasta_path: Path) -> dict[str, str]:
-    """Map UniProt accessions (and full sp|...|... IDs) to HGNC/gene symbols from FASTA headers."""
+    """Map UniProt accessions (and full sp|...|... IDs) to gene symbols from FASTA headers."""
     gmap: dict[str, str] = {}
     if not fasta_path.exists():
         return gmap
@@ -175,6 +182,8 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
 
     X = np.array([row["la"] + row["lb"] for row in kept], dtype=float)
     sp_arr = np.array([row["species"] for row in kept])
+    va_arr = np.array([row["va"] for row in kept])
+    vb_arr = np.array([row["vb"] for row in kept])
     miss_mask = np.isnan(X)
     col_means = np.nanmean(X, axis=0)
     col_sds = np.nanstd(X, axis=0, ddof=1)
@@ -186,8 +195,7 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
     n_e = int((sp_arr == "ECOLI").sum())
     print(f"HYE124: total={total_rows}, excluded={excluded_rows}, retained={total_rows - excluded_rows}, "
           f"missing={missing_cells}/{total_cells} ({100*missing_cells/total_cells:.1f}%)")
-    print(f"  retained species: {retained_species}")
-    print(f"  filtered (>=2 valid in >=1 group): {n_filt} (HUMAN={n_h}, YEAST={n_y}, ECOLI={n_e})")
+    print(f"  filtered (>=2 valid in >=1 group): {n_filt} (HUMAN={n_h}, YEAST={n_y}, ECOLI={n_e}, imputed_cells={int(miss_mask.sum())})")
 
     summary_rows = []
 
@@ -201,18 +209,12 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
     _, p_cc_welch = welch_t(X_cc[:, :3], X_cc[:, 3:])
     sig_cc_welch = bh_adjust(p_cc_welch) <= 0.05
     e_lost_filt = n_e - int((sp_cc == "ECOLI").sum())
-    e_lost_ret = retained_species["ECOLI"] - int((sp_cc == "ECOLI").sum())
-    y_lost_filt = n_y - int((sp_cc == "YEAST").sum())
-    print(f"  Complete-case (na.omit): retained={int(cc_mask.sum())}/{n_filt} | "
-          f"E. coli lost={e_lost_filt}/{n_e} ({100*e_lost_filt/n_e:.1f}% filtered, {100*e_lost_ret/retained_species['ECOLI']:.1f}% retained) | "
-          f"Yeast lost={y_lost_filt}/{n_y} ({100*y_lost_filt/n_y:.1f}%)")
     for tname, sig_vec in [("limma (Smyth eBayes)", sig_cc_limma), ("Welch t-test", sig_cc_welch)]:
         fp_h = int((sig_vec & (sp_cc == "HUMAN")).sum())
         tp_y = int((sig_vec & (sp_cc == "YEAST")).sum())
         tp_e = int((sig_vec & (sp_cc == "ECOLI")).sum())
         tot_s = int(sig_vec.sum())
         fdp = 100.0 * fp_h / max(1, tot_s)
-        print(f"    na.omit + {tname}: sig={tot_s} (Human FP={fp_h}, FDP={fdp:.2f}%, Yeast TP={tp_y}, E.coli TP={tp_e})")
         summary_rows.append({
             "cohort": "HYE124 (PXD028735, 3 vs 3)",
             "method": "Complete-case (na.omit)",
@@ -232,15 +234,50 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
             "mean_yeast_tp": tp_y,
             "mean_ecoli_tp": tp_e,
             "ecoli_discarded_pct_filtered": round(100.0 * e_lost_filt / n_e, 1),
+            "proteins_discarded_pct_filtered": round(100.0 * (n_filt - int(cc_mask.sum())) / n_filt, 1),
         })
 
-    # 2. Deterministic MinDet (1st percentile per column)
+    # 2. Native NA-tolerant limma (no imputation, va>=1 & vb>=1 & df>=1)
+    nat_mask = (va_arr >= 1) & (vb_arr >= 1) & ((va_arr + vb_arr) >= 3)
+    nat_partial = nat_mask & ((va_arr < 3) | (vb_arr < 3))
+    _, p_nat, _ = smyth_eb_moderated_t(X[nat_mask, :3], X[nat_mask, 3:])
+    sig_nat = bh_adjust(p_nat) <= 0.05
+    sp_nat = sp_arr[nat_mask]
+    part_in_nat = nat_partial[nat_mask]
+    fp_nat = int((sig_nat & (sp_nat == "HUMAN")).sum())
+    tot_nat = int(sig_nat.sum())
+    part_sig = int((sig_nat & part_in_nat).sum())
+    part_fp = int((sig_nat & part_in_nat & (sp_nat == "HUMAN")).sum())
+    e_lost_nat = n_e - int((sp_nat == "ECOLI").sum())
+    summary_rows.append({
+        "cohort": "HYE124 (PXD028735, 3 vs 3)",
+        "method": "Native NA-tolerant (no imputation, va>=1 & vb>=1)",
+        "test": "limma (Smyth eBayes)",
+        "tested_proteins": int(nat_mask.sum()),
+        "imputed_cells": 0,
+        "mean_sig_proteins": tot_nat,
+        "min_sig_proteins": tot_nat,
+        "max_sig_proteins": tot_nat,
+        "always_pass_100": tot_nat,
+        "seed_unstable_proteins": 0,
+        "mean_human_1to1_fp": fp_nat,
+        "min_human_1to1_fp": fp_nat,
+        "max_human_1to1_fp": fp_nat,
+        "mean_fdp_pct": round(100.0 * fp_nat / max(1, tot_nat), 2),
+        "imputed_row_fdp_pct": round(100.0 * part_fp / max(1, part_sig), 2) if part_sig else "",
+        "mean_yeast_tp": int((sig_nat & (sp_nat == "YEAST")).sum()),
+        "mean_ecoli_tp": int((sig_nat & (sp_nat == "ECOLI")).sum()),
+        "ecoli_discarded_pct_filtered": round(100.0 * e_lost_nat / n_e, 1),
+        "proteins_discarded_pct_filtered": round(100.0 * (n_filt - int(nat_mask.sum())) / n_filt, 1),
+    })
+
+    # 3. Deterministic MinDet (1st percentile per column)
     X_md = X.copy()
     for j in range(6):
         X_md[miss_mask[:, j], j] = col_q01[j]
-    fc_md_l, p_md_l, _ = smyth_eb_moderated_t(X_md[:, :3], X_md[:, 3:])
+    _, p_md_l, _ = smyth_eb_moderated_t(X_md[:, :3], X_md[:, 3:])
     sig_md_l = bh_adjust(p_md_l) <= 0.05
-    fc_md_w, p_md_w = welch_t(X_md[:, :3], X_md[:, 3:])
+    _, p_md_w = welch_t(X_md[:, :3], X_md[:, 3:])
     sig_md_w = bh_adjust(p_md_w) <= 0.05
     n_imp_hye = int(miss_mask.sum())
     for tname, sig_vec in [("limma (Smyth eBayes)", sig_md_l), ("Welch t-test", sig_md_w)]:
@@ -252,7 +289,6 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
         imp_s = int((sig_vec & imp_row_mask).sum())
         imp_fp = int((sig_vec & imp_row_mask & (sp_arr == "HUMAN")).sum())
         imp_fdp = 100.0 * imp_fp / max(1, imp_s) if imp_s > 0 else 0.0
-        print(f"    MinDet + {tname}: sig={tot_s} (Human FP={fp_h}, Global FDP={fdp:.2f}%, Imputed-row FDP={imp_fdp:.2f}% [{imp_fp}/{imp_s}], Yeast TP={tp_y}, E.coli TP={tp_e})")
         summary_rows.append({
             "cohort": "HYE124 (PXD028735, 3 vs 3)",
             "method": "MinDet (1st percentile)",
@@ -272,9 +308,10 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
             "mean_yeast_tp": tp_y,
             "mean_ecoli_tp": tp_e,
             "ecoli_discarded_pct_filtered": 0.0,
+            "proteins_discarded_pct_filtered": 0.0,
         })
 
-    # 3. Perseus (width=0.3, downshift=1.8) across 100 random seeds
+    # 4. Perseus (width=0.3, downshift=1.8) across 100 random seeds
     for tname, use_welch in [("limma (Smyth eBayes)", False), ("Welch t-test", True)]:
         pass_cnt = np.zeros(n_filt, dtype=int)
         fc_accum = np.zeros(n_filt, dtype=float)
@@ -309,9 +346,6 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
         always = int((pass_cnt == n_seeds).sum())
         unstable = int(((pass_cnt > 0) & (pass_cnt < n_seeds)).sum())
         mean_imp_fdp = round(float(np.mean(imp_fdp_list)), 2) if imp_fdp_list else ""
-        print(f"    Perseus (100 seeds) + {tname}: sig={np.mean(tot_list):.1f} [{min(tot_list)}, {max(tot_list)}] | "
-              f"always={always} | unstable={unstable} | Human FP={np.mean(fp_list):.1f} [{min(fp_list)}, {max(fp_list)}] "
-              f"(Global FDP={np.mean(fdp_list):.2f}%, Imputed-row FDP={mean_imp_fdp}%) | Yeast TP={np.mean(y_list):.1f} | E.coli TP={np.mean(e_list):.1f}")
         summary_rows.append({
             "cohort": "HYE124 (PXD028735, 3 vs 3)",
             "method": "Perseus (100 seeds, w=0.3, d=1.8)",
@@ -331,9 +365,9 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
             "mean_yeast_tp": round(float(np.mean(y_list)), 1),
             "mean_ecoli_tp": round(float(np.mean(e_list)), 1),
             "ecoli_discarded_pct_filtered": 0.0,
+            "proteins_discarded_pct_filtered": 0.0,
         })
         if not use_welch:
-            # Export top unchanged 1:1 Human false positives under Perseus + limma / MinDet
             fp_rows = []
             for i in range(n_filt):
                 if sp_arr[i] == "HUMAN" and (pass_cnt[i] > 0 or sig_md_l[i]):
@@ -354,12 +388,11 @@ def run_hye124(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
                 w = csv.DictWriter(fh, fieldnames=list(fp_rows[0].keys()))
                 w.writeheader()
                 w.writerows(fp_rows)
-            print(f"    Wrote {len(fp_rows)} unchanged 1:1 Human FP rows to {fp_csv.name}")
 
     return summary_rows
 
 
-def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_seeds: int = 100) -> list[dict]:
+def run_foll(data_dir: Path, out_dir: Path, n_seeds: int = 100) -> list[dict]:
     pg = data_dir / "foll_MaxQuant_Protein_Groups.tabular"
     gmt = data_dir / "ReactomePathways.gmt"
 
@@ -368,18 +401,12 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
         a_cols = [c for c in rdr.fieldnames if c.startswith("Intensity ") and "metast_cSCC" in c]
         b_cols = [c for c in rdr.fieldnames if c.startswith("Intensity ") and "RDEB_cSCC" in c]
         na, nb = len(a_cols), len(b_cols)
-        total_rows, excluded_rows = 0, 0
-        total_cells, missing_cells = 0, 0
         kept = []
         for r in rdr:
-            total_rows += 1
             if r.get("Reverse") == "+" or r.get("Potential contaminant") == "+" or r.get("Only identified by site") == "+":
-                excluded_rows += 1
                 continue
             xa = [float(r[c]) if r[c] else 0.0 for c in a_cols]
             xb = [float(r[c]) if r[c] else 0.0 for c in b_cols]
-            total_cells += na + nb
-            missing_cells += sum(v == 0.0 for v in xa + xb)
             va, vb = sum(v > 0 for v in xa), sum(v > 0 for v in xb)
             if va < 2 and vb < 2:
                 continue
@@ -395,6 +422,8 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
             })
 
     X = np.array([row["la"] + row["lb"] for row in kept], dtype=float)
+    va_arr = np.array([row["va"] for row in kept])
+    vb_arr = np.array([row["vb"] for row in kept])
     miss_mask = np.isnan(X)
     col_means = np.nanmean(X, axis=0)
     col_sds = np.nanstd(X, axis=0, ddof=1)
@@ -405,7 +434,6 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
     u_set = set(universe)
     u_n = len(universe)
 
-    # Load Reactome pathways (10..500 raw genes, >=1 gene in measured universe — matching functional.ora_batch.launch_v2!)
     reactome = []
     seen_rid = set()
     with gmt.open(encoding="utf-8") as fh:
@@ -425,25 +453,19 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
             seen_rid.add(rid)
             reactome.append((rid, pname, in_u))
 
-    print(f"\nFoll et al. (2018) ({na} metast_cSCC vs {nb} RDEB_cSCC): total={total_rows}, excluded={excluded_rows}, "
-          f"retained={total_rows - excluded_rows}, missing={missing_cells}/{total_cells} ({100*missing_cells/total_cells:.1f}%)")
-    print(f"  filtered={n_filt} proteins ({u_n} unique genes) | active Reactome pathways={len(reactome)}")
-
-    def run_ora(query_genes: set[str]) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    def run_ora(query_genes: set[str]) -> np.ndarray:
         q_n = len(query_genes)
         pvals = np.ones(len(reactome), dtype=float)
-        overlaps = np.zeros(len(reactome), dtype=int)
         for ti, (_, _, mset) in enumerate(reactome):
             k = len(query_genes & mset)
-            overlaps[ti] = k
             if k > 0:
                 pvals[ti] = float(stats.hypergeom.sf(k - 1, u_n, len(mset), q_n))
-        return bh_adjust(pvals), overlaps, pvals
+        return bh_adjust(pvals)
 
     summary_rows = []
+    # 1. Complete-case
     cc_mask = ~miss_mask.any(axis=1)
-    X_cc = X[cc_mask]
-    _, p_cc_l, _ = smyth_eb_moderated_t(X_cc[:, :na], X_cc[:, na:])
+    _, p_cc_l, _ = smyth_eb_moderated_t(X[cc_mask, :na], X[cc_mask, na:])
     sig_cc_l = bh_adjust(p_cc_l) <= 0.05
     summary_rows.append({
         "cohort": "Foll et al. (2018) cSCC (13 vs 6 donors)",
@@ -463,20 +485,42 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
         "imputed_row_fdp_pct": "",
         "mean_yeast_tp": "",
         "mean_ecoli_tp": "",
-        "ecoli_discarded_pct_filtered": round(100.0 * (n_filt - int(cc_mask.sum())) / n_filt, 1),
+        "ecoli_discarded_pct_filtered": "",
+        "proteins_discarded_pct_filtered": round(100.0 * (n_filt - int(cc_mask.sum())) / n_filt, 1),
     })
-    print(f"  Complete-case (na.omit): retained={int(cc_mask.sum())}/{n_filt} "
-          f"(discarded {100*(n_filt-int(cc_mask.sum()))/n_filt:.1f}%) | sig={int(sig_cc_l.sum())}")
 
-    # MinDet
+    # 2. Native NA-tolerant limma
+    nat_mask = (va_arr >= 1) & (vb_arr >= 1) & ((va_arr + vb_arr) >= 3)
+    _, p_nat_l, _ = smyth_eb_moderated_t(X[nat_mask, :na], X[nat_mask, na:])
+    sig_nat_l = bh_adjust(p_nat_l) <= 0.05
+    summary_rows.append({
+        "cohort": "Foll et al. (2018) cSCC (13 vs 6 donors)",
+        "method": "Native NA-tolerant (no imputation, va>=1 & vb>=1)",
+        "test": "limma (Smyth eBayes)",
+        "tested_proteins": int(nat_mask.sum()),
+        "imputed_cells": 0,
+        "mean_sig_proteins": int(sig_nat_l.sum()),
+        "min_sig_proteins": int(sig_nat_l.sum()),
+        "max_sig_proteins": int(sig_nat_l.sum()),
+        "always_pass_100": int(sig_nat_l.sum()),
+        "seed_unstable_proteins": 0,
+        "mean_human_1to1_fp": "",
+        "min_human_1to1_fp": "",
+        "max_human_1to1_fp": "",
+        "mean_fdp_pct": "",
+        "imputed_row_fdp_pct": "",
+        "mean_yeast_tp": "",
+        "mean_ecoli_tp": "",
+        "ecoli_discarded_pct_filtered": "",
+        "proteins_discarded_pct_filtered": round(100.0 * (n_filt - int(nat_mask.sum())) / n_filt, 1),
+    })
+
+    # 3. MinDet
     X_md = X.copy()
     for j in range(na + nb):
         X_md[miss_mask[:, j], j] = col_q01[j]
     _, p_md_l, _ = smyth_eb_moderated_t(X_md[:, :na], X_md[:, na:])
     sig_md_l = bh_adjust(p_md_l) <= 0.05
-    q_md = set(kept[i]["gene"] for i in range(n_filt) if sig_md_l[i] and kept[i]["gene"])
-    q_md_ora, _, _ = run_ora(q_md)
-    print(f"  MinDet + limma: sig={int(sig_md_l.sum())} proteins | Reactome ORA sig={int((q_md_ora <= 0.05).sum())}")
     summary_rows.append({
         "cohort": "Foll et al. (2018) cSCC (13 vs 6 donors)",
         "method": "MinDet (1st percentile)",
@@ -495,18 +539,17 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
         "imputed_row_fdp_pct": "",
         "mean_yeast_tp": "",
         "mean_ecoli_tp": "",
-        "ecoli_discarded_pct_filtered": 0.0,
+        "ecoli_discarded_pct_filtered": "",
+        "proteins_discarded_pct_filtered": 0.0,
     })
 
-    # Perseus 100 seeds + limma + exact 1,630-pathway Reactome ORA
+    # 4. Perseus 100 seeds + Reactome Release 99 ORA
     pass_prot = np.zeros(n_filt, dtype=int)
     pass_path = np.zeros(len(reactome), dtype=int)
     min_q_path = np.ones(len(reactome), dtype=float)
     max_q_path = np.zeros(len(reactome), dtype=float)
     seed_sig_counts = []
-    seed_path_counts = []
     path_matrix = np.zeros((len(reactome), n_seeds), dtype=np.int8)
-    prot_matrix = np.zeros((n_filt, n_seeds), dtype=np.int8)
 
     for s in range(n_seeds):
         rng = np.random.default_rng(202600 + s)
@@ -518,32 +561,19 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
         _, pv, _ = smyth_eb_moderated_t(Xi[:, :na], Xi[:, na:])
         sig = bh_adjust(pv) <= 0.05
         pass_prot += sig.astype(int)
-        prot_matrix[:, s] = sig.astype(np.int8)
         seed_sig_counts.append(int(sig.sum()))
         q_genes = set(kept[i]["gene"] for i in range(n_filt) if sig[i] and kept[i]["gene"])
-        q_ora, _, _ = run_ora(q_genes)
+        q_ora = run_ora(q_genes)
         psig = q_ora <= 0.05
         pass_path += psig.astype(int)
         path_matrix[:, s] = psig.astype(np.int8)
         min_q_path = np.minimum(min_q_path, q_ora)
         max_q_path = np.maximum(max_q_path, q_ora)
-        seed_path_counts.append(int(psig.sum()))
 
     always_p = int((pass_prot == n_seeds).sum())
     unstable_p = int(((pass_prot > 0) & (pass_prot < n_seeds)).sum())
-    always_path = int((pass_path == n_seeds).sum())
-    unstable_path = int(((pass_path > 0) & (pass_path < n_seeds)).sum())
-    zero_path_seeds = sum(1 for c in seed_path_counts if c == 0)
-
-    # Core 100%-invariant gene set ORA
     core_genes = set(kept[i]["gene"] for i in range(n_filt) if pass_prot[i] == n_seeds and kept[i]["gene"])
-    q_core_ora, ov_core, _ = run_ora(core_genes)
-
-    print(f"  Perseus (100 seeds) + limma: sig={np.mean(seed_sig_counts):.1f} [{min(seed_sig_counts)}, {max(seed_sig_counts)}] | "
-          f"always={always_p} | unstable={unstable_p}")
-    print(f"  Reactome ORA across 100 seeds: ever_sig={always_path + unstable_path} | "
-          f"always_pass={always_path} | seed_unstable={unstable_path} | seeds_with_0_pathways={zero_path_seeds}/100 | "
-          f"core_167_sig={int((q_core_ora <= 0.05).sum())}")
+    q_core_ora = run_ora(core_genes)
 
     summary_rows.append({
         "cohort": "Foll et al. (2018) cSCC (13 vs 6 donors)",
@@ -563,13 +593,13 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
         "imputed_row_fdp_pct": "",
         "mean_yeast_tp": "",
         "mean_ecoli_tp": "",
-        "ecoli_discarded_pct_filtered": 0.0,
+        "ecoli_discarded_pct_filtered": "",
+        "proteins_discarded_pct_filtered": 0.0,
     })
 
-    # Export pathway_seed_flips_summary.csv
+    ever_idx = sorted([ti for ti in range(len(reactome)) if pass_path[ti] > 0], key=lambda ti: (-pass_path[ti], min_q_path[ti]))
     path_rows = []
-    ever_idx = [ti for ti in range(len(reactome)) if pass_path[ti] > 0]
-    ever_idx.sort(key=lambda ti: (-pass_path[ti], min_q_path[ti]))
+    barcode_rows = []
     for ti in ever_idx:
         rid, pname, mset = reactome[ti]
         path_rows.append({
@@ -584,79 +614,45 @@ def run_foll(data_dir: Path, out_dir: Path, evidence_dir: Path | None = None, n_
             "invariant_core_167_bh_q": round(float(q_core_ora[ti]), 4),
             "invariant_core_167_significant": "Yes" if q_core_ora[ti] <= 0.05 else "No",
         })
-    p_csv = out_dir / "pathway_seed_flips_summary.csv"
-    with p_csv.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(path_rows[0].keys()))
-        w.writeheader()
-        w.writerows(path_rows)
-    print(f"  Wrote {len(path_rows)} Reactome pathways to {p_csv.name}")
-    for pr in path_rows:
-        print(f"    {pr['reactome_id']:14s} {pr['perseus_pass_seeds_of_100']:3d}/100  q=[{pr['min_bh_q_across_100_seeds']:.4f}, {pr['max_bh_q_across_100_seeds']:.4f}]  core_q={pr['invariant_core_167_bh_q']:.4f}  {pr['pathway_name']}")
+        barcode_rows.append({
+            "reactome_id": rid,
+            "pathway_name": pname,
+            "pass_count": int(pass_path[ti]),
+            "min_bh_q": round(float(min_q_path[ti]), 4),
+            "core_167_bh_q": round(float(q_core_ora[ti]), 4),
+            "seed_bitmap": "".join(str(int(v)) for v in path_matrix[ti].tolist()),
+        })
 
-    if evidence_dir is not None:
-        evidence_dir.mkdir(parents=True, exist_ok=True)
-        # Save top 18 most seed-unstable proteins (near 50/100 flip rate) + all ever-sig pathways for Figure 2
-        unst_prots = []
-        for i in range(n_filt):
-            c = int(pass_prot[i])
-            if 10 <= c <= 90 and kept[i]["gene"]:
-                unst_prots.append((abs(c - 50), -kept[i]["va"] - kept[i]["vb"], i, kept[i]["gene"], c, kept[i]["va"], kept[i]["vb"]))
-        unst_prots.sort()
-        ev_payload = {
-            "n_seeds": n_seeds,
-            "n_filtered_proteins": n_filt,
-            "always_pass_proteins": always_p,
-            "seed_unstable_proteins": unstable_p,
-            "seed_sig_counts": seed_sig_counts,
-            "seed_path_counts": seed_path_counts,
-            "zero_pathway_seeds": zero_path_seeds,
-            "active_reactome_pathways": len(reactome),
-            "pathways": [
-                {
-                    "id": reactome[ti][0],
-                    "name": reactome[ti][1],
-                    "pass_count": int(pass_path[ti]),
-                    "min_q": round(float(min_q_path[ti]), 4),
-                    "core_q": round(float(q_core_ora[ti]), 4),
-                    "passes": path_matrix[ti].tolist(),
-                }
-                for ti in ever_idx
-            ],
-            "top_unstable_proteins": [
-                {
-                    "gene": g,
-                    "pass_count": c,
-                    "va": va,
-                    "vb": vb,
-                    "passes": prot_matrix[i].tolist(),
-                }
-                for _, _, i, g, c, va, vb in unst_prots[:12]
-            ],
-        }
-        (evidence_dir / "foll_seed_matrix.json").write_text(json.dumps(ev_payload, indent=2), encoding="utf-8")
+    for out_name, rows_data in (
+        ("pathway_seed_flips_summary.csv", path_rows),
+        ("pathway_seed_barcode_r99.csv", barcode_rows),
+    ):
+        with (out_dir / out_name).open("w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(rows_data[0].keys()))
+            w.writeheader()
+            w.writerows(rows_data)
 
     return summary_rows
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Reproduce the 100-seed proteomics imputation and Reactome pathway stability audit.")
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Reproduce the 100-seed proteomics imputation and Reactome Release 99 pathway stability audit.")
     ap.add_argument("--data-dir", type=Path, required=True, help="Directory containing HYE124 proteinGroups.txt, foll_MaxQuant_Protein_Groups.tabular, and ReactomePathways.gmt")
     ap.add_argument("--out-dir", type=Path, default=Path("results_sanitized"), help="Output directory for sanitized CSV summaries")
-    ap.add_argument("--evidence-dir", type=Path, default=None, help="Optional private evidence directory for figure matrix JSON")
     ap.add_argument("--seeds", type=int, default=100, help="Number of Perseus random seeds (default: 100)")
     args = ap.parse_args()
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     rows = []
     rows.extend(run_hye124(args.data_dir, args.out_dir, n_seeds=args.seeds))
-    rows.extend(run_foll(args.data_dir, args.out_dir, evidence_dir=args.evidence_dir, n_seeds=args.seeds))
+    rows.extend(run_foll(args.data_dir, args.out_dir, n_seeds=args.seeds))
 
     s_csv = args.out_dir / "imputation_100seeds_summary.csv"
     with s_csv.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
-    print(f"\nWrote combined cohort benchmark summary to {s_csv}")
+    print(f"Wrote combined cohort benchmark summary to {s_csv}")
 
 
 if __name__ == "__main__":

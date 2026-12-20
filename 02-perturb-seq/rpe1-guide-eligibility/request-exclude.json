@@ -1,1 +1,9 @@
-{"genes": ["ANKRD17", "ANLN"], "control_stratum": "non-targeting", "perturbation_strata": ["TFAM", "SLC1A5"], "n_min": 24, "multi_guide_policy": "exclude"}
+{
+  "genes": ["ANKRD17", "ANLN"],
+  "control_stratum": "non-targeting",
+  "perturbation_strata": ["TFAM", "SLC1A5"],
+  "n_min": 24,
+  "multi_guide_policy": "exclude",
+  "inference_mode": "stratified_meta",
+  "result_layout": "detailed"
+}

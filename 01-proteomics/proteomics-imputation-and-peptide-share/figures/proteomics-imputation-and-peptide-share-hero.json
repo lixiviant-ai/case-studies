@@ -1,0 +1,22 @@
+{
+  "title": "Imputation inflates null hits; razor shares breach response bounds",
+  "alt": "Two-panel dark chart on the HYE124 DDA benchmark (PRIDE PXD028735, 3,094 unchanged 1:1 human proteins, 35.2% missing LFQ cells). Panel A compares 1:1 human false positives at 5% BH FDR across five methods: MinDet plus limma yields 32, 100-seed Perseus plus limma averages 28.5 (range 21 to 37; 424 seed-unstable proteins; 10.25% imputed-row FDP), native NA-tolerant limma yields 21 while dropping 39.4% of filtered E. coli proteins, complete-case na.omit yields 6 while dropping 59.6% of filtered E. coli proteins, and Lixiviant full-proteome MNAR testing yields 0 of 3,094 with 0 imputed cells. Panel B compares feasible protein-share intervals against MaxQuant razor shares in Sample A1: six targets breach the bounds (STAT5A 89.50% vs. 30.85% to 72.11% and STAT5B 10.50% vs. 27.89% to 69.15% at 25x spread; PRPS1 26.89% vs. 29.09% to 80.73% at 25x; CSK21 yeast 3.80% vs. 16.29% to 27.62% at 9x; GSP1 yeast 1.15% vs. 2.26% to 68.85% and RAN human 98.52% vs. 30.50% to 97.09% at 100x), while the STAT5A 100x compatible control sits inside its wider 7.71% to 91.18% interval.",
+  "caption": "On the HYE124 benchmark (3,094 unchanged 1:1 human proteins, 35.2% missing LFQ cells), left-tail imputation inflates null human calls (MinDet 32, Perseus mean 28.5 with 10.25% imputed-row FDP), NA-dropping limma discards 39.4% to 59.6% of four-fold E. coli proteins, and imputation-free MNAR testing makes zero false calls across all 4,552 tested proteins. In Sample A1 shared-peptide audits, six MaxQuant razor shares lie outside feasible bounded-response intervals, while STAT5A under a wider 100x response spread illustrates a compatible control.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "proteomics-imputation-and-peptide-share-hero.png": "2a814ab8d23f2086a7a4036c701a16925735012f9d22672412699ac9fd62fc46",
+    "proteomics-imputation-and-peptide-share-hero.svg": "a54b676a54b5c94b2151e9d9256f412ef768cd2f3d055734b308d4fb19c910a9"
+  },
+  "inputs": {
+    "imputation_100seeds_summary.csv": "4f00c20e4c0e45f7c43561a00369fda3a8485a6c551291a71f688f935ddd441b",
+    "mnar_full_proteome_verified.json": "ee0784cd615686b187804cba213a44ae6cee982e5bba592f6482c7f9f4754edb",
+    "peptide_group_share_summary.csv": "0675fce3bd695065bcae510687cf60b98bfa6e369d3a87ff18bdb34193fa68d3"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "study_slug": "rpe1-guide-eligibility",
+  "generated_date": "2026-12-20",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "primary_inputs": [
+    {
+      "filename": "Replogle_Saunders_PerturbRPE1_All_75cutoff_QC_MedGeneSet_Filtered.h5ad.gz",
+      "source_record": "https://zenodo.org/records/12517650",
+      "download_url": "https://zenodo.org/records/12517650/files/Replogle_Saunders_PerturbRPE1_All_75cutoff_QC_MedGeneSet_Filtered.h5ad.gz?download=1",
+      "doi": "10.5281/zenodo.12517650",
+      "upstream_screen_doi": "10.1016/j.cell.2022.05.013",
+      "upstream_figshare_doi": "10.25452/figshare.plus.20029387.v1",
+      "bytes": 72192984,
+      "md5": "82e81c6f724956c75207baccf4647dac",
+      "sha256": "b57b033362729d1519e8bc75132054a423821e69360ba062dd53edc40e23da20",
+      "staged_publicly": false
+    },
+    {
+      "filename": "Replogle_Saunders_PerturbRPE1_All_75cutoff_QC_MedGeneSet_Filtered.h5ad",
+      "role": "screen.h5ad",
+      "bytes": 473263093,
+      "sha256": "01e32f0397df72279b6a5798e2683b29e8f2e2d9d3afed134834283deb0ab4f4",
+      "staged_publicly": false
+    }
+  ],
+  "sanitized_files": [
+    {
+      "filename": "audit_guides_binary_summary.csv",
+      "bytes": 1275,
+      "sha256": "7e3f5326a1fc217a07234d9e300dacfcdc8e1084a4890a9854ad4e05e2066fef"
+    },
+    {
+      "filename": "baseline_dl_spliced_robustness.csv",
+      "bytes": 686,
+      "sha256": "79add64ebb01dd4e5a2cbaf63c7e3d7c7e1c561943fa688ddaa4c0af731281b9"
+    },
+    {
+      "filename": "baseline_ntc_calibration_summary.json",
+      "bytes": 2436,
+      "sha256": "1982d97f75453cb4cbd5a21b28b480d02754c078532ac9fe5a515dc99f14cae9"
+    },
+    {
+      "filename": "baseline_pydeseq2_focal_summary.csv",
+      "bytes": 837,
+      "sha256": "ea5881037ab5d20a5dd14c6f2d2109bf596b3e72e4d746ede8c7a09bd00a0de2"
+    },
+    {
+      "filename": "baseline_pydeseq2_ntc_pvals.csv",
+      "bytes": 265226,
+      "sha256": "31da0764499f3a206f4000da6cdaafff520e9574d14c8dcd98d2db3717d483d9"
+    },
+    {
+      "filename": "baseline_scanpy_ntc_pvals.csv",
+      "bytes": 597022,
+      "sha256": "d82eb40355c6714a6eecb8ddcfe1b743e730e54836728426c3caebdffd22ae07"
+    },
+    {
+      "filename": "batch_coverage_56.csv",
+      "bytes": 2296,
+      "sha256": "36a7739f673beb955b40ff0043abfa9aa7b2bfaf74b16a6a5756c7cff7ea5ab2"
+    },
+    {
+      "filename": "citations_verified.json",
+      "bytes": 11834,
+      "sha256": "8d209789b2f2fb791a769d50bd40147a76eda1c4ab191dd9b74967209d58290e"
+    },
+    {
+      "filename": "focal_10targets_comparison.csv",
+      "bytes": 1402,
+      "sha256": "e3fd4966bf5e730f40b40a58942aca74c7a84a53905b9857d8b7cc513d6ab21e"
+    },
+    {
+      "filename": "focal_10targets_screen_rows.csv",
+      "bytes": 160211,
+      "sha256": "a0808df103e90ac641a5e9d29c4cfb1ec1c557081f59efa8b2932a904343fa63"
+    },
+    {
+      "filename": "full985_top25_targets.csv",
+      "bytes": 1342,
+      "sha256": "c5e473af62c764dc1721b209fa24e4a13b75de04afdb0417aa905c38c314f8db"
+    },
+    {
+      "filename": "guide_hierarchy_outliers.csv",
+      "bytes": 1509,
+      "sha256": "671f3b8fe9a2c7d1e941d101b7212e4c76e8cac0497d17176309f4edd98e454e"
+    },
+    {
+      "filename": "hgnc_alias_20_targets.csv",
+      "bytes": 594,
+      "sha256": "a9492cab6d0de27c46b03b4157f730aad3855e76f7d6699457ffc331eff6b61c"
+    },
+    {
+      "filename": "legacy_batch_spliced_stats.csv",
+      "bytes": 19695,
+      "sha256": "148129c2c0ddf4aeaa6f725288ab8e4ae658dc9da2b91c4725b00d23eaea2130"
+    },
+    {
+      "filename": "ntc_calibration_comparison.csv",
+      "bytes": 1321,
+      "sha256": "d86c2678d1bd73924460efea71e8a6ba35c0580d618ef7cc5acf90362f81d7b0"
+    },
+    {
+      "filename": "on_target_audit_16.csv",
+      "bytes": 1934,
+      "sha256": "4ab6c0fa36de967a1bcc4b68958f17f90a8543dad109872a273c76d09f9a70f0"
+    },
+    {
+      "filename": "paired_expression_continuity.csv",
+      "bytes": 1113,
+      "sha256": "e983921f7d7247440e547768a41a770a7b93219b55d6fa2c8bd304e1761ab81d"
+    },
+    {
+      "filename": "plan_assay_budget_frontier.csv",
+      "bytes": 1709,
+      "sha256": "295e70e24495091354758d918b6b9f1f23e417939ea5015b2c42978fe5becdfe"
+    },
+    {
+      "filename": "screen_policy_summary.csv",
+      "bytes": 1051,
+      "sha256": "07845dfaa4406bf0f3891daa7e905f68cf45beb69b97892d2283dd047452aa1b"
+    },
+    {
+      "filename": "screen_target_eligibility_985.csv",
+      "bytes": 31562,
+      "sha256": "dadb0f5935bb581dfa5ca5aa3e30b4f57b86b37ddb1f23e2918d57cf15c8632e"
+    },
+    {
+      "filename": "slc1a5_nmin24_vs_nmin4_sensitivity.csv",
+      "bytes": 1822,
+      "sha256": "95c2f116642b6810ce609b97f15b26675bf40cb914d0df465f550c064875a826"
+    },
+    {
+      "filename": "upstream_versions.json",
+      "bytes": 4311,
+      "sha256": "4ac218d0af1446221847e7bac656c679a4daa7b6020539f275bda5681fd4b91f"
+    }
+  ]
+}

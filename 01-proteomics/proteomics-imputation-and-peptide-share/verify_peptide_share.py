@@ -1,31 +1,41 @@
 #!/usr/bin/env python3
 """
-Zero-dependency, 10-second verification of shared-peptide protein-share bounds.
+Standalone zero-dependency verifier for shared-peptide protein-share bounds
+and finite-sample imputation-free detectability checks (< 1 s, Python stdlib only).
 
 Uses verbatim public peptide intensities from HYE124 Sample A1
 (PRIDE PXD028735 / Zenodo 24418695, MaxQuant Q-Exactive DDA peptides.txt)
-for two connected peptide-protein components:
+for three connected peptide-protein components plus a compatible control:
 
   1. Human paralog pair: STAT5A (P42229) vs. STAT5B (P51692)
      32 detected peptides in Sample A1 (9 STAT5A-unique, 5 STAT5B-unique, 18 shared)
-     Declared peptide-response bounds: r_p in [1/5, 5] (25x response spread)
+     Declared peptide-response bounds: r_p in [1/5, 5] (25x spread) — MaxQuant razor
+     shares (89.50% / 10.50%) breach the feasible intervals [30.85%, 72.11%] and
+     [27.89%, 69.15%].
+     Compatible control: under [1/10, 10] (100x spread), MaxQuant's 89.50% lies
+     inside the wider feasible interval [7.71%, 91.18%].
 
   2. Cross-species ortholog chimera: CSK21_YEAST (P15790, 2:1 spike-in) vs.
      CSK21_HUMAN (P68400, 1:1) + CSK23_HUMAN (Q8NEV1, 1:1)
-     11 detected peptides in Sample A1 (1 yeast-unique, 1 human-unique, 8 human-shared, 1 pan-shared)
-     Declared peptide-response bounds: r_p in [1/3, 3] (9x) and [1/5, 5] (25x)
+     11 detected peptides in Sample A1 (1 yeast-unique, 1 human-unique,
+     8 human-shared, 1 pan-shared)
+     Declared response bounds: [1/3, 3] (9x) and [1/5, 5] (25x) — MaxQuant's 3.80%
+     lies strictly below both lower bounds (16.29% and 5.86%).
 
-For each target protein, this script:
-  - Computes MaxQuant's razor-peptide share attribution
-  - Constructs explicit feasible abundance and peptide-response witnesses
-    (x_min, r_min) and (x_max, r_max) that reproduce every measured peptide
-    intensity y_p = r_p * sum_{i in P(p)} x_i to machine precision (< 1e-12)
-    while keeping every response factor strictly inside [g_min, g_max]
-  - Proves algebraically why MaxQuant's razor attribution lies strictly outside
-    the feasible share interval and cannot be reproduced under ANY response
-    vector inside the declared gain bounds.
+  3. Cross-species ortholog chimera: RAN_HUMAN (P62826, 1:1) + GSP1_YEAST (P32835, 2:1)
+     + GSP2_YEAST (P32836, 2:1)
+     12 detected peptides in Sample A1 (3 RAN-unique, 1 GSP1-unique, 1 GSP2-unique,
+     7 pan-shared)
+     Declared response bounds: [1/10, 10] (100x spread) — MaxQuant razor shares
+     (98.52% RAN_HUMAN, 1.15% GSP1_YEAST) breach the feasible intervals
+     [30.50%, 97.09%] and [2.26%, 68.85%] even at 100x response spread.
 
-Standard library only; executes in < 0.05 seconds.
+  4. Finite-sample MNAR abstention check (Foll et al., 2018; 13 metast vs. 6 RDEB):
+     Independently verifies why a 12/13 vs. 0/6 detection contrast (TIMP3, observed
+     log2 mean 24.4 within [17, 37]) cannot rule out equal latent means at alpha = 0.05
+     distribution-free on 6 RDEB donors (0.63^6 = 0.0625 > 0.05).
+
+Standard library only; requires no Lixiviant account or external packages.
 """
 from __future__ import annotations
 
@@ -80,8 +90,23 @@ CSK21_PEPTIDES = [
     ("YSEVFEAINITNNEK", ("CSK21_HUMAN", "CSK23_HUMAN"), "CSK21_HUMAN", 13369000.0),
 ]
 
+RAN_PEPTIDES = [
+    ("AAQGEPQVQFK", ("RAN_HUMAN",), "RAN_HUMAN", 653920000.0),
+    ("FNVWDTAGQEK", ("RAN_HUMAN",), "RAN_HUMAN", 520370000.0),
+    ("HLTGEFEK", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 863020000.0),
+    ("LVLVGDGGTGK", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 1224200000.0),
+    ("NLQYYDISAK", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 681780000.0),
+    ("NVPNWHR", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 132230000.0),
+    ("PFLWLAR", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 485320000.0),
+    ("RHLTGEFEK", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 37348000.0),
+    ("SAPAANGEVPTFK", ("GSP1_YEAST",), "GSP1_YEAST", 84432000.0),
+    ("SAPAQNNAEVPTFK", ("GSP2_YEAST",), "GSP2_YEAST", 24258000.0),
+    ("VCENIPIVLCGNK", ("GSP1_YEAST", "GSP2_YEAST", "RAN_HUMAN"), "RAN_HUMAN", 1492700000.0),
+    ("YVATLGVEVHPLVFHTNR", ("RAN_HUMAN",), "RAN_HUMAN", 1139100000.0),
+]
 
-def verify_witness(
+
+def verify_feasible_assignment(
     peptides: list[tuple[str, tuple[str, ...], str, float]],
     x: dict[str, float],
     g_min: float,
@@ -89,7 +114,7 @@ def verify_witness(
     tol: float = 1e-9,
 ) -> tuple[float, float, float]:
     """Verify non-negative abundances x reproduce every peptide y_p within gain bounds [g_min, g_max]."""
-    assert all(v >= -tol for v in x.values()), f"Negative abundance in witness: {x}"
+    assert all(v >= -tol for v in x.values()), f"Negative abundance in assignment: {x}"
     max_rel_err = 0.0
     r_lo, r_hi = float("inf"), 0.0
     for seq, members, _, y in peptides:
@@ -106,16 +131,12 @@ def verify_witness(
     return max_rel_err, r_lo, r_hi
 
 
-def check_stat5(g_max: float = 5.0) -> None:
+def check_stat5(g_max: float, expect_outside: bool) -> None:
     g_min = 1.0 / g_max
     tot_y = sum(y for _, _, _, y in STAT5_PEPTIDES)
     mq_a = sum(y for _, _, lz, y in STAT5_PEPTIDES if lz == "STAT5A") / tot_y
     mq_b = sum(y for _, _, lz, y in STAT5_PEPTIDES if lz == "STAT5B") / tot_y
 
-    # Exact inequality bounds from the 32 measured peptides:
-    # For every STAT5A-unique peptide: y_p / g_max <= x_A <= y_p / g_min
-    # For every STAT5B-unique peptide: y_p / g_max <= x_B <= y_p / g_min
-    # For every shared peptide:        y_p / g_max <= x_A + x_B <= y_p / g_min
     a_lo = max(y / g_max for _, m, _, y in STAT5_PEPTIDES if m == ("STAT5A",))
     a_hi = min(y / g_min for _, m, _, y in STAT5_PEPTIDES if m == ("STAT5A",))
     b_lo = max(y / g_max for _, m, _, y in STAT5_PEPTIDES if m == ("STAT5B",))
@@ -123,31 +144,47 @@ def check_stat5(g_max: float = 5.0) -> None:
     s_lo = max(y / g_max for _, m, _, y in STAT5_PEPTIDES if len(m) == 2)
     s_hi = min(y / g_min for _, m, _, y in STAT5_PEPTIDES if len(m) == 2)
 
-    # Feasible witness attaining minimum STAT5A share: minimize x_A, maximize x_A + x_B
-    x_a_min = a_lo
+    # Endpoint assignment for minimum STAT5A share
+    x_a_min = max(a_lo, s_lo - b_hi)
     x_b_for_min_a = min(b_hi, s_hi - x_a_min)
-    w_min = {"STAT5A": x_a_min, "STAT5B": x_b_for_min_a}
-    err_min, r1_lo, r1_hi = verify_witness(STAT5_PEPTIDES, w_min, g_min, g_max)
-    share_a_min = w_min["STAT5A"] / (w_min["STAT5A"] + w_min["STAT5B"])
+    assign_min = {"STAT5A": x_a_min, "STAT5B": x_b_for_min_a}
+    err_min, r1_lo, r1_hi = verify_feasible_assignment(STAT5_PEPTIDES, assign_min, g_min, g_max)
+    share_a_min = assign_min["STAT5A"] / (assign_min["STAT5A"] + assign_min["STAT5B"])
 
-    # Feasible witness attaining maximum STAT5A share: maximize x_A, minimize x_B (respecting x_A + x_B >= s_lo)
-    x_a_max = a_hi
+    # Endpoint assignment for maximum STAT5A share
+    x_a_max = min(a_hi, s_hi - b_lo)
     x_b_for_max_a = max(b_lo, s_lo - x_a_max)
-    w_max = {"STAT5A": x_a_max, "STAT5B": x_b_for_max_a}
-    err_max, r2_lo, r2_hi = verify_witness(STAT5_PEPTIDES, w_max, g_min, g_max)
-    share_a_max = w_max["STAT5A"] / (w_max["STAT5A"] + w_max["STAT5B"])
+    assign_max = {"STAT5A": x_a_max, "STAT5B": x_b_for_max_a}
+    err_max, r2_lo, r2_hi = verify_feasible_assignment(STAT5_PEPTIDES, assign_max, g_min, g_max)
+    share_a_max = assign_max["STAT5A"] / (assign_max["STAT5A"] + assign_max["STAT5B"])
 
-    print(f"=== Case 1: Human Paralog Pair STAT5A / STAT5B (Sample A1, r_p in [1/{int(g_max)}, {int(g_max)}]) ===")
+    tag = "Positive Audit" if expect_outside else "Compatible Control"
+    print(f"=== Case 1 ({tag}): STAT5A / STAT5B (Sample A1, r_p in [1/{int(g_max)}, {int(g_max)}]) ===")
     print(f"  MaxQuant razor shares : STAT5A = {100*mq_a:.2f}%  |  STAT5B = {100*mq_b:.2f}%")
-    print(f"  Verified share bounds : STAT5A in [{100*share_a_min:.2f}%, {100*share_a_max:.2f}%]  "
-          f"|  STAT5B in [{100*(1-share_a_max):.2f}%, {100*(1-share_a_min):.2f}%]")
-    print(f"  Lower-bound witness   : x_A={w_min['STAT5A']:,.0f}, x_B={w_min['STAT5B']:,.0f} "
-          f"(r_p in [{r1_lo:.4f}, {r1_hi:.4f}], max rel err={err_min:.2e})")
-    print(f"  Upper-bound witness   : x_A={w_max['STAT5A']:,.0f}, x_B={w_max['STAT5B']:,.0f} "
-          f"(r_p in [{r2_lo:.4f}, {r2_hi:.4f}], max rel err={err_max:.2e})")
-    assert mq_a > share_a_max and mq_b < (1.0 - share_a_max)
-    print(f"  VERDICT               : BOTH MaxQuant razor shares strictly OUTSIDE feasible bounds "
-          f"(STAT5A excess = +{100*(mq_a - share_a_max):.2f} pp).\n")
+    print(
+        f"  Feasible share bounds : STAT5A in [{100*share_a_min:.2f}%, {100*share_a_max:.2f}%]  "
+        f"|  STAT5B in [{100*(1-share_a_max):.2f}%, {100*(1-share_a_min):.2f}%]"
+    )
+    print(
+        f"  Lower-endpoint model  : x_A={assign_min['STAT5A']:,.0f}, x_B={assign_min['STAT5B']:,.0f} "
+        f"(r_p in [{r1_lo:.4f}, {r1_hi:.4f}], max rel err={err_min:.2e})"
+    )
+    print(
+        f"  Upper-endpoint model  : x_A={assign_max['STAT5A']:,.0f}, x_B={assign_max['STAT5B']:,.0f} "
+        f"(r_p in [{r2_lo:.4f}, {r2_hi:.4f}], max rel err={err_max:.2e})"
+    )
+    if expect_outside:
+        assert mq_a > share_a_max and mq_b < (1.0 - share_a_max)
+        print(
+            f"  VERDICT               : MaxQuant razor shares strictly OUTSIDE feasible bounds "
+            f"(STAT5A excess = +{100*(mq_a - share_a_max):.2f} pp).\n"
+        )
+    else:
+        assert share_a_min <= mq_a <= share_a_max
+        print(
+            f"  VERDICT               : Compatible control confirmed — under {int(g_max*g_max)}x spread "
+            f"MaxQuant ({100*mq_a:.2f}%) lies inside [{100*share_a_min:.2f}%, {100*share_a_max:.2f}%].\n"
+        )
 
 
 def check_csk21(g_max: float) -> None:
@@ -155,7 +192,6 @@ def check_csk21(g_max: float) -> None:
     tot_y = sum(y for _, _, _, y in CSK21_PEPTIDES)
     mq_yeast = sum(y for _, _, lz, y in CSK21_PEPTIDES if lz == "CSK21_YEAST") / tot_y
 
-    # Exact bounds on x_Y (CSK21_YEAST), x_H1 (CSK21_HUMAN), x_H = x_H1 + x_H3, and total S = x_Y + x_H:
     y_lo = max(y / g_max for _, m, _, y in CSK21_PEPTIDES if m == ("CSK21_YEAST",))
     y_hi = min(y / g_min for _, m, _, y in CSK21_PEPTIDES if m == ("CSK21_YEAST",))
     h1_lo = max(y / g_max for _, m, _, y in CSK21_PEPTIDES if m == ("CSK21_HUMAN",))
@@ -165,39 +201,112 @@ def check_csk21(g_max: float) -> None:
     s_lo = max(y / g_max for _, m, _, y in CSK21_PEPTIDES if len(m) == 3)
     s_hi = min(y / g_min for _, m, _, y in CSK21_PEPTIDES if len(m) == 3)
 
-    # Witness attaining minimum CSK21_YEAST share: minimize x_Y, maximize x_H within x_Y + x_H <= s_hi
     x_y_min = max(y_lo, s_lo - h_hi)
     x_h_max = min(h_hi, s_hi - x_y_min)
     x_h1_min = min(h1_hi, x_h_max)
-    w_min = {"CSK21_YEAST": x_y_min, "CSK21_HUMAN": x_h1_min, "CSK23_HUMAN": max(0.0, x_h_max - x_h1_min)}
-    err_min, r1_lo, r1_hi = verify_witness(CSK21_PEPTIDES, w_min, g_min, g_max)
-    share_y_min = w_min["CSK21_YEAST"] / sum(w_min.values())
+    assign_min = {"CSK21_YEAST": x_y_min, "CSK21_HUMAN": x_h1_min, "CSK23_HUMAN": max(0.0, x_h_max - x_h1_min)}
+    err_min, r1_lo, r1_hi = verify_feasible_assignment(CSK21_PEPTIDES, assign_min, g_min, g_max)
+    share_y_min = assign_min["CSK21_YEAST"] / sum(assign_min.values())
 
-    # Witness attaining maximum CSK21_YEAST share: maximize x_Y, minimize x_H within x_Y + x_H <= s_hi
     x_h_min = h_lo
     x_y_max = min(y_hi, s_hi - x_h_min)
     x_h1_for_max = min(h1_hi, x_h_min)
-    w_max = {"CSK21_YEAST": x_y_max, "CSK21_HUMAN": x_h1_for_max, "CSK23_HUMAN": max(0.0, x_h_min - x_h1_for_max)}
-    err_max, r2_lo, r2_hi = verify_witness(CSK21_PEPTIDES, w_max, g_min, g_max)
-    share_y_max = w_max["CSK21_YEAST"] / sum(w_max.values())
+    assign_max = {"CSK21_YEAST": x_y_max, "CSK21_HUMAN": x_h1_for_max, "CSK23_HUMAN": max(0.0, x_h_min - x_h1_for_max)}
+    err_max, r2_lo, r2_hi = verify_feasible_assignment(CSK21_PEPTIDES, assign_max, g_min, g_max)
+    share_y_max = assign_max["CSK21_YEAST"] / sum(assign_max.values())
 
-    print(f"=== Case 2: Cross-Species Chimera CSK21_YEAST + CSK21/23_HUMAN (Sample A1, r_p in [1/{int(g_max)}, {int(g_max)}]) ===")
+    print(f"=== Case 2: CSK21_YEAST + CSK21/23_HUMAN (Sample A1, r_p in [1/{int(g_max)}, {int(g_max)}]) ===")
     print(f"  MaxQuant razor share  : CSK21_YEAST = {100*mq_yeast:.2f}%")
-    print(f"  Verified share bounds : CSK21_YEAST in [{100*share_y_min:.2f}%, {100*share_y_max:.2f}%]")
-    print(f"  Lower-bound witness   : x_Y={w_min['CSK21_YEAST']:,.0f}, x_H1={w_min['CSK21_HUMAN']:,.0f}, x_H3={w_min['CSK23_HUMAN']:,.0f} "
-          f"(r_p in [{r1_lo:.4f}, {r1_hi:.4f}], max rel err={err_min:.2e})")
-    print(f"  Upper-bound witness   : x_Y={w_max['CSK21_YEAST']:,.0f}, x_H1={w_max['CSK21_HUMAN']:,.0f}, x_H3={w_max['CSK23_HUMAN']:,.0f} "
-          f"(r_p in [{r2_lo:.4f}, {r2_hi:.4f}], max rel err={err_max:.2e})")
+    print(f"  Feasible share bounds : CSK21_YEAST in [{100*share_y_min:.2f}%, {100*share_y_max:.2f}%]")
+    print(
+        f"  Lower-endpoint model  : x_Y={assign_min['CSK21_YEAST']:,.0f}, x_H1={assign_min['CSK21_HUMAN']:,.0f}, "
+        f"x_H3={assign_min['CSK23_HUMAN']:,.0f} (r_p in [{r1_lo:.4f}, {r1_hi:.4f}], max rel err={err_min:.2e})"
+    )
+    print(
+        f"  Upper-endpoint model  : x_Y={assign_max['CSK21_YEAST']:,.0f}, x_H1={assign_max['CSK21_HUMAN']:,.0f}, "
+        f"x_H3={assign_max['CSK23_HUMAN']:,.0f} (r_p in [{r2_lo:.4f}, {r2_hi:.4f}], max rel err={err_max:.2e})"
+    )
     assert mq_yeast < share_y_min
-    print(f"  VERDICT               : MaxQuant razor share ({100*mq_yeast:.2f}%) strictly BELOW lower bound "
-          f"({100*share_y_min:.2f}%, deficit = -{100*(share_y_min - mq_yeast):.2f} pp).\n")
+    print(
+        f"  VERDICT               : MaxQuant razor share ({100*mq_yeast:.2f}%) strictly BELOW lower bound "
+        f"({100*share_y_min:.2f}%, deficit = -{100*(share_y_min - mq_yeast):.2f} pp).\n"
+    )
+
+
+def check_ran_gsp(g_max: float = 10.0) -> None:
+    g_min = 1.0 / g_max
+    tot_y = sum(y for _, _, _, y in RAN_PEPTIDES)
+    mq_ran = sum(y for _, _, lz, y in RAN_PEPTIDES if lz == "RAN_HUMAN") / tot_y
+    mq_gsp1 = sum(y for _, _, lz, y in RAN_PEPTIDES if lz == "GSP1_YEAST") / tot_y
+
+    r_lo = max(y / g_max for _, m, _, y in RAN_PEPTIDES if m == ("RAN_HUMAN",))
+    r_hi = min(y / g_min for _, m, _, y in RAN_PEPTIDES if m == ("RAN_HUMAN",))
+    g1_lo = max(y / g_max for _, m, _, y in RAN_PEPTIDES if m == ("GSP1_YEAST",))
+    g1_hi = min(y / g_min for _, m, _, y in RAN_PEPTIDES if m == ("GSP1_YEAST",))
+    g2_lo = max(y / g_max for _, m, _, y in RAN_PEPTIDES if m == ("GSP2_YEAST",))
+    g2_hi = min(y / g_min for _, m, _, y in RAN_PEPTIDES if m == ("GSP2_YEAST",))
+    s_lo = max(y / g_max for _, m, _, y in RAN_PEPTIDES if len(m) == 3)
+    s_hi = min(y / g_min for _, m, _, y in RAN_PEPTIDES if len(m) == 3)
+
+    # Minimum GSP1_YEAST share (also reaches maximum RAN_HUMAN share when GSP2 at g2_lo)
+    x_g1_min = g1_lo
+    x_g2_min = g2_lo
+    x_ran_max = min(r_hi, s_hi - x_g1_min - x_g2_min)
+    assign_ran_max = {"RAN_HUMAN": x_ran_max, "GSP1_YEAST": x_g1_min, "GSP2_YEAST": x_g2_min}
+    err_1, r1_lo, r1_hi = verify_feasible_assignment(RAN_PEPTIDES, assign_ran_max, g_min, g_max)
+    share_ran_max = assign_ran_max["RAN_HUMAN"] / sum(assign_ran_max.values())
+    share_gsp1_min = assign_ran_max["GSP1_YEAST"] / sum(assign_ran_max.values())
+
+    # Minimum RAN_HUMAN share (reaches maximum GSP1_YEAST share when GSP2 at g2_lo)
+    x_ran_min = r_lo
+    x_g1_max = min(g1_hi, s_hi - x_ran_min - g2_lo)
+    assign_ran_min = {"RAN_HUMAN": x_ran_min, "GSP1_YEAST": x_g1_max, "GSP2_YEAST": g2_lo}
+    err_2, r2_lo, r2_hi = verify_feasible_assignment(RAN_PEPTIDES, assign_ran_min, g_min, g_max)
+    share_ran_min = assign_ran_min["RAN_HUMAN"] / sum(assign_ran_min.values())
+    share_gsp1_max = assign_ran_min["GSP1_YEAST"] / sum(assign_ran_min.values())
+
+    print(f"=== Case 3: RAN_HUMAN + GSP1/GSP2_YEAST (Sample A1, r_p in [1/{int(g_max)}, {int(g_max)}] = 100x spread) ===")
+    print(f"  MaxQuant razor shares : RAN_HUMAN = {100*mq_ran:.2f}%  |  GSP1_YEAST = {100*mq_gsp1:.2f}%")
+    print(
+        f"  Feasible share bounds : RAN_HUMAN in [{100*share_ran_min:.2f}%, {100*share_ran_max:.2f}%]  "
+        f"|  GSP1_YEAST in [{100*share_gsp1_min:.2f}%, {100*share_gsp1_max:.2f}%]"
+    )
+    print(
+        f"  Max-RAN / Min-GSP1    : x_R={assign_ran_max['RAN_HUMAN']:,.0f}, x_G1={assign_ran_max['GSP1_YEAST']:,.0f}, "
+        f"x_G2={assign_ran_max['GSP2_YEAST']:,.0f} (r_p in [{r1_lo:.4f}, {r1_hi:.4f}], max rel err={err_1:.2e})"
+    )
+    print(
+        f"  Min-RAN / Max-GSP1    : x_R={assign_ran_min['RAN_HUMAN']:,.0f}, x_G1={assign_ran_min['GSP1_YEAST']:,.0f}, "
+        f"x_G2={assign_ran_min['GSP2_YEAST']:,.0f} (r_p in [{r2_lo:.4f}, {r2_hi:.4f}], max rel err={err_2:.2e})"
+    )
+    assert mq_ran > share_ran_max and mq_gsp1 < share_gsp1_min
+    print(
+        f"  VERDICT               : BOTH MaxQuant razor shares strictly OUTSIDE 100x feasible bounds "
+        f"(RAN excess = +{100*(mq_ran - share_ran_max):.2f} pp; GSP1 deficit = -{100*(share_gsp1_min - mq_gsp1):.2f} pp).\n"
+    )
+
+
+def check_mnar_finite_sample_bound() -> None:
+    # Distribution-free counter-world check for TIMP3 (12/13 metast vs 0/6 RDEB, support [17, 37])
+    lo, hi = 17.0, 37.0
+    obs_mean = 24.4
+    p_upper = (obs_mean - lo) / (hi - lo)  # 0.37 mass at upper edge 37 matches mean 24.4
+    prob_miss_6 = (1.0 - p_upper) ** 6
+    print("=== Case 4: Distribution-Free MNAR Finite-Sample Bound (Foll et al., 2018; TIMP3 12/13 vs 0/6) ===")
+    print(f"  Required upper-edge mass on [{lo:.0f}, {hi:.0f}] for mean {obs_mean:.1f}: p = {p_upper:.2f}")
+    print(f"  Probability 6 independent donors all miss upper edge: (1 - {p_upper:.2f})^6 = {prob_miss_6:.4f} > 0.05")
+    assert prob_miss_6 > 0.05
+    print("  VERDICT               : Honest abstention on 6 RDEB donors confirmed algebraically.\n")
 
 
 def main() -> None:
-    check_stat5(g_max=5.0)
+    check_stat5(g_max=5.0, expect_outside=True)
+    check_stat5(g_max=10.0, expect_outside=False)
     check_csk21(g_max=3.0)
     check_csk21(g_max=5.0)
-    print("ALL SHARED-PEPTIDE WITNESS CHECKS PASSED.")
+    check_ran_gsp(g_max=10.0)
+    check_mnar_finite_sample_bound()
+    print("ALL SHARED-PEPTIDE AND FINITE-SAMPLE BOUNDS CHECKS PASSED.")
 
 
 if __name__ == "__main__":
