@@ -1,0 +1,11 @@
+case_id,species,transition,replicate_mode,uncertainty_model,saturation_k,breakdown_rho_lo,breakdown_rho_hi,max_cross_sample_mismatch_factor,verdict_summary
+dg_pk2_all3_exact_anc,DG_18_3_18_3_pk2,0/100 -> 25/75,all3,exact_anchor_5pct_target,0,1.1207,1.1208,1.256,forced_below_breakdown
+dg_pk2_all3_5pct_anc,DG_18_3_18_3_pk2,0/100 -> 25/75,all3,5pct_anchor_and_target,0,1.066,1.066,1.1363,forced_below_breakdown
+dg_pk2_clean_exact_anc,DG_18_3_18_3_pk2,0/100 -> 25/75,clean_r2r3,exact_anchor_5pct_target,0,1.0692,1.0693,1.1432,forced_below_breakdown
+dg_pk2_clean_5pct_anc,DG_18_3_18_3_pk2,0/100 -> 25/75,clean_r2r3,5pct_anchor_and_target,0,1.017,1.017,1.0342,forced_below_breakdown
+dg_pk1_all3_exact_anc,DG_18_3_18_3_pk1,0/100 -> 25/75,all3,exact_anchor_5pct_target,0,1.1235,1.1236,1.2623,forced_below_breakdown
+dg_pk1_all3_5pct_anc,DG_18_3_18_3_pk1,0/100 -> 25/75,all3,5pct_anchor_and_target,0,1.0687,1.0687,1.142,forced_below_breakdown
+dg_pk1_clean_exact_anc,DG_18_3_18_3_pk1,0/100 -> 25/75,clean_r2r3,exact_anchor_5pct_target,0,1.0925,1.0926,1.1936,forced_below_breakdown
+dg_pk1_clean_5pct_anc,DG_18_3_18_3_pk1,0/100 -> 25/75,clean_r2r3,5pct_anchor_and_target,0,1.0392,1.0392,1.0799,forced_below_breakdown
+dg_pk2_all3_sat_k0p1,DG_18_3_18_3_pk2,0/100 -> 25/75,all3,exact_anchor_5pct_target_sat,0.1,1.0986,1.0986,1.2069,forced_below_breakdown
+null_dg_pk2_0_r2_vs_r3,DG_18_3_18_3_pk2,0/100 r2 vs r3 (null),null_same_level,exact_anchor_5pct_target,0,1.0,1.0,1.0,ambiguous_at_exact_coupling

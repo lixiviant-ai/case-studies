@@ -1,0 +1,26 @@
+{
+  "schema": "lixiviant.qsp.ternary-pharmacology-request.v1",
+  "mode": "equilibrium_ternary",
+  "model": {
+    "parameters": {
+      "KA": [
+        "14",
+        "16"
+      ],
+      "KB": [
+        "60",
+        "72"
+      ],
+      "alpha": [
+        "16",
+        "19.2"
+      ],
+      "TA": "2",
+      "TB": [
+        "9",
+        "11"
+      ]
+    },
+    "total_dose": "30"
+  }
+}

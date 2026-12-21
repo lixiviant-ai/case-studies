@@ -1,0 +1,21 @@
+{
+  "title": "Joint 95% CI allosteric audit across 38 yeast reactions",
+  "alt": "Two-panel dark figure summarizing a 38-reaction joint 95% CI allosteric audit of Hackett et al. (2016) yeast chemostats across 10,512 condition pairs. Panel A plots strict floor-truncated 95% CI non-passive fold lower bounds on a log2 scale: SIMMER-called irreversible switches Pdc1 (>= 12.81x), Cdc19 (>= 6.90x), Gdh1/3 (>= 5.77x), Pfk1/2 (>= 5.01x), and Aro3/4 (>= 3.98x); unflagged irreversible controls Fks1/Gsc2 (>= 5.84x), Vtc1-4 (>= 4.56x), and Idh1/2 (>= 3.58x); the Cdc19 citrate inhibitor plus FBP activator joint effector-pair exclusion (>= 1.80x across 64 of 300 pairs); and passive-compatible or thermodynamically abstained controls Fum1 (0 forced, 6/6 reversible Michaelis-Menten fit) and Prs1/3 (0/300 pairs). Panel B compares passive exclusions across all four reaction strata on the 6-condition C/N/P corner panel (C6) versus the full 20-to-25 chemostat panel: 14/14 SIMMER-called irreversible reactions (10 C6 plus 4 full-panel) and 7/10 unflagged irreversible controls (5 C6 plus 2 full-panel) exclude passive kinetics (21/24 irreversible total), while 0/6 SIMMER-called and 0/8 unflagged near-equilibrium reversible reactions (0/14 reversible total) are forced; 7/22 irreversible (7/29 total) sole effector hypotheses are excluded at 95% CI.",
+  "caption": "Joint 95% CI passive-kinetics bounds and effector screens across 38 evaluable yeast reactions from Hackett et al. (Science 2016). Panel A shows strict floor-truncated 95% CI non-passive fold lower bounds on a log2 axis, including unflagged switches missed by point-estimate regression, the native pairwise citrate plus FBP exclusion on Cdc19 (>= 1.80x across 64 of 300 condition pairs), and passive-compatible or thermodynamically abstained controls (Fum1, Prs1/3). Panel B compares passive exclusions across all four biochemical strata between the 6-condition C/N/P corner panel (15 pairs/reaction) and the full 20-to-25 chemostat panel (10,512 pairs total).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "multiomic-allosteric-hero.png": "7ca645f38411834ee238c973f0bb3d07f3e7004af9fca5f8df37621f3934ac0e",
+    "multiomic-allosteric-hero.svg": "74ee5f7a5229123a2d37bd2c52964446aa687d12a66007f842c0156bda30b7d4"
+  },
+  "inputs": {
+    "allosteric_38reactions_audit.csv": "d6ddc8dfc26a106fac12ae3f9b13350d8185dc598ebcee67fbc461d850ff4c60",
+    "showcase_reactions.json": "9b82d5f0ebbb15fc8b19c4b9ba4e91450419829859be2551576e83b7b3d27076"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

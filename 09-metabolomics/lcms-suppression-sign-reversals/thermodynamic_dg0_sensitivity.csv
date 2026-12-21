@@ -1,0 +1,5 @@
+dg0_half_width_kj_mol,perturbation_scope,stage0_optimistic_mdf_rt,stage0_optimistic_mdf_kj_mol,stage0_window_robust_mdf_rt,stage0_window_robust_mdf_kj_mol,all_8_vertices_positive
+0.0,stage0_window_coupled_mdf_only,1.9089,4.732,1.8489,4.584,true
+0.5,stage0_window_coupled_mdf_only,1.7072,4.232,1.6472,4.084,true
+1.0,stage0_window_coupled_mdf_only,1.5055,3.732,1.4455,3.584,true
+2.0,stage0_window_coupled_mdf_only,1.1022,2.732,1.0422,2.584,true

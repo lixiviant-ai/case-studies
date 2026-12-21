@@ -1,0 +1,22 @@
+{
+  "title": "Uncorrected LC-MS blocks E. coli EMP glycolysis; verified bounds stay positive",
+  "alt": "Two-row square dark figure of Noor et al. (2014) E. coli EMP glycolysis (10 signed reactions, pH 7.5, I = 0.25 M, thermal energy RT = 2.479 kJ/mol) under three LC-MS ESI suppression windows (2.0x, 5.0x, 3.0x), 5% ATP-to-ADP hydrolysis, below-LOD BPG censoring, and an unresolved DHAP plus GAP isomer pool (TP). Top: near-equilibrium reaction driving forces (-dG'/RT) plotted on separate vertical lanes per reaction so naive MS1 50/50 plug-in and Lixiviant nominal raw-domain points never overlap; naive plug-in flips TPI (-2.26 RT, -5.60 kJ/mol) and ALD (-1.13 RT, -2.79 kJ/mol) below zero while inflating GAPDH to +5.64 RT, whereas the Lixiviant nominal raw-domain point keeps all 10 reactions positive (minimum +0.80 RT, +1.99 kJ/mol at GAPDH) and both methods sit near +1.90 RT on PGI, PGM, and ENO. Bottom: pathway Max-min Driving Force (kJ/mol) separates naive 50/50 produce.mdf (-5.35 kJ/mol, -2.16 RT), nominal raw-domain point (+1.99 kJ/mol, +0.80 RT), Stage-0 window-robust (+4.58 kJ/mol nominal to +2.58 kJ/mol at +/-2.0 kJ/mol standard-affinity uncertainty, 8 of 8 vertices positive), Stage-0 optimistic (+4.73 to +2.73 kJ/mol), Stage-1 pooled and produce.mdf (+4.75 kJ/mol, +1.92 RT, nominal dG0), and unconstrained physiological box (+9.28 kJ/mol, +3.74 RT), while isolating TP (DHAP+GAP) as the sole targeted 13C calibration pool (cost 1 vs. 10 full panel).",
+  "caption": "Downstream thermodynamic distortion on 10-step E. coli EMP glycolysis (Noor et al. 2014; Bennett et al. 2009; pH 7.5, I = 0.25 M, RT = 2.479 kJ/mol) under three LC-MS ESI suppression windows (2.0x, 5.0x, 3.0x), 5% ATP-to-ADP hydrolysis, below-LOD BPG censoring, and an unresolved DHAP+GAP isomer pool (TP). Top: near-equilibrium driving forces (-dG'/RT) on separate vertical lanes per reaction confirm un-occluded agreement near +1.90 RT on PGI, PGM, and ENO while naive 50/50 plug-in flips TPI (-2.26 RT) and ALD (-1.13 RT) negative and inflates GAPDH (+5.64 RT). Bottom: pathway MDF (kJ/mol) distinguishes naive 50/50 metabocert.produce.mdf (-5.35 kJ/mol), nominal raw-domain point (+1.99 kJ/mol), Stage-0 window-robust and optimistic bounds across 0 to +/-2.0 kJ/mol standard-affinity intervals (+4.58 to +2.58 and +4.73 to +2.73 kJ/mol, 8 of 8 vertices positive), Stage-1 pooled and metabocert.produce.mdf (+4.75 kJ/mol, nominal dG0), and physiological reference (+9.28 kJ/mol).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "lcms-suppression-sign-reversals-thermodynamics.png": "de966db5e35f5c903839f7657e3d1bdcebfd8b27ab1e86160ec390b395a0f0be",
+    "lcms-suppression-sign-reversals-thermodynamics.svg": "f89b7f5600e71e337180787042bfa6ff0be55b3a64502c43095364d6bc33e1c6"
+  },
+  "inputs": {
+    "thermodynamic_mdf_summary.csv": "2fcdbe82e2bee3999cf953b6d1c5e092cb0c15ea7a13c4552e7e8ef9e2339098",
+    "thermodynamic_dg0_sensitivity.csv": "06f3946e57d051f55534dd0680dd8b0b0603328d70ab042961fc1aba6c37d392",
+    "produce_mdf_summary.csv": "a614345f5de1f2ae542796bd42573d33ae0587470fc6923cca9ff4ba1de9b64b"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

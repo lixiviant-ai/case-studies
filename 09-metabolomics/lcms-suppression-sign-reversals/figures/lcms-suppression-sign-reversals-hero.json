@@ -1,0 +1,23 @@
+{
+  "title": "DG(18:3/18:3) peak area rose while concentration fell 25%",
+  "alt": "Two-panel dark figure of DG(18:3/18:3) pk2 (protonated m/z 613.484) in MassIVE MSV000083353 NIST SRM 1950 plasma and tomato binary mixtures (n = 3 replicates per level). Left: as tomato volume falls 25% from 100% to 75% tomato (true -0.415 log2FC), standard C18 peak area (RT 14.69 min) increases across all 3 replicates (+0.325 log2FC all 3; +0.147 excluding low-injection r1, 6 of 6 clean pairs upward), whereas independent C18RTshift (RT 12.84 min) decreases monotonically (-0.220 log2FC, 3 of 3 downward) tracking volumetric dilution. Right: comparing all 3 replicates against clean r2,r3 symmetrically on the 0/100 to 25/75 step, C18 raw AUC (+0.325 / +0.147), TIC (+0.090 / -0.078), PQN (+0.044 / +0.483), run-order IS drift (+0.534 / +0.109), and 0.5 uM amitriptyline IS (-0.547 / +0.002) fail to recover the drop, whereas Lixiviant using C18 alone brackets volumetric truth (-0.415) with strictly negative intervals -0.762 to -0.184 all 3 and -0.626 to -0.049 clean (coupling breakdown rho* = 1.121 all 3, 1.069 clean; 1.066 / 1.017 under +/-5% both-ion error), matching orthogonal C18RTshift (-0.220).",
+  "caption": "DG(18:3/18:3) pk2 (m/z 613.484) across NIST SRM 1950 plasma and tomato mixtures in MassIVE MSV000083353 (n = 3 replicates per level). Left: standard C18 peak area rises from 100% to 75% tomato (+0.325 log2FC all 3; +0.147 clean r2,r3 excluding low-injection r1) while independent C18RTshift falls monotonically (-0.220 log2FC, 3 of 3 downward). Right: symmetric all-3 vs. clean-r2,r3 comparison of five conventional C18 baselines against Lixiviant C18-only concentration bounds ([-0.762, -0.184] all 3; [-0.626, -0.049] clean; coupling breakdown rho* = 1.121 / 1.069, or 1.066 / 1.017 under +/-5% both-ion error) and orthogonal C18RTshift (-0.220).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "lcms-suppression-sign-reversals-hero.png": "65c7a63e3a84c4b0329414138b6348eb8a1499232f9554c7f0f2a71df6d22de7",
+    "lcms-suppression-sign-reversals-hero.svg": "0c7e8f701d152bb99600fb967938ec37a1b2481572a0d1699f13601964e2dfce"
+  },
+  "inputs": {
+    "msv000083353_nist_tomato_c18.tsv": "6fbc688eb1e9b6e193c538dfd5ebd619400c97de533a6071f3044169d334b33f",
+    "msv000083353_c18rtshift_check.tsv": "220a5e8a976c0f607e90e95e02ad1c4a7d8f49b95097b68ea8aa6dbde5226982",
+    "suppression_audit_summary.csv": "10de4470419983a36379fb952721a6ca301f83b4ea5eefdd410ae1da931e99f7",
+    "suppression_threshold_summary.csv": "14c25829a46f73eb4c37d4fe8358bd41f1cdc1adae8c8c1b2b89f04e3164ff49"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

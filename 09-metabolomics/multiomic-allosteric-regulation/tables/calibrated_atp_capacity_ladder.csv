@@ -1,10 +1,11 @@
-target_atp_nmol_gDW_s,target_atp_mmol_gDW_h,optimistic_possible,adaptive_robust,single_plan_committed
-7000,25.20,Met,Met,Met
-8400,30.24,Met,Met,Met
-8450,30.42,Met,Met,Excluded
-10000,36.00,Met,Met,Excluded
-11350,40.86,Met,Met,Excluded
-11400,41.04,Met,Excluded,Excluded
-13000,46.80,Met,Excluded,Excluded
-15250,54.90,Met,Excluded,Excluded
-15300,55.08,Excluded,Excluded,Excluded
+target_atp_nmol_gDW_s,target_atp_mmol_gDW_h,optimistic_possible,adaptive_robust,single_plan_committed,mfa95ci_optimistic_possible,mfa95ci_adaptive_robust,mfa95ci_single_plan_committed,physiological_regime
+10000,36.00,Met,Met,Met,Met,Met,Met,Below single-plan committed floor (42.85 mmol/gDW/h)
+11900,42.84,Met,Met,Met,Met,Met,Excluded,Just below single-plan committed ceiling (42.85 mmol/gDW/h)
+11950,43.02,Met,Met,Excluded,Met,Met,Excluded,Just above single-plan committed ceiling; no fixed split suffices
+12500,45.00,Met,Met,Excluded,Met,Met,Excluded,Inside measured FY4 D=0.28 net glycolytic+oxphos ATP demand band (44.21-47.09 mmol/gDW/h)
+14000,50.40,Met,Met,Excluded,Met,Met,Excluded,Above measured net glycolytic+oxphos ATP demand; adaptive feasible across C4/P4/N4
+16300,58.68,Met,Met,Excluded,Met,Excluded,Excluded,Just below adaptive ceiling (N4 at 58.83 mmol/gDW/h)
+16400,59.04,Met,Excluded,Excluded,Met,Excluded,Excluded,Just above adaptive ceiling; N4 inventory cannot sustain demand
+18800,67.68,Met,Excluded,Excluded,Met,Excluded,Excluded,Optimistic-only regime (C4 respiratory inventory required)
+20750,74.70,Met,Excluded,Excluded,Met,Excluded,Excluded,Just below optimistic ceiling (C4 at 74.84 mmol/gDW/h)
+20850,75.06,Excluded,Excluded,Excluded,Met,Excluded,Excluded,Above optimistic ceiling; excluded across all three conditions

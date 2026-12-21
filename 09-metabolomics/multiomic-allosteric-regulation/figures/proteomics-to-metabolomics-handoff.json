@@ -1,0 +1,22 @@
+{
+  "title": "Same-culture 3-assay conflicts and calibrated 3-ATP capacity staircase",
+  "alt": "Two-panel dark figure combining same-culture 3-assay consistency from Hackett et al. (2016) with calibrated ATP capacity decisions from Shen et al. (2024). Panel A decomposes 95% CI base-2 log flux jumps into proteomics upper bounds, maximum passive metabolite gain, and unexplained 3-way shortfall on Pdc1 (+3.68 log2, >= 12.81x), Cdc19 (+2.79 log2, >= 6.90x), unflagged Fks1/Gsc2 (+2.55 log2, >= 5.84x), Pfk1/2 (+2.33 log2, >= 5.01x), unflagged Idh1/2 (+1.84 log2, >= 3.58x), and passive-compatible Pro1 (0.00 shortfall): 15/24 irreversible reactions contradict jointly with a minimal 4-row inconsistent subsystem while all 15/15 pass every 2-assay pairwise check within empirical dataset ceilings. Panel B plots Shen et al. FY4 D = 0.28 h^-1 calibrated ATP capacity under exact 3.0 ATP per ATPS_m stoichiometry alongside 13C-MFA 95% CI turnover brackets: whole-cell Optimistic at C4 reaches 74.84 mmol ATP/gDW/h (CI 77.09), Adaptive at N4 drops 21.4% to 58.83 (CI 58.27), and Single-Plan Committed drops 42.7% to 42.85 (CI 42.31), strictly bracketing all three measured net glycolytic plus oxphos ATP demands (P4 44.21, C4 44.73, N4 47.09 mmol ATP/gDW/h) between Committed and Adaptive; the C4 singleton control shows 0% gap at 74.84, and the unpinned N4 CDC19 proteoform handoff (258.4 nmol/gDW) drops from 39.62 Optimistic to 8.75 Adaptive (-77.9%) to 0.00 Committed.",
+  "caption": "Same-culture 3-assay passive contradictions in Hackett et al. (2016) and calibrated ATP capacity thresholds in Shen et al. (2024). Panel A decomposes each reaction's strongest 95% CI flux jump into measured proteomics upper bound, maximum passive metabolite gain, and unexplained 3-way shortfall (matching the minimal 4-row inconsistent subsystem relaxation margin). Panel B shows Shen et al. FY4 D = 0.28 h^-1 ATP ceilings under exact 3.0 ATP per ATPS_m stoichiometry (solid bars for peak apparent turnover; vertical cream ticks for 13C-MFA 95% CI turnover bounds) against the three measured net glycolytic plus oxphos ATP demands (44.21 to 47.09 mmol ATP/gDW/h), paired on the same axis with the unpinned N4 CDC19 proteoform handoff.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "proteomics-to-metabolomics-handoff.png": "898b1d085dc13188189a4532a86623c8ba35f97c23e51a17fd30799eda7a8703",
+    "proteomics-to-metabolomics-handoff.svg": "ec103986d2fea8152d358f0ee499e00caa3ba8d40a95c8901c096ebc3a2f403c"
+  },
+  "inputs": {
+    "cross_modal_24irr_hackett_audit.csv": "b7dc8660ead18ad7fdc35e837d233b14b5644f474cff981c949933fb09c210bd",
+    "calibrated_atp_capacity_ladder.csv": "d57c6b32104c56c8f827b9f29b7ae82dc718e9fcf6d3739079e91af4c5c5cef3",
+    "showcase_reactions.json": "9b82d5f0ebbb15fc8b19c4b9ba4e91450419829859be2551576e83b7b3d27076"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

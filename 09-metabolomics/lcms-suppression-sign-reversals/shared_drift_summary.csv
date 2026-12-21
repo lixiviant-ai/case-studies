@@ -1,0 +1,4 @@
+audit_id,description,n_sequential_injections,n_pair_tests,minimum_joint_calls_k_star,n_individually_forced,individually_forced_tests
+2A_shared_drift_pos_cross,Cross-level dilution transitions (clean r2) plus DG(18:3/18:3) 0/100->25/75,15,14,3,3,pos_Bilirubin_100_to_75_r2;pos_Cholic_100_to_75_r2;pos_LysoPC180_75_to_50_r2
+2B_shared_drift_null_clean,Clean same-level replicate null pairs (r2 vs r3 across all 5 mixture levels),15,40,0,0,
+2C_shared_drift_null_r1dip,"Low-injection r1 dip (19419, 19427) vs clean r2 under shared amitriptyline IS drift",15,10,1,1,r1dip_DGpk2_0_r1_gt_r2

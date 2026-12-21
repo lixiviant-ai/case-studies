@@ -1,5 +1,17 @@
-probe,ordering,declared_low,declared_high,comparison_low,comparison_high,strict_separation_margin,worst_case_fold_ratio,units
-frozen_target_washout,declared_higher,0.047486,0.138431,0.006609,0.019627,0.027859,2.42,catalytic events per loaded ligase
-frozen_target_ternary_washout,declared_higher,0.122922,0.306571,0.017124,0.043515,0.079407,2.82,catalytic events per initial ternary complex
-baseline_pulse_onset,overlaps,0.000000,0.000000,0.000000,0.000000,0.000000,overlap,target concentration per squared input time unit
-calibrated_e3_competition,overlaps,0.039217,0.126667,0.032331,0.088164,0.000000,overlap,target concentration divided by baseline target concentration
+case,static_alias_status,probe,ordering,declared_low,declared_high,comparison_low,comparison_high,strict_separation_margin,worst_case_fold_ratio,units
+primary_8x_alias,exact_static_alias,frozen_target_washout,declared_higher,0.047486,0.138431,0.006609,0.019627,0.027859,2.41,catalytic events per loaded ligase
+primary_8x_alias,exact_static_alias,frozen_target_ternary_washout,declared_higher,0.122922,0.306571,0.017124,0.043515,0.079407,2.82,catalytic events per initial ternary complex
+primary_8x_alias,exact_static_alias,baseline_pulse_onset,overlaps,0.000000,0.000000,0.000000,0.000000,0.000000,overlap,target concentration per squared input time unit
+primary_8x_alias,exact_static_alias,calibrated_e3_competition,overlaps,0.039217,0.126667,0.032331,0.088164,0.000000,overlap,target concentration divided by baseline target concentration
+control_f0_no_retention,exact_static_alias,frozen_target_washout,declared_higher,0.045236,0.127675,0.006564,0.019396,0.025840,2.33,catalytic events per loaded ligase
+control_f0_no_retention,exact_static_alias,frozen_target_ternary_washout,declared_higher,0.118543,0.276552,0.017036,0.042864,0.075679,2.76,catalytic events per initial ternary complex
+control_f0_no_retention,exact_static_alias,baseline_pulse_onset,overlaps,0.000000,0.000000,0.000000,0.000000,0.000000,overlap,target concentration per squared input time unit
+control_f0_no_retention,exact_static_alias,calibrated_e3_competition,overlaps,0.039217,0.126667,0.032331,0.088164,0.000000,overlap,target concentration divided by baseline target concentration
+null_identical_regime,exact_static_alias,frozen_target_washout,overlaps,0.047486,0.138431,0.047486,0.138431,0.000000,overlap,catalytic events per loaded ligase
+null_identical_regime,exact_static_alias,frozen_target_ternary_washout,overlaps,0.122922,0.306571,0.122922,0.306571,0.000000,overlap,catalytic events per initial ternary complex
+null_identical_regime,exact_static_alias,baseline_pulse_onset,overlaps,0.000000,0.000000,0.000000,0.000000,0.000000,overlap,target concentration per squared input time unit
+null_identical_regime,exact_static_alias,calibrated_e3_competition,overlaps,0.039217,0.126667,0.039217,0.126667,0.000000,overlap,target concentration divided by baseline target concentration
+null_weak_alias_1p25x,exact_static_alias,frozen_target_washout,overlaps,0.047486,0.138431,0.038895,0.113825,0.000000,overlap,catalytic events per loaded ligase
+null_weak_alias_1p25x,exact_static_alias,frozen_target_ternary_washout,overlaps,0.122922,0.306571,0.100702,0.252134,0.000000,overlap,catalytic events per initial ternary complex
+null_weak_alias_1p25x,exact_static_alias,baseline_pulse_onset,overlaps,0.000000,0.000000,0.000000,0.000000,0.000000,overlap,target concentration per squared input time unit
+null_weak_alias_1p25x,exact_static_alias,calibrated_e3_competition,overlaps,0.039217,0.126667,0.037014,0.113163,0.000000,overlap,target concentration divided by baseline target concentration

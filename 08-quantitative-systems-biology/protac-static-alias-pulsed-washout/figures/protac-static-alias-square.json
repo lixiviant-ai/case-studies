@@ -1,0 +1,22 @@
+{
+  "title": "Efflux depots confound washout; static BET SAR separates 8 of 28 pairs",
+  "alt": "Three-panel dark chart of PROTAC washout confounders, BET ternary SAR dominance, and control calibration. Panel A compares intracellular drug-depot events across three efflux regimes against the intrinsic MZ1-BRD4BD2 ternary ratchet (0.1229 to 0.3066): fast clearance (0.0013 to 0.0135) stays ratchet-dominated (gap 0.1094), intermediate efflux (0.0313 to 0.3779) overlaps, and slow lipophilic depot (0.3134 to 3.2393) exceeds 0.3066 (depot-confounded). Panel B shows Gadd 2017 BET ITC ternary peak intervals across eight complexes (8/28 strict pairs, 6/15 wild-type), where Brd4BD2_WT (0.658 to 1.616 nM) overlaps Brd3BD2_WT (0.329 to 1.821 nM) despite a 21.7x Roy 2019 SPR half-life gap (130 s vs. 6 s). Panel C shows per-loaded-E3 washout intervals across four controls: primary 8x alias (at least 2.41x) and f=0 zero-retention (at least 2.33x) separate cleanly, while 1.25x weak-alias and identical-regime nulls overlap with 0/4 false separations each.",
+  "caption": "Top (A): Intracellular drug-depot catalytic-event bounds across three efflux regimes compared against the intrinsic MZ1-BRD4BD2 ternary ratchet [0.1229, 0.3066] (cream vertical band) on a log10 scale; fast clearance stays ratchet-dominated (gap 0.1094), intermediate efflux overlaps, and slow lipophilic depot ([0.3134, 3.2393]) exceeds 0.3066 (depot-confounded). Middle (B): Equilibrium ternary peak-height bounds for eight Gadd et al. (2017) Table 1 BET complexes (six wild-type, two interface mutants; 8/28 strict pairs, 6/15 wild-type) aligned with Roy et al. (2019) SPR dissociation half-lives (n.m. = not measured); Brd4BD2_WT and Brd3BD2_WT overlap statically despite a 21.7x SPR half-life gap (130 s vs. 6 s). Bottom (C): Per-loaded-E3 washout interval calibration across primary 8x alias, f = 0 zero-retention control, 1.25x weak alias, and identical regime (Model A upper teal lane, comparison lower coral lane; 0/4 false separations on both nulls).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "protac-static-alias-square.png": "23d59cadd2b465b5046fbbb43784a80e8a126c55a9360689f3b5625c1ffe7b95",
+    "protac-static-alias-square.svg": "2a9881384a9cdc0ee8f8734e037757bfd8a001722a58feb81d5699589d47ad64"
+  },
+  "inputs": {
+    "efflux_confounder_audit.csv": "629c78a9fc4f545b44b88b15913e9ff23b8fe6b576576ab37585ba5b28a0012b",
+    "sar_gadd2017_dominance.csv": "355df8f2841bf339a04d01547f6d17151b90a569d101ee1b2ac6d4412beda862",
+    "probe_discrimination.csv": "ead848799e4bf12eb134dded810e83201ca6017b1fc539fdc1453d02e8ee4047"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

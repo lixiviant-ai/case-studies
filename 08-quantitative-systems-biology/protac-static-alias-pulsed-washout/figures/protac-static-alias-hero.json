@@ -1,0 +1,23 @@
+{
+  "title": "Identical static hook curves separate by >= 2.41x after washout",
+  "alt": "Two-panel dark chart of MZ1-BRD4BD2-VHL (alpha 16-19.2, VHL 9-11 nM) versus its 8x static alias (alpha 2.0-2.4, VHL 72-88 nM). Panel A shows superposed steady-state BRD4 hook curves from 0.01 nM to 100 uM (max difference below 10^-12, Dmax 94.8%, d* 31.5 nM, static Jacobian rank 1/5). Panel B shows strictly disjoint post-washout catalytic trajectories per loaded E3 ligase across 512 exact corners and 2,000 Monte Carlo draws (70.8% width), bounded by 0.0475 to 0.1384 versus 0.0066 to 0.0196 (gap 0.0279, at least 2.41x worst-case, 2.419x exact, 7.11x midpoint).",
+  "caption": "Left (A): Paired parameter draws from the cooperative MZ1-BRD4BD2-VHL box (alpha in [16, 19.2], E_total in [9, 11] nM) and its 8x static alias (alpha in [2.0, 2.4], E_total in [72, 88] nM) produce identical steady-state BRD4 hook curves across 0.01 nM to 100 uM (max |Delta| < 10^-12, Dmax 94.8%, d* 31.5 nM, static Jacobian rank 1/5; shaded grey band marks the shared parameter-box envelope). Right (B): Post-washout cumulative catalytic events per drug-loaded E3 ligase (N_CE) over 0 to 15 min across all 512 exact kinetic corners (shaded bands and midpoint lines), compared beside the 2,000-draw Monte Carlo span (70.8% of 512-corner width) and deterministic interval bounds ([0.0475, 0.1384] vs. [0.0066, 0.0196], strict gap 0.0279, worst-case ratio >= 2.41x, exact 2.419x, midpoint 7.11x). Mechanistic assay design only.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "protac-static-alias-hero.png": "737b6bf3af08397cea31f8bda4d2c96fc2e7732502d846d0d72eff710d78ab47",
+    "protac-static-alias-hero.svg": "8de22ef1e3af739bc7f2d5f30e9f78ff928f3bc7195636d107e285a567b392b1"
+  },
+  "inputs": {
+    "static_hook_curve.csv": "69a7c3fd96090f5cb2acb1bd66c41ee30a186017819c93ade2b7b20a33d5bfca",
+    "washout_trajectories.csv": "d98e1878f8fc6e80437d56f221a5acbf278166206164465e351091e5b2968839",
+    "probe_discrimination.csv": "ead848799e4bf12eb134dded810e83201ca6017b1fc539fdc1453d02e8ee4047",
+    "baseline_summary.json": "e2582a8ed2e2679d7ad9ea8bcf8217eba6984b2151a68708063d9490e4e9a28d"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

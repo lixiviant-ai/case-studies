@@ -1,0 +1,126 @@
+{
+  "AGENTS.md": {
+    "bytes": 7696,
+    "sha256": "90093fa43998ac3e9c05d0d9924830610ab8598c94c8d0a1ef5ebdf4b2f577a6"
+  },
+  "citations_verified.json": {
+    "bytes": 17597,
+    "sha256": "58090522a21579286994f49570fc3c6e1531b95f91d5836255c3328ba1bd03fd"
+  },
+  "DATA_PROVENANCE.md": {
+    "bytes": 6885,
+    "sha256": "3988dd897c451be6341e40bfde605d57fdf3e1b749b4c81fea1343d4412704c8"
+  },
+  "figures/lcms-suppression-sign-reversals-hero.json": {
+    "bytes": 2728,
+    "sha256": "860095c0fa2cc457e30b3ce867339c23ebf13075865aa72dca68cc0409a150e8"
+  },
+  "figures/lcms-suppression-sign-reversals-hero.png": {
+    "bytes": 193804,
+    "sha256": "65c7a63e3a84c4b0329414138b6348eb8a1499232f9554c7f0f2a71df6d22de7"
+  },
+  "figures/lcms-suppression-sign-reversals-hero.svg": {
+    "bytes": 177092,
+    "sha256": "0c7e8f701d152bb99600fb967938ec37a1b2481572a0d1699f13601964e2dfce"
+  },
+  "figures/lcms-suppression-sign-reversals-thermodynamics.json": {
+    "bytes": 3246,
+    "sha256": "040713b64e84555b023f22e40649d13e3facb5b250ad53bb634a347734b8dd90"
+  },
+  "figures/lcms-suppression-sign-reversals-thermodynamics.png": {
+    "bytes": 265939,
+    "sha256": "de966db5e35f5c903839f7657e3d1bdcebfd8b27ab1e86160ec390b395a0f0be"
+  },
+  "figures/lcms-suppression-sign-reversals-thermodynamics.svg": {
+    "bytes": 233374,
+    "sha256": "f89b7f5600e71e337180787042bfa6ff0be55b3a64502c43095364d6bc33e1c6"
+  },
+  "figures/lixfig.py": {
+    "bytes": 20047,
+    "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+  },
+  "figures/README.md": {
+    "bytes": 2557,
+    "sha256": "8dda8484442e72ff569621e0f416c4fd116179fac8caf157af4de4c9abd920bc"
+  },
+  "figures/render_figures.py": {
+    "bytes": 29241,
+    "sha256": "47dcfe6f5881d3f5165cb1c20f99c4805790070f9ce9e50621a251124182960f"
+  },
+  "inputs/central_carbon_model.json": {
+    "bytes": 3788,
+    "sha256": "6cce40f58355573a806efab9d90e08ba165e62f25ba50d6968d8e79243a8a143"
+  },
+  "inputs/central_carbon_params.json": {
+    "bytes": 11978,
+    "sha256": "0826d36a8f03c00cd11afb692a3d344183e4048dd4eb28765e3eb1ecf292d977"
+  },
+  "inputs/lcms_suppression_panel.json": {
+    "bytes": 220,
+    "sha256": "a4775b9bcb11380c546c09687e7664efe568ec66d0accb9eceeaaddb2239d00e"
+  },
+  "inputs/lcms_suppression_params.json": {
+    "bytes": 15023,
+    "sha256": "8e475a9166b8b11d88047b6ab8157db7850d48333132c35b308d19ff0470778a"
+  },
+  "inputs/lcms_suppression_params_clean_r2r3.json": {
+    "bytes": 15057,
+    "sha256": "5c01385b322e7b274818c06be248055186b6449c057f57503635da0e0adf55c6"
+  },
+  "inputs/msv000083353_c18_15inj_peaks.csv": {
+    "bytes": 3325,
+    "sha256": "9574821015e6c814635c60434e6a9ae8a32effc12464b6e72dcc9e6ebf0802ac"
+  },
+  "inputs/msv000083353_c18rtshift_check.tsv": {
+    "bytes": 17124,
+    "sha256": "220a5e8a976c0f607e90e95e02ad1c4a7d8f49b95097b68ea8aa6dbde5226982"
+  },
+  "inputs/msv000083353_nist_tomato_c18.tsv": {
+    "bytes": 15434,
+    "sha256": "6fbc688eb1e9b6e193c538dfd5ebd619400c97de533a6071f3044169d334b33f"
+  },
+  "produce_mdf_summary.csv": {
+    "bytes": 460,
+    "sha256": "a614345f5de1f2ae542796bd42573d33ae0587470fc6923cca9ff4ba1de9b64b"
+  },
+  "README.md": {
+    "bytes": 6431,
+    "sha256": "397dd1147920c5be87c5d7288906c5220af478db1ef4349e3c7eb7afb8c1fb76"
+  },
+  "replicate_level_audit_summary.csv": {
+    "bytes": 24706,
+    "sha256": "f74092d4b71a6c8433f8125c374ff3685176ae995ed83ffb20bd20261cfadd8b"
+  },
+  "run_msv000083353_baseline.py": {
+    "bytes": 4830,
+    "sha256": "f8fc3aef6dbf56fd629f6c2d6c8a406ad76cd72d04dd1dd1f82584586f947e6c"
+  },
+  "shared_drift_summary.csv": {
+    "bytes": 587,
+    "sha256": "a345e24e02e5145db323bff632723a42b76ce713f79efc681d5e4468ab65c544"
+  },
+  "SKILL.md": {
+    "bytes": 6518,
+    "sha256": "309a1423279a3260b22f7355e22c7253b6383a80c8c1377d86a2a3181987666e"
+  },
+  "suppression_audit_summary.csv": {
+    "bytes": 6668,
+    "sha256": "10de4470419983a36379fb952721a6ca301f83b4ea5eefdd410ae1da931e99f7"
+  },
+  "suppression_threshold_summary.csv": {
+    "bytes": 1497,
+    "sha256": "14c25829a46f73eb4c37d4fe8358bd41f1cdc1adae8c8c1b2b89f04e3164ff49"
+  },
+  "thermodynamic_dg0_sensitivity.csv": {
+    "bytes": 448,
+    "sha256": "06f3946e57d051f55534dd0680dd8b0b0603328d70ab042961fc1aba6c37d392"
+  },
+  "thermodynamic_mdf_summary.csv": {
+    "bytes": 1066,
+    "sha256": "2fcdbe82e2bee3999cf953b6d1c5e092cb0c15ea7a13c4552e7e8ef9e2339098"
+  },
+  "verify_esi_reversal.py": {
+    "bytes": 14119,
+    "sha256": "11f482b472ee8307777ce6417a704ed82702d9e2f99fb976a492810cdf60b156"
+  }
+}

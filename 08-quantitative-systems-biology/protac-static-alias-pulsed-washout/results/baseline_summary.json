@@ -27,5 +27,122 @@
     0.0
   ],
   "fisher_effective_rank_tol_1e8": 1,
-  "reciprocal_ridge_sensitivity_norm": 2.4848360797099033e-10
+  "reciprocal_ridge_sensitivity_norm": 2.4848360797099033e-10,
+  "profile_likelihood_alpha_1_to_35_max_delta_chi2_noiseless": 0.0,
+  "profile_likelihood_alpha_1_to_35_max_delta_chi2_noisy": 9.947598300641403e-14,
+  "washout_midpoint_exact": {
+    "model_a_nce": 0.08110563197508437,
+    "model_b_nce": 0.011399960784134905,
+    "model_a_nt": 0.18816506618219572,
+    "model_b_nt": 0.02644790901919298,
+    "midpoint_fold_ratio": 7.11455359460161
+  },
+  "ode_solver_agreement": {
+    "rk45_vs_radau_max_diff": 1.041527974976475e-14,
+    "ode_t60_vs_exact_inf_max_diff": 1.871836019518014e-13
+  },
+  "monte_carlo_2000_vs_512_corners": {
+    "mc_2000_model_a_nce": [
+      0.05867665580863136,
+      0.11014725516603574
+    ],
+    "exact_512_corners_model_a_nce": [
+      0.052077133674562556,
+      0.12482092452589325
+    ],
+    "mc_width_coverage_model_a_nce_pct": 70.75600371528182,
+    "mc_2000_model_b_nce": [
+      0.008133497547673195,
+      0.016386688298807274
+    ],
+    "exact_512_corners_model_b_nce": [
+      0.0071555180288387825,
+      0.017972901765837598
+    ],
+    "mc_2000_model_a_nt": [
+      0.1484927397414533,
+      0.23727974363306087
+    ],
+    "exact_512_corners_model_a_nt": [
+      0.13645872296801184,
+      0.2563818446501782
+    ],
+    "mc_width_coverage_model_a_nt_pct": 74.03660165461736,
+    "mc_2000_model_b_nt": [
+      0.020059137857586052,
+      0.034632978852007106
+    ],
+    "exact_512_corners_model_b_nt": [
+      0.01865325399861379,
+      0.03726030683390676
+    ]
+  },
+  "full_mass_action_steady_state_check": [
+    {
+      "dose_nM": 0.1,
+      "rapid_equilibrium_remaining": 0.6338771782747711,
+      "full_mass_action_model_a_remaining": 0.675234154551818,
+      "full_mass_action_model_b_remaining": 0.6431721702555495,
+      "abs_diff_a_vs_b": 0.0320619842962685,
+      "ternary_ss_model_a_nM": 0.0194859507324678,
+      "ternary_ss_model_b_nM": 0.021409669787138316,
+      "loaded_ligase_ss_model_a_nM": 0.015610039758528206,
+      "loaded_ligase_ss_model_b_nM": 0.12095176092343667
+    },
+    {
+      "dose_nM": 1.0,
+      "rapid_equilibrium_remaining": 0.17541229385307344,
+      "full_mass_action_model_a_remaining": 0.20175616068065294,
+      "full_mass_action_model_b_remaining": 0.18034528332570543,
+      "abs_diff_a_vs_b": 0.02141087735494751,
+      "ternary_ss_model_a_nM": 0.04789463035916083,
+      "ternary_ss_model_b_nM": 0.04917928300045772,
+      "loaded_ligase_ss_model_a_nM": 0.1499805218803979,
+      "loaded_ligase_ss_model_b_nM": 1.1931982692128416
+    },
+    {
+      "dose_nM": 10.0,
+      "rapid_equilibrium_remaining": 0.05872285805968552,
+      "full_mass_action_model_a_remaining": 0.06433835637837426,
+      "full_mass_action_model_b_remaining": 0.059531832774983084,
+      "abs_diff_a_vs_b": 0.004806523603391177,
+      "ternary_ss_model_a_nM": 0.05613969861729755,
+      "ternary_ss_model_b_nM": 0.056428090033501015,
+      "loaded_ligase_ss_model_a_nM": 1.3100316458923256,
+      "loaded_ligase_ss_model_b_nM": 10.5188875685574
+    },
+    {
+      "dose_nM": 30.0,
+      "rapid_equilibrium_remaining": 0.05172413793103448,
+      "full_mass_action_model_a_remaining": 0.05565966278462818,
+      "full_mass_action_model_b_remaining": 0.052160378041161096,
+      "abs_diff_a_vs_b": 0.003499284743467085,
+      "ternary_ss_model_a_nM": 0.05666042023292231,
+      "ternary_ss_model_b_nM": 0.05687037731753032,
+      "loaded_ligase_ss_model_a_nM": 3.1086892596526625,
+      "loaded_ligase_ss_model_b_nM": 24.982375484764194
+    },
+    {
+      "dose_nM": 300.0,
+      "rapid_equilibrium_remaining": 0.08717954037415265,
+      "full_mass_action_model_a_remaining": 0.09679297041755441,
+      "full_mass_action_model_b_remaining": 0.08811684369986905,
+      "abs_diff_a_vs_b": 0.008676126717685362,
+      "ternary_ss_model_a_nM": 0.05419242177494674,
+      "ternary_ss_model_b_nM": 0.05471298937800786,
+      "loaded_ligase_ss_model_a_nM": 8.152724727499772,
+      "loaded_ligase_ss_model_b_nM": 65.5291754775279
+    },
+    {
+      "dose_nM": 5000.0,
+      "rapid_equilibrium_remaining": 0.47260535412243115,
+      "full_mass_action_model_a_remaining": 0.5129262505829272,
+      "full_mass_action_model_b_remaining": 0.47770451516360724,
+      "abs_diff_a_vs_b": 0.035221735419319944,
+      "ternary_ss_model_a_nM": 0.029224424965052717,
+      "ternary_ss_model_b_nM": 0.031337729090187186,
+      "loaded_ligase_ss_model_a_nM": 9.840893611947932,
+      "loaded_ligase_ss_model_b_nM": 78.92684536392218
+    }
+  ]
 }

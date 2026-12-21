@@ -1,0 +1,155 @@
+comparison_id,category,species,before_injection,after_injection,raw_signal_direction,lixiviant_log2fc_lo,lixiviant_log2fc_hi,lixiviant_verdict,sign_reversal_forced
+pos_DG_pk2_0to25_r1_r1,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r1,NIST25_To75_r1,upward,-1.242,-0.664,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r1_r2,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r1,NIST25_To75_r2,upward,-1.291,-0.714,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r1_r3,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r1,NIST25_To75_r3,upward,-1.314,-0.736,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r2_r1,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r2,NIST25_To75_r1,upward,-0.554,0.024,Unresolved outer interval,false
+pos_DG_pk2_0to25_r2_r2,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r2,NIST25_To75_r2,upward,-0.603,-0.026,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r2_r3,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r2,NIST25_To75_r3,upward,-0.626,-0.048,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r3_r1,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r3,NIST25_To75_r1,upward,-0.619,-0.041,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r3_r2,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r3,NIST25_To75_r2,upward,-0.668,-0.091,Forced sign reversal (downward concentration),true
+pos_DG_pk2_0to25_r3_r3,positive_dg_reversal,DG_18_3_18_3_pk2,NIST0_To100_r3,NIST25_To75_r3,upward,-0.691,-0.114,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r1_r1,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r1,NIST25_To75_r1,upward,-1.088,-0.511,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r1_r2,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r1,NIST25_To75_r2,upward,-1.128,-0.55,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r1_r3,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r1,NIST25_To75_r3,upward,-1.101,-0.524,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r2_r1,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r2,NIST25_To75_r1,upward,-0.624,-0.047,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r2_r2,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r2,NIST25_To75_r2,upward,-0.664,-0.086,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r2_r3,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r2,NIST25_To75_r3,upward,-0.638,-0.06,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r3_r1,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r3,NIST25_To75_r1,upward,-0.717,-0.14,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r3_r2,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r3,NIST25_To75_r2,upward,-0.757,-0.179,Forced sign reversal (downward concentration),true
+pos_DG_pk1_0to25_r3_r3,positive_dg_reversal,DG_18_3_18_3_pk1,NIST0_To100_r3,NIST25_To75_r3,upward,-0.731,-0.153,Forced sign reversal (downward concentration),true
+mono_Rutin_0_100_to_25_75_r2,positive_monotonic,Rutin,NIST0_To100_r2,NIST25_To75_r2,downward,-0.718,-0.14,Confirmed downward concentration,false
+mono_Rutin_25_75_to_50_50_r2,positive_monotonic,Rutin,NIST25_To75_r2,NIST50_To50_r2,downward,-0.761,-0.184,Confirmed downward concentration,false
+mono_Isoquercitrin_0_100_to_25_75_r2,positive_monotonic,Isoquercitrin,NIST0_To100_r2,NIST25_To75_r2,upward,-0.548,0.03,Unresolved outer interval,false
+mono_Isoquercitrin_25_75_to_50_50_r2,positive_monotonic,Isoquercitrin,NIST25_To75_r2,NIST50_To50_r2,downward,-0.769,-0.191,Confirmed downward concentration,false
+mono_Feruloyltyramine_0_100_to_25_75_r2,positive_single_rep_reversal,Feruloyltyramine,NIST0_To100_r2,NIST25_To75_r2,upward,-0.597,-0.02,Forced sign reversal (downward concentration),true
+mono_Feruloyltyramine_25_75_to_50_50_r2,positive_monotonic,Feruloyltyramine,NIST25_To75_r2,NIST50_To50_r2,downward,-0.972,-0.395,Confirmed downward concentration,false
+mono_Tomatidine_0_100_to_25_75_r2,positive_monotonic,Tomatidine,NIST0_To100_r2,NIST25_To75_r2,upward,-0.566,0.012,Unresolved outer interval,false
+mono_Tomatidine_25_75_to_50_50_r2,positive_monotonic,Tomatidine,NIST25_To75_r2,NIST50_To50_r2,downward,-0.789,-0.212,Confirmed downward concentration,false
+mono_DG_18_3_18_3_pk2_25_75_to_50_50_r2,positive_monotonic,DG_18_3_18_3_pk2,NIST25_To75_r2,NIST50_To50_r2,downward,-0.75,-0.173,Confirmed downward concentration,false
+mono_DG_18_3_18_3_pk1_25_75_to_50_50_r2,positive_monotonic,DG_18_3_18_3_pk1,NIST25_To75_r2,NIST50_To50_r2,downward,-0.802,-0.225,Confirmed downward concentration,false
+mono_Bilirubin_100_0_to_75_25_r2,positive_monotonic,Bilirubin,NIST100_To0_r2,NIST75_To25_r2,downward,-1.491,-0.914,Confirmed downward concentration,false
+mono_Cholic_acid_100_0_to_75_25_r2,positive_monotonic,Cholic_acid,NIST100_To0_r2,NIST75_To25_r2,downward,-1.953,-1.375,Confirmed downward concentration,false
+mono_LysoPC_18_2_100_0_to_75_25_r2,positive_monotonic,LysoPC_18_2,NIST100_To0_r2,NIST75_To25_r2,downward,-0.777,-0.199,Confirmed downward concentration,false
+mono_LysoPC_18_0_100_0_to_75_25_r2,positive_monotonic,LysoPC_18_0,NIST100_To0_r2,NIST75_To25_r2,downward,-0.907,-0.329,Confirmed downward concentration,false
+mono_LysoPC_18_0_75_25_to_50_50_r2,positive_monotonic,LysoPC_18_0,NIST75_To25_r2,NIST50_To50_r2,downward,-1.079,-0.501,Confirmed downward concentration,false
+mono_LysoPC_18_0_50_50_to_25_75_r2,positive_monotonic,LysoPC_18_0,NIST50_To50_r2,NIST25_To75_r2,downward,-1.554,-0.976,Confirmed downward concentration,false
+null_clean_Bilirubin_100_0_r2_vs_r3,null_same_level_clean,Bilirubin,NIST100_To0_r2,NIST100_To0_r3,downward,-0.485,0.092,Unresolved outer interval,false
+null_clean_Cholic_acid_100_0_r2_vs_r3,null_same_level_clean,Cholic_acid,NIST100_To0_r2,NIST100_To0_r3,downward,-0.263,0.315,Unresolved outer interval,false
+null_clean_LysoPC_18_2_100_0_r2_vs_r3,null_same_level_clean,LysoPC_18_2,NIST100_To0_r2,NIST100_To0_r3,downward,-0.311,0.266,Unresolved outer interval,false
+null_clean_LysoPC_18_0_100_0_r2_vs_r3,null_same_level_clean,LysoPC_18_0,NIST100_To0_r2,NIST100_To0_r3,downward,-0.351,0.227,Unresolved outer interval,false
+null_clean_Rutin_75_25_r1_vs_r2,null_same_level_clean,Rutin,NIST75_To25_r1,NIST75_To25_r2,upward,-0.383,0.195,Unresolved outer interval,false
+null_clean_Isoquercitrin_75_25_r1_vs_r2,null_same_level_clean,Isoquercitrin,NIST75_To25_r1,NIST75_To25_r2,upward,-0.363,0.215,Unresolved outer interval,false
+null_clean_Feruloyltyramine_75_25_r1_vs_r2,null_same_level_clean,Feruloyltyramine,NIST75_To25_r1,NIST75_To25_r2,upward,-0.032,0.545,Unresolved outer interval,false
+null_clean_Tomatidine_75_25_r1_vs_r2,null_same_level_clean,Tomatidine,NIST75_To25_r1,NIST75_To25_r2,upward,-0.351,0.226,Unresolved outer interval,false
+null_clean_Bilirubin_75_25_r1_vs_r2,null_same_level_clean,Bilirubin,NIST75_To25_r1,NIST75_To25_r2,upward,-0.065,0.512,Unresolved outer interval,false
+null_clean_Cholic_acid_75_25_r1_vs_r2,null_same_level_clean,Cholic_acid,NIST75_To25_r1,NIST75_To25_r2,upward,-0.409,0.169,Unresolved outer interval,false
+null_clean_LysoPC_18_2_75_25_r1_vs_r2,null_same_level_clean,LysoPC_18_2,NIST75_To25_r1,NIST75_To25_r2,upward,-0.174,0.403,Unresolved outer interval,false
+null_clean_LysoPC_18_0_75_25_r1_vs_r2,null_same_level_clean,LysoPC_18_0,NIST75_To25_r1,NIST75_To25_r2,upward,-0.122,0.456,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_75_25_r1_vs_r2,null_same_level_clean,DG_18_3_18_3_pk1,NIST75_To25_r1,NIST75_To25_r2,upward,-0.304,0.274,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_75_25_r1_vs_r2,null_same_level_clean,DG_18_3_18_3_pk2,NIST75_To25_r1,NIST75_To25_r2,upward,-0.412,0.165,Unresolved outer interval,false
+null_clean_Rutin_75_25_r1_vs_r3,null_same_level_clean,Rutin,NIST75_To25_r1,NIST75_To25_r3,upward,-0.357,0.221,Unresolved outer interval,false
+null_clean_Isoquercitrin_75_25_r1_vs_r3,null_same_level_clean,Isoquercitrin,NIST75_To25_r1,NIST75_To25_r3,upward,-0.314,0.263,Unresolved outer interval,false
+null_clean_Feruloyltyramine_75_25_r1_vs_r3,null_same_level_clean,Feruloyltyramine,NIST75_To25_r1,NIST75_To25_r3,upward,-0.393,0.184,Unresolved outer interval,false
+null_clean_Tomatidine_75_25_r1_vs_r3,null_same_level_clean,Tomatidine,NIST75_To25_r1,NIST75_To25_r3,downward,-0.489,0.089,Unresolved outer interval,false
+null_clean_Bilirubin_75_25_r1_vs_r3,null_same_level_clean,Bilirubin,NIST75_To25_r1,NIST75_To25_r3,upward,-0.129,0.448,Unresolved outer interval,false
+null_clean_Cholic_acid_75_25_r1_vs_r3,null_same_level_clean,Cholic_acid,NIST75_To25_r1,NIST75_To25_r3,upward,-0.163,0.415,Unresolved outer interval,false
+null_clean_LysoPC_18_2_75_25_r1_vs_r3,null_same_level_clean,LysoPC_18_2,NIST75_To25_r1,NIST75_To25_r3,upward,-0.197,0.381,Unresolved outer interval,false
+null_clean_LysoPC_18_0_75_25_r1_vs_r3,null_same_level_clean,LysoPC_18_0,NIST75_To25_r1,NIST75_To25_r3,upward,-0.165,0.412,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_75_25_r1_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST75_To25_r1,NIST75_To25_r3,upward,-0.343,0.235,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_75_25_r1_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST75_To25_r1,NIST75_To25_r3,downward,-0.394,0.183,Unresolved outer interval,false
+null_clean_Rutin_75_25_r2_vs_r3,null_same_level_clean,Rutin,NIST75_To25_r2,NIST75_To25_r3,downward,-0.263,0.315,Unresolved outer interval,false
+null_clean_Isoquercitrin_75_25_r2_vs_r3,null_same_level_clean,Isoquercitrin,NIST75_To25_r2,NIST75_To25_r3,downward,-0.24,0.337,Unresolved outer interval,false
+null_clean_Feruloyltyramine_75_25_r2_vs_r3,null_same_level_clean,Feruloyltyramine,NIST75_To25_r2,NIST75_To25_r3,downward,-0.65,-0.072,Confirmed downward concentration,false
+null_clean_Tomatidine_75_25_r2_vs_r3,null_same_level_clean,Tomatidine,NIST75_To25_r2,NIST75_To25_r3,downward,-0.426,0.152,Unresolved outer interval,false
+null_clean_Bilirubin_75_25_r2_vs_r3,null_same_level_clean,Bilirubin,NIST75_To25_r2,NIST75_To25_r3,downward,-0.353,0.224,Unresolved outer interval,false
+null_clean_Cholic_acid_75_25_r2_vs_r3,null_same_level_clean,Cholic_acid,NIST75_To25_r2,NIST75_To25_r3,upward,-0.043,0.535,Unresolved outer interval,false
+null_clean_LysoPC_18_2_75_25_r2_vs_r3,null_same_level_clean,LysoPC_18_2,NIST75_To25_r2,NIST75_To25_r3,downward,-0.311,0.266,Unresolved outer interval,false
+null_clean_LysoPC_18_0_75_25_r2_vs_r3,null_same_level_clean,LysoPC_18_0,NIST75_To25_r2,NIST75_To25_r3,downward,-0.333,0.245,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_75_25_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST75_To25_r2,NIST75_To25_r3,downward,-0.328,0.25,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_75_25_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST75_To25_r2,NIST75_To25_r3,downward,-0.271,0.307,Unresolved outer interval,false
+null_clean_Rutin_50_50_r1_vs_r2,null_same_level_clean,Rutin,NIST50_To50_r1,NIST50_To50_r2,upward,-0.334,0.243,Unresolved outer interval,false
+null_clean_Isoquercitrin_50_50_r1_vs_r2,null_same_level_clean,Isoquercitrin,NIST50_To50_r1,NIST50_To50_r2,upward,-0.353,0.224,Unresolved outer interval,false
+null_clean_Feruloyltyramine_50_50_r1_vs_r2,null_same_level_clean,Feruloyltyramine,NIST50_To50_r1,NIST50_To50_r2,upward,-0.162,0.415,Unresolved outer interval,false
+null_clean_Tomatidine_50_50_r1_vs_r2,null_same_level_clean,Tomatidine,NIST50_To50_r1,NIST50_To50_r2,upward,-0.37,0.208,Unresolved outer interval,false
+null_clean_Bilirubin_50_50_r1_vs_r2,null_same_level_clean,Bilirubin,NIST50_To50_r1,NIST50_To50_r2,upward,-0.138,0.44,Unresolved outer interval,false
+null_clean_Cholic_acid_50_50_r1_vs_r2,null_same_level_clean,Cholic_acid,NIST50_To50_r1,NIST50_To50_r2,upward,-0.221,0.357,Unresolved outer interval,false
+null_clean_LysoPC_18_2_50_50_r1_vs_r2,null_same_level_clean,LysoPC_18_2,NIST50_To50_r1,NIST50_To50_r2,upward,-0.151,0.427,Unresolved outer interval,false
+null_clean_LysoPC_18_0_50_50_r1_vs_r2,null_same_level_clean,LysoPC_18_0,NIST50_To50_r1,NIST50_To50_r2,upward,-0.04,0.538,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_50_50_r1_vs_r2,null_same_level_clean,DG_18_3_18_3_pk1,NIST50_To50_r1,NIST50_To50_r2,upward,-0.543,0.035,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_50_50_r1_vs_r2,null_same_level_clean,DG_18_3_18_3_pk2,NIST50_To50_r1,NIST50_To50_r2,upward,-0.549,0.029,Unresolved outer interval,false
+null_clean_Rutin_50_50_r1_vs_r3,null_same_level_clean,Rutin,NIST50_To50_r1,NIST50_To50_r3,upward,-0.236,0.341,Unresolved outer interval,false
+null_clean_Isoquercitrin_50_50_r1_vs_r3,null_same_level_clean,Isoquercitrin,NIST50_To50_r1,NIST50_To50_r3,upward,-0.432,0.146,Unresolved outer interval,false
+null_clean_Feruloyltyramine_50_50_r1_vs_r3,null_same_level_clean,Feruloyltyramine,NIST50_To50_r1,NIST50_To50_r3,upward,-0.308,0.269,Unresolved outer interval,false
+null_clean_Tomatidine_50_50_r1_vs_r3,null_same_level_clean,Tomatidine,NIST50_To50_r1,NIST50_To50_r3,upward,-0.485,0.093,Unresolved outer interval,false
+null_clean_Bilirubin_50_50_r1_vs_r3,null_same_level_clean,Bilirubin,NIST50_To50_r1,NIST50_To50_r3,upward,-0.236,0.342,Unresolved outer interval,false
+null_clean_Cholic_acid_50_50_r1_vs_r3,null_same_level_clean,Cholic_acid,NIST50_To50_r1,NIST50_To50_r3,upward,-0.286,0.292,Unresolved outer interval,false
+null_clean_LysoPC_18_2_50_50_r1_vs_r3,null_same_level_clean,LysoPC_18_2,NIST50_To50_r1,NIST50_To50_r3,upward,-0.206,0.371,Unresolved outer interval,false
+null_clean_LysoPC_18_0_50_50_r1_vs_r3,null_same_level_clean,LysoPC_18_0,NIST50_To50_r1,NIST50_To50_r3,upward,-0.148,0.43,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_50_50_r1_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST50_To50_r1,NIST50_To50_r3,downward,-0.459,0.119,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_50_50_r1_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST50_To50_r1,NIST50_To50_r3,downward,-0.545,0.032,Unresolved outer interval,false
+null_clean_Rutin_50_50_r2_vs_r3,null_same_level_clean,Rutin,NIST50_To50_r2,NIST50_To50_r3,downward,-0.191,0.387,Unresolved outer interval,false
+null_clean_Isoquercitrin_50_50_r2_vs_r3,null_same_level_clean,Isoquercitrin,NIST50_To50_r2,NIST50_To50_r3,downward,-0.367,0.21,Unresolved outer interval,false
+null_clean_Feruloyltyramine_50_50_r2_vs_r3,null_same_level_clean,Feruloyltyramine,NIST50_To50_r2,NIST50_To50_r3,downward,-0.435,0.143,Unresolved outer interval,false
+null_clean_Tomatidine_50_50_r2_vs_r3,null_same_level_clean,Tomatidine,NIST50_To50_r2,NIST50_To50_r3,downward,-0.404,0.174,Unresolved outer interval,false
+null_clean_Bilirubin_50_50_r2_vs_r3,null_same_level_clean,Bilirubin,NIST50_To50_r2,NIST50_To50_r3,downward,-0.387,0.191,Unresolved outer interval,false
+null_clean_Cholic_acid_50_50_r2_vs_r3,null_same_level_clean,Cholic_acid,NIST50_To50_r2,NIST50_To50_r3,downward,-0.354,0.224,Unresolved outer interval,false
+null_clean_LysoPC_18_2_50_50_r2_vs_r3,null_same_level_clean,LysoPC_18_2,NIST50_To50_r2,NIST50_To50_r3,downward,-0.345,0.233,Unresolved outer interval,false
+null_clean_LysoPC_18_0_50_50_r2_vs_r3,null_same_level_clean,LysoPC_18_0,NIST50_To50_r2,NIST50_To50_r3,downward,-0.397,0.181,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_50_50_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST50_To50_r2,NIST50_To50_r3,downward,-0.204,0.373,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_50_50_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST50_To50_r2,NIST50_To50_r3,downward,-0.285,0.293,Unresolved outer interval,false
+null_clean_Rutin_25_75_r1_vs_r2,null_same_level_clean,Rutin,NIST25_To75_r1,NIST25_To75_r2,upward,-0.362,0.216,Unresolved outer interval,false
+null_clean_Isoquercitrin_25_75_r1_vs_r2,null_same_level_clean,Isoquercitrin,NIST25_To75_r1,NIST25_To75_r2,upward,-0.318,0.26,Unresolved outer interval,false
+null_clean_Feruloyltyramine_25_75_r1_vs_r2,null_same_level_clean,Feruloyltyramine,NIST25_To75_r1,NIST25_To75_r2,upward,-0.21,0.367,Unresolved outer interval,false
+null_clean_Tomatidine_25_75_r1_vs_r2,null_same_level_clean,Tomatidine,NIST25_To75_r1,NIST25_To75_r2,upward,-0.41,0.167,Unresolved outer interval,false
+null_clean_Bilirubin_25_75_r1_vs_r2,null_same_level_clean,Bilirubin,NIST25_To75_r1,NIST25_To75_r2,upward,-0.237,0.34,Unresolved outer interval,false
+null_clean_Cholic_acid_25_75_r1_vs_r2,null_same_level_clean,Cholic_acid,NIST25_To75_r1,NIST25_To75_r2,upward,-0.35,0.227,Unresolved outer interval,false
+null_clean_LysoPC_18_2_25_75_r1_vs_r2,null_same_level_clean,LysoPC_18_2,NIST25_To75_r1,NIST25_To75_r2,upward,-0.191,0.387,Unresolved outer interval,false
+null_clean_LysoPC_18_0_25_75_r1_vs_r2,null_same_level_clean,LysoPC_18_0,NIST25_To75_r1,NIST25_To75_r2,upward,-0.268,0.309,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_25_75_r1_vs_r2,null_same_level_clean,DG_18_3_18_3_pk1,NIST25_To75_r1,NIST25_To75_r2,upward,-0.328,0.249,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_25_75_r1_vs_r2,null_same_level_clean,DG_18_3_18_3_pk2,NIST25_To75_r1,NIST25_To75_r2,upward,-0.338,0.239,Unresolved outer interval,false
+null_clean_Rutin_25_75_r1_vs_r3,null_same_level_clean,Rutin,NIST25_To75_r1,NIST25_To75_r3,upward,-0.248,0.33,Unresolved outer interval,false
+null_clean_Isoquercitrin_25_75_r1_vs_r3,null_same_level_clean,Isoquercitrin,NIST25_To75_r1,NIST25_To75_r3,upward,-0.295,0.282,Unresolved outer interval,false
+null_clean_Feruloyltyramine_25_75_r1_vs_r3,null_same_level_clean,Feruloyltyramine,NIST25_To75_r1,NIST25_To75_r3,upward,-0.243,0.335,Unresolved outer interval,false
+null_clean_Tomatidine_25_75_r1_vs_r3,null_same_level_clean,Tomatidine,NIST25_To75_r1,NIST25_To75_r3,upward,-0.438,0.139,Unresolved outer interval,false
+null_clean_Bilirubin_25_75_r1_vs_r3,null_same_level_clean,Bilirubin,NIST25_To75_r1,NIST25_To75_r3,censored,-8.628,-0.215,Confirmed downward concentration,false
+null_clean_Cholic_acid_25_75_r1_vs_r3,null_same_level_clean,Cholic_acid,NIST25_To75_r1,NIST25_To75_r3,upward,-0.231,0.347,Unresolved outer interval,false
+null_clean_LysoPC_18_2_25_75_r1_vs_r3,null_same_level_clean,LysoPC_18_2,NIST25_To75_r1,NIST25_To75_r3,upward,-0.243,0.335,Unresolved outer interval,false
+null_clean_LysoPC_18_0_25_75_r1_vs_r3,null_same_level_clean,LysoPC_18_0,NIST25_To75_r1,NIST25_To75_r3,upward,-0.28,0.298,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_25_75_r1_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST25_To75_r1,NIST25_To75_r3,downward,-0.302,0.275,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_25_75_r1_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST25_To75_r1,NIST25_To75_r3,downward,-0.361,0.217,Unresolved outer interval,false
+null_clean_Rutin_25_75_r2_vs_r3,null_same_level_clean,Rutin,NIST25_To75_r2,NIST25_To75_r3,downward,-0.175,0.403,Unresolved outer interval,false
+null_clean_Isoquercitrin_25_75_r2_vs_r3,null_same_level_clean,Isoquercitrin,NIST25_To75_r2,NIST25_To75_r3,downward,-0.267,0.311,Unresolved outer interval,false
+null_clean_Feruloyltyramine_25_75_r2_vs_r3,null_same_level_clean,Feruloyltyramine,NIST25_To75_r2,NIST25_To75_r3,downward,-0.321,0.256,Unresolved outer interval,false
+null_clean_Tomatidine_25_75_r2_vs_r3,null_same_level_clean,Tomatidine,NIST25_To75_r2,NIST25_To75_r3,downward,-0.317,0.261,Unresolved outer interval,false
+null_clean_Bilirubin_25_75_r2_vs_r3,null_same_level_clean,Bilirubin,NIST25_To75_r2,NIST25_To75_r3,censored,-8.679,-0.266,Confirmed downward concentration,false
+null_clean_Cholic_acid_25_75_r2_vs_r3,null_same_level_clean,Cholic_acid,NIST25_To75_r2,NIST25_To75_r3,downward,-0.169,0.408,Unresolved outer interval,false
+null_clean_LysoPC_18_2_25_75_r2_vs_r3,null_same_level_clean,LysoPC_18_2,NIST25_To75_r2,NIST25_To75_r3,downward,-0.341,0.237,Unresolved outer interval,false
+null_clean_LysoPC_18_0_25_75_r2_vs_r3,null_same_level_clean,LysoPC_18_0,NIST25_To75_r2,NIST25_To75_r3,downward,-0.301,0.277,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_25_75_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST25_To75_r2,NIST25_To75_r3,downward,-0.263,0.315,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_25_75_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST25_To75_r2,NIST25_To75_r3,downward,-0.311,0.266,Unresolved outer interval,false
+null_clean_Rutin_0_100_r2_vs_r3,null_same_level_clean,Rutin,NIST0_To100_r2,NIST0_To100_r3,upward,-0.199,0.379,Unresolved outer interval,false
+null_clean_Isoquercitrin_0_100_r2_vs_r3,null_same_level_clean,Isoquercitrin,NIST0_To100_r2,NIST0_To100_r3,upward,-0.186,0.391,Unresolved outer interval,false
+null_clean_Feruloyltyramine_0_100_r2_vs_r3,null_same_level_clean,Feruloyltyramine,NIST0_To100_r2,NIST0_To100_r3,upward,-0.27,0.307,Unresolved outer interval,false
+null_clean_Tomatidine_0_100_r2_vs_r3,null_same_level_clean,Tomatidine,NIST0_To100_r2,NIST0_To100_r3,upward,-0.277,0.301,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk1_0_100_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk1,NIST0_To100_r2,NIST0_To100_r3,upward,-0.196,0.382,Unresolved outer interval,false
+null_clean_DG_18_3_18_3_pk2_0_100_r2_vs_r3,null_same_level_clean,DG_18_3_18_3_pk2,NIST0_To100_r2,NIST0_To100_r3,downward,-0.223,0.354,Unresolved outer interval,false
+null_r1dip_Rutin_0_100_r1_vs_r2,null_same_level_r1_dip,Rutin,NIST0_To100_r1,NIST0_To100_r2,upward,-0.539,0.039,Unresolved outer interval,false
+null_r1dip_Isoquercitrin_0_100_r1_vs_r2,null_same_level_r1_dip,Isoquercitrin,NIST0_To100_r1,NIST0_To100_r2,upward,-0.672,-0.095,Forced sign reversal (downward concentration),true
+null_r1dip_Feruloyltyramine_0_100_r1_vs_r2,null_same_level_r1_dip,Feruloyltyramine,NIST0_To100_r1,NIST0_To100_r2,upward,0.127,0.705,Confirmed upward concentration,false
+null_r1dip_Tomatidine_0_100_r1_vs_r2,null_same_level_r1_dip,Tomatidine,NIST0_To100_r1,NIST0_To100_r2,upward,-0.709,-0.131,Forced sign reversal (downward concentration),true
+null_r1dip_DG_18_3_18_3_pk1_0_100_r1_vs_r2,null_same_level_r1_dip,DG_18_3_18_3_pk1,NIST0_To100_r1,NIST0_To100_r2,upward,-0.753,-0.175,Forced sign reversal (downward concentration),true
+null_r1dip_DG_18_3_18_3_pk2_0_100_r1_vs_r2,null_same_level_r1_dip,DG_18_3_18_3_pk2,NIST0_To100_r1,NIST0_To100_r2,upward,-0.977,-0.399,Forced sign reversal (downward concentration),true
+null_r1dip_Rutin_0_100_r1_vs_r3,null_same_level_r1_dip,Rutin,NIST0_To100_r1,NIST0_To100_r3,upward,-0.449,0.129,Unresolved outer interval,false
+null_r1dip_Isoquercitrin_0_100_r1_vs_r3,null_same_level_r1_dip,Isoquercitrin,NIST0_To100_r1,NIST0_To100_r3,upward,-0.57,0.008,Unresolved outer interval,false
+null_r1dip_Feruloyltyramine_0_100_r1_vs_r3,null_same_level_r1_dip,Feruloyltyramine,NIST0_To100_r1,NIST0_To100_r3,upward,0.146,0.723,Confirmed upward concentration,false
+null_r1dip_Tomatidine_0_100_r1_vs_r3,null_same_level_r1_dip,Tomatidine,NIST0_To100_r1,NIST0_To100_r3,upward,-0.697,-0.119,Forced sign reversal (downward concentration),true
+null_r1dip_DG_18_3_18_3_pk1_0_100_r1_vs_r3,null_same_level_r1_dip,DG_18_3_18_3_pk1,NIST0_To100_r1,NIST0_To100_r3,upward,-0.66,-0.082,Forced sign reversal (downward concentration),true
+null_r1dip_DG_18_3_18_3_pk2_0_100_r1_vs_r3,null_same_level_r1_dip,DG_18_3_18_3_pk2,NIST0_To100_r1,NIST0_To100_r3,upward,-0.912,-0.334,Forced sign reversal (downward concentration),true
+null_r1dip_Bilirubin_100_0_r1_vs_r2,null_same_level_r1_dip,Bilirubin,NIST100_To0_r1,NIST100_To0_r2,upward,-0.379,0.199,Unresolved outer interval,false
+null_r1dip_Cholic_acid_100_0_r1_vs_r2,null_same_level_r1_dip,Cholic_acid,NIST100_To0_r1,NIST100_To0_r2,upward,-0.351,0.226,Unresolved outer interval,false
+null_r1dip_LysoPC_18_2_100_0_r1_vs_r2,null_same_level_r1_dip,LysoPC_18_2,NIST100_To0_r1,NIST100_To0_r2,upward,-0.021,0.557,Unresolved outer interval,false
+null_r1dip_LysoPC_18_0_100_0_r1_vs_r2,null_same_level_r1_dip,LysoPC_18_0,NIST100_To0_r1,NIST100_To0_r2,upward,0.239,0.817,Confirmed upward concentration,false
+null_r1dip_Bilirubin_100_0_r1_vs_r3,null_same_level_r1_dip,Bilirubin,NIST100_To0_r1,NIST100_To0_r3,upward,-0.575,0.002,Unresolved outer interval,false
+null_r1dip_Cholic_acid_100_0_r1_vs_r3,null_same_level_r1_dip,Cholic_acid,NIST100_To0_r1,NIST100_To0_r3,upward,-0.325,0.252,Unresolved outer interval,false
+null_r1dip_LysoPC_18_2_100_0_r1_vs_r3,null_same_level_r1_dip,LysoPC_18_2,NIST100_To0_r1,NIST100_To0_r3,upward,-0.044,0.534,Unresolved outer interval,false
+null_r1dip_LysoPC_18_0_100_0_r1_vs_r3,null_same_level_r1_dip,LysoPC_18_0,NIST100_To0_r1,NIST100_To0_r3,upward,0.177,0.754,Confirmed upward concentration,false

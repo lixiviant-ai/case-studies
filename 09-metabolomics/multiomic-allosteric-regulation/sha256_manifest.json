@@ -1,0 +1,140 @@
+{
+  "study_id": "multiomic-allosteric-regulation",
+  "sanitized_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 5575,
+      "sha256": "5c3659f9b85674a64fd88be5134c8d97b13d29038b4710691abb769021ea8fae"
+    },
+    {
+      "path": "citations_verified.json",
+      "bytes": 7043,
+      "sha256": "5fbd0c0c8e69b04011cb96585ef826e800b30aece38d03bf5e14e9be517478a9"
+    },
+    {
+      "path": "DATA_PROVENANCE.md",
+      "bytes": 8551,
+      "sha256": "7bf7ec5c924838a829ceb3215eb31957838115a0c00e2eb8f27655b9a01d4338"
+    },
+    {
+      "path": "fetch_public_inputs.py",
+      "bytes": 1671,
+      "sha256": "37824c32e3ebcddc84d2e7fa97ff21e476428bce0f3e40f8272071d2866975a0"
+    },
+    {
+      "path": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "path": "figures/multiomic-allosteric-hero.json",
+      "bytes": 2640,
+      "sha256": "48fc4063ef914d65433c4b82559598708acd7d3cfa08e4965533d420f80b6ecd"
+    },
+    {
+      "path": "figures/multiomic-allosteric-hero.png",
+      "bytes": 215976,
+      "sha256": "7ca645f38411834ee238c973f0bb3d07f3e7004af9fca5f8df37621f3934ac0e"
+    },
+    {
+      "path": "figures/multiomic-allosteric-hero.svg",
+      "bytes": 187039,
+      "sha256": "74ee5f7a5229123a2d37bd2c52964446aa687d12a66007f842c0156bda30b7d4"
+    },
+    {
+      "path": "figures/proteomics-to-metabolomics-handoff.json",
+      "bytes": 2975,
+      "sha256": "4b4a1531aa4c50cb0f9c14e876110cefc18ec2e6aa20b875c385df4ad7281026"
+    },
+    {
+      "path": "figures/proteomics-to-metabolomics-handoff.png",
+      "bytes": 317585,
+      "sha256": "898b1d085dc13188189a4532a86623c8ba35f97c23e51a17fd30799eda7a8703"
+    },
+    {
+      "path": "figures/proteomics-to-metabolomics-handoff.svg",
+      "bytes": 256323,
+      "sha256": "ec103986d2fea8152d358f0ee499e00caa3ba8d40a95c8901c096ebc3a2f403c"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 2180,
+      "sha256": "7dd54ee348c2bd10b8f17db838423f56c2cf42b167a26d51dc0312fff63cdf9b"
+    },
+    {
+      "path": "figures/render.py",
+      "bytes": 26979,
+      "sha256": "3e697a7313ee7511a6d864f935ad02ceb14397b622c53a2258ceea5614393c4c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7399,
+      "sha256": "4901edb1903b65f0a2ea0ccf21ca994c7b7e19f38f73964281e9af23cbe57e65"
+    },
+    {
+      "path": "run_simmer_and_pairwise_baseline.py",
+      "bytes": 9299,
+      "sha256": "b4ba87aa7936ba6510044d2bc65e9d51bf804ada7bdfdd142fcc158165fe7dea"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 5694,
+      "sha256": "cdcba586628d37aa59ee06514e8f22329e8a0f93a49447b4b0cc4e834d951043"
+    },
+    {
+      "path": "tables/allosteric_38reactions_audit.csv",
+      "bytes": 14577,
+      "sha256": "d6ddc8dfc26a106fac12ae3f9b13350d8185dc598ebcee67fbc461d850ff4c60"
+    },
+    {
+      "path": "tables/calibrated_atp_capacity_ladder.csv",
+      "bytes": 1357,
+      "sha256": "d57c6b32104c56c8f827b9f29b7ae82dc718e9fcf6d3739079e91af4c5c5cef3"
+    },
+    {
+      "path": "tables/cross_modal_24irr_hackett_audit.csv",
+      "bytes": 4834,
+      "sha256": "b7dc8660ead18ad7fdc35e837d233b14b5644f474cff981c949933fb09c210bd"
+    },
+    {
+      "path": "tables/showcase_reactions.json",
+      "bytes": 12267,
+      "sha256": "9b82d5f0ebbb15fc8b19c4b9ba4e91450419829859be2551576e83b7b3d27076"
+    },
+    {
+      "path": "verify_yeast_multiomics.py",
+      "bytes": 14665,
+      "sha256": "993c12f295f1594337771eee04d8f07a013162427c796574e76b317f1c7d0e72"
+    }
+  ],
+  "upstream_raw_inputs_sha256": {
+    "simmer/DESCRIPTION": {
+      "bytes": 712,
+      "sha256": "b740a67cdf6f190161abc9c6515112c4ac1d51a36f122cdb8e35a08922e4643c"
+    },
+    "simmer/data/reactionForms.rda": {
+      "bytes": 201420,
+      "sha256": "2dcc7e85499238b8c16cfc05319525bb60a0ebabe2edf29b15173e834ec7652c"
+    },
+    "simmer/R/MCMC_NNLS_functions.R": {
+      "bytes": 28921,
+      "sha256": "9a26016c49a0048653be894d9d975a6b1929e752e6af36fae8e2039c77c02dce"
+    },
+    "metabolic_flux_regulation/LICENSE": {
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    "metabolic_flux_regulation/Sace_Isor_flux_regulation/flux_enzyme_correlation_20220128.RData": {
+      "bytes": 8656761,
+      "sha256": "bd5945bdabfc0cd0a607cd3e985298815647b3d78f391d85233561587fe34866"
+    },
+    "metabolic_flux_regulation/Sace_Isor_flux_regulation/turnover_number.RData": {
+      "bytes": 11712,
+      "sha256": "9bc691332a7ba37dad317d962a02fef6e69bb1ca17d04e41e754881e55f6a7e3"
+    },
+    "metabolic_flux_regulation/Sace_Isor_flux_regulation/flux_enzyme_correlation_yeast.R": {
+      "bytes": 42134,
+      "sha256": "b8b9142f9ae89e06ae3341c0f4ad1949cd758a7e39bef22056b8eb8b76936ed9"
+    }
+  }
+}

@@ -1,83 +1,144 @@
 {
   "forced_allostery_95ci_irreversible": {
     "Pdc1_pyruvate_decarboxylase": {
-      "rxn_id": "r_0959",
-      "pair": [
+      "reaction_id": "r_0959",
+      "enzyme_genes": "PDC5/PDC6/PDC1",
+      "condition_pair": [
         "C0.05",
         "P0.30"
       ],
       "proteomics_delta_log2_95ci": [
-        0.306,
-        1.374
+        0.3062,
+        1.3737
       ],
       "passive_metabolite_gain_log2_95ci": [
-        -0.295,
-        3.145
+        -0.2952,
+        3.1448
       ],
       "fluxomics_delta_log2_95ci": [
-        8.198,
-        8.225
-      ]
+        8.1984,
+        8.2245
+      ],
+      "unexplained_shortfall_log2": 3.68,
+      "forced_fold_lb": 12.81
     },
     "Cdc19_pyruvate_kinase": {
-      "rxn_id": "r_0962",
-      "pair": [
+      "reaction_id": "r_0962",
+      "enzyme_genes": "PYK2/CDC19",
+      "condition_pair": [
         "C0.05",
         "N0.30"
       ],
       "proteomics_delta_log2_95ci": [
-        0.937,
-        1.396
+        0.9373,
+        1.3964
       ],
       "passive_metabolite_gain_log2_95ci": [
-        -4.581,
-        0.865
+        -4.5811,
+        0.8653
       ],
       "fluxomics_delta_log2_95ci": [
-        5.049,
-        5.196
-      ]
+        5.0493,
+        5.1957
+      ],
+      "unexplained_shortfall_log2": 2.7876,
+      "forced_fold_lb": 6.9
     },
     "Pfk1_Pfk2_phosphofructokinase": {
-      "rxn_id": "r_0886",
-      "pair": [
+      "reaction_id": "r_0886",
+      "enzyme_genes": "PFK1/PFK2",
+      "condition_pair": [
         "C0.05",
         "N0.30"
       ],
       "proteomics_delta_log2_95ci": [
-        0.36,
-        0.743
+        0.3605,
+        0.7432
       ],
       "passive_metabolite_gain_log2_95ci": [
-        -5.005,
+        -5.0053,
         2.305
       ],
       "fluxomics_delta_log2_95ci": [
-        5.375,
-        6.2
-      ]
+        5.3755,
+        6.1999
+      ],
+      "unexplained_shortfall_log2": 2.3273,
+      "forced_fold_lb": 5.01
     },
     "Idh1_Idh2_isocitrate_dehydrogenase": {
-      "rxn_id": "r_0658",
-      "pair": [
+      "reaction_id": "r_0658",
+      "enzyme_genes": "IDH2/IDH1",
+      "condition_pair": [
         "C0.05",
         "N0.30"
       ],
       "proteomics_delta_log2_95ci": [
-        -0.286,
-        0.614
+        -0.2864,
+        0.6138
       ],
       "passive_metabolite_gain_log2_95ci": [
-        -7.385,
-        0.378
+        -7.3854,
+        0.3782
       ],
       "fluxomics_delta_log2_95ci": [
-        2.834,
-        2.891
-      ]
+        2.8341,
+        2.8914
+      ],
+      "unexplained_shortfall_log2": 1.842,
+      "forced_fold_lb": 3.58
     }
   },
-  "fum1_reversible_mm_6cond_witness_95ci": {
+  "cdc19_pairwise_citrate_fbp_exclusion_95ci": {
+    "reaction_id": "r_0962",
+    "enzyme_genes": "PYK2/CDC19",
+    "condition_pair": [
+      "C0.05",
+      "P0.05"
+    ],
+    "effector_pair": [
+      {
+        "metabolite": "citrate",
+        "id": "t_0276",
+        "direction": "inhibitor"
+      },
+      {
+        "metabolite": "D-fructose 1,6-bisphosphate",
+        "id": "t_0290",
+        "direction": "activator"
+      }
+    ],
+    "relative_95ci_boxes": {
+      "C0.05": {
+        "citrate": [
+          0.26649,
+          0.74366
+        ],
+        "fbp": [
+          0.15087,
+          0.42103
+        ]
+      },
+      "P0.05": {
+        "citrate": [
+          2.23778,
+          4.96422
+        ],
+        "fbp": [
+          0.03865,
+          0.08573
+        ]
+      }
+    },
+    "forced_activity_log2_95ci": [
+      0.8516,
+      10.9768
+    ],
+    "forced_activity_fold_lb": 1.8,
+    "full_25cond_forced_pair_edges_95ci": 64,
+    "conclusion": "Both citrate (higher in P0.05) and FBP (lower in P0.05) push activity downward from C0.05 to P0.05 while measured residual activity rises >= 1.80x, excluding joint monotone citrate+FBP control at 95% CI."
+  },
+  "fum1_reversible_mm_6cond_feasibility_95ci": {
     "rxn_id": "r_0451",
     "enzyme": "Fum1 (fumarase)",
     "substrate": "fumarate",
@@ -227,197 +288,233 @@
         "p_star_log2": -8.23731,
         "v_pred": 0.0003748
       }
-    ]
+    ],
+    "apparent_keq_unit_note": "Keq=26.73 is an apparent mass-action constant in Hackett et al. whole-cell compartmentalized relative metabolite units (observed malate/fumarate ratio reaches ~22.6 in N0.05 vs dilute cytosolic Keq' ~4.4)."
   },
   "hackett_cross_modal_3way_contradictions_95ci": {
     "Pdc1_pyruvate_decarboxylase": {
-      "rxn_id": "r_0959",
-      "pair": [
+      "reaction_id": "r_0959",
+      "condition_pair": [
         "C0.05",
         "P0.30"
       ],
       "de_95ci": [
-        0.306,
-        1.374
+        0.3062,
+        1.3737
       ],
       "dm_95ci": [
-        -0.295,
-        3.145
+        -0.2952,
+        3.1448
       ],
       "dv_95ci": [
-        8.198,
-        8.225
+        8.1984,
+        8.2245
       ],
       "physiological_ceilings_log2": {
         "e_cap": 8,
         "m_lo_cap": -12,
         "m_hi_cap": 9
       },
-      "pair_witnesses_de_dm_dv": {
+      "pair_feasible_points_de_dm_dv": {
         "Proteomics_Metabolomics": [
-          1.374,
-          3.145,
-          4.517
+          1.3737,
+          3.1448,
+          4.5165
         ],
         "Proteomics_Fluxomics": [
-          1.374,
-          6.826,
-          8.198
+          1.3737,
+          6.8267,
+          8.1984
         ],
         "Metabolomics_Fluxomics": [
-          5.055,
-          3.145,
-          8.198
+          5.0556,
+          3.1448,
+          8.1984
         ]
-      }
+      },
+      "minimal_iis_row_count": 4,
+      "min_single_row_relaxation_log2": 3.68
     },
     "Cdc19_pyruvate_kinase": {
-      "rxn_id": "r_0962",
-      "pair": [
+      "reaction_id": "r_0962",
+      "condition_pair": [
         "C0.05",
         "N0.30"
       ],
       "de_95ci": [
-        0.937,
-        1.396
+        0.9373,
+        1.3964
       ],
       "dm_95ci": [
-        -4.581,
-        0.865
+        -4.5811,
+        0.8653
       ],
       "dv_95ci": [
-        5.049,
-        5.196
+        5.0493,
+        5.1957
       ],
       "physiological_ceilings_log2": {
         "e_cap": 8,
         "m_lo_cap": -12,
         "m_hi_cap": 9
       },
-      "pair_witnesses_de_dm_dv": {
+      "pair_feasible_points_de_dm_dv": {
         "Proteomics_Metabolomics": [
-          1.396,
-          0.865,
-          2.259
+          1.3964,
+          0.8653,
+          2.2597
         ],
         "Proteomics_Fluxomics": [
-          1.396,
-          3.655,
-          5.049
+          1.3964,
+          3.6549,
+          5.0493
         ],
         "Metabolomics_Fluxomics": [
           4.186,
-          0.865,
-          5.049
+          0.8653,
+          5.0493
         ]
-      }
+      },
+      "minimal_iis_row_count": 4,
+      "min_single_row_relaxation_log2": 2.7876
     },
     "Pfk1_Pfk2_phosphofructokinase": {
-      "rxn_id": "r_0886",
-      "pair": [
+      "reaction_id": "r_0886",
+      "condition_pair": [
         "C0.05",
         "N0.30"
       ],
       "de_95ci": [
-        0.36,
-        0.743
+        0.3605,
+        0.7432
       ],
       "dm_95ci": [
-        -5.005,
+        -5.0053,
         2.305
       ],
       "dv_95ci": [
-        5.375,
-        6.2
+        5.3755,
+        6.1999
       ],
       "physiological_ceilings_log2": {
         "e_cap": 8,
         "m_lo_cap": -12,
         "m_hi_cap": 9
       },
-      "pair_witnesses_de_dm_dv": {
+      "pair_feasible_points_de_dm_dv": {
         "Proteomics_Metabolomics": [
-          0.743,
+          0.7432,
           2.305,
-          3.046
+          3.0462
         ],
         "Proteomics_Fluxomics": [
-          0.743,
-          4.634,
-          5.375
+          0.7432,
+          4.6343,
+          5.3755
         ],
         "Metabolomics_Fluxomics": [
-          3.072,
+          3.0725,
           2.305,
-          5.375
+          5.3755
         ]
-      }
+      },
+      "minimal_iis_row_count": 4,
+      "min_single_row_relaxation_log2": 2.3273
     },
     "Idh1_Idh2_isocitrate_dehydrogenase": {
-      "rxn_id": "r_0658",
-      "pair": [
+      "reaction_id": "r_0658",
+      "condition_pair": [
         "C0.05",
         "N0.30"
       ],
       "de_95ci": [
-        -0.286,
-        0.614
+        -0.2864,
+        0.6138
       ],
       "dm_95ci": [
-        -7.385,
-        0.378
+        -7.3854,
+        0.3782
       ],
       "dv_95ci": [
-        2.834,
-        2.891
+        2.8341,
+        2.8914
       ],
       "physiological_ceilings_log2": {
         "e_cap": 8,
         "m_lo_cap": -12,
         "m_hi_cap": 9
       },
-      "pair_witnesses_de_dm_dv": {
+      "pair_feasible_points_de_dm_dv": {
         "Proteomics_Metabolomics": [
-          0.614,
-          0.378,
+          0.6138,
+          0.3782,
           0.99
         ],
         "Proteomics_Fluxomics": [
-          0.614,
-          2.222,
-          2.834
+          0.6138,
+          2.2223,
+          2.8341
         ],
         "Metabolomics_Fluxomics": [
-          2.458,
-          0.378,
-          2.834
+          2.4579,
+          0.3782,
+          2.8341
         ]
-      }
+      },
+      "minimal_iis_row_count": 4,
+      "min_single_row_relaxation_log2": 1.842
     }
   },
   "shen_calibrated_atp_capacity_d028": {
+    "stoichiometry_note": "Exact Shen et al. (2024) mitochondrial ATP synthase reaction yields 3.0 ATP per ATPS_m turnover (limiting alpha3-beta3 complex = ATP1/3; CDC19 monomer = YAL038W).",
+    "demand_definition": "Net glycolytic + oxphos ATP = 3*ATPS_m + PGK_c + PYK_c - HEX1_c - PFK_c (excludes minor SUCOAS_m/FTHFL_c).",
     "inventories_nmol_gDW": {
       "C4": {
-        "CDC19": 154.2,
-        "ATPS_m": 9.57
+        "CDC19_nmol_gDW": 154.171,
+        "ATPS_m_complex_nmol_gDW": 9.578
       },
       "P4": {
-        "CDC19": 312.0,
-        "ATPS_m": 3.73
+        "CDC19_nmol_gDW": 311.98,
+        "ATPS_m_complex_nmol_gDW": 3.746
       },
       "N4": {
-        "CDC19": 258.4,
-        "ATPS_m": 3.6
+        "CDC19_nmol_gDW": 258.43,
+        "ATPS_m_complex_nmol_gDW": 3.594
       }
     },
-    "turnovers_per_s": {
-      "CDC19": 43.0,
-      "ATPS_m": 495.0
+    "turnovers_atp_per_s": {
+      "CDC19_peak_N4": 42.5869,
+      "ATPS_m_3ATP_peak_P4": 1484.9336,
+      "CDC19_mfa_95ci": [
+        42.53,
+        43.02
+      ],
+      "ATPS_m_3ATP_mfa_95ci": [
+        1445.59,
+        1543.23
+      ]
+    },
+    "measured_net_glyc_oxphos_atp_demand_mmol_gDW_h": {
+      "C4": 44.73,
+      "P4": 44.21,
+      "N4": 47.09
     },
     "expected_ceilings_mmol_gDW_h": {
-      "optimistic_possible": 54.94,
-      "adaptive_robust": 40.92,
-      "single_plan_committed": 30.29
+      "optimistic_possible": 74.84,
+      "adaptive_robust": 58.83,
+      "single_plan_committed": 42.85
+    },
+    "expected_mfa95ci_ceilings_mmol_gDW_h": {
+      "optimistic_possible": 77.09,
+      "adaptive_robust": 58.27,
+      "single_plan_committed": 42.31
+    },
+    "singleton_c4_control_mmol_gDW_h": 74.84,
+    "n4_cdc19_unpinned_proteoform_handoff_mmol_gDW_h": {
+      "total_cdc19_nmol_gDW": 258.43,
+      "optimistic_possible": 39.62,
+      "adaptive_robust": 8.75,
+      "single_plan_committed": 0.0
     }
   }
 }

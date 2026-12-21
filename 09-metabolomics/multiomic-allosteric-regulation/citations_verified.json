@@ -1,0 +1,315 @@
+{
+  "hackett2016": {
+    "doi": "10.1126/science.aaf2786",
+    "title": "Systems-level analysis of mechanisms regulating yeast metabolic flux",
+    "journal": "Science",
+    "volume": "354",
+    "issue": "6311",
+    "page": "aaf2786",
+    "published_print": [
+      2016,
+      10,
+      28
+    ],
+    "published_online": [],
+    "issued": [
+      2016,
+      10,
+      28
+    ],
+    "author_count": 10,
+    "authors": [
+      "Hackett, Sean R.",
+      "Zanotelli, Vito R. T.",
+      "Xu, Wenxin",
+      "Goya, Jonathan",
+      "Park, Junyoung O.",
+      "Perlman, David H.",
+      "Gibney, Patrick A.",
+      "Botstein, David",
+      "Storey, John D.",
+      "Rabinowitz, Joshua D."
+    ],
+    "license": []
+  },
+  "shen2024": {
+    "doi": "10.1038/s41589-024-01571-y",
+    "title": "Mitochondrial ATP generation is more proteome efficient than glycolysis",
+    "journal": "Nature Chemical Biology",
+    "volume": "20",
+    "issue": "9",
+    "page": "1123-1132",
+    "published_print": [
+      2024,
+      9
+    ],
+    "published_online": [
+      2024,
+      3,
+      6
+    ],
+    "issued": [
+      2024,
+      3,
+      6
+    ],
+    "author_count": 23,
+    "authors": [
+      "Shen, Yihui",
+      "Dinh, Hoang V.",
+      "Cruz, Edward R.",
+      "Chen, Zihong",
+      "Bartman, Caroline R.",
+      "Xiao, Tianxia",
+      "Call, Catherine M.",
+      "Ryseck, Rolf-Peter",
+      "Pratas, Jimmy",
+      "Weilandt, Daniel",
+      "Baron, Heide",
+      "Subramanian, Arjuna",
+      "Fatma, Zia",
+      "Wu, Zong-Yen",
+      "Dwaraknath, Sudharsan",
+      "Hendry, John I.",
+      "Tran, Vinh G.",
+      "Yang, Lifeng",
+      "Yoshikuni, Yasuo",
+      "Zhao, Huimin",
+      "Maranas, Costas D.",
+      "W\u00fchr, Martin",
+      "Rabinowitz, Joshua D."
+    ],
+    "license": [
+      "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    ]
+  },
+  "boer2010": {
+    "doi": "10.1091/mbc.e09-07-0597",
+    "title": "Growth-limiting Intracellular Metabolites in Yeast Growing under Diverse Nutrient Limitations",
+    "journal": "Molecular Biology of the Cell",
+    "volume": "21",
+    "issue": "1",
+    "page": "198-211",
+    "published_print": [
+      2010,
+      1
+    ],
+    "published_online": [],
+    "issued": [
+      2010,
+      1
+    ],
+    "author_count": 5,
+    "authors": [
+      "Boer, Viktor M.",
+      "Crutchfield, Christopher A.",
+      "Bradley, Patrick H.",
+      "Botstein, David",
+      "Rabinowitz, Joshua D."
+    ],
+    "license": []
+  },
+  "noor2014": {
+    "doi": "10.1371/journal.pcbi.1003483",
+    "title": "Pathway Thermodynamics Highlights Kinetic Obstacles in Central Metabolism",
+    "journal": "PLoS Computational Biology",
+    "volume": "10",
+    "issue": "2",
+    "page": "e1003483",
+    "published_print": [],
+    "published_online": [
+      2014,
+      2,
+      20
+    ],
+    "issued": [
+      2014,
+      2,
+      20
+    ],
+    "author_count": 6,
+    "authors": [
+      "Noor, Elad",
+      "Bar-Even, Arren",
+      "Flamholz, Avi",
+      "Reznik, Ed",
+      "Liebermeister, Wolfram",
+      "Milo, Ron"
+    ],
+    "license": [
+      "http://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "beber2022": {
+    "doi": "10.1093/nar/gkab1106",
+    "title": "eQuilibrator 3.0: a database solution for thermodynamic constant estimation",
+    "journal": "Nucleic Acids Research",
+    "volume": "50",
+    "issue": "D1",
+    "page": "D603-D609",
+    "published_print": [
+      2022,
+      1,
+      7
+    ],
+    "published_online": [
+      2021,
+      11,
+      29
+    ],
+    "issued": [
+      2021,
+      11,
+      29
+    ],
+    "author_count": 7,
+    "authors": [
+      "Beber, Moritz E",
+      "Gollub, Mattia G",
+      "Mozaffari, Dana",
+      "Shebek, Kevin M",
+      "Flamholz, Avi\u00a0I",
+      "Milo, Ron",
+      "Noor, Elad"
+    ],
+    "license": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "ebrahim2013": {
+    "doi": "10.1186/1752-0509-7-74",
+    "title": "COBRApy: COnstraints-Based Reconstruction and Analysis for Python",
+    "journal": "BMC Systems Biology",
+    "volume": "7",
+    "issue": "1",
+    "page": "74",
+    "published_print": [
+      2013,
+      12
+    ],
+    "published_online": [
+      2013,
+      8,
+      8
+    ],
+    "issued": [
+      2013,
+      8,
+      8
+    ],
+    "author_count": 4,
+    "authors": [
+      "Ebrahim, Ali",
+      "Lerman, Joshua A",
+      "Palsson, Bernhard O",
+      "Hyduke, Daniel R"
+    ],
+    "license": []
+  },
+  "salvy2019": {
+    "doi": "10.1093/bioinformatics/bty499",
+    "title": "pyTFA and matTFA: a Python package and a Matlab toolbox for Thermodynamics-based Flux Analysis",
+    "journal": "Bioinformatics",
+    "volume": "35",
+    "issue": "1",
+    "page": "167-169",
+    "published_print": [
+      2019,
+      1,
+      1
+    ],
+    "published_online": [
+      2018,
+      7,
+      2
+    ],
+    "issued": [
+      2018,
+      7,
+      2
+    ],
+    "author_count": 6,
+    "authors": [
+      "Salvy, Pierre",
+      "Fengos, Georgios",
+      "Ataman, Meric",
+      "Pathier, Thomas",
+      "Soh, Keng C",
+      "Hatzimanikatis, Vassily"
+    ],
+    "license": [
+      "http://creativecommons.org/licenses/by-nc/4.0/"
+    ]
+  },
+  "chubukov2013": {
+    "doi": "10.1038/msb.2013.66",
+    "title": "Transcriptional regulation is insufficient to explain substrate\u2010induced flux changes in Bacillus subtilis",
+    "journal": "Molecular Systems Biology",
+    "volume": "9",
+    "issue": "1",
+    "page": "MSB201366",
+    "published_print": [
+      2013,
+      11,
+      26
+    ],
+    "published_online": [
+      2013,
+      11,
+      26
+    ],
+    "issued": [
+      2013,
+      11,
+      26
+    ],
+    "author_count": 9,
+    "authors": [
+      "Chubukov, Victor",
+      "Uhr, Markus",
+      "Le Chat, Ludovic",
+      "Kleijn, Roelco J",
+      "Jules, Matthieu",
+      "Link, Hannes",
+      "Aymerich, Stephane",
+      "Stelling, J\u00f6rg",
+      "Sauer, Uwe"
+    ],
+    "license": [
+      "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    ]
+  },
+  "link2013": {
+    "doi": "10.1038/nbt.2489",
+    "title": "Systematic identification of allosteric protein-metabolite interactions that control enzyme activity in vivo",
+    "journal": "Nature Biotechnology",
+    "volume": "31",
+    "issue": "4",
+    "page": "357-361",
+    "published_print": [
+      2013,
+      4
+    ],
+    "published_online": [
+      2013,
+      3,
+      3
+    ],
+    "issued": [
+      2013,
+      3,
+      3
+    ],
+    "author_count": 3,
+    "authors": [
+      "Link, Hannes",
+      "Kochanowski, Karl",
+      "Sauer, Uwe"
+    ],
+    "license": [
+      "http://www.springer.com/tdm"
+    ]
+  }
+}

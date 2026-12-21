@@ -1,0 +1,22 @@
+{
+  "workflow": "qsp.ternary-pharmacology.v1",
+  "mode": "equilibrium_ternary",
+  "complex": "MZ1-BRD4BD2-VHL",
+  "free_peak_nM": [
+    28.982753,
+    33.941125
+  ],
+  "peak_total_nM": [
+    32.920738,
+    39.248625
+  ],
+  "dose_inflation_ratio": [
+    0.969937,
+    1.354206
+  ],
+  "peak_height_nM": [
+    0.679195,
+    1.572188
+  ],
+  "cooperativity_independent_peak_total": true
+}

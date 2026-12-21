@@ -1,0 +1,4 @@
+case,description,status,points_audited,surviving_sub_boxes,feasible_dmax_low,feasible_dmax_high,feasible_hook_opt_low_nM,feasible_hook_opt_high_nM,conflicting_points
+model_a_consistent,Model A (MZ1-BRD4BD2),consistent,8,16,0.463747,1.933004,28.9828,33.9411,0
+model_b_consistent,Model B (8x static alias),consistent,8,16,0.463747,1.933004,28.9828,33.9411,0
+model_a_falsified,Model A vs discordant 40%-Dmax curve,falsified,6,0,,,,,1

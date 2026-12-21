@@ -1,0 +1,595 @@
+{
+  "verification_date": "2026-12-20",
+  "verified_count": 15,
+  "unverified_count": 0,
+  "datasets": [
+    {
+      "key": "massive_msv000083353",
+      "accession": "MSV000083353",
+      "doi": "10.25345/C5SK6S",
+      "url": "https://doi.org/10.25345/C5SK6S",
+      "massive_url": "https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000083353",
+      "title": "MassIVE MSV000083353 - GNPS - \"Pyramid\" gradient benchmarking dataset (QTOF data only)",
+      "submitter": "Louis-Felix Nothias (University of Geneva)",
+      "creator": "Pieter C. Dorrestein (UC San Diego)",
+      "year": 2019,
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provenance_note": "Bruker maXis II qTOF split of the Dorrestein-lab four-sample Pyramid gradient-benchmarking experiment (NIST SRM 1950 human plasma, tomato seedling, and two fecal extracts across C18, C18RTshift, and C18polar); paired companion to Q Exactive Orbitrap accession MSV000083306 published in Tripathi et al. (2021) Nature Chemical Biology 17(2):146-151. Only pooled NIST SRM 1950 plasma + tomato extract binary mixtures and solvent blanks are analyzed.",
+      "verified_via": "DataCite REST API (https://api.datacite.org/dois/10.25345/C5SK6S) + MassIVE PROXI API + MassIVE dataset page"
+    }
+  ],
+  "citations": [
+    {
+      "key": "tripathi_2021",
+      "doi": "10.1038/s41589-020-00677-3",
+      "url": "https://doi.org/10.1038/s41589-020-00677-3",
+      "title": "Chemically informed analyses of metabolomics mass spectrometry data with Qemistree",
+      "journal": "Nature Chemical Biology",
+      "volume": "17",
+      "issue": "2",
+      "page": "146-151",
+      "year": 2021,
+      "published_print": [
+        2021,
+        2
+      ],
+      "published_online": [
+        2020,
+        11,
+        16
+      ],
+      "author_count": 20,
+      "authors": [
+        "Tripathi, Anupriya",
+        "V\u00e1zquez-Baeza, Yoshiki",
+        "Gauglitz, Julia M.",
+        "Wang, Mingxun",
+        "D\u00fchrkop, Kai",
+        "Nothias-Esposito, M\u00e9lissa",
+        "Acharya, Deepa D.",
+        "Ernst, Madeleine",
+        "van der Hooft, Justin J. J.",
+        "Zhu, Qiyun",
+        "McDonald, Daniel",
+        "Brejnrod, Asker D.",
+        "Gonzalez, Antonio",
+        "Handelsman, Jo",
+        "Fleischauer, Markus",
+        "Ludwig, Marcus",
+        "B\u00f6cker, Sebastian",
+        "Nothias, Louis-F\u00e9lix",
+        "Knight, Rob",
+        "Dorrestein, Pieter C."
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "simon_manso_2013",
+      "doi": "10.1021/ac402503m",
+      "url": "https://doi.org/10.1021/ac402503m",
+      "title": "Metabolite Profiling of a NIST Standard Reference Material for Human Plasma (SRM 1950): GC-MS, LC-MS, NMR, and Clinical Laboratory Analyses, Libraries, and Web-Based Resources",
+      "journal": "Analytical Chemistry",
+      "volume": "85",
+      "issue": "24",
+      "page": "11725-11731",
+      "year": 2013,
+      "published_print": [
+        2013,
+        12,
+        17
+      ],
+      "published_online": [
+        2013,
+        12,
+        3
+      ],
+      "author_count": 19,
+      "authors": [
+        "Sim\u00f3n-Manso, Yamil",
+        "Lowenthal, Mark S.",
+        "Kilpatrick, Lisa E.",
+        "Sampson, Maureen L.",
+        "Telu, Kelly H.",
+        "Rudnick, Paul A.",
+        "Mallard, W. Gary",
+        "Bearden, Daniel W.",
+        "Schock, Tracey B.",
+        "Tchekhovskoi, Dmitrii V.",
+        "Blonder, Niksa",
+        "Yan, Xinjian",
+        "Liang, Yuxue",
+        "Zheng, Yufang",
+        "Wallace, William E.",
+        "Neta, Pedatsur",
+        "Phinney, Karen W.",
+        "Remaley, Alan T.",
+        "Stein, Stephen E."
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "dieterle_2006",
+      "doi": "10.1021/ac051632c",
+      "url": "https://doi.org/10.1021/ac051632c",
+      "title": "Probabilistic Quotient Normalization as Robust Method to Account for Dilution of Complex Biological Mixtures. Application in 1 H NMR Metabonomics",
+      "journal": "Analytical Chemistry",
+      "volume": "78",
+      "issue": "13",
+      "page": "4281-4290",
+      "year": 2006,
+      "published_print": [
+        2006,
+        7,
+        1
+      ],
+      "published_online": [
+        2006,
+        5,
+        28
+      ],
+      "author_count": 4,
+      "authors": [
+        "Dieterle, Frank",
+        "Ross, Alfred",
+        "Schlotterbeck, G\u00f6tz",
+        "Senn, Hans"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "noor_2014",
+      "doi": "10.1371/journal.pcbi.1003483",
+      "url": "https://doi.org/10.1371/journal.pcbi.1003483",
+      "title": "Pathway Thermodynamics Highlights Kinetic Obstacles in Central Metabolism",
+      "journal": "PLoS Computational Biology",
+      "volume": "10",
+      "issue": "2",
+      "page": "e1003483",
+      "year": 2014,
+      "published_print": [
+        null
+      ],
+      "published_online": [
+        2014,
+        2,
+        20
+      ],
+      "author_count": 6,
+      "authors": [
+        "Noor, Elad",
+        "Bar-Even, Arren",
+        "Flamholz, Avi",
+        "Reznik, Ed",
+        "Liebermeister, Wolfram",
+        "Milo, Ron"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "bennett_2009",
+      "doi": "10.1038/nchembio.186",
+      "url": "https://doi.org/10.1038/nchembio.186",
+      "title": "Absolute metabolite concentrations and implied enzyme active site occupancy in Escherichia coli",
+      "journal": "Nature Chemical Biology",
+      "volume": "5",
+      "issue": "8",
+      "page": "593-599",
+      "year": 2009,
+      "published_print": [
+        2009,
+        8
+      ],
+      "published_online": [
+        2009,
+        6,
+        28
+      ],
+      "author_count": 6,
+      "authors": [
+        "Bennett, Bryson D",
+        "Kimball, Elizabeth H",
+        "Gao, Melissa",
+        "Osterhout, Robin",
+        "Van Dien, Stephen J",
+        "Rabinowitz, Joshua D"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "beber_2022",
+      "doi": "10.1093/nar/gkab1106",
+      "url": "https://doi.org/10.1093/nar/gkab1106",
+      "title": "eQuilibrator 3.0: a database solution for thermodynamic constant estimation",
+      "journal": "Nucleic Acids Research",
+      "volume": "50",
+      "issue": "D1",
+      "page": "D603-D609",
+      "year": 2022,
+      "published_print": [
+        2022,
+        1,
+        7
+      ],
+      "published_online": [
+        2021,
+        11,
+        29
+      ],
+      "author_count": 7,
+      "authors": [
+        "Beber, Moritz E",
+        "Gollub, Mattia G",
+        "Mozaffari, Dana",
+        "Shebek, Kevin M",
+        "Flamholz, Avi\u00a0I",
+        "Milo, Ron",
+        "Noor, Elad"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "dunn_2011_nprot",
+      "doi": "10.1038/nprot.2011.335",
+      "url": "https://doi.org/10.1038/nprot.2011.335",
+      "title": "Procedures for large-scale metabolic profiling of serum and plasma using gas chromatography and liquid chromatography coupled to mass spectrometry",
+      "journal": "Nature Protocols",
+      "volume": "6",
+      "issue": "7",
+      "page": "1060-1083",
+      "year": 2011,
+      "published_print": [
+        2011,
+        7
+      ],
+      "published_online": [
+        2011,
+        6,
+        30
+      ],
+      "author_count": 15,
+      "authors": [
+        "The Human Serum Metabolome (HUSERMET) Consortium",
+        "Dunn, Warwick B",
+        "Broadhurst, David",
+        "Begley, Paul",
+        "Zelena, Eva",
+        "Francis-McIntyre, Sue",
+        "Anderson, Nadine",
+        "Brown, Marie",
+        "Knowles, Joshau D",
+        "Halsall, Antony",
+        "Haselden, John N",
+        "Nicholls, Andrew W",
+        "Wilson, Ian D",
+        "Kell, Douglas B",
+        "Goodacre, Royston"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "fan_2019_serrf",
+      "doi": "10.1021/acs.analchem.8b05592",
+      "url": "https://doi.org/10.1021/acs.analchem.8b05592",
+      "title": "Systematic Error Removal Using Random Forest for Normalizing Large-Scale Untargeted Lipidomics Data",
+      "journal": "Analytical Chemistry",
+      "volume": "91",
+      "issue": "5",
+      "page": "3590-3596",
+      "year": 2019,
+      "published_print": [
+        2019,
+        3,
+        5
+      ],
+      "published_online": [
+        2019,
+        2,
+        13
+      ],
+      "author_count": 10,
+      "authors": [
+        "Fan, Sili",
+        "Kind, Tobias",
+        "Cajka, Tomas",
+        "Hazen, Stanley L.",
+        "Tang, W. H. Wilson",
+        "Kaddurah-Daouk, Rima",
+        "Irvin, Marguerite R.",
+        "Arnett, Donna K.",
+        "Barupal, Dinesh K.",
+        "Fiehn, Oliver"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "king_2000_ion_supp",
+      "doi": "10.1016/S1044-0305(00)00163-X",
+      "url": "https://doi.org/10.1016/S1044-0305(00)00163-X",
+      "title": "Mechanistic investigation of ionization suppression in electrospray ionization",
+      "journal": "Journal of the American Society for Mass Spectrometry",
+      "volume": "11",
+      "issue": "11",
+      "page": "942-950",
+      "year": 2000,
+      "published_print": [
+        2000,
+        11,
+        1
+      ],
+      "published_online": [
+        2000,
+        11,
+        1
+      ],
+      "author_count": 5,
+      "authors": [
+        "King, Richard",
+        "Bonfiglio, Ryan",
+        "Fernandez-Metzler, Carmen",
+        "Miller-Stein, Cynthia",
+        "Olah, Timothy"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "annesley_2003_ion_supp",
+      "doi": "10.1373/49.7.1041",
+      "url": "https://doi.org/10.1373/49.7.1041",
+      "title": "Ion Suppression in Mass Spectrometry",
+      "journal": "Clinical Chemistry",
+      "volume": "49",
+      "issue": "7",
+      "page": "1041-1044",
+      "year": 2003,
+      "published_print": [
+        2003,
+        7,
+        1
+      ],
+      "published_online": [
+        2003,
+        7,
+        1
+      ],
+      "author_count": 1,
+      "authors": [
+        "Annesley, Thomas M"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "nothias_2020_nmeth",
+      "doi": "10.1038/s41592-020-0933-6",
+      "url": "https://doi.org/10.1038/s41592-020-0933-6",
+      "title": "Feature-based molecular networking in the GNPS analysis environment",
+      "journal": "Nature Methods",
+      "volume": "17",
+      "issue": "9",
+      "page": "905-908",
+      "year": 2020,
+      "published_print": [
+        2020,
+        9,
+        2
+      ],
+      "published_online": [
+        2020,
+        8,
+        24
+      ],
+      "author_count": 62,
+      "authors": [
+        "Nothias, Louis-F\u00e9lix",
+        "Petras, Daniel",
+        "Schmid, Robin",
+        "D\u00fchrkop, Kai",
+        "Rainer, Johannes",
+        "Sarvepalli, Abinesh",
+        "Protsyuk, Ivan",
+        "Ernst, Madeleine",
+        "Tsugawa, Hiroshi",
+        "Fleischauer, Markus",
+        "Aicheler, Fabian",
+        "Aksenov, Alexander A.",
+        "Alka, Oliver",
+        "Allard, Pierre-Marie",
+        "Barsch, Aiko",
+        "Cachet, Xavier",
+        "Caraballo-Rodriguez, Andres Mauricio",
+        "Da Silva, Ricardo R.",
+        "Dang, Tam",
+        "Garg, Neha",
+        "Gauglitz, Julia M.",
+        "Gurevich, Alexey",
+        "Isaac, Giorgis",
+        "Jarmusch, Alan K.",
+        "Kamen\u00edk, Zden\u011bk",
+        "Kang, Kyo Bin",
+        "Kessler, Nikolas",
+        "Koester, Irina",
+        "Korf, Ansgar",
+        "Le Gouellec, Audrey",
+        "Ludwig, Marcus",
+        "Martin H., Christian",
+        "McCall, Laura-Isobel",
+        "McSayles, Jonathan",
+        "Meyer, Sven W.",
+        "Mohimani, Hosein",
+        "Morsy, Mustafa",
+        "Moyne, Oriane",
+        "Neumann, Steffen",
+        "Neuweger, Heiko",
+        "Nguyen, Ngoc Hung",
+        "Nothias-Esposito, Melissa",
+        "Paolini, Julien",
+        "Phelan, Vanessa V.",
+        "Pluskal, Tom\u00e1\u0161",
+        "Quinn, Robert A.",
+        "Rogers, Simon",
+        "Shrestha, Bindesh",
+        "Tripathi, Anupriya",
+        "van der Hooft, Justin J. J.",
+        "Vargas, Fernando",
+        "Weldon, Kelly C.",
+        "Witting, Michael",
+        "Yang, Heejung",
+        "Zhang, Zheng",
+        "Zubeil, Florian",
+        "Kohlbacher, Oliver",
+        "B\u00f6cker, Sebastian",
+        "Alexandrov, Theodore",
+        "Bandeira, Nuno",
+        "Wang, Mingxun",
+        "Dorrestein, Pieter C."
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "schmid_2023_mzmine3",
+      "doi": "10.1038/s41587-023-01690-2",
+      "url": "https://doi.org/10.1038/s41587-023-01690-2",
+      "title": "Integrative analysis of multimodal mass spectrometry data in MZmine 3",
+      "journal": "Nature Biotechnology",
+      "volume": "41",
+      "issue": "4",
+      "page": "447-449",
+      "year": 2023,
+      "published_print": [
+        2023,
+        4
+      ],
+      "published_online": [
+        2023,
+        3,
+        1
+      ],
+      "author_count": 42,
+      "authors": [
+        "Schmid, Robin",
+        "Heuckeroth, Steffen",
+        "Korf, Ansgar",
+        "Smirnov, Aleksandr",
+        "Myers, Owen",
+        "Dyrlund, Thomas S.",
+        "Bushuiev, Roman",
+        "Murray, Kevin J.",
+        "Hoffmann, Nils",
+        "Lu, Miaoshan",
+        "Sarvepalli, Abinesh",
+        "Zhang, Zheng",
+        "Fleischauer, Markus",
+        "D\u00fchrkop, Kai",
+        "Wesner, Mark",
+        "Hoogstra, Shawn J.",
+        "Rudt, Edward",
+        "Mokshyna, Olena",
+        "Brungs, Corinna",
+        "Ponomarov, Kirill",
+        "Mutabd\u017eija, Lana",
+        "Damiani, Tito",
+        "Pudney, Chris J.",
+        "Earll, Mark",
+        "Helmer, Patrick O.",
+        "Fallon, Timothy R.",
+        "Schulze, Tobias",
+        "Rivas-Ubach, Albert",
+        "Bilbao, Aivett",
+        "Richter, Henning",
+        "Nothias, Louis-F\u00e9lix",
+        "Wang, Mingxun",
+        "Ore\u0161i\u010d, Matej",
+        "Weng, Jing-Ke",
+        "B\u00f6cker, Sebastian",
+        "Jeibmann, Astrid",
+        "Hayen, Heiko",
+        "Karst, Uwe",
+        "Dorrestein, Pieter C.",
+        "Petras, Daniel",
+        "Du, Xiuxia",
+        "Pluskal, Tom\u00e1\u0161"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "tsugawa_2020_msdial4",
+      "doi": "10.1038/s41587-020-0531-2",
+      "url": "https://doi.org/10.1038/s41587-020-0531-2",
+      "title": "A lipidome atlas in MS-DIAL 4",
+      "journal": "Nature Biotechnology",
+      "volume": "38",
+      "issue": "10",
+      "page": "1159-1163",
+      "year": 2020,
+      "published_print": [
+        2020,
+        10
+      ],
+      "published_online": [
+        2020,
+        6,
+        15
+      ],
+      "author_count": 20,
+      "authors": [
+        "Tsugawa, Hiroshi",
+        "Ikeda, Kazutaka",
+        "Takahashi, Mikiko",
+        "Satoh, Aya",
+        "Mori, Yoshifumi",
+        "Uchino, Haruki",
+        "Okahashi, Nobuyuki",
+        "Yamada, Yutaka",
+        "Tada, Ipputa",
+        "Bonini, Paolo",
+        "Higashi, Yasuhiro",
+        "Okazaki, Yozo",
+        "Zhou, Zhiwei",
+        "Zhu, Zheng-Jiang",
+        "Koelmel, Jeremy",
+        "Cajka, Tomas",
+        "Fiehn, Oliver",
+        "Saito, Kazuki",
+        "Arita, Masanori",
+        "Arita, Makoto"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    },
+    {
+      "key": "pang_2024_metaboanalyst6",
+      "doi": "10.1093/nar/gkae253",
+      "url": "https://doi.org/10.1093/nar/gkae253",
+      "title": "MetaboAnalyst 6.0: towards a unified platform for metabolomics data processing, analysis and interpretation",
+      "journal": "Nucleic Acids Research",
+      "volume": "52",
+      "issue": "W1",
+      "page": "W398-W406",
+      "year": 2024,
+      "published_print": [
+        2024,
+        7,
+        5
+      ],
+      "published_online": [
+        2024,
+        4,
+        8
+      ],
+      "author_count": 11,
+      "authors": [
+        "Pang, Zhiqiang",
+        "Lu, Yao",
+        "Zhou, Guangyan",
+        "Hui, Fiona",
+        "Xu, Lei",
+        "Viau, Charles",
+        "Spigelman, Aliya\u00a0F",
+        "MacDonald, Patrick\u00a0E",
+        "Wishart, David\u00a0S",
+        "Li, Shuzhao",
+        "Xia, Jianguo"
+      ],
+      "verified_via": "Crossref REST API (https://api.crossref.org/works/<doi>)"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "study_slug": "protac-static-alias-pulsed-washout",
+  "file_count": 38,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 5526,
+      "sha256": "53d85a67178aa039e3e02d64a20205dba9217fc68941a806dae4945c839464d7"
+    },
+    {
+      "path": "DATA_PROVENANCE.md",
+      "bytes": 9617,
+      "sha256": "f1ce0f16d68bed970d8e986bd2a754e6065f462f0c101bf01a141a8ab158e4de"
+    },
+    {
+      "path": "figures/lixfig.py",
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    {
+      "path": "figures/protac-static-alias-hero.json",
+      "bytes": 2305,
+      "sha256": "5dc7cf66616c45e4861be82b8db9ebf93b2eaa589ee7a2494e4baff32f86f103"
+    },
+    {
+      "path": "figures/protac-static-alias-hero.png",
+      "bytes": 196409,
+      "sha256": "737b6bf3af08397cea31f8bda4d2c96fc2e7732502d846d0d72eff710d78ab47"
+    },
+    {
+      "path": "figures/protac-static-alias-hero.svg",
+      "bytes": 191574,
+      "sha256": "8de22ef1e3af739bc7f2d5f30e9f78ff928f3bc7195636d107e285a567b392b1"
+    },
+    {
+      "path": "figures/protac-static-alias-square.json",
+      "bytes": 2752,
+      "sha256": "65c1faf98eeeb73643f62ec65d2655969c619a1b57aae170e555c04d2d4b244f"
+    },
+    {
+      "path": "figures/protac-static-alias-square.png",
+      "bytes": 299052,
+      "sha256": "23d59cadd2b465b5046fbbb43784a80e8a126c55a9360689f3b5625c1ffe7b95"
+    },
+    {
+      "path": "figures/protac-static-alias-square.svg",
+      "bytes": 256024,
+      "sha256": "2a9881384a9cdc0ee8f8734e037757bfd8a001722a58feb81d5699589d47ad64"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 2782,
+      "sha256": "861ffc4ff944f565de781e32316235e9283d4785a3509975a1bd32c26d5d575f"
+    },
+    {
+      "path": "figures/render_figures.py",
+      "bytes": 25352,
+      "sha256": "9087066382c9a6b20690a06ae6563282f02320c41025e14bf77127b25def2c04"
+    },
+    {
+      "path": "inputs/cellular_curve_falsified.json",
+      "bytes": 1206,
+      "sha256": "82165eba8772033baeb41e6752d10b52e7ccc0bbaa17938341bad26a1ce4d992"
+    },
+    {
+      "path": "inputs/cellular_curve_model_a.json",
+      "bytes": 1241,
+      "sha256": "d3661d6693c21e3952824d67943b3abd45b7b262247031e226d58b534076cd0f"
+    },
+    {
+      "path": "inputs/cellular_curve_model_b.json",
+      "bytes": 1240,
+      "sha256": "d6ea1f299ffd843a052f6ea63dcf439611c8f4ff0824c2fe7833d46d171b8e3b"
+    },
+    {
+      "path": "inputs/efflux_fast_clearance.json",
+      "bytes": 1221,
+      "sha256": "0e47f8563637d7090570b418db059d8b6146befd8c173cb2b748bb2aa25b3bbe"
+    },
+    {
+      "path": "inputs/efflux_intermediate.json",
+      "bytes": 1223,
+      "sha256": "994d3ee98e1df427b75bfc671aeaccff7126f2e727ce2a510be9ed2d5a52a4a6"
+    },
+    {
+      "path": "inputs/efflux_slow_depot.json",
+      "bytes": 1223,
+      "sha256": "139492a81c51456022316e5ce7f39274c16d693e58e9ebd313626663346509c6"
+    },
+    {
+      "path": "inputs/equilibrium_mz1_brd4bd2.json",
+      "bytes": 411,
+      "sha256": "920d5de92955df30ce8af13ccec96e2e4f552edadc5ceb54bf6b15daea2adcc6"
+    },
+    {
+      "path": "inputs/mz1_brd4bd2_washout_chain.sbml.xml",
+      "bytes": 4031,
+      "sha256": "bc194e29f3c64de53d1057f2e801546467c98b89072ee336c706969ba5598f34"
+    },
+    {
+      "path": "inputs/null_identical_regime.json",
+      "bytes": 1939,
+      "sha256": "0187dbbe697bfd5ad8d12b185f62ebf67e31414665332f1058da341e931b96ed"
+    },
+    {
+      "path": "inputs/null_weak_alias_1p25x.json",
+      "bytes": 1949,
+      "sha256": "a6cff7e736e966cd8f8c6192bf7c1b3722ea024a7e4d12813d0b3888c814a4f6"
+    },
+    {
+      "path": "inputs/pulsed_washout_f0_control.json",
+      "bytes": 1858,
+      "sha256": "496e068c3b649e5041a7574f056cd727867ff70d7be12745149acd7b99d01e07"
+    },
+    {
+      "path": "inputs/pulsed_washout_request.json",
+      "bytes": 1938,
+      "sha256": "c5e584af6391753958fc4d1d7f318cdc96c5648ed4589af824e762d00b9922b8"
+    },
+    {
+      "path": "inputs/sar_gadd2017_bet_series.json",
+      "bytes": 3328,
+      "sha256": "1d703575a9d51e25fa344978b4da1286e8d1bfeaee81ec6b52cbb21d28ba89cb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11132,
+      "sha256": "42f2a5bcd6942254b1256c3514713bbdf766997871cad062e4e6b7d2d66a4938"
+    },
+    {
+      "path": "results/baseline_summary.json",
+      "bytes": 5511,
+      "sha256": "e2582a8ed2e2679d7ad9ea8bcf8217eba6984b2151a68708063d9490e4e9a28d"
+    },
+    {
+      "path": "results/cellular_curve_audit.csv",
+      "bytes": 435,
+      "sha256": "c3deb2249c8d9aa77f56b44cb400afb7108750b463ed467f06a14d2e3372c714"
+    },
+    {
+      "path": "results/efflux_confounder_audit.csv",
+      "bytes": 592,
+      "sha256": "629c78a9fc4f545b44b88b15913e9ff23b8fe6b576576ab37585ba5b28a0012b"
+    },
+    {
+      "path": "results/equilibrium_ternary_summary.json",
+      "bytes": 406,
+      "sha256": "26c51e9fc5dc0a0555021c1cb2ed321446c970d4f13c477e621448bb29e0d754"
+    },
+    {
+      "path": "results/probe_discrimination.csv",
+      "bytes": 2980,
+      "sha256": "ead848799e4bf12eb134dded810e83201ca6017b1fc539fdc1453d02e8ee4047"
+    },
+    {
+      "path": "results/sar_gadd2017_dominance.csv",
+      "bytes": 548,
+      "sha256": "355df8f2841bf339a04d01547f6d17151b90a569d101ee1b2ac6d4412beda862"
+    },
+    {
+      "path": "results/sar_gadd2017_strict_pairs.csv",
+      "bytes": 305,
+      "sha256": "5eeb0d3920776a88fe7f30bd4c568117788ab3cc2a0170415acf53acb436a4d7"
+    },
+    {
+      "path": "results/sbml_compile_summary.json",
+      "bytes": 962,
+      "sha256": "a23b92bfa8301c5e95cfc032f85e65eb2ecfce9ab20c06799d75846b2e43a522"
+    },
+    {
+      "path": "results/static_hook_curve.csv",
+      "bytes": 17927,
+      "sha256": "69a7c3fd96090f5cb2acb1bd66c41ee30a186017819c93ade2b7b20a33d5bfca"
+    },
+    {
+      "path": "results/washout_trajectories.csv",
+      "bytes": 10711,
+      "sha256": "d98e1878f8fc6e80437d56f221a5acbf278166206164465e351091e5b2968839"
+    },
+    {
+      "path": "run_static_hook_baseline.py",
+      "bytes": 16543,
+      "sha256": "ba2fee7c12bcbd789eab5bb552a709be5302b80d64355b21cbeec73f7498f5ce"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 5225,
+      "sha256": "42892dc9dedbfbd4bc57ca7c2f8c8baa5e7c096d136dfde014648bd3ef4ffce8"
+    },
+    {
+      "path": "verify_protac_static_alias.py",
+      "bytes": 19775,
+      "sha256": "be3910331bc16c09390f28c53551830b92d5d5fce331743bcd16794f1342d05f"
+    }
+  ]
+}

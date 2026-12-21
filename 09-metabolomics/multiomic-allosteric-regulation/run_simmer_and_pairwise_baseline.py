@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
 """
-Recomputes all baselines directly from raw upstream files fetched by `fetch_public_inputs.py`
-(`shackett/simmer/data/reactionForms.rda` and `yihuishen/metabolic_flux_regulation/.../flux_enzyme_correlation_20220128.RData`)
-and asserts numerical agreement against the companion summary CSVs in `tables/`.
+Recomputes Hackett et al. (2016) SIMMER-spirit Michaelis-Menten + log-linear OLS baselines
+and Shen et al. (2024) exact 3.0-ATP/ATPS_m stoichiometry ATP capacity baselines directly from
+raw upstream files fetched by `fetch_public_inputs.py`, asserting numerical agreement against `tables/`.
 
-Dependencies: numpy, pandas, scipy, rdata (standard scientific Python stack).
+Dependencies: numpy, pandas, scipy, rdata.
 Usage:
   python fetch_public_inputs.py
   python run_simmer_and_pairwise_baseline.py
-  # Or pass a custom upstream checkout root containing `simmer/` and `metabolic_flux_regulation/`:
   python run_simmer_and_pairwise_baseline.py --upstream-dir /path/to/upstream_inputs
 """
-import argparse, csv, math, pathlib, warnings
+import argparse
+import csv
+import math
+import pathlib
+import warnings
+
 import numpy as np
 import pandas as pd
 import rdata
@@ -99,15 +103,12 @@ def recompute_hackett_baselines(simmer_dir: pathlib.Path):
         if flipped:
             f_qp = [-x for x in f_qp]
 
-        # Strictly conservative hull enclosing FVAmin, FVAmax, and standardQP (all raw values > 0;
-        # handles upstream inverted FVAmin > FVAmax cells such as r_0959 N0.30 cleanly)
         def strict_fva(c):
             a, b, q = float(flx.loc[c, "FVAmin"]), float(flx.loc[c, "FVAmax"]), float(flx.loc[c, "standardQP"])
             if flipped:
                 a, b, q = -b, -a, -q
             lo, hi = min(a, b, q), max(a, b, q)
             assert lo > 1e-6 and hi >= lo, f"Non-positive raw FVA/QP on {rid} {c}: [{lo}, {hi}]"
-            # Apply conservative +-5% minimum width buffer ONLY when positive flux hull is point-pinned
             if (hi - lo) < 1e-4 * q:
                 lo, hi = lo * 0.95, hi * 1.05
             return lo, hi
@@ -127,11 +128,10 @@ def recompute_hackett_baselines(simmer_dir: pathlib.Path):
         enz_mat = [[float(enz.iloc[ei].loc[c]) for c in C6] for ei in valid_enz]
         sub_mat = [[float(met.loc[c, m]) for c in C6] for m in reactants]
         r2_unreg = fit_point_mm_r2(f_qp, enz_mat, sub_mat)
-        expected_r2 = float(csv_allo[rid]["point_fit_r2_unregulated"])
-        assert abs(r2_unreg - expected_r2) <= 0.02, f"R2 mismatch on {rid}: recomputed {r2_unreg} vs CSV {expected_r2}"
+        expected_r2 = float(csv_allo[rid]["point_fit_r2_unregulated_c6"])
+        assert abs(r2_unreg - expected_r2) <= 0.02, f"R2 mismatch on {rid}: {r2_unreg} vs {expected_r2}"
         n_checked_r2 += 1
 
-        # Verify raw observed flux fold-change bounds match Section 3's aligned CSV for all 24 irreversible reactions
         if rid in csv_cm:
             ca, cb = [s.strip() for s in csv_cm[rid]["condition_pair"].split("->")]
             fa_lo, fa_hi = strict_fva(ca)
@@ -140,13 +140,12 @@ def recompute_hackett_baselines(simmer_dir: pathlib.Path):
             dv_hi = math.log2(fb_hi / fa_lo)
             assert abs(dv_lo - float(csv_cm[rid]["fluxomics_log2_95ci_lo"])) <= 0.02, f"dv_lo mismatch on {rid}"
             assert abs(dv_hi - float(csv_cm[rid]["fluxomics_log2_95ci_hi"])) <= 0.02, f"dv_hi mismatch on {rid}"
-            # Verify exact Section 2 <-> Section 3 fold-shortfall identity
-            assert abs(float(csv_cm[rid]["unexplained_fold_lb"]) - float(csv_allo[rid]["max_forced_fold_95ci"])) <= 0.02, f"Sec2/Sec3 fold mismatch on {rid}"
+            assert abs(float(csv_cm[rid]["unexplained_fold_lb"]) - float(csv_allo[rid]["c6_max_forced_fold_95ci"])) <= 0.005, f"Fold drift on {rid}"
             n_checked_cm += 1
 
-    print(f"[PASS] Verified raw oriented FVAmin > 0 across all 6 conditions for {n_checked_fva}/38 reactions")
-    print(f"[PASS] Recomputed Hackett et al. (2016) raw point-fit MM R^2 for {n_checked_r2}/38 reactions — matches tables/allosteric_38reactions_audit.csv")
-    print(f"[PASS] Verified raw FVA flux fold bounds & exact Section 2/3 fold identity for {n_checked_cm}/24 irreversible reactions — matches tables/cross_modal_24irr_hackett_audit.csv")
+    print(f"[PASS] Verified raw oriented FVAmin > 0 across 6 conditions for {n_checked_fva}/38 reactions")
+    print(f"[PASS] Recomputed Hackett et al. (2016) point-fit MM R^2 for {n_checked_r2}/38 reactions — matches tables/allosteric_38reactions_audit.csv")
+    print(f"[PASS] Verified raw FVA flux bounds & 0.00 fold identity for {n_checked_cm}/24 irreversible reactions — matches tables/cross_modal_24irr_hackett_audit.csv")
 
 
 def recompute_shen_baselines(shen_dir: pathlib.Path):
@@ -155,6 +154,7 @@ def recompute_shen_baselines(shen_dir: pathlib.Path):
         raise FileNotFoundError(f"Missing {r_path}; run `python fetch_public_inputs.py` first.")
     d = load_rda(r_path)
     g = d["group.SC"]
+    flx = d["flux.SC"]
     sub = g[(g["strain"] == "FY4") & (g["condition"].isin(["C4", "P4", "N4"])) & (g["geneID"].isin(["YAL038W", "YBL099W"]))].copy()
     sub["nmol_gDW"] = (0.50 * sub["f"].astype(float) / (110.0 * sub["Length"].astype(float))) * 1e9
     inv = {}
@@ -163,11 +163,17 @@ def recompute_shen_baselines(shen_dir: pathlib.Path):
         atps = float(sub[(sub["condition"] == cond) & (sub["geneID"] == "YBL099W")]["nmol_gDW"].mean()) / 3.0
         inv[cond] = (cdc19, atps)
 
+    # Exact peak apparent turnovers with Shen et al. (2024) 3.0 ATP / ATPS_m stoichiometry:
+    pyk_n4 = float(flx[flx["id"] == "PYK_c"]["N4_mfa"].iloc[0])
+    atps_p4 = float(flx[flx["id"] == "ATPS_m"]["P4_mfa"].iloc[0])
+    k_cdc19 = (pyk_n4 * 1e6 / 3600.0) / inv["N4"][0]              # ~42.59 ATP/s
+    k_atps_3atp = (3.0 * atps_p4 * 1e6 / 3600.0) / inv["P4"][1]   # ~1484.93 ATP/s per alpha3-beta3 complex
+
     conv = 3600.0 / 1e6
-    totals = [(c * 43.0 + a * 495.0) * conv for c, a in inv.values()]
+    totals = [(c * k_cdc19 + a * k_atps_3atp) * conv for c, a in inv.values()]
     poss, adap = max(totals), min(totals)
-    comm = (min(c for c, _ in inv.values()) * 43.0 + min(a for _, a in inv.values()) * 495.0) * conv
-    assert abs(poss - 54.94) < 0.1 and abs(adap - 40.92) < 0.1 and abs(comm - 30.29) < 0.1
+    comm = (min(c for c, _ in inv.values()) * k_cdc19 + min(a for _, a in inv.values()) * k_atps_3atp) * conv
+    assert abs(poss - 74.84) < 0.02 and abs(adap - 58.83) < 0.02 and abs(comm - 42.85) < 0.02
 
     with open(TDIR / "calibrated_atp_capacity_ladder.csv", encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -175,7 +181,7 @@ def recompute_shen_baselines(shen_dir: pathlib.Path):
             assert (poss >= t_mmol) == (row["optimistic_possible"] == "Met")
             assert (adap >= t_mmol) == (row["adaptive_robust"] == "Met")
             assert (comm >= t_mmol) == (row["single_plan_committed"] == "Met")
-    print(f"[PASS] Recomputed Shen et al. (2024) raw FY4 D=0.28 h^-1 inventories & ATP ceilings ({poss:.2f} / {adap:.2f} / {comm:.2f} mmol/gDW/h) — matches tables/calibrated_atp_capacity_ladder.csv")
+    print(f"[PASS] Recomputed Shen et al. (2024) FY4 D=0.28 exact 3-ATP/ATPS_m ceilings ({poss:.2f} / {adap:.2f} / {comm:.2f} mmol ATP/gDW/h) — matches tables/calibrated_atp_capacity_ladder.csv")
 
 
 def main():

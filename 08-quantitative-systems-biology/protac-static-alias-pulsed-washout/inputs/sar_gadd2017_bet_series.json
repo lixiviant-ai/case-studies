@@ -1,0 +1,183 @@
+{
+  "schema": "lixiviant.qsp.ternary-pharmacology-request.v1",
+  "mode": "sar_series_audit",
+  "series_kind": "equilibrium_ternary",
+  "compounds": [
+    {
+      "id": "Brd4BD2_WT",
+      "model": {
+        "parameters": {
+          "KA": [
+            "14",
+            "16"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "14.12",
+            "21.38"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd3BD2_WT",
+      "model": {
+        "parameters": {
+          "KA": [
+            "10",
+            "16"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "6.30",
+            "15.85"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd3BD1_WT",
+      "model": {
+        "parameters": {
+          "KA": [
+            "16",
+            "26"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "2.51",
+            "3.99"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd2BD1_WT",
+      "model": {
+        "parameters": {
+          "KA": [
+            "56",
+            "68"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "1.58",
+            "3.99"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd4BD1_WT",
+      "model": {
+        "parameters": {
+          "KA": [
+            "30",
+            "48"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "1.99",
+            "3.17"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd2BD2_WT",
+      "model": {
+        "parameters": {
+          "KA": [
+            "57",
+            "63"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "1.99",
+            "2.64"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd2BD1_KEA",
+      "model": {
+        "parameters": {
+          "KA": [
+            "60",
+            "78"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "3.16",
+            "12.59"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    },
+    {
+      "id": "Brd4BD2_QVK",
+      "model": {
+        "parameters": {
+          "KA": [
+            "14",
+            "30"
+          ],
+          "KB": [
+            "60",
+            "72"
+          ],
+          "alpha": [
+            "3.80",
+            "4.58"
+          ],
+          "TA": "2",
+          "TB": "10"
+        },
+        "total_dose": "30"
+      }
+    }
+  ]
+}
