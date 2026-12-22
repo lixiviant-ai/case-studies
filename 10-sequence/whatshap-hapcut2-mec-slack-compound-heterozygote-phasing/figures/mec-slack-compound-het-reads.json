@@ -1,0 +1,22 @@
+{
+  "title": "Read-level NACA and KCNH2 bridges and targeted amplicon panel costs",
+  "alt": "Three-panel dark-plate locus audit in NIST GIAB HG002 showing read-level single-molecule bridges and targeted confirmation panel costs. Panel A displays all 8 Illumina 29.39x fragments spanning 4 coding sites in NACA (chr12:56,717,735 to 56,718,853; 1,118 bp; two 69-bp indels and two SNVs): four concordant reads (f4 to f7) lock the interior indel-SNV pair at a 4-read margin, whereas a 2-to-1 split on site 0 (f1 and f2 against f3) and a single bridging read to site 3 (f8) leave 5 of 6 pairs at flip margin 1 (minimum MEC cost 1, spectrum 1, 2, 1, 0, 1), flagging all 4 of 4 WhatsHap 2.8 switch errors against T2T-Q100 and CMRG truth. Panel B shows all 29 Illumina fragments across 6 SNVs in KCNH2 (chr7:150,950,481 to 150,951,898), where 24 left-block reads and 4 right-block reads connect across the 591 bp coding gap solely through fragment f6 (Q34 and Q41; flip margin 1 read and 34 Phred) even though HapCUT2 stamps all 6 sites with PQ 100. Panel C compares sequence.design-phasing-panel.v1 amplicon relative costs on standard HMW DNA for KCNH2 (632 bp, cost 4), CYP2D6 (892 bp, cost 4 after excluding 7 of 11 candidates around an 85.0% GC flank), and NACA (1,159 bp, cost 6) against a cost-25 targeted long-read panel, while marking fragmented 300-bp FFPE and strict primer Tm regimes as unresolvable across all 3 loci.",
+  "caption": "Read-allele matrices explain why single-read cuts evade point-estimate phasers and how targeted amplicons resolve them on high-molecular-weight DNA. Panel A plots every Illumina 29.39x fragment (f1 to f8) across the 4 coding sites in NACA (GRCh38 chr12:56,717,735 to 56,718,853; Ref allele 0 as teal circles, Alt allele 1 as coral diamonds): f4 to f7 lock 56,718,096 to 56,718,564 at margin 4, while single-read slack on f3 and f8 catches all 4 WhatsHap 2.8 switch errors (minimum MEC cost 1, spectrum 1, 2, 1, 0, 1). Panel B plots all 29 Illumina fragments across KCNH2 (chr7:150,950,481 to 150,951,898), showing 24 left-block and 4 right-block reads joined across 591 bp by one fragment (f6, Q34/Q41) behind 6 of 6 HapCUT2 PQ 100 tags. Panel C shows sequence.design-phasing-panel.v1 relative costs under standard HMW DNA (cream bars: KCNH2 632 bp cost 4, CYP2D6 892 bp cost 4 after excluding 7 of 11 candidates around an 85.0% GC flank, NACA 1,159 bp cost 6; dashed line at cost 25 for targeted long reads) beside unresolvable fragmented 300-bp FFPE and strict primer Tm regimes (0 of 3 admissible, coral crosses). Data: NIST GIAB HG002 GRCh38 (CC0).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "mec-slack-compound-het-reads.png": "50b81cb09e6c654fa68c0a88d5cfefa34c92f937bd536a93826294765ea88e75",
+    "mec-slack-compound-het-reads.svg": "6ba1b1178baef1adfccbac4ac627c4b643e282a0ae243bf7443b47699ab98f86"
+  },
+  "inputs": {
+    "hero_locus_fragments.tsv": "293d63077f288dbc13b488eae4d625c0b410e1ffa5d4070d1c478a2d947fd1e6",
+    "controls_and_spectrum.csv": "75583c1e6519bbb001c912270e8b7ce64fcd86b2127ec3f9a9bc50ceb1ec9ab7",
+    "panel_design_summary.csv": "df67ddd4bee42b07ae49c1a7b04eb9004febce400df858b54840265ed20117e3"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

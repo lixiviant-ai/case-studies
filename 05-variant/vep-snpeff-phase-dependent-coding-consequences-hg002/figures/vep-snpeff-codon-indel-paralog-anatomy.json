@@ -1,0 +1,23 @@
+{
+  "title": "HG002 empirical BAM phasing margins, paralog origin bounds, and assay DNA tiers",
+  "alt": "Three-panel dark square figure of empirical BAM read-level phasing, paralog molecule origin bounds, and distinguishing assay feasibility on NIST GIAB HG002. Panel A plots signed unit-weight bridging fragment margins (cis positive right, trans negative left) across 7 loci: SYNE2 (+63 Illumina, +47 HiFi), DNAH11 (+49 Illumina, +49 HiFi), ZC3H3 (+46 Illumina, +29 HiFi), TTC6 (+35 Illumina, +44 HiFi), APOBEC3H (+25 Illumina, +44 HiFi), OR13C2 (272 bp span with 0 unbridged Illumina single-read, +6 Illumina mate-pair, and +55 PacBio HiFi cis bridges), and CCHCR1 (-42 Illumina, -33 HiFi trans bridges, refuting assumed-cis phantom stop fabrication). Panel B plots target-locus supported molecule intervals against the 3-molecule threshold. Unique-locus positive control LRIG2 locks at 62 to 62 of 62 reads at optimal and +50 slack. FCGR2B against GRCh38 reference FCGR2C spans 0 to 10 of 10 (ambiguous) and collapses to 0 to 0 of 10 (excluded) against HG002 homozygous alternate FCGR2C. Shown as dashed ochre intervals, KMT2C against GRCh38 chr21 alone returns 28 to 29 optimal and 8 to 31 at +31 slack because pericentromeric KMT2CP is collapsed in GRCh38 (42 of 42 MAPQ=60 HiFi reads are reference). Panel C maps distinguishing assay feasibility across cfDNA (170 bp cap), FFPE (300 bp cap), and high-molecular-weight DNA. DNAH11 (145 bp) passes all three tiers (1 of 12), OR13C2 (335 bp, 3 of 5) and FCGR2B/FCGR2C (1,965 bp, 6 of 26, 0 off-target) pass high-molecular-weight DNA only, and HYDIN/HYDIN2 fails all three tiers (0 of 40 PSV-anchored candidates avoid HYDIN2 off-target amplification).",
+  "caption": "Empirical BAM read-level resolution of phase and paralog ambiguity on NIST GIAB HG002. Panel A compares signed bridging-fragment margins across 60× Illumina mate-pair (solid circles) and 48× PacBio HiFi (dashed squares), plus the unbridged 0 single-read cross on the 272 bp OR13C2 indel pair and negative trans margins on CCHCR1. Panel B reports supported target-molecule intervals against a 3-molecule floor, separating unique control LRIG2 (62–62/62) from FCGR2B/FCGR2C paralog bleed (0–10 ref; 0–0 HG002 alt) and showing the declared-atlas boundary on KMT2C as dashed ochre intervals (pericentromeric KMT2CP absent from GRCh38; 42/42 MAPQ=60 HiFi reads are REF). Panel C summarizes candidate assay feasibility under cfDNA (170 bp), FFPE (300 bp), and high-molecular-weight DNA limits.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "vep-snpeff-codon-indel-paralog-anatomy.png": "c9eaff8ef16108aaa1df7021c025270f4c099089260dbdd419bd29bab7d6d931",
+    "vep-snpeff-codon-indel-paralog-anatomy.svg": "1693533d3657db58067d66dc885606b1e6d1d807d3704ace665b2cbb3ac8400b"
+  },
+  "inputs": {
+    "phase_haplotypes_audit.csv": "a5618a0e578604b3e3964eb9aa9e610219216ed89aed8c5d7453bdfa672aed1f",
+    "paralog_origin_support.csv": "23a255f556fc97a98aa533125eeb4e6f98a4b29ebd1574c2075359d3601671c1",
+    "paralog_cmrg_coding_audit.csv": "d3063a23207f1f76d04faa464a0f262afa3f59178b84c177077543e3ccade258",
+    "distinguishing_assays.csv": "0d36f516a2ce4b54883f6641cd8dd0e3fde08cb610ae9fbd7123ba0643fd8741"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

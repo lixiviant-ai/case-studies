@@ -1,0 +1,13 @@
+locus,span_type,material_tier,candidates_screened,feasible_candidates,best_candidate_id,max_amplicon_bp,amplicon_bp,feasible,required_depth_999,fwd_tm_c,rev_tm_c,off_target_paralog_amplicons,rejection_summary
+DNAH11_phase_ctrl,1bp_codon_phase_span,cfDNA (170 bp cap),12,1,DNAH11_c5,170,145,True,20,64.7,67.3,0,none
+DNAH11_phase_ctrl,1bp_codon_phase_span,FFPE (300 bp cap),12,1,DNAH11_c5,300,145,True,20,64.7,67.3,0,none
+DNAH11_phase_ctrl,1bp_codon_phase_span,High-molecular-weight DNA,12,1,DNAH11_c5,5000,145,True,20,64.7,67.3,0,none
+OR13C2_phase_bridge,272bp_indel_phase_span,cfDNA (170 bp cap),5,0,OR13C2_c0,170,335,False,20,59.3,60.9,0,exceeds sample material max span
+OR13C2_phase_bridge,272bp_indel_phase_span,FFPE (300 bp cap),5,0,OR13C2_c0,300,335,False,20,59.3,60.9,0,exceeds sample material max span
+OR13C2_phase_bridge,272bp_indel_phase_span,High-molecular-weight DNA,5,3,OR13C2_c0,5000,335,True,20,59.3,60.9,0,none
+FCGR2B_vs_FCGR2C,paralog-variant-anchored,cfDNA (170 bp cap),26,0,naive_short,170,590,False,20,61.6,64.5,1,exceeds sample material max span; off target paired amplicon
+FCGR2B_vs_FCGR2C,paralog-variant-anchored,FFPE (300 bp cap),26,0,naive_short,300,590,False,20,61.6,64.5,1,exceeds sample material max span; off target paired amplicon
+FCGR2B_vs_FCGR2C,paralog-variant-anchored,High-molecular-weight DNA,26,6,psvL_3,5000,1965,True,20,54.7,57.9,0,none
+HYDIN_vs_HYDIN2,paralog-variant-anchored,cfDNA (170 bp cap),40,0,psvR_2,170,636,False,20,58.0,57.3,1,exceeds sample material max span; off target paired amplicon (all 40/40 candidates hit HYDIN2)
+HYDIN_vs_HYDIN2,paralog-variant-anchored,FFPE (300 bp cap),40,0,psvR_2,300,636,False,20,58.0,57.3,1,exceeds sample material max span; off target paired amplicon (all 40/40 candidates hit HYDIN2)
+HYDIN_vs_HYDIN2,paralog-variant-anchored,High-molecular-weight DNA,40,0,psvR_2,5000,636,False,20,58.0,57.3,1,off target paired amplicon (all 40/40 candidates hit HYDIN2)

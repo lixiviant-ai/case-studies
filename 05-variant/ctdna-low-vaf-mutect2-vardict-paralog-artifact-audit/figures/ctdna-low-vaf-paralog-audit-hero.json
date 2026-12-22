@@ -1,0 +1,23 @@
+{
+  "title": "Deeper ctDNA runs multiply LoFreq false positives 5.97x and leave PMS2 exons 12 and 15 blind to short reads",
+  "alt": "Two-panel dark-plate figure from FDA SEQC2 SRP296025 Roche AVENIO cfDNA libraries (150 to 157 bp, 4 ST10 replicates per arm). Panel A tracks 0%-tumor Sample Bf false positives per replicate across 47,127 bp of KnownNegatives from 500x to 1,500x to native (~4,000x) depth and after blind independent-lab ST20 Panel of Normals auditing: LoFreq 2.1.5 (coral circles, all 4 replicates shown per tier) climbs 5.97x from 7.25 to 18.00 to 43.25 per replicate before dropping 70.5% to 12.75 (51 of 173 calls; cream diamond) while lifting Sample Ef PPV from 44.8% to 71.6% at 94.5% somatic TP retention; GATK4 Mutect2 with F1R2 (teal triangles) climbs from 0.00 to 0.75 to 1.50 per replicate and drops to 0.00 (0 of 6 indels retained); a note records VarDictJava -f 0.002 dropping 62.1% from 79.75 to 30.25 per replicate (198 of 319 audited small variants flagged or downgraded). Panel B shows real cfDNA MAPQ=0 percentages across PMS2 exons 11 to 15 for all 8 ST10 libraries (4 Bf blue circles, 4 Ef open teal diamonds): exon 11 anchors at 6.4% to 8.0% MAPQ=0 (median MAPQ 60), exons 13 and 14 sit at 14.7% to 18.6% (194 bp identical span) and 19.4% to 22.8% (290 bp identical span), while exons 12 and 15 collapse to 72.0% to 76.0% (310 bp unbroken identity to PMS2CL) and 87.8% to 91.1% (1,093 bp unbroken identity), both with 100% XA paralog tags and median MAPQ 0.",
+  "caption": "Deeper sequencing escalates shared-run false positives on 0%-tumor Sample Bf while short 150–157 bp cfDNA fragments cannot span PMS2 paralog identity blocks. Panel A shows replicate-level (open marks, deterministic non-overlapping horizontal lanes) and mean (solid marks) false positives per replicate across 4 ST10 Sample Bf libraries on 47,127 bp KnownNegatives, plus post-audit means from variant.audit_low_vaf_and_quality with a blind independent-lab ST20 PoN (cream diamonds). Panel B shows per-library MAPQ=0 fractions across PMS2 exons 11–15 in 8 native ST10 cfDNA runs (4 Bf, 4 Ef) annotated with base-by-base GRCh38 unbroken identity lengths to PMS2CL. Data: FDA SEQC2 SRP296025 (Deveson et al. 2021; Gong et al. 2022; CC BY 4.0 / Open SRA).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "ctdna-low-vaf-paralog-audit-hero.png": "947c1350dd68eb0df68007820d9b7df436c4641cdf251adf3d62ff69e40ad7f3",
+    "ctdna-low-vaf-paralog-audit-hero.svg": "d68b73bac4223a9f06043a7be062964f91161126d2f249a2746ee80e9865ca70"
+  },
+  "inputs": {
+    "depth_scaling_summary.csv": "cc5b9184d422eeb64c20a654d6dee323a2ddda865bc2239654dc37712bdb1b73",
+    "arm_a_audit_forensics_summary.csv": "eb951beda37e96a6321dd8187c4b5ebfb76c9e1b899638078b5f732fcfe03886",
+    "arm_a_pms2_cfdna_bleed.csv": "058dc4512bf4cbd66463e78e28ab396610be0cd2e94e0d48d4192a1417ba79ca",
+    "arm_b_psv_flanks.json": "e6b693e62decf854af8b8ab73dbcabb080e63063067af8213416b65abc00f212"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

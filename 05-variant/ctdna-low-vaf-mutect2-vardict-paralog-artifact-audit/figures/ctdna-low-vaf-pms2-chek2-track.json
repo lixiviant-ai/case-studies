@@ -1,0 +1,24 @@
+{
+  "title": "Higher QUAL cutoffs and aligner swaps fail; origin bounds and amplicon ceilings separate paralog bleed",
+  "alt": "Four-panel square dark-plate figure across SEQC2 Sample Bf and NIST GIAB HG002 GRCh38. Panel A plots all 69 3-tier persistent VarDictJava -f 0.002 Sample Bf 0%-tumor false positives (grey lines) from 500x to 1,500x to native depth: all 69 of 69 climb in QUAL (64 of 69 strictly monotonic), with median QUAL rising from 36 to 71 to 106 (cream circles) and TYK2 chr19:10,492,050 C>A rising from 46.5 to 102.67 to 142.25 (coral dashed triangles). Panel B compares HG002 PASS false positives inside the T2T v5.0q benchmark BED across two aligners: CHEK2 carries 57 Novoalign and 53 BWA-MEM VarDictJava (-f 0.005) FPs (coral circles) plus 30 Novoalign and 26 BWA-MEM LoFreq FPs (blue squares), versus 4 to 6 in TP53 and 2 to 8 in KRAS; BWA-MEM paralog auditing flags 46 sites in CHEK2, 59 in PMS2, and 0 in TP53 and KRAS. Panel C shows five empirical sequence.paralog-molecule-support.v1 target-read origin intervals against a 3-target-read threshold: CHEK2 exon 15 sits at 0 to 0 of 5 target reads at excess-edit budget 0 (coral X, excluded) and 0 to 4 of 5 at excess-edit budget 10 (cream diamond interval, ambiguous); PMS2 exon 15 widens from 4 to 10 of 10 target reads at excess-edit budget 0 (teal circles) to 0 to 10 at 1-bp homopolymer slack excess-edit budget 4 (ambiguous); and the PacBio Revio HiFi MAPQ=60 CHEK2 intron 13 positive control locks at 14 to 14 of 14 target reads even at excess-edit budget 20 (teal circle). Panel D shows a 4-by-3 variant.design_distinguishing_assay feasibility matrix against a 2.375 Mb paralog decoy atlas: TP53 exon 7 resolves at 155 bp across cfDNA (<=170 bp), FFPE (<=300 bp), and HMW DNA (<=5,000 bp); CHEK2 exon 15 (2,200 bp, 1 feasible) and PMS2 exon 12 (4,176 bp, 2 feasible) have 0 feasible assays in cfDNA and FFPE (hatched cells) and resolve only in HMW DNA; and PMS2 exon 15 has 0 feasible assays at <=5,000 bp, requiring >5 kb or long-read HiFi.",
+  "caption": "Why higher quality cutoffs and aligner swaps fail to eliminate recurrent artifacts and paralog bleed, and how empirical origin bounds and assay length ceilings resolve them. Panel A shows individual QUAL trajectories for all 69 3-tier persistent 0%-tumor Sample Bf VarDictJava -f 0.002 false positives (grey), their median (cream), and TYK2 chr19:10,492,050 C>A (coral). Panel B compares HG002 PASS false positives inside the T2T v5.0q benchmark BED across NIST Novoalign (filled) and BWA-MEM 0.7.19 (open) for VarDictJava -f 0.005 (coral) and LoFreq (blue). Panel C shows empirical target-read intervals from sequence.paralog-molecule-support.v1 on HG002 BWA-MEM Illumina and MAPQ=60 PacBio HiFi reads (b = excess-edit budget; vertical dashed cutoff at 3 target reads). Panel D shows zero-off-target amplicon feasibility from variant.design_distinguishing_assay across cfDNA (<=170 bp), FFPE (<=300 bp), and HMW DNA (<=5,000 bp) against a 2.375 Mb GRCh38 paralog decoy atlas. Data: SEQC2 SRP296025 (CC BY 4.0) and NIST GIAB HG002 GRCh38 (Open Consented).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "ctdna-low-vaf-pms2-chek2-track.png": "3a22e217b6560d7d161a4fb6b0ec32724b030119857d8e33570f4c47901f7df5",
+    "ctdna-low-vaf-pms2-chek2-track.svg": "1d14bb02e3e2ec8385177b26fd0c956706a308c8022601c4c05f6d52af033c8c"
+  },
+  "inputs": {
+    "depth_persistent_bf_fps.csv": "bb224c8515af71713274438ffceedff20d89a9c39a995b733669de6e10e96ce2",
+    "arm_b_aligner_parity.csv": "ad46655d192f90a349db65fe9a75586e4de24003c342c7cb311cc8c50b700b7e",
+    "arm_b_gene_fp_summary.csv": "06538f3eb89567e15d9f474aaa65133d4073b8c17c8ec04583737a1fe62ca4bb",
+    "arm_b_molecule_bounds.csv": "1c6bfbe0b5434808a55af41df60c53bd686fbf894e315261c469bbc3dcf65baa",
+    "arm_b_assay_summary.csv": "030d77bf198f4aace59974c2c317c90eb264bb76cbaafb09bbcd28b9482d0e70"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

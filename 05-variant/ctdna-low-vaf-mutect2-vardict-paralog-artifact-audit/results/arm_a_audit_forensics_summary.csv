@@ -1,0 +1,19 @@
+evaluation_set,baseline_caller,audit_mode,replicates,total_baseline_pass_calls,mean_baseline_pass_per_rep,retained_calls,mean_retained_per_rep,flagged_artifact_calls,ambiguous_low_support_calls,flagged_or_downgraded_pct,retained_pct,top_mechanisms
+sample_bf_0pct_known_neg_fps,GATK_Mutect2_TO_F1R2,bam_forensics_no_pon,4,6,1.5,0,0.0,0,6,100.0,0.0,
+sample_bf_0pct_known_neg_fps,GATK_Mutect2_TO_F1R2,bam_forensics_plus_blind_st20_pon,4,6,1.5,0,0.0,0,6,100.0,0.0,
+sample_bf_0pct_known_neg_fps,LoFreq_2.1.5,bam_forensics_no_pon,4,173,43.25,112,28.0,47,14,35.3,64.7,read-end position bias:16; soft-clip enrichment:15; strand orientation bias:11; homopolymer slippage:9; paralog cross-mapping:6
+sample_bf_0pct_known_neg_fps,LoFreq_2.1.5,bam_forensics_plus_blind_st20_pon,4,173,43.25,51,12.75,112,10,70.5,29.5,independent PoN background:99; read-end position bias:16; soft-clip enrichment:15; strand orientation bias:11; homopolymer slippage:9
+sample_bf_0pct_known_neg_fps,VarDictJava_1.8.4_0.002,bam_forensics_no_pon,4,319,79.75,194,48.5,106,19,39.2,60.8,soft-clip enrichment:63; paralog cross-mapping:36; homopolymer slippage:13; read-end position bias:11; strand orientation bias:6
+sample_bf_0pct_known_neg_fps,VarDictJava_1.8.4_0.002,bam_forensics_plus_blind_st20_pon,4,319,79.75,121,30.25,183,15,62.1,37.9,independent PoN background:159; soft-clip enrichment:63; paralog cross-mapping:36; homopolymer slippage:13; read-end position bias:11
+sample_ef_known_neg_fps,GATK_Mutect2_TO_F1R2,bam_forensics_no_pon,4,7,1.75,2,0.5,1,4,71.4,28.6,homopolymer slippage:1
+sample_ef_known_neg_fps,GATK_Mutect2_TO_F1R2,bam_forensics_plus_blind_st20_pon,4,7,1.75,1,0.25,2,4,85.7,14.3,independent PoN background:2; homopolymer slippage:1
+sample_ef_known_neg_fps,LoFreq_2.1.5,bam_forensics_no_pon,4,201,50.25,130,32.5,50,21,35.3,64.7,read-end position bias:21; homopolymer slippage:15; soft-clip enrichment:9; strand orientation bias:4; paralog cross-mapping:2
+sample_ef_known_neg_fps,LoFreq_2.1.5,bam_forensics_plus_blind_st20_pon,4,201,50.25,61,15.25,125,15,69.7,30.3,independent PoN background:109; read-end position bias:21; homopolymer slippage:15; soft-clip enrichment:9; strand orientation bias:4
+sample_ef_known_neg_fps,VarDictJava_1.8.4_0.002,bam_forensics_no_pon,4,1190,297.5,1034,258.5,137,19,13.1,86.9,soft-clip enrichment:43; 8-oxoG orientation bias:40; paralog cross-mapping:26; homopolymer slippage:21; read-end position bias:14
+sample_ef_known_neg_fps,VarDictJava_1.8.4_0.002,bam_forensics_plus_blind_st20_pon,4,1190,297.5,926,231.5,247,17,22.2,77.8,independent PoN background:186; soft-clip enrichment:43; 8-oxoG orientation bias:40; paralog cross-mapping:26; homopolymer slippage:21
+sample_ef_pure_somatic_tps_positive_ctrl,GATK_Mutect2_TO_F1R2,bam_forensics_no_pon,4,96,24.0,94,23.5,2,0,2.1,97.9,homopolymer slippage:2
+sample_ef_pure_somatic_tps_positive_ctrl,GATK_Mutect2_TO_F1R2,bam_forensics_plus_blind_st20_pon,4,96,24.0,91,22.75,5,0,5.2,94.8,independent PoN background:5; homopolymer slippage:2
+sample_ef_pure_somatic_tps_positive_ctrl,LoFreq_2.1.5,bam_forensics_no_pon,4,163,40.75,161,40.25,2,0,1.2,98.8,deamination orientation bias:1; homopolymer slippage:1
+sample_ef_pure_somatic_tps_positive_ctrl,LoFreq_2.1.5,bam_forensics_plus_blind_st20_pon,4,163,40.75,154,38.5,9,0,5.5,94.5,independent PoN background:8; deamination orientation bias:1; homopolymer slippage:1
+sample_ef_pure_somatic_tps_positive_ctrl,VarDictJava_1.8.4_0.002,bam_forensics_no_pon,4,323,80.75,317,79.25,6,0,1.9,98.1,homopolymer slippage:4; 8-oxoG orientation bias:1; deamination orientation bias:1
+sample_ef_pure_somatic_tps_positive_ctrl,VarDictJava_1.8.4_0.002,bam_forensics_plus_blind_st20_pon,4,323,80.75,303,75.75,20,0,6.2,93.8,independent PoN background:18; homopolymer slippage:4; 8-oxoG orientation bias:1; deamination orientation bias:1

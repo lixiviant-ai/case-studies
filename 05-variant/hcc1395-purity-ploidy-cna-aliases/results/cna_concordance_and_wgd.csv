@@ -1,0 +1,7 @@
+dilution_label,dna_mass_fraction,expected_cellular_purity_psi305,ascat_320_grid_ploidy,ascat_320_grid_wgd,ascat_seqc2_full50gb_ploidy,ascat_seqc2_full50gb_wgd,facets_062_grid_ploidy,facets_062_grid_wgd,facets_seqc2_full50gb_ploidy,facets_seqc2_full50gb_wgd,purple_44_grid_ploidy,purple_44_grid_wgd,hatchet_seqc2_full50gb_purity,hatchet_seqc2_full50gb_ploidy
+100pct,1.0,1.0,2.973,yes,3.1053,yes,3.1131,yes,3.3423,yes,2.8,yes,0.994,2.9672
+75pct,0.75,0.663,2.9808,yes,3.0658,yes,3.3661,yes,3.2073,yes,2.76,yes,0.6811,2.9612
+50pct,0.5,0.396,3.0004,yes,3.0991,yes,3.6895,yes,3.2868,yes,2.86,yes,0.42,3.049
+20pct,0.2,0.1408,2.3152,no,2.6141,no,2.6271,yes,2.049,no,3.1,yes,0.2205,4.1203
+10pct,0.1,0.0679,4.7863,yes,2.0269,no,2.0,no,2.2234,no,1.84,no,0.9297,2.0054
+5pct,0.05,0.0334,4.7346,yes,2.0,no,2.0,no,2.0564,no,1.94,no,0.7975,1.9885

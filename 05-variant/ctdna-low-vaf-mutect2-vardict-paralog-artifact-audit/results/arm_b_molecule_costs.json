@@ -1,0 +1,539 @@
+{
+  "description": "Empirically measured per-read alignment edit distances (target locus vs paralogous decoy) extracted directly from NIST GIAB HG002 BWA-MEM Illumina and MAPQ=60 PacBio Revio HiFi BAMs against GRCh38.",
+  "cases": [
+    {
+      "case_id": "chek2_ex15_opt_budget0",
+      "target_locus": "CHEK2_chr22",
+      "paralog_locus": "CHEK2P_chr16",
+      "measurement_basis": "Exact empirical Hamming edit distance of all 5 BWA-MEM alt reads at chr22:28,687,925 C>T vs GRCh38 chr22 & chr16:33,563,012",
+      "minimum_target_molecules": 3,
+      "mismatch_budget": 0,
+      "molecules": [
+        {
+          "id": "chek2_ex15_bwa_read_1",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:1107:10611:13992",
+          "mapq": 0,
+          "start0": 28687859,
+          "end0": 28688007,
+          "target_nm": 6,
+          "paralog_nm": 3,
+          "target_cost": 3,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_2",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:2208:15413:47041",
+          "mapq": 37,
+          "start0": 28687884,
+          "end0": 28688032,
+          "target_nm": 5,
+          "paralog_nm": 3,
+          "target_cost": 2,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_3",
+          "qname": "HISEQ1:20:H9V1RADXX:2:1213:6250:31356",
+          "mapq": 4,
+          "start0": 28687886,
+          "end0": 28688034,
+          "target_nm": 4,
+          "paralog_nm": 2,
+          "target_cost": 2,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_4",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:2108:16912:10130",
+          "mapq": 25,
+          "start0": 28687887,
+          "end0": 28688035,
+          "target_nm": 5,
+          "paralog_nm": 3,
+          "target_cost": 2,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_5",
+          "qname": "HISEQ1:19:H8VDAADXX:1:2108:15927:88617",
+          "mapq": 25,
+          "start0": 28687907,
+          "end0": 28688055,
+          "target_nm": 6,
+          "paralog_nm": 4,
+          "target_cost": 2,
+          "paralog_cost": 0
+        }
+      ]
+    },
+    {
+      "case_id": "chek2_ex15_slack_budget10",
+      "target_locus": "CHEK2_chr22",
+      "paralog_locus": "CHEK2P_chr16",
+      "measurement_basis": "Exact empirical Hamming edit distance of all 5 BWA-MEM alt reads at chr22:28,687,925 C>T vs GRCh38 chr22 & chr16:33,563,012",
+      "minimum_target_molecules": 3,
+      "mismatch_budget": 10,
+      "molecules": [
+        {
+          "id": "chek2_ex15_bwa_read_1",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:1107:10611:13992",
+          "mapq": 0,
+          "start0": 28687859,
+          "end0": 28688007,
+          "target_nm": 6,
+          "paralog_nm": 3,
+          "target_cost": 3,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_2",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:2208:15413:47041",
+          "mapq": 37,
+          "start0": 28687884,
+          "end0": 28688032,
+          "target_nm": 5,
+          "paralog_nm": 3,
+          "target_cost": 2,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_3",
+          "qname": "HISEQ1:20:H9V1RADXX:2:1213:6250:31356",
+          "mapq": 4,
+          "start0": 28687886,
+          "end0": 28688034,
+          "target_nm": 4,
+          "paralog_nm": 2,
+          "target_cost": 2,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_4",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:2108:16912:10130",
+          "mapq": 25,
+          "start0": 28687887,
+          "end0": 28688035,
+          "target_nm": 5,
+          "paralog_nm": 3,
+          "target_cost": 2,
+          "paralog_cost": 0
+        },
+        {
+          "id": "chek2_ex15_bwa_read_5",
+          "qname": "HISEQ1:19:H8VDAADXX:1:2108:15927:88617",
+          "mapq": 25,
+          "start0": 28687907,
+          "end0": 28688055,
+          "target_nm": 6,
+          "paralog_nm": 4,
+          "target_cost": 2,
+          "paralog_cost": 0
+        }
+      ]
+    },
+    {
+      "case_id": "pms2_ex15_shortread_budget0",
+      "target_locus": "PMS2_chr7",
+      "paralog_locus": "PMS2CL_chr7",
+      "measurement_basis": "Exact BWA-MEM NM tag (PMS2) and XA secondary-alignment NM tag (PMS2CL) for all 10 alt reads at chr7:5,973,418 C>G (4 cross left T2/T3 homopolymer PSV; 6 tie strictly in interior)",
+      "minimum_target_molecules": 3,
+      "mismatch_budget": 0,
+      "molecules": [
+        {
+          "id": "pms2_ex15_bwa_read_1",
+          "qname": "HISEQ1:20:H9V1RADXX:1:1211:3638:79856",
+          "mapq": 39,
+          "start0": 5973273,
+          "end0": 5973421,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_2",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:1204:12204:81756",
+          "mapq": 52,
+          "start0": 5973275,
+          "end0": 5973423,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_3",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:1211:6551:45596",
+          "mapq": 39,
+          "start0": 5973285,
+          "end0": 5973433,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_4",
+          "qname": "HISEQ1:19:H8VDAADXX:1:2203:3582:41973",
+          "mapq": 33,
+          "start0": 5973300,
+          "end0": 5973448,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_5",
+          "qname": "HISEQ1:19:H8VDAADXX:1:2108:10020:6910",
+          "mapq": 27,
+          "start0": 5973309,
+          "end0": 5973457,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_6",
+          "qname": "HISEQ1:19:H8VDAADXX:2:2206:18913:65711",
+          "mapq": 27,
+          "start0": 5973309,
+          "end0": 5973457,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_7",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:1114:20392:5732",
+          "mapq": 27,
+          "start0": 5973317,
+          "end0": 5973465,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_8",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:2215:3257:62244",
+          "mapq": 27,
+          "start0": 5973347,
+          "end0": 5973495,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_9",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:1206:5899:86145",
+          "mapq": 15,
+          "start0": 5973410,
+          "end0": 5973558,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_10",
+          "qname": "HISEQ1:20:H9V1RADXX:1:2215:2063:85164",
+          "mapq": 27,
+          "start0": 5973410,
+          "end0": 5973558,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        }
+      ]
+    },
+    {
+      "case_id": "pms2_ex15_shortread_slack_budget4",
+      "target_locus": "PMS2_chr7",
+      "paralog_locus": "PMS2CL_chr7",
+      "measurement_basis": "Exact BWA-MEM NM tag (PMS2) and XA secondary-alignment NM tag (PMS2CL) for all 10 alt reads at chr7:5,973,418 C>G with 1-edit homopolymer slack per PSV-crossing read (budget=4)",
+      "minimum_target_molecules": 3,
+      "mismatch_budget": 4,
+      "molecules": [
+        {
+          "id": "pms2_ex15_bwa_read_1",
+          "qname": "HISEQ1:20:H9V1RADXX:1:1211:3638:79856",
+          "mapq": 39,
+          "start0": 5973273,
+          "end0": 5973421,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_2",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:1204:12204:81756",
+          "mapq": 52,
+          "start0": 5973275,
+          "end0": 5973423,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_3",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:1211:6551:45596",
+          "mapq": 39,
+          "start0": 5973285,
+          "end0": 5973433,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_4",
+          "qname": "HISEQ1:19:H8VDAADXX:1:2203:3582:41973",
+          "mapq": 33,
+          "start0": 5973300,
+          "end0": 5973448,
+          "target_nm": 1,
+          "paralog_nm": 2,
+          "target_cost": 0,
+          "paralog_cost": 1
+        },
+        {
+          "id": "pms2_ex15_bwa_read_5",
+          "qname": "HISEQ1:19:H8VDAADXX:1:2108:10020:6910",
+          "mapq": 27,
+          "start0": 5973309,
+          "end0": 5973457,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_6",
+          "qname": "HISEQ1:19:H8VDAADXX:2:2206:18913:65711",
+          "mapq": 27,
+          "start0": 5973309,
+          "end0": 5973457,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_7",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:1114:20392:5732",
+          "mapq": 27,
+          "start0": 5973317,
+          "end0": 5973465,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_8",
+          "qname": "HISEQ1:18:H8VC6ADXX:2:2215:3257:62244",
+          "mapq": 27,
+          "start0": 5973347,
+          "end0": 5973495,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_9",
+          "qname": "HISEQ1:18:H8VC6ADXX:1:1206:5899:86145",
+          "mapq": 15,
+          "start0": 5973410,
+          "end0": 5973558,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        },
+        {
+          "id": "pms2_ex15_bwa_read_10",
+          "qname": "HISEQ1:20:H9V1RADXX:1:2215:2063:85164",
+          "mapq": 27,
+          "start0": 5973410,
+          "end0": 5973558,
+          "target_nm": 1,
+          "paralog_nm": 1,
+          "target_cost": 0,
+          "paralog_cost": 0
+        }
+      ]
+    },
+    {
+      "case_id": "positive_control_chek2_hifi_mapq60",
+      "target_locus": "CHEK2_chr22",
+      "paralog_locus": "CHEK2P_chr16",
+      "measurement_basis": "Exact banded Levenshtein edit distance of all 14 MAPQ=60 PacBio Revio HiFi alt reads at T2T-HG002-Q100 v5.0q 1|0 truth het chr22:28,691,154 G>C over common homologous window chr22:28690410-28691464 (1055 bp) vs chr16:33565514-33566572 (1059 bp)",
+      "minimum_target_molecules": 3,
+      "mismatch_budget": 20,
+      "molecules": [
+        {
+          "id": "chek2_hifi_mapq60_read_1",
+          "qname": "m84039_230928_213653_s3/204475661/ccs",
+          "mapq": 60,
+          "start0": 28676287,
+          "end0": 28696928,
+          "target_nm": 4,
+          "paralog_nm": 45,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_2",
+          "qname": "m84039_231005_222902_s1/226297988/ccs",
+          "mapq": 60,
+          "start0": 28677394,
+          "end0": 28698589,
+          "target_nm": 4,
+          "paralog_nm": 45,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_3",
+          "qname": "m84039_230928_213653_s3/132716235/ccs",
+          "mapq": 60,
+          "start0": 28677945,
+          "end0": 28701096,
+          "target_nm": 3,
+          "paralog_nm": 46,
+          "target_cost": 0,
+          "paralog_cost": 43
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_4",
+          "qname": "m84039_231005_222902_s1/159125915/ccs",
+          "mapq": 60,
+          "start0": 28678312,
+          "end0": 28691483,
+          "target_nm": 5,
+          "paralog_nm": 46,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_5",
+          "qname": "m84039_231005_222902_s1/79107201/ccs",
+          "mapq": 60,
+          "start0": 28680047,
+          "end0": 28697871,
+          "target_nm": 4,
+          "paralog_nm": 45,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_6",
+          "qname": "m84039_230928_213653_s3/220009383/ccs",
+          "mapq": 60,
+          "start0": 28681358,
+          "end0": 28695271,
+          "target_nm": 6,
+          "paralog_nm": 49,
+          "target_cost": 0,
+          "paralog_cost": 43
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_7",
+          "qname": "m84039_230928_213653_s3/115873450/ccs",
+          "mapq": 60,
+          "start0": 28684164,
+          "end0": 28699276,
+          "target_nm": 3,
+          "paralog_nm": 46,
+          "target_cost": 0,
+          "paralog_cost": 43
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_8",
+          "qname": "m84039_230928_213653_s3/131339483/ccs",
+          "mapq": 60,
+          "start0": 28684292,
+          "end0": 28698126,
+          "target_nm": 5,
+          "paralog_nm": 46,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_9",
+          "qname": "m84039_230928_213653_s3/150999727/ccs",
+          "mapq": 60,
+          "start0": 28684588,
+          "end0": 28701138,
+          "target_nm": 7,
+          "paralog_nm": 49,
+          "target_cost": 0,
+          "paralog_cost": 42
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_10",
+          "qname": "m84039_231005_222902_s1/50334356/ccs",
+          "mapq": 60,
+          "start0": 28685196,
+          "end0": 28702977,
+          "target_nm": 5,
+          "paralog_nm": 46,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_11",
+          "qname": "m84039_231005_222902_s1/237375800/ccs",
+          "mapq": 60,
+          "start0": 28687418,
+          "end0": 28702260,
+          "target_nm": 4,
+          "paralog_nm": 45,
+          "target_cost": 0,
+          "paralog_cost": 41
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_12",
+          "qname": "m84039_231005_222902_s1/204998405/ccs",
+          "mapq": 60,
+          "start0": 28689159,
+          "end0": 28705099,
+          "target_nm": 5,
+          "paralog_nm": 44,
+          "target_cost": 0,
+          "paralog_cost": 39
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_13",
+          "qname": "m84039_230928_213653_s3/10358003/ccs",
+          "mapq": 60,
+          "start0": 28689751,
+          "end0": 28693372,
+          "target_nm": 3,
+          "paralog_nm": 46,
+          "target_cost": 0,
+          "paralog_cost": 43
+        },
+        {
+          "id": "chek2_hifi_mapq60_read_14",
+          "qname": "m84039_230928_213653_s3/208669471/ccs",
+          "mapq": 60,
+          "start0": 28690389,
+          "end0": 28704414,
+          "target_nm": 7,
+          "paralog_nm": 50,
+          "target_cost": 0,
+          "paralog_cost": 43
+        }
+      ]
+    }
+  ]
+}

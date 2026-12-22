@@ -1,0 +1,23 @@
+{
+  "title": "HG002 phase-dependent coding consequences and unphased bcftools csq quadrilemma",
+  "alt": "Two-panel dark horizontal bar chart of phase-dependent coding consequences on NIST GIAB HG002 across 19,228 MANE Select v1.5 transcripts (4,930 multi-variant). Panel A counts phased same-codon MNV subtypes across full T2T-Q100 v5.0q versus the v5.0q high-confidence BED: 105 altered missense (54 in BED), 103 same-amino-acid (62 in BED), 8 rescued nonsense across 7 transcripts (6 in BED, all 8 of 8 called false stop_gained by VEP 116.3 and SnpEff 5.4c), and 1 rescued synonymous in TTC6 (1 in BED), totaling 217 MNVs across 123 transcripts (123 in 93 BED transcripts; 41 in MUC4 with 0 in BED, 24 in HLA genes with 16 in BED). Panel A also shows 18 true-trans same-codon heterozygote pairs across 11 transcripts (6 in 6 BED transcripts, including the CCHCR1 phantom stop trap) and 7 compensatory indel transcripts (3 in BED, 3 frame-restored). Panel B shows unphased short-read bcftools csq 1.25 outcomes on DeepVariant and GATK4 VCFs. Default mode aborts 100% with exit code 255, and skip-unphased (-p s) leaves 60.2% of DeepVariant (13,635 of 22,663) and 64.0% of GATK4 (15,765 of 24,614) pure-CDS rows unannotated (44.2% and 47.6% on CDS plus or minus 20 bp) while stripping 309 DeepVariant and 358 GATK4 splice-boundary hets. Assume-cis (-p a) drops 0% of pure-CDS rows but fabricates a phantom CCHCR1 p.Arg506* stop, and local mode (-l) drops 0% of pure-CDS rows while reverting to all 8 of 8 false stops; on accurately pre-phased v5.0q truth, bcftools csq -p r drops 0% of pure-CDS rows and rescues 8 of 8 stops and 3 of 3 frame-restoring indel pairs.",
+  "caption": "Phase-dependent coding variants on NIST GIAB HG002 across 19,228 MANE Select v1.5 transcripts and the unphased short-read bcftools csq 1.25 quadrilemma. Panel A compares full T2T-Q100 v5.0q counts (solid) against the v5.0q high-confidence BED (hatched), highlighting the 8 rescued nonsense MNVs across 7 transcripts (8/8 called false stop_gained by VEP 116.3 and SnpEff 5.4c) and 7 compensatory indel transcripts (3/7 frame-restored). Panel B compares unphased short-read bcftools csq 1.25 modes across DeepVariant (solid) and GATK4 (hatched): default abort (exit 255), -p s unannotated row drops (60.16% DeepVariant and 64.05% GATK4 pure CDS), -p a phantom CCHCR1 p.Arg506* fabrication, and -l per-record fallback, contrasted with phased v5.0q -p r.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "vep-snpeff-phase-consequences-hero.png": "e25eca8dd11b478bb6f7d8a7529261973aeaa4e30c8f43e30b051aa3e7e662d5",
+    "vep-snpeff-phase-consequences-hero.svg": "3e4059bcdb6ac782423d62a35328d466a551fb4020f82516a028672c9ab74f04"
+  },
+  "inputs": {
+    "mnv_catalog_hg002.csv": "7c056fb9a1c43058ddff1312db3391158b3db2fe047cbf4f51b16b206b789d6b",
+    "compensatory_indels_hg002.csv": "652d7579af4d555ef850c7a923ec1e323dd38d0c0848e582216c2ab5dbf42768",
+    "trans_codon_catalog_hg002.csv": "2e9089f71ff563680277c34d9cccf005225faf29184c784361a4b7965931aff6",
+    "summary_counts.csv": "6b4dda5b478ff08056d9896a06a7f83f1f5eabe7019412a3d98b37204c01adf5"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

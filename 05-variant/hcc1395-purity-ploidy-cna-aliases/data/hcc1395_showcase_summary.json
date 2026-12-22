@@ -1,0 +1,2682 @@
+{
+  "study_id": "hcc1395-purity-ploidy-cna-aliases",
+  "reference_assembly": "GRCh38",
+  "dataset_source": "NCBI SEQC2 Somatic Mutation Working Group HCC1395/HCC1395BL physical purity titration (30X WGS, release v1.2.1)",
+  "karyotype_reference": {
+    "chromosome_count_range": "64-79",
+    "diploid_relative_ploidy_range": [
+      2.78,
+      3.43
+    ],
+    "consensus_autosomal_ploidy": 3.05,
+    "wgd_status": true
+  },
+  "hcc1395bl_normal_karyotype_audit": {
+    "autosomes_excluding_6p_16q": {
+      "bins_1kb": 14539,
+      "median_ref_depth": 31.18,
+      "median_ref_gc_ratio": 1.039
+    },
+    "chr6p_haploid_loss": {
+      "bins_1kb": 336,
+      "median_ref_depth": 15.9,
+      "median_ref_gc_ratio": 0.529
+    },
+    "chr16q_haploid_loss": {
+      "bins_1kb": 240,
+      "median_ref_depth": 15.35,
+      "median_ref_gc_ratio": 0.517
+    },
+    "chrX_monosomy": {
+      "bins_1kb": 857,
+      "median_ref_depth": 15.61,
+      "median_ref_gc_ratio": 0.513
+    }
+  },
+  "sampling_grid": {
+    "window_count": 357,
+    "window_size_bp": 50000,
+    "total_span_mb": 17.85,
+    "active_1kb_bins": 17136,
+    "germline_biallelic_snps": 21369,
+    "autosomal_het_snps_100pct": 12848,
+    "chromosomes_covered": "chr1-chr22 and chrX plus 28 focal cancer genes"
+  },
+  "pten_snv_disambiguation_note": "SEQC2 v1.2.1 reports two distinct high-confidence PTEN sSNVs in HCC1395: chr10:87888228 C>T (clonal LOH, TVAF=0.999) and chr10:87928739 C>G (TVAF=0.517, included in focal_driver_pyclone_ccf).",
+  "focal_gene_observed_30x_schema_note": "All three callers unified to explicit total copy number (*_total_cn) and [major, minor] allele copy number (*_major_minor_cn).",
+  "focal_gene_observed_30x": {
+    "100pct": {
+      "ARID1A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9604,
+        "med_tum_gc_ratio": 1.0377,
+        "n_het_baf": 5,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 2.93,
+        "purple_major_minor_cn": [
+          2.93,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "APC": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.6415,
+        "med_tum_gc_ratio": 0.6883,
+        "n_het_baf": 27,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 2.0,
+        "purple_major_minor_cn": [
+          2.0,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "ESR1": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.8588,
+        "med_tum_gc_ratio": 0.901,
+        "n_het_baf": 25,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 2.66,
+        "purple_major_minor_cn": [
+          2.66,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "EGFR": {
+        "n_bins": 95,
+        "med_tn_ratio": 1.0198,
+        "med_tum_gc_ratio": 1.1097,
+        "n_het_baf": 58,
+        "med_folded_baf": 0.655,
+        "purple_total_cn": 3.17,
+        "purple_major_minor_cn": [
+          3.17,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          3,
+          1
+        ]
+      },
+      "KMT2C": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.9775,
+        "med_tum_gc_ratio": 2.2046,
+        "n_het_baf": 6,
+        "med_folded_baf": 0.8616,
+        "purple_total_cn": 4.66,
+        "purple_major_minor_cn": [
+          3.85,
+          0.81
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          4,
+          1
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          5,
+          1
+        ]
+      },
+      "FGFR1": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.6386,
+        "med_tum_gc_ratio": 0.6691,
+        "n_het_baf": 30,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 1.99,
+        "purple_major_minor_cn": [
+          1.99,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "MYC": {
+        "n_bins": 48,
+        "med_tn_ratio": 2.0726,
+        "med_tum_gc_ratio": 2.2224,
+        "n_het_baf": 21,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 3.87,
+        "purple_major_minor_cn": [
+          3.87,
+          0.0
+        ],
+        "ascat_total_cn": 6,
+        "ascat_major_minor_cn": [
+          6,
+          0
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "CDKN2A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.0,
+        "med_tum_gc_ratio": 0.0,
+        "n_het_baf": 6,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 2.06,
+        "purple_major_minor_cn": [
+          2.06,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "NOTCH1": {
+        "n_bins": 71,
+        "med_tn_ratio": 1.1296,
+        "med_tum_gc_ratio": 1.207,
+        "n_het_baf": 29,
+        "med_folded_baf": 0.7241,
+        "purple_total_cn": 3.22,
+        "purple_major_minor_cn": [
+          2.12,
+          1.1
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "PTEN": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.707,
+        "med_tum_gc_ratio": 0.7779,
+        "n_het_baf": 2,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 2.08,
+        "purple_major_minor_cn": [
+          2.08,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "BRCA2": {
+        "n_bins": 96,
+        "med_tn_ratio": 1.5229,
+        "med_tum_gc_ratio": 1.5936,
+        "n_het_baf": 54,
+        "med_folded_baf": 0.8235,
+        "purple_total_cn": 4.25,
+        "purple_major_minor_cn": [
+          2.74,
+          1.51
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          4,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          4,
+          1
+        ]
+      },
+      "RB1": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.2598,
+        "med_tum_gc_ratio": 1.4275,
+        "n_het_baf": 12,
+        "med_folded_baf": 0.5554,
+        "purple_total_cn": 4.25,
+        "purple_major_minor_cn": [
+          2.74,
+          1.51
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          2,
+          2
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          2,
+          2
+        ]
+      },
+      "TP53": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9701,
+        "med_tum_gc_ratio": 0.9251,
+        "n_het_baf": 24,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 2.79,
+        "purple_major_minor_cn": [
+          2.79,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "ERBB2": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.5935,
+        "med_tum_gc_ratio": 0.6174,
+        "n_het_baf": 62,
+        "med_folded_baf": 1.0,
+        "purple_total_cn": 1.98,
+        "purple_major_minor_cn": [
+          1.98,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "CHEK2": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.5779,
+        "med_tum_gc_ratio": 1.5881,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.6004,
+        "purple_total_cn": 4.49,
+        "purple_major_minor_cn": [
+          2.7,
+          1.79
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          3,
+          2
+        ]
+      }
+    },
+    "75pct": {
+      "ARID1A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9902,
+        "med_tum_gc_ratio": 1.0639,
+        "n_het_baf": 5,
+        "med_folded_baf": 0.8333,
+        "purple_total_cn": 2.96,
+        "purple_major_minor_cn": [
+          2.95,
+          0.01
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "APC": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.7694,
+        "med_tum_gc_ratio": 0.8181,
+        "n_het_baf": 27,
+        "med_folded_baf": 0.8621,
+        "purple_total_cn": 2.06,
+        "purple_major_minor_cn": [
+          2.04,
+          0.02
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "ESR1": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9007,
+        "med_tum_gc_ratio": 0.91,
+        "n_het_baf": 25,
+        "med_folded_baf": 0.8824,
+        "purple_total_cn": 2.64,
+        "purple_major_minor_cn": [
+          2.55,
+          0.09
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "EGFR": {
+        "n_bins": 95,
+        "med_tn_ratio": 1.006,
+        "med_tum_gc_ratio": 1.0814,
+        "n_het_baf": 58,
+        "med_folded_baf": 0.6229,
+        "purple_total_cn": 3.17,
+        "purple_major_minor_cn": [
+          3.11,
+          0.06
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          4,
+          2
+        ]
+      },
+      "KMT2C": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.7735,
+        "med_tum_gc_ratio": 1.9425,
+        "n_het_baf": 6,
+        "med_folded_baf": 0.8367,
+        "purple_total_cn": 4.18,
+        "purple_major_minor_cn": [
+          3.47,
+          0.71
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          4,
+          1
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          5,
+          1
+        ]
+      },
+      "FGFR1": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.7483,
+        "med_tum_gc_ratio": 0.7737,
+        "n_het_baf": 31,
+        "med_folded_baf": 0.8696,
+        "purple_total_cn": 1.98,
+        "purple_major_minor_cn": [
+          1.94,
+          0.04
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "MYC": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.8449,
+        "med_tum_gc_ratio": 1.9962,
+        "n_het_baf": 21,
+        "med_folded_baf": 0.9355,
+        "purple_total_cn": 3.96,
+        "purple_major_minor_cn": [
+          3.95,
+          0.01
+        ],
+        "ascat_total_cn": 6,
+        "ascat_major_minor_cn": [
+          6,
+          0
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "CDKN2A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.2393,
+        "med_tum_gc_ratio": 0.2471,
+        "n_het_baf": 9,
+        "med_folded_baf": 0.8077,
+        "purple_total_cn": 2.01,
+        "purple_major_minor_cn": [
+          1.99,
+          0.02
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 0,
+        "facets_major_minor_cn": [
+          0,
+          0
+        ]
+      },
+      "NOTCH1": {
+        "n_bins": 71,
+        "med_tn_ratio": 1.099,
+        "med_tum_gc_ratio": 1.1965,
+        "n_het_baf": 29,
+        "med_folded_baf": 0.697,
+        "purple_total_cn": 3.15,
+        "purple_major_minor_cn": [
+          2.16,
+          0.99
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "PTEN": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.7634,
+        "med_tum_gc_ratio": 0.8476,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.8342,
+        "purple_total_cn": 2.08,
+        "purple_major_minor_cn": [
+          2.04,
+          0.04
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "BRCA2": {
+        "n_bins": 96,
+        "med_tn_ratio": 1.4057,
+        "med_tum_gc_ratio": 1.5101,
+        "n_het_baf": 56,
+        "med_folded_baf": 0.7639,
+        "purple_total_cn": 4.24,
+        "purple_major_minor_cn": [
+          2.9,
+          1.34
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          3,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          4,
+          1
+        ]
+      },
+      "RB1": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.1932,
+        "med_tum_gc_ratio": 1.3506,
+        "n_het_baf": 12,
+        "med_folded_baf": 0.5736,
+        "purple_total_cn": 4.24,
+        "purple_major_minor_cn": [
+          2.9,
+          1.34
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          4,
+          2
+        ]
+      },
+      "TP53": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9753,
+        "med_tum_gc_ratio": 0.9774,
+        "n_het_baf": 23,
+        "med_folded_baf": 0.8462,
+        "purple_total_cn": 2.71,
+        "purple_major_minor_cn": [
+          2.71,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "ERBB2": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.6705,
+        "med_tum_gc_ratio": 0.7207,
+        "n_het_baf": 62,
+        "med_folded_baf": 0.8367,
+        "purple_total_cn": 2.04,
+        "purple_major_minor_cn": [
+          2.01,
+          0.03
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "CHEK2": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.4912,
+        "med_tum_gc_ratio": 1.5051,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.628,
+        "purple_total_cn": 4.52,
+        "purple_major_minor_cn": [
+          2.75,
+          1.77
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          3,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          4,
+          1
+        ]
+      }
+    },
+    "50pct": {
+      "ARID1A": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0122,
+        "med_tum_gc_ratio": 1.0568,
+        "n_het_baf": 5,
+        "med_folded_baf": 0.8235,
+        "purple_total_cn": 2.73,
+        "purple_major_minor_cn": [
+          2.71,
+          0.02
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "APC": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.8404,
+        "med_tum_gc_ratio": 0.885,
+        "n_het_baf": 27,
+        "med_folded_baf": 0.6744,
+        "purple_total_cn": 2.14,
+        "purple_major_minor_cn": [
+          1.99,
+          0.15
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "ESR1": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9329,
+        "med_tum_gc_ratio": 0.9656,
+        "n_het_baf": 25,
+        "med_folded_baf": 0.7273,
+        "purple_total_cn": 2.77,
+        "purple_major_minor_cn": [
+          2.64,
+          0.13
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "EGFR": {
+        "n_bins": 95,
+        "med_tn_ratio": 1.0138,
+        "med_tum_gc_ratio": 1.0888,
+        "n_het_baf": 58,
+        "med_folded_baf": 0.6283,
+        "purple_total_cn": 3.23,
+        "purple_major_minor_cn": [
+          3.04,
+          0.19
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          3,
+          1
+        ]
+      },
+      "KMT2C": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.494,
+        "med_tum_gc_ratio": 1.695,
+        "n_het_baf": 6,
+        "med_folded_baf": 0.7303,
+        "purple_total_cn": 4.37,
+        "purple_major_minor_cn": [
+          3.65,
+          0.72
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          4,
+          1
+        ],
+        "facets_total_cn": 7,
+        "facets_major_minor_cn": [
+          5,
+          2
+        ]
+      },
+      "FGFR1": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.8487,
+        "med_tum_gc_ratio": 0.8775,
+        "n_het_baf": 32,
+        "med_folded_baf": 0.722,
+        "purple_total_cn": 2.11,
+        "purple_major_minor_cn": [
+          2.11,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "MYC": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.5741,
+        "med_tum_gc_ratio": 1.7224,
+        "n_het_baf": 21,
+        "med_folded_baf": 0.8298,
+        "purple_total_cn": 3.99,
+        "purple_major_minor_cn": [
+          3.74,
+          0.25
+        ],
+        "ascat_total_cn": 7,
+        "ascat_major_minor_cn": [
+          7,
+          0
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "CDKN2A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.4838,
+        "med_tum_gc_ratio": 0.4926,
+        "n_het_baf": 11,
+        "med_folded_baf": 0.625,
+        "purple_total_cn": 2.1,
+        "purple_major_minor_cn": [
+          2.05,
+          0.05
+        ],
+        "ascat_total_cn": 1,
+        "ascat_major_minor_cn": [
+          1,
+          0
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          2,
+          0
+        ]
+      },
+      "NOTCH1": {
+        "n_bins": 69,
+        "med_tn_ratio": 1.1015,
+        "med_tum_gc_ratio": 1.158,
+        "n_het_baf": 29,
+        "med_folded_baf": 0.6364,
+        "purple_total_cn": 3.24,
+        "purple_major_minor_cn": [
+          2.42,
+          0.82
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          3,
+          1
+        ]
+      },
+      "PTEN": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.796,
+        "med_tum_gc_ratio": 0.885,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.6864,
+        "purple_total_cn": 2.13,
+        "purple_major_minor_cn": [
+          2.13,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "BRCA2": {
+        "n_bins": 96,
+        "med_tn_ratio": 1.251,
+        "med_tum_gc_ratio": 1.3527,
+        "n_het_baf": 54,
+        "med_folded_baf": 0.6789,
+        "purple_total_cn": 4.36,
+        "purple_major_minor_cn": [
+          2.88,
+          1.48
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          3,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          3,
+          2
+        ]
+      },
+      "RB1": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.126,
+        "med_tum_gc_ratio": 1.2717,
+        "n_het_baf": 12,
+        "med_folded_baf": 0.5638,
+        "purple_total_cn": 4.36,
+        "purple_major_minor_cn": [
+          2.88,
+          1.48
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 5,
+        "facets_major_minor_cn": [
+          3,
+          2
+        ]
+      },
+      "TP53": {
+        "n_bins": 47,
+        "med_tn_ratio": 1.0064,
+        "med_tum_gc_ratio": 0.9777,
+        "n_het_baf": 26,
+        "med_folded_baf": 0.7953,
+        "purple_total_cn": 2.76,
+        "purple_major_minor_cn": [
+          2.76,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          3,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "ERBB2": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.8261,
+        "med_tum_gc_ratio": 0.8827,
+        "n_het_baf": 63,
+        "med_folded_baf": 0.7037,
+        "purple_total_cn": 2.17,
+        "purple_major_minor_cn": [
+          2.17,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          2,
+          0
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          3,
+          0
+        ]
+      },
+      "CHEK2": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.3219,
+        "med_tum_gc_ratio": 1.371,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.5465,
+        "purple_total_cn": 4.65,
+        "purple_major_minor_cn": [
+          3.07,
+          1.58
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 6,
+        "facets_major_minor_cn": [
+          5,
+          1
+        ]
+      }
+    },
+    "20pct": {
+      "ARID1A": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0387,
+        "med_tum_gc_ratio": 1.0752,
+        "n_het_baf": 5,
+        "med_folded_baf": 0.6154,
+        "purple_total_cn": 2.92,
+        "purple_major_minor_cn": [
+          2.91,
+          0.01
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "APC": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9654,
+        "med_tum_gc_ratio": 1.0157,
+        "n_het_baf": 27,
+        "med_folded_baf": 0.5806,
+        "purple_total_cn": 2.83,
+        "purple_major_minor_cn": [
+          2.75,
+          0.08
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "ESR1": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9844,
+        "med_tum_gc_ratio": 0.9954,
+        "n_het_baf": 25,
+        "med_folded_baf": 0.5926,
+        "purple_total_cn": 3.03,
+        "purple_major_minor_cn": [
+          2.71,
+          0.32
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "EGFR": {
+        "n_bins": 95,
+        "med_tn_ratio": 1.0094,
+        "med_tum_gc_ratio": 1.1011,
+        "n_het_baf": 57,
+        "med_folded_baf": 0.5833,
+        "purple_total_cn": 3.7,
+        "purple_major_minor_cn": [
+          2.88,
+          0.82
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "KMT2C": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.2012,
+        "med_tum_gc_ratio": 1.3281,
+        "n_het_baf": 6,
+        "med_folded_baf": 0.6933,
+        "purple_total_cn": 5.03,
+        "purple_major_minor_cn": [
+          4.36,
+          0.67
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "FGFR1": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9452,
+        "med_tum_gc_ratio": 0.9556,
+        "n_het_baf": 32,
+        "med_folded_baf": 0.5886,
+        "purple_total_cn": 2.28,
+        "purple_major_minor_cn": [
+          2.24,
+          0.04
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "MYC": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.2716,
+        "med_tum_gc_ratio": 1.3485,
+        "n_het_baf": 21,
+        "med_folded_baf": 0.6667,
+        "purple_total_cn": 3.44,
+        "purple_major_minor_cn": [
+          3.27,
+          0.17
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          null,
+          null
+        ]
+      },
+      "CDKN2A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.8133,
+        "med_tum_gc_ratio": 0.8413,
+        "n_het_baf": 11,
+        "med_folded_baf": 0.5833,
+        "purple_total_cn": 1.73,
+        "purple_major_minor_cn": [
+          1.73,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "NOTCH1": {
+        "n_bins": 70,
+        "med_tn_ratio": 1.0497,
+        "med_tum_gc_ratio": 1.1061,
+        "n_het_baf": 29,
+        "med_folded_baf": 0.5652,
+        "purple_total_cn": 3.2,
+        "purple_major_minor_cn": [
+          2.0,
+          1.2
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "PTEN": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9073,
+        "med_tum_gc_ratio": 1.0263,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.6098,
+        "purple_total_cn": 2.87,
+        "purple_major_minor_cn": [
+          2.87,
+          0.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "BRCA2": {
+        "n_bins": 96,
+        "med_tn_ratio": 1.104,
+        "med_tum_gc_ratio": 1.1602,
+        "n_het_baf": 54,
+        "med_folded_baf": 0.5683,
+        "purple_total_cn": 4.98,
+        "purple_major_minor_cn": [
+          2.98,
+          2.0
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          2,
+          2
+        ]
+      },
+      "RB1": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0665,
+        "med_tum_gc_ratio": 1.1844,
+        "n_het_baf": 12,
+        "med_folded_baf": 0.5554,
+        "purple_total_cn": 4.98,
+        "purple_major_minor_cn": [
+          2.98,
+          2.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          2,
+          2
+        ]
+      },
+      "TP53": {
+        "n_bins": 47,
+        "med_tn_ratio": 1.0012,
+        "med_tum_gc_ratio": 0.9856,
+        "n_het_baf": 25,
+        "med_folded_baf": 0.5667,
+        "purple_total_cn": 2.52,
+        "purple_major_minor_cn": [
+          2.52,
+          0.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "ERBB2": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9323,
+        "med_tum_gc_ratio": 0.9784,
+        "n_het_baf": 63,
+        "med_folded_baf": 0.5882,
+        "purple_total_cn": 2.68,
+        "purple_major_minor_cn": [
+          1.68,
+          1.0
+        ],
+        "ascat_total_cn": 2,
+        "ascat_major_minor_cn": [
+          1,
+          1
+        ],
+        "facets_total_cn": 3,
+        "facets_major_minor_cn": [
+          2,
+          1
+        ]
+      },
+      "CHEK2": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.1515,
+        "med_tum_gc_ratio": 1.1784,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.6129,
+        "purple_total_cn": 5.11,
+        "purple_major_minor_cn": [
+          3.0,
+          2.11
+        ],
+        "ascat_total_cn": 3,
+        "ascat_major_minor_cn": [
+          2,
+          1
+        ],
+        "facets_total_cn": 4,
+        "facets_major_minor_cn": [
+          3,
+          1
+        ]
+      }
+    },
+    "10pct": {
+      "ARID1A": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0018,
+        "med_tum_gc_ratio": 1.0711,
+        "n_het_baf": 5,
+        "med_folded_baf": 0.56,
+        "purple_total_cn": 1.69,
+        "purple_major_minor_cn": [
+          0.99,
+          0.7
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          2,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "APC": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9893,
+        "med_tum_gc_ratio": 1.0494,
+        "n_het_baf": 28,
+        "med_folded_baf": 0.5659,
+        "purple_total_cn": 1.75,
+        "purple_major_minor_cn": [
+          1.0,
+          0.75
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "ESR1": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9768,
+        "med_tum_gc_ratio": 1.0242,
+        "n_het_baf": 25,
+        "med_folded_baf": 0.5484,
+        "purple_total_cn": 1.92,
+        "purple_major_minor_cn": [
+          1.0,
+          0.92
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          2,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "EGFR": {
+        "n_bins": 95,
+        "med_tn_ratio": 0.9715,
+        "med_tum_gc_ratio": 1.0631,
+        "n_het_baf": 58,
+        "med_folded_baf": 0.5652,
+        "purple_total_cn": 2.16,
+        "purple_major_minor_cn": [
+          1.15,
+          1.01
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "KMT2C": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0828,
+        "med_tum_gc_ratio": 1.206,
+        "n_het_baf": 6,
+        "med_folded_baf": 0.5613,
+        "purple_total_cn": 2.51,
+        "purple_major_minor_cn": [
+          1.51,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "FGFR1": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9583,
+        "med_tum_gc_ratio": 0.9953,
+        "n_het_baf": 30,
+        "med_folded_baf": 0.581,
+        "purple_total_cn": 1.25,
+        "purple_major_minor_cn": [
+          0.96,
+          0.29
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "MYC": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.1268,
+        "med_tum_gc_ratio": 1.1929,
+        "n_het_baf": 21,
+        "med_folded_baf": 0.6579,
+        "purple_total_cn": 3.09,
+        "purple_major_minor_cn": [
+          2.99,
+          0.1
+        ],
+        "ascat_total_cn": 6,
+        "ascat_major_minor_cn": [
+          4,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "CDKN2A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.8957,
+        "med_tum_gc_ratio": 0.9292,
+        "n_het_baf": 10,
+        "med_folded_baf": 0.5857,
+        "purple_total_cn": 1.19,
+        "purple_major_minor_cn": [
+          1.0,
+          0.19
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          2,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "NOTCH1": {
+        "n_bins": 69,
+        "med_tn_ratio": 1.0091,
+        "med_tum_gc_ratio": 1.0379,
+        "n_het_baf": 29,
+        "med_folded_baf": 0.55,
+        "purple_total_cn": 1.91,
+        "purple_major_minor_cn": [
+          1.0,
+          0.91
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "PTEN": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9201,
+        "med_tum_gc_ratio": 1.0265,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.5648,
+        "purple_total_cn": 1.66,
+        "purple_major_minor_cn": [
+          0.94,
+          0.72
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          3,
+          1
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "BRCA2": {
+        "n_bins": 96,
+        "med_tn_ratio": 1.0684,
+        "med_tum_gc_ratio": 1.1176,
+        "n_het_baf": 55,
+        "med_folded_baf": 0.5625,
+        "purple_total_cn": 2.48,
+        "purple_major_minor_cn": [
+          1.48,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "RB1": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0263,
+        "med_tum_gc_ratio": 1.1536,
+        "n_het_baf": 12,
+        "med_folded_baf": 0.6,
+        "purple_total_cn": 2.48,
+        "purple_major_minor_cn": [
+          1.48,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "TP53": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9867,
+        "med_tum_gc_ratio": 0.9894,
+        "n_het_baf": 24,
+        "med_folded_baf": 0.5941,
+        "purple_total_cn": 1.57,
+        "purple_major_minor_cn": [
+          1.57,
+          0.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "ERBB2": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9455,
+        "med_tum_gc_ratio": 0.9858,
+        "n_het_baf": 63,
+        "med_folded_baf": 0.5854,
+        "purple_total_cn": 1.88,
+        "purple_major_minor_cn": [
+          1.0,
+          0.88
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "CHEK2": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.056,
+        "med_tum_gc_ratio": 1.0653,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.5998,
+        "purple_total_cn": 2.43,
+        "purple_major_minor_cn": [
+          1.43,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      }
+    },
+    "5pct": {
+      "ARID1A": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0059,
+        "med_tum_gc_ratio": 1.0657,
+        "n_het_baf": 5,
+        "med_folded_baf": 0.5417,
+        "purple_total_cn": 1.87,
+        "purple_major_minor_cn": [
+          1.01,
+          0.86
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "APC": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9963,
+        "med_tum_gc_ratio": 1.1019,
+        "n_het_baf": 28,
+        "med_folded_baf": 0.5718,
+        "purple_total_cn": 2.12,
+        "purple_major_minor_cn": [
+          1.12,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "ESR1": {
+        "n_bins": 47,
+        "med_tn_ratio": 1.0366,
+        "med_tum_gc_ratio": 1.0526,
+        "n_het_baf": 25,
+        "med_folded_baf": 0.5909,
+        "purple_total_cn": 2.11,
+        "purple_major_minor_cn": [
+          1.11,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "EGFR": {
+        "n_bins": 95,
+        "med_tn_ratio": 1.0055,
+        "med_tum_gc_ratio": 1.0847,
+        "n_het_baf": 57,
+        "med_folded_baf": 0.6087,
+        "purple_total_cn": 2.16,
+        "purple_major_minor_cn": [
+          1.18,
+          0.98
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "KMT2C": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0239,
+        "med_tum_gc_ratio": 1.1479,
+        "n_het_baf": 5,
+        "med_folded_baf": 0.5455,
+        "purple_total_cn": 2.11,
+        "purple_major_minor_cn": [
+          1.12,
+          0.99
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "FGFR1": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9921,
+        "med_tum_gc_ratio": 1.0363,
+        "n_het_baf": 30,
+        "med_folded_baf": 0.5797,
+        "purple_total_cn": 1.74,
+        "purple_major_minor_cn": [
+          0.98,
+          0.76
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "MYC": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0469,
+        "med_tum_gc_ratio": 1.1397,
+        "n_het_baf": 21,
+        "med_folded_baf": 0.5714,
+        "purple_total_cn": 2.06,
+        "purple_major_minor_cn": [
+          1.06,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "CDKN2A": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9422,
+        "med_tum_gc_ratio": 0.9854,
+        "n_het_baf": 11,
+        "med_folded_baf": 0.6154,
+        "purple_total_cn": 1.52,
+        "purple_major_minor_cn": [
+          0.99,
+          0.53
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          2,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "NOTCH1": {
+        "n_bins": 69,
+        "med_tn_ratio": 1.0438,
+        "med_tum_gc_ratio": 1.0826,
+        "n_het_baf": 29,
+        "med_folded_baf": 0.5714,
+        "purple_total_cn": 1.93,
+        "purple_major_minor_cn": [
+          1.0,
+          0.93
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "PTEN": {
+        "n_bins": 48,
+        "med_tn_ratio": 0.9802,
+        "med_tum_gc_ratio": 1.0954,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.5609,
+        "purple_total_cn": 1.84,
+        "purple_major_minor_cn": [
+          0.97,
+          0.87
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          3,
+          1
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "BRCA2": {
+        "n_bins": 96,
+        "med_tn_ratio": 1.0388,
+        "med_tum_gc_ratio": 1.1044,
+        "n_het_baf": 55,
+        "med_folded_baf": 0.5652,
+        "purple_total_cn": 2.35,
+        "purple_major_minor_cn": [
+          1.35,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "RB1": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0075,
+        "med_tum_gc_ratio": 1.1301,
+        "n_het_baf": 12,
+        "med_folded_baf": 0.5644,
+        "purple_total_cn": 2.35,
+        "purple_major_minor_cn": [
+          1.35,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "TP53": {
+        "n_bins": 47,
+        "med_tn_ratio": 1.0109,
+        "med_tum_gc_ratio": 0.9714,
+        "n_het_baf": 23,
+        "med_folded_baf": 0.5909,
+        "purple_total_cn": 1.39,
+        "purple_major_minor_cn": [
+          1.0,
+          0.39
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "ERBB2": {
+        "n_bins": 47,
+        "med_tn_ratio": 0.9527,
+        "med_tum_gc_ratio": 1.015,
+        "n_het_baf": 62,
+        "med_folded_baf": 0.5811,
+        "purple_total_cn": 2.04,
+        "purple_major_minor_cn": [
+          1.04,
+          1.0
+        ],
+        "ascat_total_cn": 5,
+        "ascat_major_minor_cn": [
+          3,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      },
+      "CHEK2": {
+        "n_bins": 48,
+        "med_tn_ratio": 1.0207,
+        "med_tum_gc_ratio": 1.0551,
+        "n_het_baf": 2,
+        "med_folded_baf": 0.5263,
+        "purple_total_cn": 2.35,
+        "purple_major_minor_cn": [
+          1.35,
+          1.0
+        ],
+        "ascat_total_cn": 4,
+        "ascat_major_minor_cn": [
+          2,
+          2
+        ],
+        "facets_total_cn": 2,
+        "facets_major_minor_cn": [
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "focal_driver_pyclone_ccf": [
+    {
+      "gene": "BRCA2",
+      "chrom": "chr13",
+      "pos": 32339132,
+      "ref": "G",
+      "alt": "T",
+      "truth_tvaf_100pct": 0.375,
+      "ad_100pct": "25,26",
+      "ad_50pct": "34,5",
+      "ad_20pct": "35,5",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "CHEK2",
+      "chrom": "chr22",
+      "pos": 28688787,
+      "ref": "G",
+      "alt": "C",
+      "truth_tvaf_100pct": 0.465,
+      "ad_100pct": "31,18",
+      "ad_50pct": "31,11",
+      "ad_20pct": "32,5",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "BRCA2",
+      "chrom": "chr13",
+      "pos": 32345630,
+      "ref": "G",
+      "alt": "C",
+      "truth_tvaf_100pct": 0.18,
+      "ad_100pct": "50,15",
+      "ad_50pct": "39,4",
+      "ad_20pct": "27,4",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "NOTCH1",
+      "chrom": "chr9",
+      "pos": 136525620,
+      "ref": "C",
+      "alt": "T",
+      "truth_tvaf_100pct": 0.745,
+      "ad_100pct": "10,19",
+      "ad_50pct": "18,8",
+      "ad_20pct": "24,6",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "APC",
+      "chrom": "chr5",
+      "pos": 112752087,
+      "ref": "G",
+      "alt": "C",
+      "truth_tvaf_100pct": 0.996,
+      "ad_100pct": "0,27",
+      "ad_50pct": "24,11",
+      "ad_20pct": "20,6",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "RB1",
+      "chrom": "chr13",
+      "pos": 48394108,
+      "ref": "G",
+      "alt": "A",
+      "truth_tvaf_100pct": 0.466,
+      "ad_100pct": "21,15",
+      "ad_50pct": "25,11",
+      "ad_20pct": "21,3",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "ARID1A",
+      "chrom": "chr1",
+      "pos": 26745449,
+      "ref": "G",
+      "alt": "C",
+      "truth_tvaf_100pct": 0.996,
+      "ad_100pct": "0,31",
+      "ad_50pct": "24,18",
+      "ad_20pct": "21,2",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "TP53",
+      "chrom": "chr17",
+      "pos": 7675088,
+      "ref": "C",
+      "alt": "T",
+      "truth_tvaf_100pct": 0.993,
+      "ad_100pct": "0,22",
+      "ad_50pct": "12,11",
+      "ad_20pct": "24,7",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "FAT1",
+      "chrom": "chr4",
+      "pos": 186648609,
+      "ref": "G",
+      "alt": "A",
+      "truth_tvaf_100pct": 0.998,
+      "ad_100pct": "0,21",
+      "ad_50pct": "17,11",
+      "ad_20pct": "27,5",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "APC",
+      "chrom": "chr5",
+      "pos": 112722111,
+      "ref": "A",
+      "alt": "T",
+      "truth_tvaf_100pct": 0.996,
+      "ad_100pct": "0,22",
+      "ad_50pct": "17,17",
+      "ad_20pct": "16,4",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "APC",
+      "chrom": "chr5",
+      "pos": 112722110,
+      "ref": "G",
+      "alt": "T",
+      "truth_tvaf_100pct": 0.996,
+      "ad_100pct": "0,22",
+      "ad_50pct": "17,17",
+      "ad_20pct": "16,4",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "FGFR1",
+      "chrom": "chr8",
+      "pos": 38428420,
+      "ref": "G",
+      "alt": "A",
+      "truth_tvaf_100pct": 0.99,
+      "ad_100pct": "0,22",
+      "ad_50pct": "10,9",
+      "ad_20pct": "22,5",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    },
+    {
+      "gene": "PTEN",
+      "chrom": "chr10",
+      "pos": 87928739,
+      "ref": "C",
+      "alt": "G",
+      "truth_tvaf_100pct": 0.517,
+      "ad_100pct": "9,10",
+      "ad_50pct": "23,7",
+      "ad_20pct": "29,2",
+      "ccf_100pct_PURPLE_bb": 1.0,
+      "ccf_100pct_ASCAT_bb": 1.0,
+      "ccf_100pct_FACETS_bb": 1.0,
+      "ccf_50pct_PURPLE_bb": 0.9992,
+      "ccf_50pct_ASCAT_bb": 0.998,
+      "ccf_50pct_FACETS_bb": 0.9991,
+      "ccf_50pct_FACETS_auto_bb": 0.9942,
+      "ccf_20pct_PURPLE_bb": 0.9993,
+      "ccf_20pct_ASCAT_bb": 0.2821,
+      "ccf_20pct_FACETS_bb": 0.9846,
+      "ccf_20pct_FACETS_clean_bb": 0.9979
+    }
+  ],
+  "exact_bulk_alias_showcase": {
+    "scenario_type": "idealized_integer_cn_bulk_mixture_model",
+    "scenario_disclaimer": "Idealized 3-sample multi-region/longitudinal integer-CN bulk-mixture model anchored to HCC1395's hypertetraploid gains and 50%/30%/14% cellular purities (not noisy physical-dilution pileups, because homogeneous physical dilutions have fixed subclone ratios). Every returned explanation (8/8 with BAF and phased haplotypes) obeys strict monoclonal shared-trunk biology (TP53 >= 1 and CHEK2 >= 1 in all clones).",
+    "samples": [
+      "idealized_high_50pct",
+      "idealized_mid_30pct",
+      "idealized_low_14pct"
+    ],
+    "segments": [
+      "MYC_8q24",
+      "BRCA2_13q13",
+      "TP53_17p13",
+      "CHEK2_22q12"
+    ],
+    "snvs": [
+      {
+        "id": "TP53_trunk",
+        "segment_index": 2
+      },
+      {
+        "id": "BRCA2_sub",
+        "segment_index": 1
+      },
+      {
+        "id": "CHEK2_trunk",
+        "segment_index": 3
+      }
+    ],
+    "compatible_explanation_count_no_baf": 13,
+    "compatible_explanation_count_with_baf": 8,
+    "compatible_explanation_count_with_baf_and_phased": 8,
+    "all_explanations_monoclonal_shared_trunk": true,
+    "high_purity_96pct_control": {
+      "samples": [
+        "idealized_high_96pct",
+        "idealized_mid_30pct",
+        "idealized_low_14pct"
+      ],
+      "compatible_explanation_count": 2,
+      "purities_uniquely_resolved": {
+        "idealized_high_96pct": 0.96,
+        "idealized_mid_30pct": 0.3,
+        "idealized_low_14pct": 0.14
+      },
+      "purity_ratio_mid_low_uniquely_resolved": "15/7",
+      "tp53_brca2_relation": "Nested descendant (uniquely locked)",
+      "residual_ambiguity": "Only BRCA2 multiplicity 2 vs 3 (share 47.6% vs 71.4%) remains; WGD/purity/ploidy aliases are completely eliminated."
+    },
+    "explanations": [
+      {
+        "id": "Explanation_A_clonal_wgd_dominant",
+        "description": "Clonal WGD (MYC=6, BRCA2/TP53/CHEK2=4) with monoclonal shared trunk (TP53=2, CHEK2=2 in both clones), low-sample purity 0.14, BRCA2 subclone dominant at 71.4% (5/7)",
+        "clone_weights": [
+          [
+            "7/25",
+            "11/50"
+          ],
+          [
+            "7/50",
+            "4/25"
+          ],
+          [
+            "1/10",
+            "1/25"
+          ]
+        ],
+        "purities": [
+          "1/2",
+          "3/10",
+          "7/50"
+        ],
+        "total_cn": [
+          [
+            6,
+            4,
+            4,
+            4
+          ],
+          [
+            6,
+            4,
+            4,
+            4
+          ]
+        ],
+        "major_allele_cn": [
+          [
+            5,
+            3,
+            3,
+            3
+          ],
+          [
+            5,
+            3,
+            3,
+            3
+          ]
+        ],
+        "snv_multiplicity": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        "brca2_tumor_share_low": "5/7",
+        "tp53_brca2_relation": "Nested descendant (monoclonal shared trunk: TP53 >= 1 and CHEK2 >= 1 in all clones)"
+      },
+      {
+        "id": "Explanation_B_pre_wgd_2x_purity_minority",
+        "description": "Pre-WGD no-WGD alias (MYC=4, BRCA2/TP53/CHEK2=3) with monoclonal shared trunk (TP53=1, CHEK2=1 in both clones), exact 2.00x purity inflation (0.14 -> 0.28), BRCA2 subclone minority at 35.7% (5/14)",
+        "clone_weights": [
+          [
+            "7/25",
+            "18/25"
+          ],
+          [
+            "7/50",
+            "23/50"
+          ],
+          [
+            "1/10",
+            "9/50"
+          ]
+        ],
+        "purities": [
+          "1",
+          "3/5",
+          "7/25"
+        ],
+        "total_cn": [
+          [
+            4,
+            3,
+            3,
+            3
+          ],
+          [
+            4,
+            3,
+            3,
+            3
+          ]
+        ],
+        "major_allele_cn": [
+          [
+            3,
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            2,
+            2,
+            2
+          ]
+        ],
+        "snv_multiplicity": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "brca2_tumor_share_low": "5/14",
+        "tp53_brca2_relation": "Nested descendant (monoclonal shared trunk: TP53 >= 1 and CHEK2 >= 1 in all clones)"
+      },
+      {
+        "id": "Explanation_C_hybrid_wgd_parent_max_share",
+        "description": "WGD-parent / pre-WGD-child monoclonal alias (low-sample purity 0.24, mid/low purity ratio 11/6 = 1.833), BRCA2 subclone at maximum dominant share 83.3% (5/6)",
+        "clone_weights": [
+          [
+            "14/25",
+            "11/50"
+          ],
+          [
+            "7/25",
+            "4/25"
+          ],
+          [
+            "1/5",
+            "1/25"
+          ]
+        ],
+        "purities": [
+          "39/50",
+          "11/25",
+          "6/25"
+        ],
+        "total_cn": [
+          [
+            4,
+            3,
+            3,
+            3
+          ],
+          [
+            6,
+            4,
+            4,
+            4
+          ]
+        ],
+        "major_allele_cn": [
+          [
+            3,
+            2,
+            2,
+            2
+          ],
+          [
+            5,
+            3,
+            3,
+            3
+          ]
+        ],
+        "snv_multiplicity": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        "brca2_tumor_share_low": "5/6",
+        "tp53_brca2_relation": "Nested descendant (monoclonal shared trunk: TP53 >= 1 and CHEK2 >= 1 in all clones)"
+      },
+      {
+        "id": "Explanation_D_subclonal_wgd_min_share",
+        "description": "Pre-WGD-parent / subclonal-WGD-child monoclonal alias (low-sample purity 16/75 = 0.213), BRCA2 subclone at minimum minority share 31.25% (5/16) \u2014 a 2.667x (>= 2.66x) share swing vs Explanation C",
+        "clone_weights": [
+          [
+            "14/75",
+            "47/75"
+          ],
+          [
+            "7/75",
+            "31/75"
+          ],
+          [
+            "1/15",
+            "11/75"
+          ]
+        ],
+        "purities": [
+          "61/75",
+          "38/75",
+          "16/75"
+        ],
+        "total_cn": [
+          [
+            6,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            3,
+            3,
+            3
+          ]
+        ],
+        "major_allele_cn": [
+          [
+            5,
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            2,
+            2,
+            2
+          ]
+        ],
+        "snv_multiplicity": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "brca2_tumor_share_low": "5/16",
+        "tp53_brca2_relation": "Nested descendant (monoclonal shared trunk: TP53 >= 1 and CHEK2 >= 1 in all clones)"
+      }
+    ]
+  },
+  "wgd_shared_history_audit": {
+    "scenario_type": "stylized_3clone_integer_copy_profile",
+    "scenario_disclaimer": "Stylized 3-clone, 4-segment integer copy-number history model (not raw BAM pileup observations) illustrating WGD identifiability at low vs high tumor purity.",
+    "low_purity_50_20_verdict": "WGD ambiguous across all 4 phylogenetic trees (180 non-WGD vs 180 WGD paths on bifurcating trees 011/101/110; 100 non-WGD vs 100 WGD paths on star tree)",
+    "low_purity_path_counts_by_tree": {
+      "011": {
+        "non_wgd": 180,
+        "wgd": 180
+      },
+      "101": {
+        "non_wgd": 180,
+        "wgd": 180
+      },
+      "110": {
+        "non_wgd": 180,
+        "wgd": 180
+      },
+      "star": {
+        "non_wgd": 100,
+        "wgd": 100
+      }
+    },
+    "high_purity_100_75_positive_control_verdict": "WGD forced across all 4 phylogenetic trees (0 non-WGD vs 1 WGD path per tree)",
+    "high_purity_path_counts_by_tree": {
+      "011": {
+        "non_wgd": 0,
+        "wgd": 1
+      },
+      "101": {
+        "non_wgd": 0,
+        "wgd": 1
+      },
+      "110": {
+        "non_wgd": 0,
+        "wgd": 1
+      },
+      "star": {
+        "non_wgd": 0,
+        "wgd": 1
+      }
+    }
+  }
+}

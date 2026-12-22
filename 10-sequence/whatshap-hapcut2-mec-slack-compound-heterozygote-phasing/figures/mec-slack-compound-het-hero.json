@@ -1,0 +1,22 @@
+{
+  "title": "Single-read phasing cuts behind PQ 100 and 3-stratum switch-error audit",
+  "alt": "Two-panel dark-plate comparison of read-backed phasing fragility across 101 PS-bridged clinical genes (14,374 coding and canonical-splice pairs) in NIST GIAB HG002 at Illumina 29.39x and PacBio HiFi 9.44x against T2T-Q100 v5.0q. Panel A plots exact MEC read flip margins for six single-read clinical cuts against two locked positive controls: FLG (90 pairs across a 15x6 Q26 cut), KCNH2 (591 bp, Q34), and KNG1 (2.8 kb, Q40) sit at 1 read despite HapCUT2 PQ 100 (plus 1 NACA pair, totaling 93 of 199 fragile unit pairs), NACA sits at 1 read across all 4 of 4 audited non-MUC1 WhatsHap switch errors, CYP2D6 splice (Q24) and TUBGCP6 HiFi (24.4 kb, Q29) sit at 1 read, whereas positive controls NAT2 (Illumina) and GAA (HiFi 9.44x and 13.90x) lock at 5 and 10 reads. Panel B separates Illumina 3-stratum switch-error rates (0 to 15% scale) from HiFi 9.44x true-Phred rates (0 to 100% scale) for fragile calls versus locked calls: outside MUC1, WhatsHap catches 4 of 176 (2.27%, all NACA) versus 0 of 281 locked while HapCUT2 shows 0 of 137 versus 0 of 520; on T2T-CMRG consensus and all 104 genes, MUC1 drives Illumina HapCUT2 ratios (8.54% vs 1.50% unit; 11.11% vs 2.87% Phred); on HiFi 9.44x, 15 of 19 (78.95%, all from 1 DSPP indel at PQ 24) fragile calls err versus 32 of 927 (3.45%) locked.",
+  "caption": "Single-read phasing bridges hide behind HapCUT2 PQ 100 and single PS blocks across clinical genes in NIST GIAB HG002, and 1-read or Q30 MEC slack isolates fragile calls across truth strata. Panel A shows exact MEC read flip margins for six single-read clinical cuts (FLG 90 pairs = 15x6 at Q26, KCNH2 591 bp at Q34, KNG1 2.8 kb at Q40, NACA 4 of 4 WhatsHap switch errors, CYP2D6 splice at Q24, and TUBGCP6 24.4 kb HiFi at Q29) beside locked positive controls NAT2 (5 reads on Illumina 29.39x) and GAA (5 reads at HiFi 9.44x, 10 reads at 13.90x); dashed line marks the 1-read slack cutoff. Panel B compares switch-error rates against T2T-HG002-Q100 v5.0q for fragile (margin 1 read or 1 to 30 Phred, excluding exact 0-margin ties; filled coral triangles) versus locked (>2 reads or >60 Phred; hollow teal circles) pairs across non-MUC1, T2T-CMRG consensus, and all 104 genes on Illumina (upper 0 to 15% axis) and HiFi 9.44x true-Phred (lower 0 to 100% axis; all 15 of 15 fragile errors arise from 1 DSPP indel at PQ 24; LongPhase v2.1.2 has 0 of 3,786 non-MUC1 HiFi errors). Data: NIST GIAB HG002 GRCh38 (NISTv4.2.1, CMRG v1.00, T2T-Q100 v5.0q; CC0).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "mec-slack-compound-het-hero.png": "7fb88ed2a57af4fab829b13c3370b436e9825ca2af5917949dd1a986a7c79dd3",
+    "mec-slack-compound-het-hero.svg": "870915c5eb15eb5ef92020e4cc3115dbb8db3d9ad1ce4f422f7712a41ab9d539"
+  },
+  "inputs": {
+    "sanitized_summary.csv": "10260a42615525d111bb604f1b764453b251318fbec0e437b15b0c63275605e9",
+    "controls_and_spectrum.csv": "75583c1e6519bbb001c912270e8b7ce64fcd86b2127ec3f9a9bc50ceb1ec9ab7",
+    "pair_level_audit.csv": "0da057921868f0ba27fd782c099f5ffe3c38eb54b84dac28c89a7840576b3c3f"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,13 @@
+gene,role,gene_window_bp,t2t_v5_benchmarked_bp,t2t_v5_benchmarked_pct,caller,pass_germline_tp_in_v5bed,pass_false_positives_all_v5bed,pass_false_positives_exonic_v5bed,fp_per_100kb_v5bed,lixiviant_bwamem_paralog_flags_in_gene
+CHEK2,paralog_rich_target,55078,54679,99.3,GATK_Mutect2_4.7.0.0,68,2,0,3.7,46
+CHEK2,paralog_rich_target,55078,54679,99.3,VarDictJava_1.8.4,79,57,7,104.2,46
+CHEK2,paralog_rich_target,55078,54679,99.3,LoFreq_2.1.5,79,30,5,54.9,46
+PMS2,paralog_rich_target_excl_ex12_15_from_v5bed,39125,0,0.0,GATK_Mutect2_4.7.0.0,0,0,0,0.0,59
+PMS2,paralog_rich_target_excl_ex12_15_from_v5bed,39125,0,0.0,VarDictJava_1.8.4,0,0,0,0.0,59
+PMS2,paralog_rich_target_excl_ex12_15_from_v5bed,39125,0,0.0,LoFreq_2.1.5,0,0,0,0.0,59
+TP53,unique_sequence_positive_control,20070,20070,100.0,GATK_Mutect2_4.7.0.0,13,0,0,0.0,0
+TP53,unique_sequence_positive_control,20070,20070,100.0,VarDictJava_1.8.4,14,6,0,29.9,0
+TP53,unique_sequence_positive_control,20070,20070,100.0,LoFreq_2.1.5,14,4,1,19.9,0
+KRAS,unique_sequence_positive_control,46684,46684,100.0,GATK_Mutect2_4.7.0.0,68,1,0,2.1,0
+KRAS,unique_sequence_positive_control,46684,46684,100.0,VarDictJava_1.8.4,79,7,0,15.0,0
+KRAS,unique_sequence_positive_control,46684,46684,100.0,LoFreq_2.1.5,74,2,0,4.3,0

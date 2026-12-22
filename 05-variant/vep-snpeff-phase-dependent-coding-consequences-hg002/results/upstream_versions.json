@@ -1,0 +1,119 @@
+{
+  "audit_date_utc": "2026-12-21",
+  "reference_assembly": {
+    "name": "GRCh38.p14 primary assembly (chr1-chr22, chrX, chrY, chrM)",
+    "transcript_annotation": "NCBI/EMBL-EBI MANE Release 1.5 (GCF_000001405.40-RS_2025_08, Ensembl Release 116)",
+    "mane_url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/current/MANE.GRCh38.v1.5.ensembl_genomic.gff.gz",
+    "mane_gff3_sha256": "69089bbc84d1d3c3ce31c2ed3f85b6c3169fb8836d092a082623c59a43fd22ef",
+    "mane_select_total": 19363,
+    "mane_select_primary_coding_mod3": 19228
+  },
+  "datasets": [
+    {
+      "name": "NIST GIAB HG002 T2T-HG002-Q100 v5.0q small-variant benchmark",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.vcf.gz",
+      "md5": "c71acc71069bf7cd7f51eb8fb0c1a1ab",
+      "license": "CC0 1.0 / NIST Public Domain"
+    },
+    {
+      "name": "NIST GIAB HG002 v4.2.1 small-variant benchmark (GRCh38)",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+      "md5": "dc750b3807d4af1f7ffec852e9c2f771",
+      "license": "CC0 1.0 / NIST Public Domain"
+    },
+    {
+      "name": "NIST GIAB HG002 CMRG v1.00 small-variant benchmark (GRCh38, 273 genes)",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/CMRG_v1.00/GRCh38/",
+      "doi": "10.18434/mds2-2475",
+      "license": "CC0 1.0 / NIST Public Domain"
+    },
+    {
+      "name": "NIST GIAB HG002 60x Illumina PCR-free BAM (GRCh38)",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/AshkenazimTrio/HG002_NA24385_son/NIST_HiSeq_HG002_Homogeneity-10953946/NHGRI_Illumina300X_AJtrio_novoalign_bams/HG002.GRCh38.60x.1.bam",
+      "license": "CC0 1.0 / NIST Public Domain"
+    },
+    {
+      "name": "NIST GIAB HG002 48x PacBio HiFi Revio BAM (GRCh38-GIABv3)",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/AshkenazimTrio/HG002_NA24385_son/PacBio_HiFi-Revio_20231031/HG002_PacBio-HiFi-Revio_20231031_48x_GRCh38-GIABv3.bam",
+      "md5": "72721742ea4a90a8301e1086496d82c1",
+      "license": "CC0 1.0 / NIST Public Domain"
+    },
+    {
+      "name": "precisionFDA Truth Challenge V2 HG002 Illumina BWA-MEM DeepVariant & GATK4 VCFs",
+      "url": "https://precision.fda.gov/challenges/10",
+      "license": "Public open benchmark (NIST RM 8391 / HG002)"
+    }
+  ],
+  "upstream_tools": [
+    {
+      "tool": "Ensembl VEP",
+      "version": "116.3",
+      "release_date": "2026-10-09",
+      "container": "quay.io/biocontainers/ensembl-vep:116.3--pl5321h663502d_0",
+      "container_digest": "sha256:3526b3392a14006be9a21195a12a41ba9deaee80eef2a2d8a8a9a97df20f5c24",
+      "upstream_url": "https://github.com/Ensembl/ensembl-vep",
+      "license": "Apache-2.0",
+      "flags": "--vcf --gff MANE.GRCh38.v1.5 (19,228 MANE Select) --fasta GRCh38 --hgvs --symbol --no_stats --fork 4"
+    },
+    {
+      "tool": "SnpEff",
+      "version": "5.4c",
+      "release_date": "2026-02-23",
+      "container": "quay.io/biocontainers/snpeff:5.4.0c--hdfd78af_0",
+      "container_digest": "sha256:832e86061ab3c1ef4339ec42f10fb98c4eaaecd498cd37d2bbe747e6bcc14de7",
+      "upstream_url": "https://github.com/pcingola/SnpEff",
+      "license": "MIT",
+      "flags": "build -gff3 -noCheckCds -noCheckProtein GRCh38_MANE15; ann -noStats GRCh38_MANE15"
+    },
+    {
+      "tool": "bcftools csq",
+      "version": "1.25 (htslib 1.25)",
+      "release_date": "2026-10-27",
+      "container": "quay.io/biocontainers/bcftools:1.25--h118bc1c_1",
+      "container_digest": "sha256:8c35865074cbcbeb59217e9cf1f7819ccc12301811bf0c086d57b364f3fa175b",
+      "upstream_url": "https://github.com/samtools/bcftools",
+      "license": "MIT/Expat",
+      "flags": "phased truth: -p r and -l (--local-csq); unphased DeepVariant/GATK4: default (rc=255 error), -p a (assume cis), -p s (skip unphased hets), -l (local)"
+    },
+    {
+      "tool": "samtools",
+      "version": "1.25 (htslib 1.25)",
+      "release_date": "2026-10-27",
+      "container": "quay.io/biocontainers/samtools:1.25--h9dcdb79_0",
+      "container_digest": "sha256:d9652375d1cccafca56738b2c7c4fe6c5234dd798af3c3874f96f5f49f92c8a1",
+      "upstream_url": "https://github.com/samtools/samtools",
+      "license": "MIT/Expat"
+    },
+    {
+      "tool": "htslib (bgzip / tabix)",
+      "version": "1.25",
+      "release_date": "2026-10-27",
+      "container": "quay.io/biocontainers/htslib:1.25--ha79157c_0",
+      "container_digest": "sha256:23684fce065fca67fbfd8bba5c0cb8a8efa21cdb2035d6d13c1097bd94be55f7",
+      "upstream_url": "https://github.com/samtools/htslib",
+      "license": "MIT/Expat"
+    }
+  ],
+  "lixiviant_workflows": [
+    {
+      "workflow_id": "variant.annotate",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/annotate/"
+    },
+    {
+      "workflow_id": "variant.infer_phase_function",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/infer-phase-function/"
+    },
+    {
+      "workflow_id": "sequence.phase-haplotypes.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/phase-haplotypes/"
+    },
+    {
+      "workflow_id": "sequence.paralog-molecule-support.v1",
+      "docs_url": "https://lixiviant.ai/docs/modules/sequence/paralog-molecule-support/"
+    },
+    {
+      "workflow_id": "variant.design_distinguishing_assay",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/design-distinguishing-assay/"
+    }
+  ]
+}

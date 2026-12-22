@@ -1,0 +1,30 @@
+{
+  "study_id": "hcc1395-purity-ploidy-cna-aliases",
+  "file_count": 24,
+  "files": {
+    "AGENTS.md": "19a219e9c0dd14d5190ea90a837d77a877d2e7317f248ad753c117d3829f748e",
+    "data/hcc1395_showcase_summary.json": "e6bee5c73f92a2aefc89877dd8a4a7a789821badaf526a7daf30551cf2a2a382",
+    "DATA_PROVENANCE.md": "bd1bbac8d550e099d174f4ec7fd2e786a2684bf397b19dd64dc7326cfda7ec67",
+    "figures/hcc1395-alias-longitudinal-assay-matrix.json": "90f67584733d48ec22602491914668c2fcecc25d13e2d4c5a29a729793afeba4",
+    "figures/hcc1395-alias-longitudinal-assay-matrix.png": "b0cee3af3aca6e3065249c60fe113599c4a7368d8801916849b7375cd7e475e2",
+    "figures/hcc1395-alias-longitudinal-assay-matrix.svg": "a119efc4bb2bc0e060527634b2aa367d9be3a9b5cdfb05b6e5a3e20bf2bc6dd5",
+    "figures/hcc1395-purity-ploidy-dilution-hero.json": "4306a30bb19c43ae99660f7d86b037b826d8d2676316a827322593aefda5b898",
+    "figures/hcc1395-purity-ploidy-dilution-hero.png": "fe587ea435930dbdd5cac9d83c9454e947923bee03a6eecf8be647fa9047556e",
+    "figures/hcc1395-purity-ploidy-dilution-hero.svg": "153c1107d1bd6e86f3d33bb260f96c4dd125973fa7677111ae6ab28d39a6734a",
+    "figures/lixfig.py": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1",
+    "figures/README.md": "8e5fe17f45a1534a852c870aa2f7f7852a6933a7d118e923be06d35469f325df",
+    "figures/render_figures.py": "7e6c034cd2a00535704db083469fbc83519cfdfb452ca7ebc78ec1eb9ed7e329",
+    "README.md": "5b94bfeaad57661d3d42ecb42f4f3e69c3a7f1c81838738caecd052927980dd3",
+    "results/citations_verified.json": "e9d1b0cae1068029bfa476587f9f5a8df1ff4037395dcd670d6f9dbe668ab4a9",
+    "results/cna_concordance_and_wgd.csv": "24d9ad0cc40ebc89b14247508b44afccc86896bfd3a68b17c39440f7ffab6159",
+    "results/dilution_purity_ploidy_comparison.csv": "fe2d239f5005200fc5af7e0ff1a56d16bd9253b4f6a04969c4246b5eba661dd1",
+    "results/distinguishing_assays.csv": "d2bca08b70b32be9d101b8b2c355c6fe77ee9c3310cb80556c53d55d214f8156",
+    "results/longitudinal_purity_vs_cn_ties.csv": "ec9932fb777abbf156400d46c4c42f719dcb81b658c9bb4740c3e392891a5989",
+    "results/pyclone_ccf_flips.csv": "b7d1305874481f77231480ad12be9b34dfee81c98ed69e06cd42bda837282387",
+    "results/tumor_cna_audit_summary.csv": "f9133e078227d7a94352626e467f6f2552a988ad816c71baec0a1585418b9986",
+    "results/upstream_versions.json": "1cc7b293bb7d52b5787ad5c2163c65289e977f29581215d5a5e61ffd62fd0a3c",
+    "run_baselines.sh": "f774533b350ae20ed264f09ea73a9f473d0a7ac3742a3cdd544ae924bf2a3f36",
+    "SKILL.md": "76a5e00e0840c093e4409a5e6be6f8f5cdb53872124f2d9fdf0b2764afcffe26",
+    "verify_hcc1395_aliases.py": "4e41becf4973828fed1c2fad91de52c5c9fdc2454c9a76b1328e098cb60e2b6f"
+  }
+}

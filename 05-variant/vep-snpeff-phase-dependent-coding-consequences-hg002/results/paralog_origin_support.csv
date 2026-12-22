@@ -1,0 +1,7 @@
+case_id,target_locus,n_molecules,minimum_molecules_threshold,cost_budget,min_supported_molecules,max_supported_molecules,origin_verdict
+FCGR2B_vs_FCGR2C_ref_opt,FCGR2B_chr1,10,3,11,0,10,ambiguous origin
+FCGR2B_vs_FCGR2C_hg002_opt,FCGR2B_chr1,10,3,1,0,0,excluded below threshold
+KMT2C_vs_KMT2CP_hg002_opt,KMT2C_chr7,31,3,34,28,29,established above threshold
+KMT2C_vs_KMT2CP_hg002_slack31,KMT2C_chr7,31,3,65,8,31,established above threshold
+LRIG2_positive_ctrl_opt,LRIG2_chr1,62,3,119,62,62,established above threshold
+LRIG2_positive_ctrl_slack50,LRIG2_chr1,62,3,169,62,62,established above threshold

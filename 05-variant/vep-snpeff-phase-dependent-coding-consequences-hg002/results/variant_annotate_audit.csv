@@ -1,0 +1,14 @@
+tag,gene,transcript_id,role,variant_count,phase_dependent_flagged,phase_dependent_count,span_bp,single_allele_consequences,nmd_predictions
+DNAH11_unphased,DNAH11,ENST00000409508.8,pillar1_het_mnv_rescued_nonsense,2,True,1,1,stop_gained(p.Glu34Ter); missense_variant(p.Glu34Val),premature stop (NMD-predicted); normal stop
+CCHCR1_unphased,CCHCR1,ENST00000396268.8,pillar1_het_trans_codon_trap,2,True,1,1,missense_variant(p.Arg506Gln); missense_variant(p.Arg506Trp),normal stop; normal stop
+SYNE2_unphased,SYNE2,ENST00000555002.6,pillar1_het_mnv_rescued_nonsense,2,True,1,1,missense_variant(p.Trp4001Arg); stop_gained(p.Trp4001Ter),normal stop; premature stop (NMD-predicted)
+ZC3H3_unphased,ZC3H3,ENST00000262577.6,pillar1_het_mnv_rescued_nonsense,2,True,1,1,stop_gained(p.Ser880Ter); missense_variant(p.Ser880Thr),premature stop (NMD-predicted); normal stop
+TTC6_unphased,TTC6,ENST00000553443.6,pillar1_het_mnv_rescued_synonymous,2,True,1,1,missense_variant(p.Ser253Cys); missense_variant(p.Ser253Thr),normal stop; normal stop
+APOBEC3H_unphased,APOBEC3H,ENST00000442487.8,pillar1_het_cmrg_altered_missense,2,True,1,2,missense_variant(p.Lys121Glu); missense_variant(p.Lys121Asn),normal stop; normal stop
+SLC35G6_hom,SLC35G6,ENST00000412468.4,pillar1_hom_mnv_rescued_nonsense,2,False,0,1,missense_variant(p.Trp326Arg); stop_gained(p.Trp326Ter),normal stop; premature stop (NMD-escape)
+SON_hom,SON,ENST00000356577.10,pillar2_hom_compensatory_indels,2,False,0,12,frameshift_variant(p.Ala2413Serfs*13); frameshift_variant(p.Arg2416Serfs*8),premature stop (NMD-escape); premature stop (NMD-escape)
+SLAIN1_hom,SLAIN1,ENST00000418532.6,pillar2_hom_compensatory_indels,2,False,0,9,frameshift_variant(p.Leu75Alafs*125); frameshift_variant(p.Leu78Phefs*35),premature stop (NMD-predicted); premature stop (NMD-predicted)
+OR13C2_unphased,OR13C2,ENST00000542196.2,pillar2_het_272bp_indel_fork,2,True,1,272,frameshift_variant(p.Asn171Lysfs*14); frameshift_variant(p.Leu82Serfs*39),premature stop (NMD-escape); premature stop (NMD-escape)
+LRIG2_ctrl,LRIG2,ENST00000361127.6,control_isolated_snv,1,False,0,0,synonymous_variant(p.Thr708=),normal stop
+NPPA_ctrl,NPPA,ENST00000376480.7,control_isolated_snv,1,False,0,0,stop_lost(p.Ter152Argext*2),stop-lost extension
+HMGCL_ctrl,HMGCL,ENST00000374490.8,control_isolated_snv,1,False,0,0,synonymous_variant(p.Leu218=),normal stop

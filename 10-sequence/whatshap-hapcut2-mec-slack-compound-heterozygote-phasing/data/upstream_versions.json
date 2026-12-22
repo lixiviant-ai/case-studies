@@ -1,0 +1,79 @@
+{
+  "checked_date_utc": "2026-12-21",
+  "phasing_baselines": {
+    "whatshap": {
+      "tested_version": "2.8",
+      "latest_stable": "2.8",
+      "license": "MIT",
+      "url": "https://github.com/whatshap/whatshap",
+      "pypi_url": "https://pypi.org/project/whatshap/2.8/",
+      "cli_default": "whatshap phase --reference GRCh38-no-alt.fa --ignore-read-groups --internal-downsampling 15",
+      "cli_sensitivity": "whatshap phase --reference GRCh38-no-alt.fa --ignore-read-groups --internal-downsampling 20 (hard ceiling is 23 in WhatsHap 2.8)",
+      "emits_pq_format_tag": false
+    },
+    "hapcut2": {
+      "tested_version": "1.3.4",
+      "latest_stable": "v1.3.4",
+      "license": "BSD-2-Clause",
+      "url": "https://github.com/vibansal/HapCUT2",
+      "release_url": "https://github.com/vibansal/HapCUT2/releases/tag/v1.3.4",
+      "cli_short_read": "extractHAIRS --indels 1 --mmq 20 --mbq 13 + HAPCUT2 --outvcf 1",
+      "cli_long_read": "extractHAIRS --pacbio 1 --indels 1 --mmq 20 --mbq 13 + HAPCUT2 --outvcf 1",
+      "emits_pq_format_tag": true,
+      "pq_semantics": "Single-variant mismatch quality (column 11 of .blocks); switch quality (column 10) is unpopulated (.) in default mode"
+    },
+    "longphase": {
+      "tested_version": "2.1.2",
+      "latest_stable": "v2.1.2",
+      "license": "GPL-3.0",
+      "url": "https://github.com/twolinin/longphase",
+      "release_url": "https://github.com/twolinin/longphase/releases/tag/v2.1.2",
+      "cli_default": "longphase phase --pb --indels -t 4 (default -q 1, GNN enabled)",
+      "cli_mapq_parity": "longphase phase --pb --indels -t 4 -q 20",
+      "emits_pq_format_tag": false
+    }
+  },
+  "alignment_and_vcf_utilities": {
+    "samtools": "1.21 (htslib 1.21)",
+    "bcftools": "1.21 (htslib 1.21)"
+  },
+  "public_datasets": {
+    "giab_hg002_nist_v4_2_1": {
+      "license": "CC0 / Public Domain (NIST RM 8391/8392 consented open-access)",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NISTv4.2.1/GRCh38/"
+    },
+    "giab_hg002_cmrg_v1_00": {
+      "doi": "10.18434/mds2-2475",
+      "license": "CC0 / Public Domain",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/CMRG_v1.00/GRCh38/"
+    },
+    "giab_hg002_t2t_q100_v5_0q_truth": {
+      "assembly": "T2T-HG002-Q100 v1.1 (DeFrABB v5.0q, updated 2026-07-17)",
+      "license": "CC0 / Public Domain",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/HG002_GRCh38_v5.0q_smvar.vcf.gz",
+      "upstream_md5": "c71acc71069bf7cd7f51eb8fb0c1a1ab"
+    },
+    "giab_hg002_illumina_60x_arm_a": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/AshkenazimTrio/HG002_NA24385_son/NIST_HiSeq_HG002_Homogeneity-10953946/NHGRI_Illumina300X_AJtrio_novoalign_bams/HG002.GRCh38.60x.1.bam",
+      "downsampling": "samtools view -M -L clinical_104_genes.bed -s 42.5 (realized mean BED depth 29.39x, 574,674 primary mapped reads)"
+    },
+    "giab_hg002_pacbio_hifi_revio_48x_arm_b": {
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/AshkenazimTrio/HG002_NA24385_son/PacBio_HiFi-Revio_20231031/HG002_PacBio-HiFi-Revio_20231031_48x_GRCh38-GIABv3.bam",
+      "upstream_md5": "72721742ea4a90a8301e1086496d82c1",
+      "downsampling_10x": "samtools view -s 42.2083 (realized mean BED depth 9.44x, 2,498 primary mapped reads)",
+      "downsampling_15x": "samtools view -s 42.3125 (realized mean BED depth 13.90x, 3,692 primary mapped reads)"
+    },
+    "acmg_sf_v3_2": {
+      "source": "Miller et al. (2023) Genetics in Medicine 25(8):100866 Table 1 (PMC10524344)",
+      "gene_count": 81
+    },
+    "cpic_level_a": {
+      "source": "CPIC REST API (https://api.cpicpgx.org/v1/pair?cpiclevel=eq.A)",
+      "gene_count": 21
+    }
+  },
+  "lixiviant_workflows": {
+    "sequence.phase-haplotypes.v1": "https://lixiviant.ai/docs/modules/sequence/phase-haplotypes/",
+    "sequence.design-phasing-panel.v1": "https://lixiviant.ai/docs/modules/sequence/design-phasing-panel/"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "SEQC2 HCC1395 purity-ploidy dilution cliff and clonal flips",
+  "alt": "Two-panel dark figure of purity-ploidy divergence and downstream clonal flips across six real 30X SEQC2 HCC1395/HCC1395BL physical dilutions (100%, 75%, 50%, 20%, 10%, and 5% tumor DNA mass, corresponding to 100.0%, 66.3%, 39.6%, 14.1%, 6.8%, and 3.3% expected cellular purity for consensus ploidy 3.05). Panel A plots estimated cellular purity and whole-genome duplication (WGD) status for PURPLE 4.4 (teal circles with dashed candidate-purity intervals), FACETS 0.6.2 (coral squares with NA crosses placed in a separate lane below zero), and ASCAT 3.2.0 (blue triangles), where filled symbols denote WGD called and hollow symbols denote WGD lost. At 100%, 75%, and 50% DNA mass, all three callers track expected cellular purity with WGD intact. At 20% DNA mass (14.1% cellular), ASCAT jumps to 1.00 purity and 2.32 ploidy with WGD lost, FACETS inflates to 0.28 purity and 2.63 ploidy, and PURPLE estimates 0.16 purity and 3.10 ploidy across candidate range 0.15-0.27. At 10% DNA mass (6.8% cellular), PURPLE loses WGD at 0.15 purity and 1.84 ploidy, FACETS returns NA diploid 2.00, and ASCAT jumps to 1.00 purity and 4.79 ploidy (4.73 at 5% DNA) on the 17.85 Mb grid. Panel B shows horizontal bars for audited SNV multiplicity aliasing from variant.analyze_tumor_cna and downstream PyClone-VI 0.2.0 clonal flips (CCF >= 0.90, PURPLE versus ASCAT, hatched coral). Multiplicity aliasing rises from 25.0% (64 of 256) at 100% pure and 32.4% (83 of 256) on the narrow 50% band to 88.3% (226 of 256) on PURPLE's 50% candidate range, 95.7% (245 of 256) on PURPLE's 20% candidate range, and 100.0% (256 of 256) across the 20% cross-caller band. PyClone-VI clonal flips jump from 0.0% (0 of 500) at 50% DNA to 100.0% (500 of 500) at 20% DNA (flipping TP53 p.R175H from CCF 0.999 to 0.282) and 100.0% (242 of 242) at 10% DNA.",
+  "caption": "Purity-ploidy collapse and downstream clonal-fraction flips across the real 30X SEQC2 HCC1395/HCC1395BL titration (17.85 Mb uniform grid, consensus ploidy 3.05). Panel A compares PURPLE 4.4 (circles, dashed candidate ranges), FACETS 0.6.2 (squares, NA crosses placed in a separate lane below zero at 10% and 5%), and ASCAT 3.2.0 (triangles, annotated with grid ploidy 4.79/4.73 at 10% and 5% DNA) against expected cellular purity (dashed line with shaded karyotype range 2.78-3.43); filled marks indicate WGD called and hollow marks indicate WGD lost. Panel B contrasts live variant.analyze_tumor_cna multiplicity-aliased SNV shares (solid bars, n = 256) with downstream PyClone-VI 0.2.0 clonal flips between PURPLE and ASCAT inputs (hatched bars, CCF >= 0.90; 0/500 at 50%, 500/500 at 20%, 242/242 at 10% under both beta-binomial and binomial densities).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "hcc1395-purity-ploidy-dilution-hero.png": "fe587ea435930dbdd5cac9d83c9454e947923bee03a6eecf8be647fa9047556e",
+    "hcc1395-purity-ploidy-dilution-hero.svg": "153c1107d1bd6e86f3d33bb260f96c4dd125973fa7677111ae6ab28d39a6734a"
+  },
+  "inputs": {
+    "dilution_purity_ploidy_comparison.csv": "fe2d239f5005200fc5af7e0ff1a56d16bd9253b4f6a04969c4246b5eba661dd1",
+    "tumor_cna_audit_summary.csv": "f9133e078227d7a94352626e467f6f2552a988ad816c71baec0a1585418b9986",
+    "pyclone_ccf_flips.csv": "b7d1305874481f77231480ad12be9b34dfee81c98ed69e06cd42bda837282387",
+    "hcc1395_showcase_summary.json": "e6bee5c73f92a2aefc89877dd8a4a7a789821badaf526a7daf30551cf2a2a382"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

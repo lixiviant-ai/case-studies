@@ -1,0 +1,31 @@
+{
+  "study_slug": "whatshap-hapcut2-mec-slack-compound-heterozygote-phasing",
+  "generated_utc": "2026-12-21T04:06:12Z",
+  "algorithm": "sha256",
+  "file_count": 23,
+  "files": {
+    "AGENTS.md": "33065a2a7da6207daacbf94c8b24293d3cecd32797427b7fb6e12db34ddf83da",
+    "data/citations_verified.json": "5bd2770916fa0034606fb60563c13d47d2904aff7f08a2b09c4b0b129ec2a936",
+    "data/controls_and_spectrum.csv": "75583c1e6519bbb001c912270e8b7ce64fcd86b2127ec3f9a9bc50ceb1ec9ab7",
+    "data/hero_locus_fragments.tsv": "293d63077f288dbc13b488eae4d625c0b410e1ffa5d4070d1c478a2d947fd1e6",
+    "data/pair_level_audit.csv": "0da057921868f0ba27fd782c099f5ffe3c38eb54b84dac28c89a7840576b3c3f",
+    "data/panel_design_summary.csv": "df67ddd4bee42b07ae49c1a7b04eb9004febce400df858b54840265ed20117e3",
+    "data/sanitized_summary.csv": "10260a42615525d111bb604f1b764453b251318fbec0e437b15b0c63275605e9",
+    "data/upstream_versions.json": "fcb1efdb877c63ccec54440e5fa40a596b2a7ffd4443dd0e616840c3e8751bb9",
+    "DATA_PROVENANCE.md": "4ab1f263b4b56c9d0c396d5fbffaf32905c707135a216442cd676dbf7897b350",
+    "figures/lixfig.py": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1",
+    "figures/mec-slack-compound-het-hero.json": "702e5fe4c739a036fb3eba81293bb3567d5931c9322af2d138bcc5420f2aea0c",
+    "figures/mec-slack-compound-het-hero.png": "7fb88ed2a57af4fab829b13c3370b436e9825ca2af5917949dd1a986a7c79dd3",
+    "figures/mec-slack-compound-het-hero.svg": "870915c5eb15eb5ef92020e4cc3115dbb8db3d9ad1ce4f422f7712a41ab9d539",
+    "figures/mec-slack-compound-het-reads.json": "e6b4bc231321c9d811327913552a34b3bdedf57496cac2e286e3ded0b3e378fc",
+    "figures/mec-slack-compound-het-reads.png": "50b81cb09e6c654fa68c0a88d5cfefa34c92f937bd536a93826294765ea88e75",
+    "figures/mec-slack-compound-het-reads.svg": "6ba1b1178baef1adfccbac4ac627c4b643e282a0ae243bf7443b47699ab98f86",
+    "figures/README.md": "9ca35461ff95dce6dcf4a59db76797622522e5961acdd67c6677d65c709c3bf6",
+    "figures/render_figures.py": "aefe55835b9fa372df95c542f51b9bf7386b123d5fa49e57de3257626bccc544",
+    "README.md": "13ecf3d7f854c3bde025def9501fd70db59756a9df8c80585e3eae6a87a9483e",
+    "run_baseline_phasing.sh": "c6c77524cfb1499a5263209919c0af4b2fe671a95dd3c5eb572c15c2c60e5109",
+    "run_lixiviant_audit.py": "5ef2d6e041cc08541419818c51b484306ca5798644531fd0298cd1044bd62bf5",
+    "SKILL.md": "1fc498f0c1c50e288ef73af46d63b17a0562a3546c3f14b04c2f7e2aca45a203",
+    "verify_mec_slack.py": "31d238488e618450e903ff1704849967e44668094de0a57489d1760708453b03"
+  }
+}

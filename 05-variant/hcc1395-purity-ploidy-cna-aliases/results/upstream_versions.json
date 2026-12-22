@@ -1,0 +1,78 @@
+{
+  "date_checked": "2026-12-21",
+  "tools": [
+    {
+      "tool": "ASCAT",
+      "version_run": "3.2.0",
+      "latest_release": "v3.2.0 (2024-10-30)",
+      "container": "quay.io/biocontainers/ascat:3.2.0--r44hdfd78af_1",
+      "upstream_url": "https://github.com/VanLoo-lab/ascat"
+    },
+    {
+      "tool": "FACETS",
+      "version_run": "0.6.2",
+      "latest_release": "v0.6.2 (2021-10-12)",
+      "container": "quay.io/biocontainers/r-facets:0.6.2--r44h2761816_7",
+      "upstream_url": "https://github.com/mskcc/facets"
+    },
+    {
+      "tool": "snp-pileup",
+      "version_run": "0.6.2",
+      "latest_release": "v0.6.2",
+      "container": "quay.io/biocontainers/snp-pileup:0.6.2--h503566f_8",
+      "upstream_url": "https://github.com/mskcc/facets"
+    },
+    {
+      "tool": "HMFTools AMBER",
+      "version_run": "4.3",
+      "latest_release": "4.3 (bioconda latest stable)",
+      "container": "quay.io/biocontainers/hmftools-amber:4.3--hdfd78af_1",
+      "upstream_url": "https://github.com/hartwigmedical/hmftools"
+    },
+    {
+      "tool": "HMFTools COBALT",
+      "version_run": "3.0",
+      "latest_release": "3.0 (bioconda latest stable)",
+      "container": "quay.io/biocontainers/hmftools-cobalt:3.0--hdfd78af_1",
+      "upstream_url": "https://github.com/hartwigmedical/hmftools"
+    },
+    {
+      "tool": "HMFTools PURPLE",
+      "version_run": "4.4",
+      "latest_release": "4.4 (bioconda latest stable; v4.5-beta in development)",
+      "container": "quay.io/biocontainers/hmftools-purple:4.4--hdfd78af_1",
+      "upstream_url": "https://github.com/hartwigmedical/hmftools"
+    },
+    {
+      "tool": "PyClone-VI",
+      "version_run": "0.2.0",
+      "latest_release": "0.2.0 (2026-01-20)",
+      "container": "quay.io/biocontainers/pyclone-vi:0.2.0--pyhdfd78af_0",
+      "upstream_url": "https://github.com/Roth-Lab/pyclone-vi"
+    },
+    {
+      "tool": "SAMtools",
+      "version_run": "1.25",
+      "latest_release": "1.25",
+      "container": "quay.io/biocontainers/samtools:1.25--h9dcdb79_0",
+      "upstream_url": "https://github.com/samtools/samtools"
+    },
+    {
+      "tool": "BCFtools",
+      "version_run": "1.25",
+      "latest_release": "1.25",
+      "container": "quay.io/biocontainers/bcftools:1.25--h118bc1c_1",
+      "upstream_url": "https://github.com/samtools/bcftools"
+    }
+  ],
+  "lixiviant_workflows": [
+    {
+      "workflow_id": "variant.analyze_tumor_cna",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/analyze-tumor-cna/"
+    },
+    {
+      "workflow_id": "variant.design_distinguishing_assay",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/design-distinguishing-assay/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+gene,clinical_panel,chrom,span_bp,regime,outcome,minimum_total_cost,selected_assays,n_candidates_submitted,n_excluded_by_dna_tm,outer_left_flank_20bp,outer_left_tm_c,outer_left_gc_pct,outer_left_max_homopolymer,outer_right_flank_20bp,outer_right_tm_c,outer_right_gc_pct,outer_right_max_homopolymer,outer_delta_tm_c
+KCNH2,ACMG-SF-v3.2,chr7,591,hmw_standard_tm,cost_optimal_plan,4,amp_s0_s1_632bp,4,0,ACGTTGCCGAAGATGCTAGC,53.8,55.0,2,AGCCAGTGCGCGATGAGCGC,60.0,70.0,2,6.2
+KCNH2,ACMG-SF-v3.2,chr7,591,hmw_strict_primer,no_admissible_plan,,,4,4,ACGTTGCCGAAGATGCTAGC,53.8,55.0,2,AGCCAGTGCGCGATGAGCGC,60.0,70.0,2,6.2
+KCNH2,ACMG-SF-v3.2,chr7,591,ffpe_300bp,no_admissible_plan,,,2,0,ACGTTGCCGAAGATGCTAGC,53.8,55.0,2,AGCCAGTGCGCGATGAGCGC,60.0,70.0,2,6.2
+CYP2D6,CPIC-Level-A,chr22,874,hmw_standard_tm,cost_optimal_plan,4,amp_s0_s1_892bp,11,7,GTTGGGGCGAAAGGGGCGTC,60.0,70.0,4,CGCCTCGCGCACGGCCGCCA,66.1,85.0,2,6.1
+CYP2D6,CPIC-Level-A,chr22,874,hmw_strict_primer,no_admissible_plan,,,11,11,GTTGGGGCGAAAGGGGCGTC,60.0,70.0,4,CGCCTCGCGCACGGCCGCCA,66.1,85.0,2,6.1
+CYP2D6,CPIC-Level-A,chr22,874,ffpe_300bp,no_admissible_plan,,,7,5,GTTGGGGCGAAAGGGGCGTC,60.0,70.0,4,CGCCTCGCGCACGGCCGCCA,66.1,85.0,2,6.1
+NACA,GIAB-CMRG-v1.00,chr12,1118,hmw_standard_tm,cost_optimal_plan,6,amp_s0_s3_1159bp,11,0,GGAGGAGTTGCAGCTGGGGG,60.0,70.0,5,ATTCACCACTGAAGGAGTGG,51.8,50.0,2,8.2
+NACA,GIAB-CMRG-v1.00,chr12,1118,hmw_strict_primer,no_admissible_plan,,,11,11,GGAGGAGTTGCAGCTGGGGG,60.0,70.0,5,ATTCACCACTGAAGGAGTGG,51.8,50.0,2,8.2
+NACA,GIAB-CMRG-v1.00,chr12,1118,ffpe_300bp,no_admissible_plan,,,4,0,GGAGGAGTTGCAGCTGGGGG,60.0,70.0,5,ATTCACCACTGAAGGAGTGG,51.8,50.0,2,8.2

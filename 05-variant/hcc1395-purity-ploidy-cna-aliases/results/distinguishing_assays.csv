@@ -1,0 +1,10 @@
+design_id,design_class,target_ambiguity,available_menu,outcome,selected_assays,minimum_cost_units,minimax_error_rate
+assay_short_read_only_wgd_only,Deterministic menu,WGD and purity-ploidy branch,60x and 120x bulk short-read WGS only,Unresolvable with menu,none,unresolvable,unresolvable
+assay_short_read_only_wgd_and_mult,Deterministic menu,WGD branch plus BRCA2 multiplicity,60x and 120x bulk short-read WGS only,Unresolvable with menu,none,unresolvable,unresolvable
+assay_orthogonal_menu_wgd_only,Deterministic menu,WGD and purity-ploidy branch,Bulk WGS + FISH/flow ploidy + phased long-read + scDNA,Optimal distinguishing design found,fish_or_flow_ploidy_anchor,1,0.0000
+assay_orthogonal_menu_wgd_and_mult,Deterministic menu,WGD branch plus BRCA2 multiplicity,Bulk WGS + FISH/flow ploidy + phased long-read + scDNA,Optimal distinguishing design found,fish_or_flow_ploidy_anchor; phased_long_read_brca2_linkage,3,0.0000
+assay_post_fish_brca2_mult_only,Deterministic menu,BRCA2 multiplicity after FISH anchor,Bulk WGS + FISH/flow ploidy + phased long-read + scDNA,Optimal distinguishing design found,phased_long_read_brca2_linkage,2,0.0000
+noisy_short_read_3x_rep,Noisy finite channel,WGD vs diploid-collapse alias (20% dilution),3x bulk 120x short-read WGS (uninformative tie),Exact minimax error evaluated,bulk_short_read_120x x3,12,0.50000
+noisy_fish_1x_rep,Noisy finite channel,WGD vs diploid-collapse alias (20% dilution),1x FISH/flow DNA-index ploidy probe (95% accuracy),Exact minimax error evaluated,fish_ploidy_anchor x1,1,0.05000
+noisy_fish_3x_rep,Noisy finite channel,WGD vs diploid-collapse alias (20% dilution),3x FISH/flow DNA-index ploidy probes (95% accuracy),Exact minimax error evaluated,fish_ploidy_anchor x3,3,0.00725
+noisy_longread_3x_rep,Noisy finite channel,WGD vs diploid-collapse alias (20% dilution),3x phased long-read allelic linkage (85% informative),Exact minimax error evaluated,phased_long_read x3,6,0.06075

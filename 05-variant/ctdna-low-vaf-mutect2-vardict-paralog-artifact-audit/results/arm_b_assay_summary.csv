@@ -1,0 +1,14 @@
+locus_id,gene,region_description,control_role,sample_material,max_amplicon_bp,decoy_atlas_scanned_bp,candidates_screened,short_candidates_170bp,short_candidates_with_paralog_offtarget,feasible_candidates,outcome,best_amplicon_bp,best_span_grch38,best_fwd_tm_c,best_rev_tm_c,best_offtarget_amplicons
+chek2_ex15_cfdna_170bp,CHEK2,exon 15 (96-98% identical to chr15/16/22 pseudogenes),paralog_bleed_locus,cfDNA (<=170 bp),170,2375000,12,3,2,0,no feasible assay,,,,,
+chek2_ex15_ffpe_300bp,CHEK2,exon 15 (96-98% identical to chr15/16/22 pseudogenes),paralog_bleed_locus,FFPE (<=300 bp),300,2375000,12,3,2,0,no feasible assay,,,,,
+chek2_ex15_hmw_5kb,CHEK2,exon 15 (96-98% identical to chr15/16/22 pseudogenes),paralog_bleed_locus,"HMW DNA (<=5,000 bp)",5000,2375000,12,3,2,1,feasible assay found,2200,chr22:28686801-28689000,60.1,56.6,0
+pms2_ex12_cfdna_170bp,PMS2,exon 12 (302 bp identical to PMS2CL),paralog_bleed_locus,cfDNA (<=170 bp),170,2375000,20,4,4,0,no feasible assay,,,,,
+pms2_ex12_ffpe_300bp,PMS2,exon 12 (302 bp identical to PMS2CL),paralog_bleed_locus,FFPE (<=300 bp),300,2375000,20,4,4,0,no feasible assay,,,,,
+pms2_ex12_hmw_5kb,PMS2,exon 12 (302 bp identical to PMS2CL),paralog_bleed_locus,"HMW DNA (<=5,000 bp)",5000,2375000,20,4,4,2,feasible assay found,4176,chr7:5982745-5986920,61.3,61.7,0
+pms2_ex15_cfdna_170bp,PMS2,"exon 15 (1,090 bp identical to PMS2CL)",paralog_bleed_locus,cfDNA (<=170 bp),170,2375000,14,3,3,0,no feasible assay,,,,,
+pms2_ex15_ffpe_300bp,PMS2,"exon 15 (1,090 bp identical to PMS2CL)",paralog_bleed_locus,FFPE (<=300 bp),300,2375000,14,3,3,0,no feasible assay,,,,,
+pms2_ex15_hmw_5kb,PMS2,"exon 15 (1,090 bp identical to PMS2CL)",paralog_bleed_locus,"HMW DNA (<=5,000 bp)",5000,2375000,14,3,3,0,no feasible assay,,,,,
+pms2_ex15_hmw_5kb_expanded,PMS2,"exon 15 (1,090 bp identical to PMS2CL)",paralog_bleed_locus,"HMW DNA (<=5,000 bp, expanded 21-candidate scan)",5000,2375000,21,0,0,0,no feasible assay,,,,,
+tp53_ex7_cfdna_170bp,TP53,exon 7 (unique control),positive_control_unique_sequence,cfDNA (<=170 bp),170,2375000,9,9,0,1,feasible assay found,155,chr17:7674166-7674320,64.6,65.6,0
+tp53_ex7_ffpe_300bp,TP53,exon 7 (unique control),positive_control_unique_sequence,FFPE (<=300 bp),300,2375000,9,9,0,1,feasible assay found,155,chr17:7674166-7674320,64.6,65.6,0
+tp53_ex7_hmw_5kb,TP53,exon 7 (unique control),positive_control_unique_sequence,"HMW DNA (<=5,000 bp)",5000,2375000,9,9,0,1,feasible assay found,155,chr17:7674166-7674320,64.6,65.6,0

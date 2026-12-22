@@ -1,0 +1,86 @@
+{
+  "audit_date_utc": "2026-12-21",
+  "container_base": "python:3.12-slim (Debian 13 trixie, linux/amd64)",
+  "tools": [
+    {
+      "name": "GATK4 (Mutect2, LearnReadOrientationModel, FilterMutectCalls, GenomicsDBImport, CreateSomaticPanelOfNormals)",
+      "version": "4.7.0.0",
+      "htsjdk_version": "5.0.0",
+      "picard_version": "3.5.0",
+      "release_date": "2026-08-18",
+      "source_url": "https://github.com/broadinstitute/gatk/releases/tag/4.7.0.0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "VarDictJava",
+      "version": "1.8.4",
+      "package_build": "bioconda/noarch/vardict-java-1.8.4-hdfd78af_0",
+      "bioconda_build_date": "2026-08-14",
+      "source_url": "https://github.com/AstraZeneca-NGS/VarDictJava",
+      "license": "MIT"
+    },
+    {
+      "name": "LoFreq",
+      "version": "2.1.5",
+      "package_build": "bioconda/linux-64/lofreq-2.1.5-py313ha7493ab_16",
+      "upstream_release_date": "2020-07-17",
+      "bioconda_build_date": "2026-07-15",
+      "source_url": "https://github.com/CSB5/lofreq",
+      "license": "MIT"
+    },
+    {
+      "name": "BWA",
+      "version": "0.7.19-r1273",
+      "source_url": "https://github.com/lh3/bwa/releases/tag/v0.7.19",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "BWA-MEM2",
+      "version": "2.3 (binary self-report 2.2.1)",
+      "release_date": "2025-06-30",
+      "source_url": "https://github.com/bwa-mem2/bwa-mem2/releases/tag/v2.3",
+      "license": "MIT"
+    },
+    {
+      "name": "SAMtools",
+      "version": "1.25",
+      "htslib_version": "1.25",
+      "release_date": "2026-10-27",
+      "source_url": "https://github.com/samtools/samtools/releases/tag/1.25",
+      "license": "MIT"
+    },
+    {
+      "name": "BCFtools",
+      "version": "1.25",
+      "htslib_version": "1.25",
+      "release_date": "2026-10-27",
+      "source_url": "https://github.com/samtools/bcftools/releases/tag/1.25",
+      "license": "MIT"
+    },
+    {
+      "name": "minimap2",
+      "version": "2.31-r1302",
+      "source_url": "https://github.com/lh3/minimap2",
+      "license": "MIT"
+    },
+    {
+      "name": "NCBI SRA Toolkit (sam-dump / fasterq-dump)",
+      "version": "3.4.1",
+      "source_url": "https://github.com/ncbi/sra-tools",
+      "license": "Public Domain"
+    },
+    {
+      "name": "OpenJDK",
+      "version": "17.0.21.1",
+      "source_url": "https://openjdk.org/",
+      "license": "GPL-2.0-with-classpath-exception"
+    },
+    {
+      "name": "R",
+      "version": "4.5.3",
+      "release_date": "2026-03-11",
+      "source_url": "https://www.r-project.org/",
+      "license": "GPL-2.0-or-later"
+    }
+  ]
+}

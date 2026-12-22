@@ -1,0 +1,15 @@
+audit_id,dilution_label,cna_source,purity_band,minor_cn_supplied,audited_snv_count,multiplicity_aliased_count,multiplicity_aliased_pct,clonal_or_subclonal_ambiguous_count,subclonal_resolved_count,model_inconsistent_count,unique_multiplicity_count,scenario_note
+cna_100pct_purple_band,100pct,PURPLE,0.97-1.00,yes,256,64,25.0,12,180,0,61,Pure control; PURPLE range
+cna_100pct_ascat_band,100pct,ASCAT,0.96-1.00,yes,256,56,21.88,12,188,0,44,Pure control; ASCAT band
+cna_100pct_purple_no_baf,100pct,PURPLE,0.97-1.00,no,256,64,25.0,12,180,0,41,Pure control without minor CN
+cna_50pct_purple_point,50pct,PURPLE,0.37-0.43,yes,256,83,32.42,30,127,16,57,Narrow cross-caller band
+cna_50pct_purple_cand_range,50pct,PURPLE,0.28-0.78,yes,256,226,88.28,12,18,0,12,PURPLE own candidate purity range
+cna_50pct_ascat_point,50pct,ASCAT,0.37-0.43,yes,256,99,38.67,26,124,7,42,Narrow cross-caller band
+cna_50pct_facets_point,50pct,FACETS,0.37-0.43,yes,256,118,46.09,23,109,6,33,Narrow cross-caller band
+cna_20pct_purple_cand_range,20pct,PURPLE,0.15-0.27,yes,256,245,95.7,11,0,0,11,PURPLE own candidate purity range
+cna_20pct_cross_caller_band,20pct,PURPLE,0.14-1.00,yes,256,256,100.0,0,0,0,0,Cross-caller envelope (PURPLE to ASCAT)
+cna_20pct_ascat_alias,20pct,ASCAT,0.95-1.00,yes,256,5,1.95,0,251,0,0,ASCAT collapsed high-purity alias
+cna_20pct_facets_band,20pct,FACETS,0.21-0.32,yes,256,195,76.17,15,46,0,17,FACETS elevated purity band
+cna_20pct_purple_no_baf,20pct,PURPLE,0.15-0.27,no,256,248,96.88,8,0,0,8,Depth-only without minor CN
+cna_10pct_purple_cand_range,10pct,PURPLE,0.12-0.27,yes,242,205,84.71,33,0,4,33,PURPLE candidate range (WGD lost)
+cna_10pct_true_inclusive,10pct,PURPLE,0.06-0.27,yes,242,205,84.71,33,0,4,33,True-cellular-purity inclusive band

@@ -1,0 +1,6 @@
+case_id,gene,locus,read_modality,control_role,molecules_evaluated,mismatch_budget,min_target_molecules,max_target_molecules,outcome
+chek2_ex15_opt_budget0,CHEK2,"exon 15 (chr22:28,687,925 C>T; 4 linked coding FPs)",Illumina 2x148 bp BWA-MEM (zero excess-edit budget),paralog_bleed_negative_control,5,0,0,0,excluded under declared model
+chek2_ex15_slack_budget10,CHEK2,"exon 15 (chr22:28,687,925 C>T; 4 linked coding FPs)",Illumina 2x148 bp BWA-MEM (excess-edit budget=10),paralog_bleed_sensitivity_check,5,10,0,4,ambiguous origin
+pms2_ex15_shortread_budget0,PMS2,"exon 15 (chr7:5,973,418 C>G; 4 T2/T3-PSV + 6 interior tied)",Illumina 2x148 bp BWA-MEM (zero excess-edit budget),paralog_partial_tie_control,10,0,4,10,resolved to target
+pms2_ex15_shortread_slack_budget4,PMS2,"exon 15 (chr7:5,973,418 C>G; 4 T2/T3-PSV + 6 interior tied)",Illumina 2x148 bp BWA-MEM (1-bp homopolymer slack budget=4),paralog_bleed_tie_control,10,4,0,10,ambiguous origin
+positive_control_chek2_hifi_mapq60,CHEK2,"intron 13 paralog zone (chr22:28,691,154 G>C; T2T v5.0q 1|0)","PacBio Revio HiFi 48x (14/14 MAPQ=60, budget=20)",psv_spanning_positive_control,14,20,14,14,resolved to target

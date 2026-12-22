@@ -1,0 +1,994 @@
+{
+  "FCGR2B_chr1_161663259_illumina": {
+    "n_alt_reads": 10,
+    "paralog_locus": "FCGR2C chr1:161581455 (+) [HG002 v5.0q 1|1 C>T; 1,699 bp identical block; nearest PSV 530 bp]",
+    "hifi_mapq60_alt_count": 0,
+    "reads": [
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2113:17598:7057",
+        "start": 161663139,
+        "end": 161663287,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:2106:12093:45151",
+        "start": 161663146,
+        "end": 161663294,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1211:13622:91586",
+        "start": 161663164,
+        "end": 161663312,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2203:13394:64044",
+        "start": 161663167,
+        "end": 161663315,
+        "mapq": 32,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_paralog_ref": 2,
+        "edit_dist_paralog_hg002_alt": 1
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2211:3561:74914",
+        "start": 161663170,
+        "end": 161663318,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:1108:19213:24706",
+        "start": 161663189,
+        "end": 161663337,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1213:10665:46967",
+        "start": 161663205,
+        "end": 161663353,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2207:14849:70821",
+        "start": 161663242,
+        "end": 161663390,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1106:19106:87593",
+        "start": 161663254,
+        "end": 161663402,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2107:13591:45301",
+        "start": 161663254,
+        "end": 161663402,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 1,
+        "edit_dist_paralog_hg002_alt": 0
+      }
+    ]
+  },
+  "KMT2C_chr7_152247986_illumina": {
+    "n_alt_reads": 31,
+    "n_alt_reads_mapq60_plus": 21,
+    "n_alt_reads_mapq70": 16,
+    "paralog_locus": "KMT2CP chr21:10473642 (-) [HG002 v5.0q T>TA +1bp insertion]",
+    "hifi_mapq60_alt_count": 0,
+    "reads": [
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2115:12404:75367",
+        "start": 152247849,
+        "end": 152247997,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:2209:11988:23536",
+        "start": 152247850,
+        "end": 152247998,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:2201:7489:20414",
+        "start": 152247853,
+        "end": 152248001,
+        "mapq": 70,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:1111:4801:75785",
+        "start": 152247859,
+        "end": 152248007,
+        "mapq": 63,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2214:9725:8567",
+        "start": 152247861,
+        "end": 152248009,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2110:17593:86471",
+        "start": 152247867,
+        "end": 152248015,
+        "mapq": 63,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:1201:16073:67140",
+        "start": 152247872,
+        "end": 152248020,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1210:8473:20818",
+        "start": 152247882,
+        "end": 152248030,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1204:9593:92311",
+        "start": 152247889,
+        "end": 152248037,
+        "mapq": 34,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 3,
+        "edit_dist_paralog_hg002_alt": 2
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:1104:1193:57888",
+        "start": 152247895,
+        "end": 152248043,
+        "mapq": 63,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:2101:3099:93862",
+        "start": 152247902,
+        "end": 152248050,
+        "mapq": 70,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_paralog_ref": 5,
+        "edit_dist_paralog_hg002_alt": 4
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2103:19510:64278",
+        "start": 152247910,
+        "end": 152248058,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1104:14980:32327",
+        "start": 152247917,
+        "end": 152248065,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1111:11743:20606",
+        "start": 152247918,
+        "end": 152248066,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2101:20362:48695",
+        "start": 152247923,
+        "end": 152248071,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1208:5764:76007",
+        "start": 152247934,
+        "end": 152248082,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:1201:3699:41995",
+        "start": 152247935,
+        "end": 152248083,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2211:4633:57175",
+        "start": 152247937,
+        "end": 152248085,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2101:12643:11247",
+        "start": 152247939,
+        "end": 152248087,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:2106:18860:74955",
+        "start": 152247940,
+        "end": 152248088,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2204:11205:83427",
+        "start": 152247949,
+        "end": 152248097,
+        "mapq": 59,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1112:4527:53970",
+        "start": 152247950,
+        "end": 152248098,
+        "mapq": 63,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:2106:17657:56204",
+        "start": 152247953,
+        "end": 152248101,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2216:12491:43694",
+        "start": 152247955,
+        "end": 152248103,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:2107:7498:54658",
+        "start": 152247955,
+        "end": 152248103,
+        "mapq": 36,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:2113:6749:63323",
+        "start": 152247956,
+        "end": 152248104,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2213:10102:65808",
+        "start": 152247965,
+        "end": 152248113,
+        "mapq": 59,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:1213:3117:81163",
+        "start": 152247965,
+        "end": 152248113,
+        "mapq": 61,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 4,
+        "edit_dist_paralog_hg002_alt": 3
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1212:8678:60739",
+        "start": 152247968,
+        "end": 152248116,
+        "mapq": 32,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_paralog_ref": 2,
+        "edit_dist_paralog_hg002_alt": 1
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2104:14907:89916",
+        "start": 152247975,
+        "end": 152248123,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 2,
+        "edit_dist_paralog_ref": 2,
+        "edit_dist_paralog_hg002_alt": 1
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2113:17616:23177",
+        "start": 152247982,
+        "end": 152248130,
+        "mapq": 32,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_paralog_ref": 2,
+        "edit_dist_paralog_hg002_alt": 1
+      }
+    ]
+  },
+  "LRIG2_chr1_113114470_positive_control": {
+    "n_illumina_alt_reads": 62,
+    "n_illumina_mapq70": 62,
+    "n_hifi_alt_reads": 53,
+    "n_hifi_mapq60": 53,
+    "reads": [
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1104:5740:100137",
+        "start": 113114329,
+        "end": 113114477,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 76
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2110:16923:74687",
+        "start": 113114329,
+        "end": 113114477,
+        "mapq": 70,
+        "bam_nm": 3,
+        "edit_dist_target_ref": 4,
+        "edit_dist_offtarget_chr1": 77
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2205:7391:75630",
+        "start": 113114330,
+        "end": 113114478,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2109:11417:80131",
+        "start": 113114330,
+        "end": 113114478,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2101:6475:78300",
+        "start": 113114330,
+        "end": 113114478,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1205:7119:9723",
+        "start": 113114332,
+        "end": 113114480,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2215:18688:18532",
+        "start": 113114334,
+        "end": 113114482,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 76
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2106:11818:45276",
+        "start": 113114334,
+        "end": 113114482,
+        "mapq": 70,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_offtarget_chr1": 76
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2103:13813:17773",
+        "start": 113114336,
+        "end": 113114484,
+        "mapq": 70,
+        "bam_nm": 8,
+        "edit_dist_target_ref": 9,
+        "edit_dist_offtarget_chr1": 74
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1111:13810:53480",
+        "start": 113114336,
+        "end": 113114484,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2203:8633:96324",
+        "start": 113114337,
+        "end": 113114485,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:2101:4733:93221",
+        "start": 113114342,
+        "end": 113114490,
+        "mapq": 70,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:1213:13495:26317",
+        "start": 113114343,
+        "end": 113114491,
+        "mapq": 70,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_offtarget_chr1": 75
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:2214:7177:85551",
+        "start": 113114345,
+        "end": 113114493,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 74
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2215:16188:24770",
+        "start": 113114347,
+        "end": 113114495,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2214:10437:29939",
+        "start": 113114350,
+        "end": 113114498,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2112:15762:57513",
+        "start": 113114351,
+        "end": 113114499,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:2113:19369:45239",
+        "start": 113114352,
+        "end": 113114500,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1202:9581:74793",
+        "start": 113114353,
+        "end": 113114501,
+        "mapq": 70,
+        "bam_nm": 14,
+        "edit_dist_target_ref": 15,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1206:1449:78028",
+        "start": 113114356,
+        "end": 113114504,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2201:9740:34424",
+        "start": 113114357,
+        "end": 113114505,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1207:7665:23091",
+        "start": 113114359,
+        "end": 113114507,
+        "mapq": 70,
+        "bam_nm": 4,
+        "edit_dist_target_ref": 4,
+        "edit_dist_offtarget_chr1": 74
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2206:17510:33547",
+        "start": 113114363,
+        "end": 113114511,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 74
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2201:12630:70923",
+        "start": 113114368,
+        "end": 113114516,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 73
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:2214:17169:58097",
+        "start": 113114369,
+        "end": 113114517,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 72
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1102:3337:74736",
+        "start": 113114370,
+        "end": 113114518,
+        "mapq": 70,
+        "bam_nm": 3,
+        "edit_dist_target_ref": 3,
+        "edit_dist_offtarget_chr1": 72
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:1213:13587:82732",
+        "start": 113114375,
+        "end": 113114523,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:2:2108:11118:35340",
+        "start": 113114377,
+        "end": 113114525,
+        "mapq": 70,
+        "bam_nm": 2,
+        "edit_dist_target_ref": 2,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1101:3412:70923",
+        "start": 113114387,
+        "end": 113114535,
+        "mapq": 70,
+        "bam_nm": 5,
+        "edit_dist_target_ref": 5,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:2116:19747:98948",
+        "start": 113114388,
+        "end": 113114536,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2102:20661:40550",
+        "start": 113114388,
+        "end": 113114536,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2104:10152:97855",
+        "start": 113114389,
+        "end": 113114537,
+        "mapq": 70,
+        "bam_nm": 5,
+        "edit_dist_target_ref": 6,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1201:15621:6554",
+        "start": 113114390,
+        "end": 113114538,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2107:5794:5036",
+        "start": 113114393,
+        "end": 113114541,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1112:6036:93985",
+        "start": 113114396,
+        "end": 113114544,
+        "mapq": 70,
+        "bam_nm": 15,
+        "edit_dist_target_ref": 15,
+        "edit_dist_offtarget_chr1": 74
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:2206:15162:15334",
+        "start": 113114401,
+        "end": 113114549,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2208:16368:18588",
+        "start": 113114406,
+        "end": 113114554,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:2205:6562:75227",
+        "start": 113114410,
+        "end": 113114558,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2207:10957:67267",
+        "start": 113114415,
+        "end": 113114563,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1204:19550:29209",
+        "start": 113114417,
+        "end": 113114565,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1113:7585:45800",
+        "start": 113114419,
+        "end": 113114567,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1211:6723:68075",
+        "start": 113114419,
+        "end": 113114567,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2113:7707:51624",
+        "start": 113114420,
+        "end": 113114568,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:2:1215:8899:71990",
+        "start": 113114421,
+        "end": 113114569,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2207:4061:84878",
+        "start": 113114425,
+        "end": 113114573,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2107:19227:26458",
+        "start": 113114427,
+        "end": 113114575,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2110:12990:87659",
+        "start": 113114427,
+        "end": 113114575,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 71
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:2112:19314:20524",
+        "start": 113114429,
+        "end": 113114577,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:2115:14473:2216",
+        "start": 113114433,
+        "end": 113114581,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1109:13904:89164",
+        "start": 113114433,
+        "end": 113114581,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:1102:9478:50499",
+        "start": 113114436,
+        "end": 113114584,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:2103:6932:52395",
+        "start": 113114437,
+        "end": 113114585,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 69
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1215:9372:7341",
+        "start": 113114438,
+        "end": 113114586,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1104:18306:44124",
+        "start": 113114441,
+        "end": 113114589,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 68
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:2:1210:19783:90061",
+        "start": 113114446,
+        "end": 113114594,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:1208:4876:90855",
+        "start": 113114452,
+        "end": 113114600,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 69
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1214:16694:32364",
+        "start": 113114457,
+        "end": 113114605,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:19:H8VDAADXX:1:1210:2355:97544",
+        "start": 113114457,
+        "end": 113114605,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2109:20524:18239",
+        "start": 113114458,
+        "end": 113114606,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:18:H8VC6ADXX:1:1111:8399:73118",
+        "start": 113114460,
+        "end": 113114608,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2113:17511:95294",
+        "start": 113114461,
+        "end": 113114609,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 70
+      },
+      {
+        "qname": "HISEQ1:20:H9V1RADXX:1:2202:13182:57641",
+        "start": 113114465,
+        "end": 113114613,
+        "mapq": 70,
+        "bam_nm": 1,
+        "edit_dist_target_ref": 1,
+        "edit_dist_offtarget_chr1": 69
+      }
+    ]
+  }
+}
