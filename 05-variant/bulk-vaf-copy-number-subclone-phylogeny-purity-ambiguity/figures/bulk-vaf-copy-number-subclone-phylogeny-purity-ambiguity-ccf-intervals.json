@@ -10,7 +10,7 @@
     "bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity-ccf-intervals.svg": "6454fc2349c374b02d781502910a4ef3bdbacde34ae71a69c28c2a40993a454e"
   },
   "inputs": {
-    "variant_tumor_cna_summary.csv": "325ae19aad35f2483c31512e03a2edfb33b2a310c829b63081259ce3c007fd57"
+    "variant_tumor_cna_summary.csv": "a6d4686340afbb8b75d5a6f969425052139d0b1f6c4288eb6000a704cf7f505f"
   },
   "audit": [],
   "environment": {
