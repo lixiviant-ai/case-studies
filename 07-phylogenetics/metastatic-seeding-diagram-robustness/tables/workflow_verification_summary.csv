@@ -1,0 +1,5 @@
+clone,budget_delta,max_moves,input_sha256,assessed_pairs,required_count,optional_count,excluded_count,required_directions,excluded_directions,matches_published_csv,matches_two_examples
+m5k_lg70,0,6,b6a832a5cbf2251a7377268a862c6118524f4e429c3d6466c0c0121f3b3546a7,12,2,5,5,LL->M;LL->RL,Liv->LL;Liv->M;M->LL;M->Liv;M->RL,true,true
+m5k_lg70,1,7,26ccd7ebe689179cb27f00c3b8e6cb9842b410a4cff9fd03f6b29abee1ff9a26,12,0,11,1,,Liv->M,true,true
+m5k_lg95,0,5,05b3007a3407245159c8282d5b98635602f88b8cf18f38c7b1b36d659a64dcf3,6,2,2,2,LL->M;LL->RL,M->LL;M->RL,true,true
+m5k_lg95,1,6,f4a2a05f23c2402aa48be7198e19f507d9132d75dea66853a09a65f8fa759af9,6,2,4,0,LL->M;LL->RL,,true,true

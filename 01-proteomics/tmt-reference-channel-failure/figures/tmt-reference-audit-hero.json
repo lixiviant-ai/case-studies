@@ -1,0 +1,26 @@
+{
+  "title": "Simulated TMT reference omissions and unadjusted feasible ranges",
+  "alt": "Simulated omissions in ten proteins. Of 100 comparisons, 79, 36, 11 and 0 moved by more than 0.025, 0.05, 0.10 and 0.20 log2. The unadjusted ranges use ±0.03 per sound reference. With one possible bad copy, Q9UGP8's estimate lies between two ranges, Q9Y450 has no compatible range and P04406 stays positive. Allowing two errors gives Q9Y450 three ranges.",
+  "caption": "20 of 400 omission tests moved 11 of 100 comparisons by more than 0.10 log2 (Panel A). At ±0.03 per sound reference (Panel B), the two-reference estimate for Q9UGP8 (+0.094) falls outside both permitted ranges, while allowing two possible faults gives Q9Y450 three separate ranges. P04406 stays positive on the unadjusted scale (span 0.127 log2). All examples use the unadjusted reference summaries from ten MSstatsTMT teaching proteins, and all omissions were simulated.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "tmt-reference-audit-hero.png": "0d6ce36846873f304f68b4d6e8d30920ddc568bdc8bb940afc58b604d51a7c93",
+    "tmt-reference-audit-hero.svg": "0045589e29670ebc041eda186ff6cf08365c20827d2abe096b380e3a1fecfaf4"
+  },
+  "inputs": {
+    "sensitivity.csv": "3195cc39f0159a30ba59508f23647a8e1ca87016150947cd8a054447a21a67ea",
+    "protein_pairs.csv": "e1cff958120592a73aef5150f5d20a2cb05d4cc0aa6fe54dd5cd455f7b559ce3",
+    "known_deletions.csv": "c9d755e112848739785a4d33fd372afcfb36e7f1409dae0eca135011a09b945e",
+    "agreement_screen.csv": "3d1c3f71cbdd37f00277578124f7f5bc54fc9ffada134b22036d1cc1aef69729",
+    "run_summary.csv": "2c7eb44f644a0cf2567a104b41947a02b7a1091acc8776ff2d00f4fbe3d6bb59",
+    "audit_workflow_verification.csv": "efb3e946ba486c8e17fe4cb87944598b78c94e33738dc4e3e4d58936e862e606",
+    "irs_summary.json": "0dd4cdca18b563527b8a9d32de42ba53d9f44bc471f4ced3064a65864e6e1c54"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

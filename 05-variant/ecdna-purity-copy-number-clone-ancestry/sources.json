@@ -1,0 +1,47 @@
+{
+  "repository": "https://github.com/lixiviant-ai/case-studies",
+  "revision": "0d7dcd9fa33358a39d7ec0f10e69a37e5d04226e",
+  "retrieved": "2026-12-29",
+  "files": {
+    "focal_loci_raw_read_counts": {
+      "path": "05-variant/bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity/summary_tables/focal_loci_raw_read_counts.csv",
+      "sha256": "47e81472b34aebf26cfbef6862b3788ef5dd085254290d49864827acf15da6ec"
+    },
+    "hgsoc_tool_concordance": {
+      "path": "05-variant/bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity/summary_tables/hgsoc_tool_concordance.csv",
+      "sha256": "759a9124e34a9d7a85ccd8039a1f7cf0366f551d5eb03ab84107eff20025b73d"
+    },
+    "phylo_tumor_clones_summary": {
+      "path": "05-variant/bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity/summary_tables/phylo_tumor_clones_summary.csv",
+      "sha256": "aea05a4b3e3c8040334e7309805df3edb7378c0099cb93e0b503267e87ea27c4"
+    },
+    "variant_assay_design_summary": {
+      "path": "05-variant/bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity/summary_tables/variant_assay_design_summary.csv",
+      "sha256": "699538f19435ec7bbb5deae9049c717b475bf2b1e98f82f83972c5a7554d01cb"
+    },
+    "variant_tumor_cna_summary": {
+      "path": "05-variant/bulk-vaf-copy-number-subclone-phylogeny-purity-ambiguity/summary_tables/variant_tumor_cna_summary.csv",
+      "sha256": "a6d4686340afbb8b75d5a6f969425052139d0b1f6c4288eb6000a704cf7f505f"
+    },
+    "amplicon_audit_benchmark": {
+      "path": "05-variant/ecdna-hsr-amplicon-ties/amplicon_audit_benchmark.csv",
+      "sha256": "dc90a3dfa4c192438f5abe5e9690c2d442aeaa96cad2177a1b5410b50dc48ebb"
+    },
+    "resolution_curves_summary": {
+      "path": "05-variant/ecdna-hsr-amplicon-ties/resolution_curves_summary.csv",
+      "sha256": "c2703d96ea1be733541693c5c5d571acf428e73a90cb7bfa9e9960b001122d4d"
+    },
+    "dilution_purity_ploidy_comparison": {
+      "path": "05-variant/hcc1395-purity-ploidy-cna-aliases/results/dilution_purity_ploidy_comparison.csv",
+      "sha256": "fe2d239f5005200fc5af7e0ff1a56d16bd9253b4f6a04969c4246b5eba661dd1"
+    },
+    "longitudinal_purity_vs_cn_ties": {
+      "path": "05-variant/hcc1395-purity-ploidy-cna-aliases/results/longitudinal_purity_vs_cn_ties.csv",
+      "sha256": "ec9932fb777abbf156400d46c4c42f719dcb81b658c9bb4740c3e392891a5989"
+    },
+    "pyclone_ccf_flips": {
+      "path": "05-variant/hcc1395-purity-ploidy-cna-aliases/results/pyclone_ccf_flips.csv",
+      "sha256": "b7d1305874481f77231480ad12be9b34dfee81c98ed69e06cd42bda837282387"
+    }
+  }
+}

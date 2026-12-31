@@ -1,0 +1,25 @@
+{
+  "title": "Paired metastatic seeding stability across 67 xenograft clones",
+  "alt": "Two-panel dark-plate chart auditing metastatic seeding route stability across clones of human lung adenocarcinoma cells grown in mice from Quinn et al. (2021, GSE161363; 2 mice: 5k 4-site and 100k 6-site; 74 eligible clones, 7 lacking complete direction coverage excluded from paired counts). Panel A shows separate-denominator proportional horizontal bars for 788 directed site pairs across 67 clones completely assessed at both move limits when the move limit increases by one extra site change (L* to L* + 1): of 230 initially required directions, 127 remain required (55.2%, solid teal) and 103 become optional (44.8%, hatched ochre); of 329 initially excluded directions, 122 remain excluded (37.1%, solid slate) and 207 become optional (62.9%, hatched ochre); all 229 initially optional directions stay optional (100%, dotted dim ochre). A callout notes that 56 of 66 clones with optional directions at L* + 1 retain 125 of the 127 surviving requirements (98.4%; 22 clones keep all initial requirements, 35 keep some, 10 keep none; m100k_lg16 alone has 0 optional directions and 2 required). Panel B compares LL-anchored fixed-tree optimality against binary refinements at exact minimum L* across 68 clones with all directed site pairs assessed at L*: among 21 clones with one optimal fixed-tree labeling, 8 gain optional directions under refinements (hatched ochre) and 13 have none (solid slate); among 47 clones with multiple optimal fixed-tree labelings, 41 have optional directions and 6 have none, with those 49 clones carrying 170 of 236 required directions at L*.",
+  "caption": "Across 67 clones completely assessed at both move limits (788 directed site pairs from human lung adenocarcinoma cells grown in 2 mice; 7 of 74 clones lacking complete coverage excluded), 127 of 230 required directions (55.2%) survive one extra allowed move while 207 of 329 excluded directions (62.9%) become optional (Panel A), and 56 of 66 clones with optional routes retain 125 of 127 surviving requirements (98.4%). Across 68 clones with complete direction coverage at exact L*, 8 of 21 clones with one optimal LL-anchored fixed-tree labeling gain optional directions under refinements while 6 of 47 with multiple optimal fixed-tree labelings have none (Panel B).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "metastatic-seeding-cohort-hero.png": "0beb7132b54be56e0022de4a2b4f5178825d38b01f20a07be721bb6c849bd63e",
+    "metastatic-seeding-cohort-hero.svg": "e91d57c94e4d366e980991917cd2323cd5dd0ee8842172f4ee6cb415aef49921"
+  },
+  "inputs": {
+    "transitions.csv": "0ad17ce4430d42dda1f598d0fce1bdfa6356feab64304d2cd7677a53fada277e",
+    "coexistence.csv": "a7e01dab94c95cfa4ddfbdc910567df39c6345a99aff5b4d226c9c5515663111",
+    "retention.csv": "ba969c27277c946803767bc72f6fd347ca38efb0fdaab2336a48180ab1d09bba",
+    "fixed_vs_refined.csv": "8fe8f4465f570456e5351e4df9251f182144c54818ff4f8b8fadf8d6da7396b5",
+    "coverage.csv": "2c3d92f4fe40028e5dcd09fedaeb74a3789adc62e9e34e5ee664a45bf24150bc",
+    "counts.csv": "f97f9b77e6b75dde68f2dc444b3afdf752145e1bbf9b780b3fc56e28a163ae90"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

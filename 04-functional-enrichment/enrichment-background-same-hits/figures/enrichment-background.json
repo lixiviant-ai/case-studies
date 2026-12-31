@@ -1,0 +1,22 @@
+{
+  "title": "Background choice flips PI3K/AKT and 63 pathways across 3,145,728 legal mappings",
+  "alt": "Two-panel dark-plate chart of Reactome 98 over-representation calls on GSE52778 human airway smooth muscle DEGs (1,564 pathways, 5% BH cutoff). Panel A compares the same 32 of 74 hits in PI3K/AKT Signaling in Cancer (R-HSA-2219528) across four setups: full candidate background (N = 14,001, M = 1,564, expected 20.14 hits, BH 0.0279, 152 calls, cream circle), clusterProfiler 4.22.1 opt-in enrichment_force_universe = TRUE (N = 14,001, M = 1,552, BH 0.0277, 154 calls, teal diamond), clusterProfiler 4.22.1 default (N = 7,642, M = 1,552, expected 22.13 hits, BH 0.1163, 82 calls, coral square), and pathway-covered background (N = 7,642, M = 1,564, expected 22.13 hits, BH 0.1172, 82 calls, blue triangle) relative to a vertical dashed 5% BH cutoff. Panel B partitions the 152 pathways passing in at least one of 64 exhaustive mapping patterns (representing 3,145,728 legal single-symbol assignments): 79 pass both backgrounds always, 63 pass full-only always (including PI3K/AKT, curation cost 0), 7 depend on mapping in the full background only (including GPVI, curation cost 2), and 3 depend on mapping in the covered background only, with 1,412 pathways missing both backgrounds in all 64 patterns.",
+  "caption": "Holding all 32 of 74 PI3K/AKT (R-HSA-2219528) hits fixed on GSE52778 airway smooth muscle RNA-seq, narrowing the eligible universe from 14,001 candidate symbols to 7,642 pathway-covered symbols raises expected hits from 20.14 to 22.13 and shifts BH-adjusted p from 0.0279 to 0.1172 (152 to 82 calls at 5% BH; default clusterProfiler 4.22.1 gives 0.1163 across M = 1,552 nonzero-overlap terms and opt-in force-universe gives 0.0277 with 154 calls). Across all 64 distinct mapping patterns (3,145,728 legal assignments), 63 pathways stay split between backgrounds every time while 79 pass both and 1,412 never pass.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "enrichment-background.png": "7c0014ecfe4938b418abbec7c200cf77098fefdcd3c4e965d7df9bff3b5e7f65",
+    "enrichment-background.svg": "e57842401df7ebcd3b36791506ab886738191736e9f3b1cb43067e8e74dd12cf"
+  },
+  "inputs": {
+    "r_baseline_comparison.csv": "f21a3a1eea44b20144d375c8ec3f217d4b0f872e58c5c5a7f8d0d1456553b8dc",
+    "decision_ledger.csv": "3bc083dcf3669f415eb3e64e53c155605563fe90bb726656dbaac00e069e5252",
+    "workflow_verification_summary.csv": "e95f226b98806035f397bd3b64460568ede5cebcfc71a0f42485c2def7acdd57"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "study_id": "ecdna-purity-copy-number-clone-ancestry",
+  "generated_date": "2026-12-30",
+  "file_count": 27,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "5778d7ffe6bb0f0488d819f1f4f26dd61c744301183f0958c40ba309916b5d8c",
+      "bytes": 6561
+    },
+    {
+      "path": "DATA_PROVENANCE.md",
+      "sha256": "5515a366009586e03fef759b05e5a3d1967f7a1ce85fc219d2e2a988c26647bf",
+      "bytes": 12421
+    },
+    {
+      "path": "figures/Captions.md",
+      "sha256": "af9842bd6e8e751eb68b7a329b215eeb88afe667d4b435ccb8e9a3e785ab3784",
+      "bytes": 3381
+    },
+    {
+      "path": "figures/ecdna-carrier-fraction-hero.json",
+      "sha256": "9eb99b306ef2fc44c5e4ca8bb771da35ce8ad035349ad469e8b96a70b4f709a8",
+      "bytes": 2164
+    },
+    {
+      "path": "figures/ecdna-carrier-fraction-hero.png",
+      "sha256": "9e6fad46e991fc32329c4464e78906685e203c1fafca30e8cf86326cac6790a0",
+      "bytes": 191302
+    },
+    {
+      "path": "figures/ecdna-carrier-fraction-hero.svg",
+      "sha256": "15d1c14a732aa7ddd375e2bdb7855cb96889137f7b6384ec3aaa8dc3f4dc5686",
+      "bytes": 168793
+    },
+    {
+      "path": "figures/ecdna-carrier-overlap-square.json",
+      "sha256": "a27acc4642a49aaa1cdc0b1965f93f67da0564d7f60227119c142db5acd79fca",
+      "bytes": 2754
+    },
+    {
+      "path": "figures/ecdna-carrier-overlap-square.png",
+      "sha256": "8d819e92c6a1921c75ea6f86c47a7ce59deb400d0644b9db64ad82bc570549b4",
+      "bytes": 334915
+    },
+    {
+      "path": "figures/ecdna-carrier-overlap-square.svg",
+      "sha256": "3d077a6858d814747328833e554421bcfd0ee9ac5d25dcdbed7a23c5cf323cf0",
+      "bytes": 255388
+    },
+    {
+      "path": "figures/lixfig.py",
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1",
+      "bytes": 20047
+    },
+    {
+      "path": "figures/README.md",
+      "sha256": "8c68753fd77627b16f545ef7148c48ecb425989cfe0f8162306c81fdb140b3b9",
+      "bytes": 3324
+    },
+    {
+      "path": "figures/render_figures.py",
+      "sha256": "e9d60d924dadca384a958d71b6888a880b70010c2cb386791fa581d6b38e81fd",
+      "bytes": 29381
+    },
+    {
+      "path": "README.md",
+      "sha256": "15f330ef167f42a57cde8586dbeffebf0a9ad6ece22281f8a6de2ca4c46ca806",
+      "bytes": 13416
+    },
+    {
+      "path": "recheck.py",
+      "sha256": "3bf37c3fa584155db7b5cb2c6a6fd26b53aabcd92b744439ffc3d357d59ac43e",
+      "bytes": 15066
+    },
+    {
+      "path": "results/dilution_pairs.csv",
+      "sha256": "1d34d00522576393c46121e8d36a4a3254a9ea9ec35491f8845c82f136e5fd09",
+      "bytes": 556
+    },
+    {
+      "path": "results/graph_spans.csv",
+      "sha256": "0e5fc696b4d2a4685dc7c232e588e833472d0e5164d4ce4e3e3360dcd134586b",
+      "bytes": 247
+    },
+    {
+      "path": "results/hypothetical_dosage.csv",
+      "sha256": "4f92976cc4f4389326ba84a83a90f4d36ec8d1785b3e138af1da9cfe971c9d89",
+      "bytes": 369
+    },
+    {
+      "path": "results/paired_modes.csv",
+      "sha256": "bd0f38b68c014640b563302685a9bfffbb6ffd7029cdecebb0a43d186fbde8be",
+      "bytes": 309
+    },
+    {
+      "path": "results/purity_sensitivity.csv",
+      "sha256": "5f9239c0698033c07604d34bb4e9ee3ce2b65864069294d8b30a012965f36e22",
+      "bytes": 206
+    },
+    {
+      "path": "results/regional_contrasts.csv",
+      "sha256": "fdb69f420530db4d26b71ed88a9290f640279e41a3c1c807fe039ac075ded3d7",
+      "bytes": 275
+    },
+    {
+      "path": "results/same_bulk_mixtures.csv",
+      "sha256": "d29e2e6f01c370eef4aa39b40544d23ae8b5ef8be1d490f3c6d450741f7ce9e2",
+      "bytes": 278
+    },
+    {
+      "path": "selected_counts.csv",
+      "sha256": "9fba70ff3ec2e90ed802c41da3e5283f354cb8fdc2f3e4180766607f9e435e1e",
+      "bytes": 163
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "3ae4b4d598e3df04c47fd34d7cc038f7b1233988402013996789cc5cfc92230b",
+      "bytes": 8196
+    },
+    {
+      "path": "sources.json",
+      "sha256": "13473877ba1712bcad5984f989bf3685711fff92257fbcc2c5954a2427275971",
+      "bytes": 2547
+    },
+    {
+      "path": "tables/live_workflow_contracts.json",
+      "sha256": "8d59e4eb01d6d63dbe4c71ef1f65dd450c27e44f4c7437a90fd02c45c997ae30",
+      "bytes": 4396
+    },
+    {
+      "path": "tables/synthetic_workflow_verification.csv",
+      "sha256": "f3a0abfb17056c31dbbe8565c6d83c0144d3195e3a482240a4ce83eb2d1a1314",
+      "bytes": 5822
+    },
+    {
+      "path": "verify_ecdna_decision_guide.py",
+      "sha256": "8f0f19d25d5f4df2107203a5b24a021f85c13e0a25b3859fa1e2bd7b6d1104ff",
+      "bytes": 21149
+    }
+  ]
+}

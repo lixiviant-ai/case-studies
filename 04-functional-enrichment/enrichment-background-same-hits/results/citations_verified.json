@@ -1,0 +1,1772 @@
+{
+  "verified_count": 13,
+  "total_count": 13,
+  "citations": [
+    {
+      "key": "himes_2014",
+      "doi": "10.1371/journal.pone.0099625",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0099625",
+      "http_status": 200,
+      "title": "RNA-Seq Transcriptome Profiling Identifies CRISPLD2 as a Glucocorticoid Responsive Gene that Modulates Cytokine Function in Airway Smooth Muscle Cells",
+      "display_title": "RNA-Seq Transcriptome Profiling Identifies CRISPLD2 as a Glucocorticoid Responsive Gene that Modulates Cytokine Function in Airway Smooth Muscle Cells",
+      "title_raw": "RNA-Seq Transcriptome Profiling Identifies CRISPLD2 as a Glucocorticoid Responsive Gene that Modulates Cytokine Function in Airway Smooth Muscle Cells",
+      "journal": "PLoS ONE",
+      "year": 2014,
+      "year_source": "published-online",
+      "volume": "9",
+      "issue": "6",
+      "page": "e99625",
+      "author_count": 16,
+      "first_author": {
+        "given": "Blanca E.",
+        "family": "Himes",
+        "full": "Blanca E. Himes",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Blanca E.",
+          "family": "Himes",
+          "full": "Blanca E. Himes",
+          "is_consortium": false
+        },
+        {
+          "given": "Xiaofeng",
+          "family": "Jiang",
+          "full": "Xiaofeng Jiang",
+          "is_consortium": false
+        },
+        {
+          "given": "Peter",
+          "family": "Wagner",
+          "full": "Peter Wagner",
+          "is_consortium": false
+        },
+        {
+          "given": "Ruoxi",
+          "family": "Hu",
+          "full": "Ruoxi Hu",
+          "is_consortium": false
+        },
+        {
+          "given": "Qiyu",
+          "family": "Wang",
+          "full": "Qiyu Wang",
+          "is_consortium": false
+        },
+        {
+          "given": "Barbara",
+          "family": "Klanderman",
+          "full": "Barbara Klanderman",
+          "is_consortium": false
+        },
+        {
+          "given": "Reid M.",
+          "family": "Whitaker",
+          "full": "Reid M. Whitaker",
+          "is_consortium": false
+        },
+        {
+          "given": "Qingling",
+          "family": "Duan",
+          "full": "Qingling Duan",
+          "is_consortium": false
+        },
+        {
+          "given": "Jessica",
+          "family": "Lasky-Su",
+          "full": "Jessica Lasky-Su",
+          "is_consortium": false
+        },
+        {
+          "given": "Christina",
+          "family": "Nikolos",
+          "full": "Christina Nikolos",
+          "is_consortium": false
+        },
+        {
+          "given": "William",
+          "family": "Jester",
+          "full": "William Jester",
+          "is_consortium": false
+        },
+        {
+          "given": "Martin",
+          "family": "Johnson",
+          "full": "Martin Johnson",
+          "is_consortium": false
+        },
+        {
+          "given": "Reynold A.",
+          "family": "Panettieri",
+          "full": "Reynold A. Panettieri",
+          "is_consortium": false
+        },
+        {
+          "given": "Kelan G.",
+          "family": "Tantisira",
+          "full": "Kelan G. Tantisira",
+          "is_consortium": false
+        },
+        {
+          "given": "Scott T.",
+          "family": "Weiss",
+          "full": "Scott T. Weiss",
+          "is_consortium": false
+        },
+        {
+          "given": "Quan",
+          "family": "Lu",
+          "full": "Quan Lu",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "young_2010",
+      "doi": "10.1186/gb-2010-11-2-r14",
+      "doi_url": "https://doi.org/10.1186/gb-2010-11-2-r14",
+      "http_status": 200,
+      "title": "Gene ontology analysis for RNA-seq: accounting for selection bias",
+      "display_title": "Gene ontology analysis for RNA-seq: accounting for selection bias",
+      "title_raw": "Gene ontology analysis for RNA-seq: accounting for selection bias",
+      "journal": "Genome Biology",
+      "year": 2010,
+      "year_source": "published-online",
+      "volume": "11",
+      "issue": "2",
+      "page": "R14",
+      "author_count": 4,
+      "first_author": {
+        "given": "Matthew D",
+        "family": "Young",
+        "full": "Matthew D Young",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Matthew D",
+          "family": "Young",
+          "full": "Matthew D Young",
+          "is_consortium": false
+        },
+        {
+          "given": "Matthew J",
+          "family": "Wakefield",
+          "full": "Matthew J Wakefield",
+          "is_consortium": false
+        },
+        {
+          "given": "Gordon K",
+          "family": "Smyth",
+          "full": "Gordon K Smyth",
+          "is_consortium": false
+        },
+        {
+          "given": "Alicia",
+          "family": "Oshlack",
+          "full": "Alicia Oshlack",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "wijesooriya_2022",
+      "doi": "10.1371/journal.pcbi.1009935",
+      "doi_url": "https://doi.org/10.1371/journal.pcbi.1009935",
+      "http_status": 200,
+      "title": "Urgent need for consistent standards in functional enrichment analysis",
+      "display_title": "Urgent need for consistent standards in functional enrichment analysis",
+      "title_raw": "Urgent need for consistent standards in functional enrichment analysis",
+      "journal": "PLOS Computational Biology",
+      "year": 2022,
+      "year_source": "published-online",
+      "volume": "18",
+      "issue": "3",
+      "page": "e1009935",
+      "author_count": 5,
+      "first_author": {
+        "given": "Kaumadi",
+        "family": "Wijesooriya",
+        "full": "Kaumadi Wijesooriya",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Kaumadi",
+          "family": "Wijesooriya",
+          "full": "Kaumadi Wijesooriya",
+          "is_consortium": false
+        },
+        {
+          "given": "Sameer A.",
+          "family": "Jadaan",
+          "full": "Sameer A. Jadaan",
+          "is_consortium": false
+        },
+        {
+          "given": "Kaushalya L.",
+          "family": "Perera",
+          "full": "Kaushalya L. Perera",
+          "is_consortium": false
+        },
+        {
+          "given": "Tanuveer",
+          "family": "Kaur",
+          "full": "Tanuveer Kaur",
+          "is_consortium": false
+        },
+        {
+          "given": "Mark",
+          "family": "Ziemann",
+          "full": "Mark Ziemann",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "benjamini_hochberg_1995",
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+      "doi_url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+      "http_status": 200,
+      "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "display_title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "title_raw": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "year": 1995,
+      "year_source": "published-print",
+      "volume": "57",
+      "issue": "1",
+      "page": "289-300",
+      "author_count": 2,
+      "first_author": {
+        "given": "Yoav",
+        "family": "Benjamini",
+        "full": "Yoav Benjamini",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Yoav",
+          "family": "Benjamini",
+          "full": "Yoav Benjamini",
+          "is_consortium": false
+        },
+        {
+          "given": "Yosef",
+          "family": "Hochberg",
+          "full": "Yosef Hochberg",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "benjamini_yekutieli_2001",
+      "doi": "10.1214/aos/1013699998",
+      "doi_url": "https://doi.org/10.1214/aos/1013699998",
+      "http_status": 200,
+      "title": "The control of the false discovery rate in multiple testing under dependency",
+      "display_title": "The control of the false discovery rate in multiple testing under dependency",
+      "title_raw": "The control of the false discovery rate in multiple testing under dependency",
+      "journal": "The Annals of Statistics",
+      "year": 2001,
+      "year_source": "published-print",
+      "volume": "29",
+      "issue": "4",
+      "page": "1165-1188",
+      "author_count": 2,
+      "first_author": {
+        "given": "Yoav",
+        "family": "Benjamini",
+        "full": "Yoav Benjamini",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Yoav",
+          "family": "Benjamini",
+          "full": "Yoav Benjamini",
+          "is_consortium": false
+        },
+        {
+          "given": "Daniel",
+          "family": "Yekutieli",
+          "full": "Daniel Yekutieli",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "milacic_2024",
+      "doi": "10.1093/nar/gkad1025",
+      "doi_url": "https://doi.org/10.1093/nar/gkad1025",
+      "http_status": 200,
+      "title": "The Reactome Pathway Knowledgebase 2024",
+      "display_title": "The Reactome Pathway Knowledgebase 2024",
+      "title_raw": "The Reactome Pathway Knowledgebase 2024",
+      "journal": "Nucleic Acids Research",
+      "year": 2024,
+      "year_source": "published-print",
+      "volume": "52",
+      "issue": "D1",
+      "page": "D672-D678",
+      "author_count": 24,
+      "first_author": {
+        "given": "Marija",
+        "family": "Milacic",
+        "full": "Marija Milacic",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Marija",
+          "family": "Milacic",
+          "full": "Marija Milacic",
+          "is_consortium": false
+        },
+        {
+          "given": "Deidre",
+          "family": "Beavers",
+          "full": "Deidre Beavers",
+          "is_consortium": false
+        },
+        {
+          "given": "Patrick",
+          "family": "Conley",
+          "full": "Patrick Conley",
+          "is_consortium": false
+        },
+        {
+          "given": "Chuqiao",
+          "family": "Gong",
+          "full": "Chuqiao Gong",
+          "is_consortium": false
+        },
+        {
+          "given": "Marc",
+          "family": "Gillespie",
+          "full": "Marc Gillespie",
+          "is_consortium": false
+        },
+        {
+          "given": "Johannes",
+          "family": "Griss",
+          "full": "Johannes Griss",
+          "is_consortium": false
+        },
+        {
+          "given": "Robin",
+          "family": "Haw",
+          "full": "Robin Haw",
+          "is_consortium": false
+        },
+        {
+          "given": "Bijay",
+          "family": "Jassal",
+          "full": "Bijay Jassal",
+          "is_consortium": false
+        },
+        {
+          "given": "Lisa",
+          "family": "Matthews",
+          "full": "Lisa Matthews",
+          "is_consortium": false
+        },
+        {
+          "given": "Bruce",
+          "family": "May",
+          "full": "Bruce May",
+          "is_consortium": false
+        },
+        {
+          "given": "Robert",
+          "family": "Petryszak",
+          "full": "Robert Petryszak",
+          "is_consortium": false
+        },
+        {
+          "given": "Eliot",
+          "family": "Ragueneau",
+          "full": "Eliot Ragueneau",
+          "is_consortium": false
+        },
+        {
+          "given": "Karen",
+          "family": "Rothfels",
+          "full": "Karen Rothfels",
+          "is_consortium": false
+        },
+        {
+          "given": "Cristoffer",
+          "family": "Sevilla",
+          "full": "Cristoffer Sevilla",
+          "is_consortium": false
+        },
+        {
+          "given": "Veronica",
+          "family": "Shamovsky",
+          "full": "Veronica Shamovsky",
+          "is_consortium": false
+        },
+        {
+          "given": "Ralf",
+          "family": "Stephan",
+          "full": "Ralf Stephan",
+          "is_consortium": false
+        },
+        {
+          "given": "Krishna",
+          "family": "Tiwari",
+          "full": "Krishna Tiwari",
+          "is_consortium": false
+        },
+        {
+          "given": "Thawfeek",
+          "family": "Varusai",
+          "full": "Thawfeek Varusai",
+          "is_consortium": false
+        },
+        {
+          "given": "Joel",
+          "family": "Weiser",
+          "full": "Joel Weiser",
+          "is_consortium": false
+        },
+        {
+          "given": "Adam",
+          "family": "Wright",
+          "full": "Adam Wright",
+          "is_consortium": false
+        },
+        {
+          "given": "Guanming",
+          "family": "Wu",
+          "full": "Guanming Wu",
+          "is_consortium": false
+        },
+        {
+          "given": "Lincoln",
+          "family": "Stein",
+          "full": "Lincoln Stein",
+          "is_consortium": false
+        },
+        {
+          "given": "Henning",
+          "family": "Hermjakob",
+          "full": "Henning Hermjakob",
+          "is_consortium": false
+        },
+        {
+          "given": "Peter",
+          "family": "D’Eustachio",
+          "full": "Peter D’Eustachio",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "ragueneau_2026",
+      "doi": "10.1093/nar/gkaf1223",
+      "doi_url": "https://doi.org/10.1093/nar/gkaf1223",
+      "http_status": 200,
+      "title": "The Reactome Knowledgebase 2026",
+      "display_title": "The Reactome Knowledgebase 2026",
+      "title_raw": "The Reactome Knowledgebase 2026",
+      "journal": "Nucleic Acids Research",
+      "year": 2026,
+      "year_source": "published-print",
+      "volume": "54",
+      "issue": "D1",
+      "page": "D673-D681",
+      "author_count": 25,
+      "first_author": {
+        "given": "Eliot",
+        "family": "Ragueneau",
+        "full": "Eliot Ragueneau",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Eliot",
+          "family": "Ragueneau",
+          "full": "Eliot Ragueneau",
+          "is_consortium": false
+        },
+        {
+          "given": "Chuqiao",
+          "family": "Gong",
+          "full": "Chuqiao Gong",
+          "is_consortium": false
+        },
+        {
+          "given": "Pierre",
+          "family": "Sinquin",
+          "full": "Pierre Sinquin",
+          "is_consortium": false
+        },
+        {
+          "given": "Cristoffer",
+          "family": "Sevilla",
+          "full": "Cristoffer Sevilla",
+          "is_consortium": false
+        },
+        {
+          "given": "Deidre",
+          "family": "Beavers",
+          "full": "Deidre Beavers",
+          "is_consortium": false
+        },
+        {
+          "given": "Alexander",
+          "family": "Grentner",
+          "full": "Alexander Grentner",
+          "is_consortium": false
+        },
+        {
+          "given": "Johannes",
+          "family": "Griss",
+          "full": "Johannes Griss",
+          "is_consortium": false
+        },
+        {
+          "given": "Gregory F J",
+          "family": "Hogue",
+          "full": "Gregory F J Hogue",
+          "is_consortium": false
+        },
+        {
+          "given": "Nancy T",
+          "family": "Li",
+          "full": "Nancy T Li",
+          "is_consortium": false
+        },
+        {
+          "given": "Lisa",
+          "family": "Matthews",
+          "full": "Lisa Matthews",
+          "is_consortium": false
+        },
+        {
+          "given": "Bruce",
+          "family": "May",
+          "full": "Bruce May",
+          "is_consortium": false
+        },
+        {
+          "given": "Marija",
+          "family": "Milacic",
+          "full": "Marija Milacic",
+          "is_consortium": false
+        },
+        {
+          "given": "Helia",
+          "family": "Mohammadi",
+          "full": "Helia Mohammadi",
+          "is_consortium": false
+        },
+        {
+          "given": "Robert",
+          "family": "Petryszak",
+          "full": "Robert Petryszak",
+          "is_consortium": false
+        },
+        {
+          "given": "Karen",
+          "family": "Rothfels",
+          "full": "Karen Rothfels",
+          "is_consortium": false
+        },
+        {
+          "given": "Veronica",
+          "family": "Shamovsky",
+          "full": "Veronica Shamovsky",
+          "is_consortium": false
+        },
+        {
+          "given": "Ralf",
+          "family": "Stephan",
+          "full": "Ralf Stephan",
+          "is_consortium": false
+        },
+        {
+          "given": "Krishna",
+          "family": "Tiwari",
+          "full": "Krishna Tiwari",
+          "is_consortium": false
+        },
+        {
+          "given": "Joel",
+          "family": "Weiser",
+          "full": "Joel Weiser",
+          "is_consortium": false
+        },
+        {
+          "given": "Adam",
+          "family": "Wright",
+          "full": "Adam Wright",
+          "is_consortium": false
+        },
+        {
+          "given": "Marc",
+          "family": "Gillespie",
+          "full": "Marc Gillespie",
+          "is_consortium": false
+        },
+        {
+          "given": "Guanming",
+          "family": "Wu",
+          "full": "Guanming Wu",
+          "is_consortium": false
+        },
+        {
+          "given": "Lincoln",
+          "family": "Stein",
+          "full": "Lincoln Stein",
+          "is_consortium": false
+        },
+        {
+          "given": "Henning",
+          "family": "Hermjakob",
+          "full": "Henning Hermjakob",
+          "is_consortium": false
+        },
+        {
+          "given": "Peter",
+          "family": "D’Eustachio",
+          "full": "Peter D’Eustachio",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "love_2014",
+      "doi": "10.1186/s13059-014-0550-8",
+      "doi_url": "https://doi.org/10.1186/s13059-014-0550-8",
+      "http_status": 200,
+      "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "display_title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "title_raw": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "journal": "Genome Biology",
+      "year": 2014,
+      "year_source": "published-online",
+      "volume": "15",
+      "issue": "12",
+      "page": "550",
+      "author_count": 3,
+      "first_author": {
+        "given": "Michael I",
+        "family": "Love",
+        "full": "Michael I Love",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Michael I",
+          "family": "Love",
+          "full": "Michael I Love",
+          "is_consortium": false
+        },
+        {
+          "given": "Wolfgang",
+          "family": "Huber",
+          "full": "Wolfgang Huber",
+          "is_consortium": false
+        },
+        {
+          "given": "Simon",
+          "family": "Anders",
+          "full": "Simon Anders",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "yu_2012",
+      "doi": "10.1089/omi.2011.0118",
+      "doi_url": "https://doi.org/10.1089/omi.2011.0118",
+      "http_status": 200,
+      "title": "clusterProfiler: an R Package for Comparing Biological Themes Among Gene Clusters",
+      "display_title": "clusterProfiler: an R Package for Comparing Biological Themes Among Gene Clusters",
+      "title_raw": "clusterProfiler: an R Package for Comparing Biological Themes Among Gene Clusters",
+      "journal": "OMICS: A Journal of Integrative Biology",
+      "year": 2012,
+      "year_source": "published-print",
+      "volume": "16",
+      "issue": "5",
+      "page": "284-287",
+      "author_count": 4,
+      "first_author": {
+        "given": "Guangchuang",
+        "family": "Yu",
+        "full": "Guangchuang Yu",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Guangchuang",
+          "family": "Yu",
+          "full": "Guangchuang Yu",
+          "is_consortium": false
+        },
+        {
+          "given": "Li-Gen",
+          "family": "Wang",
+          "full": "Li-Gen Wang",
+          "is_consortium": false
+        },
+        {
+          "given": "Yanyan",
+          "family": "Han",
+          "full": "Yanyan Han",
+          "is_consortium": false
+        },
+        {
+          "given": "Qing-Yu",
+          "family": "He",
+          "full": "Qing-Yu He",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "wu_2021",
+      "doi": "10.1016/j.xinn.2021.100141",
+      "doi_url": "https://doi.org/10.1016/j.xinn.2021.100141",
+      "http_status": 200,
+      "title": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data",
+      "display_title": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data",
+      "title_raw": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data",
+      "journal": "The Innovation",
+      "year": 2021,
+      "year_source": "published-print",
+      "volume": "2",
+      "issue": "3",
+      "page": "100141",
+      "author_count": 14,
+      "first_author": {
+        "given": "Tianzhi",
+        "family": "Wu",
+        "full": "Tianzhi Wu",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Tianzhi",
+          "family": "Wu",
+          "full": "Tianzhi Wu",
+          "is_consortium": false
+        },
+        {
+          "given": "Erqiang",
+          "family": "Hu",
+          "full": "Erqiang Hu",
+          "is_consortium": false
+        },
+        {
+          "given": "Shuangbin",
+          "family": "Xu",
+          "full": "Shuangbin Xu",
+          "is_consortium": false
+        },
+        {
+          "given": "Meijun",
+          "family": "Chen",
+          "full": "Meijun Chen",
+          "is_consortium": false
+        },
+        {
+          "given": "Pingfan",
+          "family": "Guo",
+          "full": "Pingfan Guo",
+          "is_consortium": false
+        },
+        {
+          "given": "Zehan",
+          "family": "Dai",
+          "full": "Zehan Dai",
+          "is_consortium": false
+        },
+        {
+          "given": "Tingze",
+          "family": "Feng",
+          "full": "Tingze Feng",
+          "is_consortium": false
+        },
+        {
+          "given": "Lang",
+          "family": "Zhou",
+          "full": "Lang Zhou",
+          "is_consortium": false
+        },
+        {
+          "given": "Wenli",
+          "family": "Tang",
+          "full": "Wenli Tang",
+          "is_consortium": false
+        },
+        {
+          "given": "Li",
+          "family": "Zhan",
+          "full": "Li Zhan",
+          "is_consortium": false
+        },
+        {
+          "given": "Xiaocong",
+          "family": "Fu",
+          "full": "Xiaocong Fu",
+          "is_consortium": false
+        },
+        {
+          "given": "Shanshan",
+          "family": "Liu",
+          "full": "Shanshan Liu",
+          "is_consortium": false
+        },
+        {
+          "given": "Xiaochen",
+          "family": "Bo",
+          "full": "Xiaochen Bo",
+          "is_consortium": false
+        },
+        {
+          "given": "Guangchuang",
+          "family": "Yu",
+          "full": "Guangchuang Yu",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "yu_2026",
+      "doi": "10.59717/j.xinn-life.2026.100181",
+      "doi_url": "https://doi.org/10.59717/j.xinn-life.2026.100181",
+      "http_status": 200,
+      "title": "Background bias in functional enrichment analysis: Insights from clusterProfiler",
+      "display_title": "Background bias in functional enrichment analysis: Insights from clusterProfiler",
+      "title_raw": "Background bias in functional enrichment analysis: Insights from &lt;i&gt;clusterProfiler&lt;/i&gt;",
+      "journal": "The Innovation Life",
+      "year": 2026,
+      "year_source": "published-print",
+      "volume": "4",
+      "issue": "1",
+      "page": "100181",
+      "author_count": 1,
+      "first_author": {
+        "given": "Guangchuang",
+        "family": "Yu",
+        "full": "Guangchuang Yu",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Guangchuang",
+          "family": "Yu",
+          "full": "Guangchuang Yu",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "virtanen_2020",
+      "doi": "10.1038/s41592-019-0686-2",
+      "doi_url": "https://doi.org/10.1038/s41592-019-0686-2",
+      "http_status": 200,
+      "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+      "display_title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+      "title_raw": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+      "journal": "Nature Methods",
+      "year": 2020,
+      "year_source": "published-print",
+      "volume": "17",
+      "issue": "3",
+      "page": "261-272",
+      "author_count": 112,
+      "first_author": {
+        "given": "Pauli",
+        "family": "Virtanen",
+        "full": "Pauli Virtanen",
+        "is_consortium": false
+      },
+      "consortium_authors": [
+        "SciPy 1.0 Contributors"
+      ],
+      "authors": [
+        {
+          "given": "Pauli",
+          "family": "Virtanen",
+          "full": "Pauli Virtanen",
+          "is_consortium": false
+        },
+        {
+          "given": "Ralf",
+          "family": "Gommers",
+          "full": "Ralf Gommers",
+          "is_consortium": false
+        },
+        {
+          "given": "Travis E.",
+          "family": "Oliphant",
+          "full": "Travis E. Oliphant",
+          "is_consortium": false
+        },
+        {
+          "given": "Matt",
+          "family": "Haberland",
+          "full": "Matt Haberland",
+          "is_consortium": false
+        },
+        {
+          "given": "Tyler",
+          "family": "Reddy",
+          "full": "Tyler Reddy",
+          "is_consortium": false
+        },
+        {
+          "given": "David",
+          "family": "Cournapeau",
+          "full": "David Cournapeau",
+          "is_consortium": false
+        },
+        {
+          "given": "Evgeni",
+          "family": "Burovski",
+          "full": "Evgeni Burovski",
+          "is_consortium": false
+        },
+        {
+          "given": "Pearu",
+          "family": "Peterson",
+          "full": "Pearu Peterson",
+          "is_consortium": false
+        },
+        {
+          "given": "Warren",
+          "family": "Weckesser",
+          "full": "Warren Weckesser",
+          "is_consortium": false
+        },
+        {
+          "given": "Jonathan",
+          "family": "Bright",
+          "full": "Jonathan Bright",
+          "is_consortium": false
+        },
+        {
+          "given": "Stéfan J.",
+          "family": "van der Walt",
+          "full": "Stéfan J. van der Walt",
+          "is_consortium": false
+        },
+        {
+          "given": "Matthew",
+          "family": "Brett",
+          "full": "Matthew Brett",
+          "is_consortium": false
+        },
+        {
+          "given": "Joshua",
+          "family": "Wilson",
+          "full": "Joshua Wilson",
+          "is_consortium": false
+        },
+        {
+          "given": "K. Jarrod",
+          "family": "Millman",
+          "full": "K. Jarrod Millman",
+          "is_consortium": false
+        },
+        {
+          "given": "Nikolay",
+          "family": "Mayorov",
+          "full": "Nikolay Mayorov",
+          "is_consortium": false
+        },
+        {
+          "given": "Andrew R. J.",
+          "family": "Nelson",
+          "full": "Andrew R. J. Nelson",
+          "is_consortium": false
+        },
+        {
+          "given": "Eric",
+          "family": "Jones",
+          "full": "Eric Jones",
+          "is_consortium": false
+        },
+        {
+          "given": "Robert",
+          "family": "Kern",
+          "full": "Robert Kern",
+          "is_consortium": false
+        },
+        {
+          "given": "Eric",
+          "family": "Larson",
+          "full": "Eric Larson",
+          "is_consortium": false
+        },
+        {
+          "given": "C J",
+          "family": "Carey",
+          "full": "C J Carey",
+          "is_consortium": false
+        },
+        {
+          "given": "İlhan",
+          "family": "Polat",
+          "full": "İlhan Polat",
+          "is_consortium": false
+        },
+        {
+          "given": "Yu",
+          "family": "Feng",
+          "full": "Yu Feng",
+          "is_consortium": false
+        },
+        {
+          "given": "Eric W.",
+          "family": "Moore",
+          "full": "Eric W. Moore",
+          "is_consortium": false
+        },
+        {
+          "given": "Jake",
+          "family": "VanderPlas",
+          "full": "Jake VanderPlas",
+          "is_consortium": false
+        },
+        {
+          "given": "Denis",
+          "family": "Laxalde",
+          "full": "Denis Laxalde",
+          "is_consortium": false
+        },
+        {
+          "given": "Josef",
+          "family": "Perktold",
+          "full": "Josef Perktold",
+          "is_consortium": false
+        },
+        {
+          "given": "Robert",
+          "family": "Cimrman",
+          "full": "Robert Cimrman",
+          "is_consortium": false
+        },
+        {
+          "given": "Ian",
+          "family": "Henriksen",
+          "full": "Ian Henriksen",
+          "is_consortium": false
+        },
+        {
+          "given": "E. A.",
+          "family": "Quintero",
+          "full": "E. A. Quintero",
+          "is_consortium": false
+        },
+        {
+          "given": "Charles R.",
+          "family": "Harris",
+          "full": "Charles R. Harris",
+          "is_consortium": false
+        },
+        {
+          "given": "Anne M.",
+          "family": "Archibald",
+          "full": "Anne M. Archibald",
+          "is_consortium": false
+        },
+        {
+          "given": "Antônio H.",
+          "family": "Ribeiro",
+          "full": "Antônio H. Ribeiro",
+          "is_consortium": false
+        },
+        {
+          "given": "Fabian",
+          "family": "Pedregosa",
+          "full": "Fabian Pedregosa",
+          "is_consortium": false
+        },
+        {
+          "given": "Paul",
+          "family": "van Mulbregt",
+          "full": "Paul van Mulbregt",
+          "is_consortium": false
+        },
+        {
+          "name": "SciPy 1.0 Contributors",
+          "is_consortium": true
+        },
+        {
+          "given": "Aditya",
+          "family": "Vijaykumar",
+          "full": "Aditya Vijaykumar",
+          "is_consortium": false
+        },
+        {
+          "given": "Alessandro Pietro",
+          "family": "Bardelli",
+          "full": "Alessandro Pietro Bardelli",
+          "is_consortium": false
+        },
+        {
+          "given": "Alex",
+          "family": "Rothberg",
+          "full": "Alex Rothberg",
+          "is_consortium": false
+        },
+        {
+          "given": "Andreas",
+          "family": "Hilboll",
+          "full": "Andreas Hilboll",
+          "is_consortium": false
+        },
+        {
+          "given": "Andreas",
+          "family": "Kloeckner",
+          "full": "Andreas Kloeckner",
+          "is_consortium": false
+        },
+        {
+          "given": "Anthony",
+          "family": "Scopatz",
+          "full": "Anthony Scopatz",
+          "is_consortium": false
+        },
+        {
+          "given": "Antony",
+          "family": "Lee",
+          "full": "Antony Lee",
+          "is_consortium": false
+        },
+        {
+          "given": "Ariel",
+          "family": "Rokem",
+          "full": "Ariel Rokem",
+          "is_consortium": false
+        },
+        {
+          "given": "C. Nathan",
+          "family": "Woods",
+          "full": "C. Nathan Woods",
+          "is_consortium": false
+        },
+        {
+          "given": "Chad",
+          "family": "Fulton",
+          "full": "Chad Fulton",
+          "is_consortium": false
+        },
+        {
+          "given": "Charles",
+          "family": "Masson",
+          "full": "Charles Masson",
+          "is_consortium": false
+        },
+        {
+          "given": "Christian",
+          "family": "Häggström",
+          "full": "Christian Häggström",
+          "is_consortium": false
+        },
+        {
+          "given": "Clark",
+          "family": "Fitzgerald",
+          "full": "Clark Fitzgerald",
+          "is_consortium": false
+        },
+        {
+          "given": "David A.",
+          "family": "Nicholson",
+          "full": "David A. Nicholson",
+          "is_consortium": false
+        },
+        {
+          "given": "David R.",
+          "family": "Hagen",
+          "full": "David R. Hagen",
+          "is_consortium": false
+        },
+        {
+          "given": "Dmitrii V.",
+          "family": "Pasechnik",
+          "full": "Dmitrii V. Pasechnik",
+          "is_consortium": false
+        },
+        {
+          "given": "Emanuele",
+          "family": "Olivetti",
+          "full": "Emanuele Olivetti",
+          "is_consortium": false
+        },
+        {
+          "given": "Eric",
+          "family": "Martin",
+          "full": "Eric Martin",
+          "is_consortium": false
+        },
+        {
+          "given": "Eric",
+          "family": "Wieser",
+          "full": "Eric Wieser",
+          "is_consortium": false
+        },
+        {
+          "given": "Fabrice",
+          "family": "Silva",
+          "full": "Fabrice Silva",
+          "is_consortium": false
+        },
+        {
+          "given": "Felix",
+          "family": "Lenders",
+          "full": "Felix Lenders",
+          "is_consortium": false
+        },
+        {
+          "given": "Florian",
+          "family": "Wilhelm",
+          "full": "Florian Wilhelm",
+          "is_consortium": false
+        },
+        {
+          "given": "G.",
+          "family": "Young",
+          "full": "G. Young",
+          "is_consortium": false
+        },
+        {
+          "given": "Gavin A.",
+          "family": "Price",
+          "full": "Gavin A. Price",
+          "is_consortium": false
+        },
+        {
+          "given": "Gert-Ludwig",
+          "family": "Ingold",
+          "full": "Gert-Ludwig Ingold",
+          "is_consortium": false
+        },
+        {
+          "given": "Gregory E.",
+          "family": "Allen",
+          "full": "Gregory E. Allen",
+          "is_consortium": false
+        },
+        {
+          "given": "Gregory R.",
+          "family": "Lee",
+          "full": "Gregory R. Lee",
+          "is_consortium": false
+        },
+        {
+          "given": "Hervé",
+          "family": "Audren",
+          "full": "Hervé Audren",
+          "is_consortium": false
+        },
+        {
+          "given": "Irvin",
+          "family": "Probst",
+          "full": "Irvin Probst",
+          "is_consortium": false
+        },
+        {
+          "given": "Jörg P.",
+          "family": "Dietrich",
+          "full": "Jörg P. Dietrich",
+          "is_consortium": false
+        },
+        {
+          "given": "Jacob",
+          "family": "Silterra",
+          "full": "Jacob Silterra",
+          "is_consortium": false
+        },
+        {
+          "given": "James T",
+          "family": "Webber",
+          "full": "James T Webber",
+          "is_consortium": false
+        },
+        {
+          "given": "Janko",
+          "family": "Slavič",
+          "full": "Janko Slavič",
+          "is_consortium": false
+        },
+        {
+          "given": "Joel",
+          "family": "Nothman",
+          "full": "Joel Nothman",
+          "is_consortium": false
+        },
+        {
+          "given": "Johannes",
+          "family": "Buchner",
+          "full": "Johannes Buchner",
+          "is_consortium": false
+        },
+        {
+          "given": "Johannes",
+          "family": "Kulick",
+          "full": "Johannes Kulick",
+          "is_consortium": false
+        },
+        {
+          "given": "Johannes L.",
+          "family": "Schönberger",
+          "full": "Johannes L. Schönberger",
+          "is_consortium": false
+        },
+        {
+          "given": "José Vinícius",
+          "family": "de Miranda Cardoso",
+          "full": "José Vinícius de Miranda Cardoso",
+          "is_consortium": false
+        },
+        {
+          "given": "Joscha",
+          "family": "Reimer",
+          "full": "Joscha Reimer",
+          "is_consortium": false
+        },
+        {
+          "given": "Joseph",
+          "family": "Harrington",
+          "full": "Joseph Harrington",
+          "is_consortium": false
+        },
+        {
+          "given": "Juan Luis Cano",
+          "family": "Rodríguez",
+          "full": "Juan Luis Cano Rodríguez",
+          "is_consortium": false
+        },
+        {
+          "given": "Juan",
+          "family": "Nunez-Iglesias",
+          "full": "Juan Nunez-Iglesias",
+          "is_consortium": false
+        },
+        {
+          "given": "Justin",
+          "family": "Kuczynski",
+          "full": "Justin Kuczynski",
+          "is_consortium": false
+        },
+        {
+          "given": "Kevin",
+          "family": "Tritz",
+          "full": "Kevin Tritz",
+          "is_consortium": false
+        },
+        {
+          "given": "Martin",
+          "family": "Thoma",
+          "full": "Martin Thoma",
+          "is_consortium": false
+        },
+        {
+          "given": "Matthew",
+          "family": "Newville",
+          "full": "Matthew Newville",
+          "is_consortium": false
+        },
+        {
+          "given": "Matthias",
+          "family": "Kümmerer",
+          "full": "Matthias Kümmerer",
+          "is_consortium": false
+        },
+        {
+          "given": "Maximilian",
+          "family": "Bolingbroke",
+          "full": "Maximilian Bolingbroke",
+          "is_consortium": false
+        },
+        {
+          "given": "Michael",
+          "family": "Tartre",
+          "full": "Michael Tartre",
+          "is_consortium": false
+        },
+        {
+          "given": "Mikhail",
+          "family": "Pak",
+          "full": "Mikhail Pak",
+          "is_consortium": false
+        },
+        {
+          "given": "Nathaniel J.",
+          "family": "Smith",
+          "full": "Nathaniel J. Smith",
+          "is_consortium": false
+        },
+        {
+          "given": "Nikolai",
+          "family": "Nowaczyk",
+          "full": "Nikolai Nowaczyk",
+          "is_consortium": false
+        },
+        {
+          "given": "Nikolay",
+          "family": "Shebanov",
+          "full": "Nikolay Shebanov",
+          "is_consortium": false
+        },
+        {
+          "given": "Oleksandr",
+          "family": "Pavlyk",
+          "full": "Oleksandr Pavlyk",
+          "is_consortium": false
+        },
+        {
+          "given": "Per A.",
+          "family": "Brodtkorb",
+          "full": "Per A. Brodtkorb",
+          "is_consortium": false
+        },
+        {
+          "given": "Perry",
+          "family": "Lee",
+          "full": "Perry Lee",
+          "is_consortium": false
+        },
+        {
+          "given": "Robert T.",
+          "family": "McGibbon",
+          "full": "Robert T. McGibbon",
+          "is_consortium": false
+        },
+        {
+          "given": "Roman",
+          "family": "Feldbauer",
+          "full": "Roman Feldbauer",
+          "is_consortium": false
+        },
+        {
+          "given": "Sam",
+          "family": "Lewis",
+          "full": "Sam Lewis",
+          "is_consortium": false
+        },
+        {
+          "given": "Sam",
+          "family": "Tygier",
+          "full": "Sam Tygier",
+          "is_consortium": false
+        },
+        {
+          "given": "Scott",
+          "family": "Sievert",
+          "full": "Scott Sievert",
+          "is_consortium": false
+        },
+        {
+          "given": "Sebastiano",
+          "family": "Vigna",
+          "full": "Sebastiano Vigna",
+          "is_consortium": false
+        },
+        {
+          "given": "Stefan",
+          "family": "Peterson",
+          "full": "Stefan Peterson",
+          "is_consortium": false
+        },
+        {
+          "given": "Surhud",
+          "family": "More",
+          "full": "Surhud More",
+          "is_consortium": false
+        },
+        {
+          "given": "Tadeusz",
+          "family": "Pudlik",
+          "full": "Tadeusz Pudlik",
+          "is_consortium": false
+        },
+        {
+          "given": "Takuya",
+          "family": "Oshima",
+          "full": "Takuya Oshima",
+          "is_consortium": false
+        },
+        {
+          "given": "Thomas J.",
+          "family": "Pingel",
+          "full": "Thomas J. Pingel",
+          "is_consortium": false
+        },
+        {
+          "given": "Thomas P.",
+          "family": "Robitaille",
+          "full": "Thomas P. Robitaille",
+          "is_consortium": false
+        },
+        {
+          "given": "Thomas",
+          "family": "Spura",
+          "full": "Thomas Spura",
+          "is_consortium": false
+        },
+        {
+          "given": "Thouis R.",
+          "family": "Jones",
+          "full": "Thouis R. Jones",
+          "is_consortium": false
+        },
+        {
+          "given": "Tim",
+          "family": "Cera",
+          "full": "Tim Cera",
+          "is_consortium": false
+        },
+        {
+          "given": "Tim",
+          "family": "Leslie",
+          "full": "Tim Leslie",
+          "is_consortium": false
+        },
+        {
+          "given": "Tiziano",
+          "family": "Zito",
+          "full": "Tiziano Zito",
+          "is_consortium": false
+        },
+        {
+          "given": "Tom",
+          "family": "Krauss",
+          "full": "Tom Krauss",
+          "is_consortium": false
+        },
+        {
+          "given": "Utkarsh",
+          "family": "Upadhyay",
+          "full": "Utkarsh Upadhyay",
+          "is_consortium": false
+        },
+        {
+          "given": "Yaroslav O.",
+          "family": "Halchenko",
+          "full": "Yaroslav O. Halchenko",
+          "is_consortium": false
+        },
+        {
+          "given": "Yoshiki",
+          "family": "Vázquez-Baeza",
+          "full": "Yoshiki Vázquez-Baeza",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    },
+    {
+      "key": "harris_2020",
+      "doi": "10.1038/s41586-020-2649-2",
+      "doi_url": "https://doi.org/10.1038/s41586-020-2649-2",
+      "http_status": 200,
+      "title": "Array programming with NumPy",
+      "display_title": "Array programming with NumPy",
+      "title_raw": "Array programming with NumPy",
+      "journal": "Nature",
+      "year": 2020,
+      "year_source": "published-print",
+      "volume": "585",
+      "issue": "7825",
+      "page": "357-362",
+      "author_count": 26,
+      "first_author": {
+        "given": "Charles R.",
+        "family": "Harris",
+        "full": "Charles R. Harris",
+        "is_consortium": false
+      },
+      "consortium_authors": [],
+      "authors": [
+        {
+          "given": "Charles R.",
+          "family": "Harris",
+          "full": "Charles R. Harris",
+          "is_consortium": false
+        },
+        {
+          "given": "K. Jarrod",
+          "family": "Millman",
+          "full": "K. Jarrod Millman",
+          "is_consortium": false
+        },
+        {
+          "given": "Stéfan J.",
+          "family": "van der Walt",
+          "full": "Stéfan J. van der Walt",
+          "is_consortium": false
+        },
+        {
+          "given": "Ralf",
+          "family": "Gommers",
+          "full": "Ralf Gommers",
+          "is_consortium": false
+        },
+        {
+          "given": "Pauli",
+          "family": "Virtanen",
+          "full": "Pauli Virtanen",
+          "is_consortium": false
+        },
+        {
+          "given": "David",
+          "family": "Cournapeau",
+          "full": "David Cournapeau",
+          "is_consortium": false
+        },
+        {
+          "given": "Eric",
+          "family": "Wieser",
+          "full": "Eric Wieser",
+          "is_consortium": false
+        },
+        {
+          "given": "Julian",
+          "family": "Taylor",
+          "full": "Julian Taylor",
+          "is_consortium": false
+        },
+        {
+          "given": "Sebastian",
+          "family": "Berg",
+          "full": "Sebastian Berg",
+          "is_consortium": false
+        },
+        {
+          "given": "Nathaniel J.",
+          "family": "Smith",
+          "full": "Nathaniel J. Smith",
+          "is_consortium": false
+        },
+        {
+          "given": "Robert",
+          "family": "Kern",
+          "full": "Robert Kern",
+          "is_consortium": false
+        },
+        {
+          "given": "Matti",
+          "family": "Picus",
+          "full": "Matti Picus",
+          "is_consortium": false
+        },
+        {
+          "given": "Stephan",
+          "family": "Hoyer",
+          "full": "Stephan Hoyer",
+          "is_consortium": false
+        },
+        {
+          "given": "Marten H.",
+          "family": "van Kerkwijk",
+          "full": "Marten H. van Kerkwijk",
+          "is_consortium": false
+        },
+        {
+          "given": "Matthew",
+          "family": "Brett",
+          "full": "Matthew Brett",
+          "is_consortium": false
+        },
+        {
+          "given": "Allan",
+          "family": "Haldane",
+          "full": "Allan Haldane",
+          "is_consortium": false
+        },
+        {
+          "given": "Jaime Fernández",
+          "family": "del Río",
+          "full": "Jaime Fernández del Río",
+          "is_consortium": false
+        },
+        {
+          "given": "Mark",
+          "family": "Wiebe",
+          "full": "Mark Wiebe",
+          "is_consortium": false
+        },
+        {
+          "given": "Pearu",
+          "family": "Peterson",
+          "full": "Pearu Peterson",
+          "is_consortium": false
+        },
+        {
+          "given": "Pierre",
+          "family": "Gérard-Marchant",
+          "full": "Pierre Gérard-Marchant",
+          "is_consortium": false
+        },
+        {
+          "given": "Kevin",
+          "family": "Sheppard",
+          "full": "Kevin Sheppard",
+          "is_consortium": false
+        },
+        {
+          "given": "Tyler",
+          "family": "Reddy",
+          "full": "Tyler Reddy",
+          "is_consortium": false
+        },
+        {
+          "given": "Warren",
+          "family": "Weckesser",
+          "full": "Warren Weckesser",
+          "is_consortium": false
+        },
+        {
+          "given": "Hameer",
+          "family": "Abbasi",
+          "full": "Hameer Abbasi",
+          "is_consortium": false
+        },
+        {
+          "given": "Christoph",
+          "family": "Gohlke",
+          "full": "Christoph Gohlke",
+          "is_consortium": false
+        },
+        {
+          "given": "Travis E.",
+          "family": "Oliphant",
+          "full": "Travis E. Oliphant",
+          "is_consortium": false
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

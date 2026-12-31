@@ -1,0 +1,9 @@
+extra_moves,any_optional,any_required,clones,requirements
+0,True,True,49,170
+0,True,False,0,0
+0,False,True,18,60
+0,False,False,0,0
+1,True,True,56,125
+1,True,False,10,0
+1,False,True,1,2
+1,False,False,0,0

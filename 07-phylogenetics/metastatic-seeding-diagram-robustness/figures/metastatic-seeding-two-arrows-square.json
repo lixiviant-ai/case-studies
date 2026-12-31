@@ -1,0 +1,26 @@
+{
+  "title": "Joint route requirement in m5k_lg70 vs contrasting m5k_lg95",
+  "alt": "Two-panel dark-plate figure from an independent local two-tree check on 5k xenograft clones of human lung adenocarcinoma cells grown in mice: m5k_lg70 (48 cells, 9 tip groups, 45 binary trees, sites left lung LL, mediastinal tissue M, right lung RL, liver Liv) and contrasting example m5k_lg95 (28 cells, 12 tip groups, 27 binary trees, sites LL, M, RL), with root fixed in LL and returns to LL allowed. Panel A shows four schematic rows testing direct LL to M and LL to RL routes in m5k_lg70 against a limit of at most 7 moves (total cost counts all site changes): fewest total changes are 6 with both routes present (fits at L*, solid teal arrows and circle), 7 with LL to M alone (fits at L* + 1, solid ochre arrow to M, dashed crossed arrow to RL, diamond), 7 with LL to RL alone (fits at L* + 1, dashed crossed arrow to M, solid ochre arrow to RL, diamond), and at least 8 with neither direct route (exceeds 7, both arrows dashed and crossed in a coral-bordered row, cross), showing both routes are individually optional through 7 yet every compatible history keeps one or both. Panel B compares marginal directed-pair counts (solid teal required, hatched ochre optional, solid slate excluded): m5k_lg70 shifts from 2 required, 5 optional, and 5 excluded at 6 moves to 0 required, 11 optional, and 1 excluded (Liv to M) at 7 moves, whereas m5k_lg95 shifts from 2 required, 2 optional, and 2 excluded at 5 moves to 2 required (LL to M and LL to RL both remain required), 4 optional, and 0 excluded at 6 moves (omitting either alone takes at least 7 moves and omitting both is infeasible within LL, M, and RL; 4 local runs of phylo.migration matched all 36 individual direction classifications and category counts).",
+  "caption": "In clone m5k_lg70 (48 cells, 9 tip groups; root fixed in left lung LL, returns to LL allowed), fewest total site changes are 6 with both direct LL to M and LL to RL routes, 7 with either alone, and at least 8 with neither, so every history with at most 7 moves retains one or both (Panel A; only the two tested routes are drawn while all site changes count toward total cost). In contrasting clone m5k_lg95 (28 cells, 12 tip groups; sites LL, M, RL), both direct routes remain required through 6 moves, omitting either alone takes at least 7, and omitting both is infeasible (Panel B). Panel A joint costs come from the independent local two-tree check; 4 local runs of phylo.migration matched all 36 individual direction classifications and category counts.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "metastatic-seeding-two-arrows-square.png": "93d1642efc103d8437c7228cb34d16c1d7c51f9d4cbc1aecab087d632765de7f",
+    "metastatic-seeding-two-arrows-square.svg": "9378c46a396688ad907ef1603e3db71834b2327ba8a12754fc0d4a59e7580fd2"
+  },
+  "inputs": {
+    "two_tree_joint.csv": "a0209597d103788cdb6079b7b07d52e1ff38ee2e2e7aacba29f25956a9a5387b",
+    "two_tree_counts.csv": "8dea982629f243ff5045148a9de87c71839b069c6a8e6763b7c64fdcf6ddb4c7",
+    "two_tree_check.csv": "7b98caa2b14fbaa9bc9fbe6b1692b152ade479c43db8860aea2f059df8faa7aa",
+    "two_tree_directions.csv": "a39e48eddbeee96638ed7f859134cc38a96cf567ce305971d84636b08ffdd4d9",
+    "lg70_example_movements.csv": "19d921b3a7f5197205987ef62d7f9ebe6990d49a9b358bfd690aea1d8b494c6d",
+    "workflow_verification_summary.csv": "8166caab150580bd3e03eeb4da48e4e85d265d355e0a785d096f31fd089a88e6",
+    "counts.csv": "f97f9b77e6b75dde68f2dc444b3afdf752145e1bbf9b780b3fc56e28a163ae90"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

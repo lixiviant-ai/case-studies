@@ -1,0 +1,117 @@
+{
+  "catalogue_checked_date": "2026-12-30",
+  "pricing_reference": {
+    "pricing_url": "https://lixiviant.ai/pricing/",
+    "intro_pack": "USD 10 for 50 credits (one-time)",
+    "standard_pack": "USD 300 for 1,000 credits",
+    "quote_policy": "Free deterministic upfront quote; billed only for completed verified runs"
+  },
+  "workflows": {
+    "variant.analyze_tumor_cna": {
+      "id": "variant.analyze_tumor_cna",
+      "version": "1",
+      "credits": 5,
+      "restricted": false,
+      "module": "variant",
+      "page_slug": "analyze-tumor-cna",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/analyze-tumor-cna/",
+      "title": "Analyze tumor copy-number and structural ambiguity",
+      "public_scope": "Evaluates which copy-number, multiplicity, paired-CCF, or amplicon-structure explanations remain compatible with declared bulk tumor inputs.",
+      "input_sets": [
+        ["request"],
+        ["selector", "vcf", "segments"],
+        ["selector", "graph", "cycles"]
+      ],
+      "public_outputs": [
+        "MANIFEST.json",
+        "request.json",
+        "result.json",
+        "decision_summary.json",
+        "RESULT.md"
+      ]
+    },
+    "variant.design_distinguishing_assay": {
+      "id": "variant.design_distinguishing_assay",
+      "version": "1",
+      "credits": 5,
+      "restricted": false,
+      "module": "variant",
+      "page_slug": "design-distinguishing-assay",
+      "docs_url": "https://lixiviant.ai/docs/modules/variant/design-distinguishing-assay/",
+      "title": "Design a minimum-cost distinguishing assay",
+      "public_scope": "Selects the minimum-cost subset of observations from a user-supplied assay menu that separates declared alternatives, or reports an indistinguishable pair when the menu is insufficient.",
+      "input_sets": [
+        ["request"],
+        ["selector", "reference"],
+        ["selector", "upstream_ambiguities", "reference"]
+      ],
+      "public_outputs": [
+        "MANIFEST.json",
+        "request.json",
+        "result.json",
+        "decision_summary.json",
+        "RESULT.md"
+      ]
+    },
+    "phylo.tumor.clones": {
+      "id": "phylo.tumor.clones",
+      "version": "1",
+      "credits": 15,
+      "restricted": false,
+      "module": "phylogenetics",
+      "page_slug": "tumor-clones",
+      "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/tumor-clones/",
+      "title": "Audit multi-region tumor clone CCF ancestry and shared WGD membership",
+      "public_scope": "Evaluates whether multi-region bulk VAF, copy-number, and purity intervals force linear ancestry, force parallel branching, or remain compatible with both, and audits shared whole-genome duplication membership.",
+      "input_sets": [
+        ["request"],
+        ["source"]
+      ],
+      "public_outputs": [
+        "result.json",
+        "decision_card.json",
+        "SUMMARY.md"
+      ]
+    },
+    "phylo.tumor.sc_cna": {
+      "id": "phylo.tumor.sc_cna",
+      "version": "1",
+      "credits": 10,
+      "restricted": false,
+      "module": "phylogenetics",
+      "page_slug": "tumor-sc-cna",
+      "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/tumor-sc-cna/",
+      "title": "Infer loss-aware single-cell Dollo CNA and SNV tumor lineages",
+      "public_scope": "Evaluates single-cell lineage clade support and marker gain order under bounded copy-number loss and false-intact error rates across 3 to 256 cells and 1 to 512 markers.",
+      "input_sets": [
+        ["request"],
+        ["source"]
+      ],
+      "public_outputs": [
+        "result.json",
+        "decision_card.json",
+        "SUMMARY.md"
+      ]
+    },
+    "phylo.migration": {
+      "id": "phylo.migration",
+      "version": "1",
+      "credits": 15,
+      "restricted": false,
+      "module": "phylogenetics",
+      "page_slug": "migration",
+      "docs_url": "https://lixiviant.ai/docs/modules/phylogenetics/migration/",
+      "title": "Audit organ metastasis migration parsimony and route aliases",
+      "public_scope": "Evaluates minimum-migration anatomical seeding routes across 2 to 12 organs on lineage trees with up to 5,000 cells contracted to at most 128 clades, separating forced routes from equal-parsimony aliases.",
+      "input_sets": [
+        ["request"],
+        ["source"]
+      ],
+      "public_outputs": [
+        "result.json",
+        "decision_card.json",
+        "SUMMARY.md"
+      ]
+    }
+  }
+}

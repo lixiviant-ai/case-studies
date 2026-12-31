@@ -1,0 +1,5 @@
+scenario,all_cells,tumour_cells,lineage_cells,lineage_marker_vaf,ecdna_carriers,extra_copies_per_carrier,extra_copies,mean_target_copies_per_cell,carrier_fraction_in_cancer
+first,1000,600,300,0.15,150,16,2400,4.4,0.25
+second_fewer,1000,600,300,0.15,75,16,1200,3.2,0.125
+second_same,1000,600,300,0.15,150,8,1200,3.2,0.25
+second_more,1000,600,300,0.15,300,4,1200,3.2,0.5

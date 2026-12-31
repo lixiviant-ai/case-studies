@@ -1,0 +1,20 @@
+case_id,scenario_group,input_sha256,k,half_width,status_plain,adjusted_pieces,span_log2,minimax_radius,midpoint_feasible,sign_resolution,matches_local_arithmetic
+sign_check_AB_plus020,convention_check,590adc6b25eaabd87b0e9f1d89767b872b5d09696bdd5fd1d7914ead7615a4b3,0,0.03,compatible_single_interval,"[+0.240000, +0.360000]",0.120000,0.060000,True,strictly_positive,true
+sign_check_BA_reversed,convention_check,a17cf52b74dff635d506c0df82b0c517de86510e4ab914669ad94cd642e45f5d,0,0.03,compatible_single_interval,"[-0.360000, -0.240000]",0.120000,0.060000,True,strictly_negative,true
+label_grouping_shared_k1,convention_check,529b437dc90ed184f894c58a1fee1183c99119330d0470c9dc18e66ec3a9436a,1,0.03,unbounded_disconnected,UNBOUNDED,,,,unbounded,true
+label_grouping_distinct_k1,convention_check,7c91d17dabe70054fa4fea7d208b1667e078c7fee8f95aef6bba63879a70fdab,1,0.03,compatible_single_interval,"[+0.090000, +0.210000]",0.120000,0.060000,True,strictly_positive,true
+hyp_disagree_k0,hypothetical_disagreement,2424525482b09c3c2de1b89a1d5447645e0ca3ce53f0c3f72534030a6fb80331,0,0.03,incompatible_empty,EMPTY,,,,incompatible,true
+hyp_disagree_known_omit_A2,hypothetical_disagreement,6c99e359dfb4627c675896e3d7197fd3e361364daa86b0fd1b649373d2badfbf,0,0.03,compatible_single_interval,"[+0.090000, +0.210000]",0.120000,0.060000,True,strictly_positive,true
+hyp_disagree_known_omit_A1,hypothetical_disagreement,8f0e024d1a4c42512afafa4765eed860a4bbb5ff2e86752a57f3c6a961b05116,0,0.03,compatible_single_interval,"[-0.210000, -0.090000]",0.120000,0.060000,True,strictly_negative,true
+hyp_disagree_k1_unidentified,hypothetical_disagreement,13356302ed1a0189176024dd2a4a191870e818f496ef1729c818479e99d7c8b8,1,0.03,compatible_disconnected_2_pieces,"[-0.210000, -0.090000] U [+0.090000, +0.210000]",0.420000,0.210000,False,straddles_zero,true
+real_Q9UGP8_M1_M4_hw003_k0,real_msstatstmt,f5deeeb1494abc4c4307549a3ae0a0e79c78082f63cef59e851370438a70986a,0,0.03,incompatible_empty,EMPTY,,,,incompatible,true
+real_Q9UGP8_M1_M4_hw003_k1,real_msstatstmt,cfd003ab872ca3e07b8e75a8b5c0f9e19de42fd9cebfd5b2f91231c636a56fe2,1,0.03,compatible_disconnected_2_pieces,"[-0.069164, +0.036494] U [+0.164853, +0.270511]",0.339675,0.169838,False,straddles_zero,true
+real_Q9UGP8_M1_M4_hw012_k0,real_msstatstmt,c53ff2bb1b2654ae34ac87340ebbe6707563092971365834e31b9f8ce7c6544f,0,0.12,compatible_single_interval,"[-0.015147, +0.216494]",0.231641,0.115821,True,straddles_zero,true
+real_Q9Y450_M2_M3_hw003_k0,real_msstatstmt,03fb8d71e5066c51156b7fd19fd020d89ebb73e9a2e9d766a3d345c8a1127463,0,0.03,incompatible_empty,EMPTY,,,,incompatible,true
+real_Q9Y450_M2_M3_hw003_k1,real_msstatstmt,fe2f8dcd2b4a1c4cc2829bb46179363f1376684d81db4b3691b603d952a2e61a,1,0.03,incompatible_empty,EMPTY,,,,incompatible,true
+real_Q9Y450_M2_M3_hw003_k2,real_msstatstmt,b135f8e772244345e4450d368aaab5cbef04eb8e8aaab4583c29a348e2f083eb,2,0.03,compatible_disconnected_3_pieces,"[-0.166853, -0.046853] U [+0.049828, +0.173598] U [+0.270279, +0.390279]",0.557132,0.278566,True,straddles_zero,true
+real_Q9Y450_M2_M3_hw012_k0,real_msstatstmt,375fe9eee2de0499a01fdec521ba8bc9ae4d18d8c787884e9990fe4c7715cc69,0,0.12,compatible_single_interval,"[+0.090279, +0.133147]",0.042868,0.021434,True,strictly_positive,true
+real_P04406_M1_M3_hw003_k0,real_msstatstmt,6e137db06fcefaf590a0b20f96c49b32c57db2340f39a7c25810239a5d8cef44,0,0.03,compatible_single_interval,"[+0.082158, +0.160914]",0.078756,0.039378,True,strictly_positive,true
+real_P04406_M1_M3_hw003_k1,real_msstatstmt,917e8bc98a29442fdb7506de239d96f81804c147ce96821dd22c7faf7935bb71,1,0.03,compatible_single_interval,"[+0.058024, +0.185048]",0.127024,0.063512,True,strictly_positive,true
+real_P04406_M1_M3_sl_hw003_k0,real_msstatstmt_sl,35f2aa59ea7c6669d334e8ab90e1a6f12e779273756cf7390654988b42362370,0,0.03,compatible_single_interval,"[-0.020868, +0.083236]",0.104104,0.052052,True,straddles_zero,true
+real_P04406_M1_M3_sl_hw003_k1,real_msstatstmt_sl,43ecbca64cb5b68cdbd4d651f466c98abbc1bbe8aaf82fe0866ab6c416bbf537,1,0.03,compatible_single_interval,"[-0.034954, +0.097322]",0.132276,0.066138,True,straddles_zero,true

@@ -1,0 +1,9 @@
+clone,LL_to_M,LL_to_RL,least_cost,within_minimum_plus_one
+m5k_lg70,yes,yes,6,yes
+m5k_lg70,yes,no,7,yes
+m5k_lg70,no,yes,7,yes
+m5k_lg70,no,no,8,no
+m5k_lg95,yes,yes,5,yes
+m5k_lg95,yes,no,7,no
+m5k_lg95,no,yes,7,no
+m5k_lg95,no,no,infeasible,no

@@ -1,0 +1,22 @@
+{
+  "title": "Same bulk reads reverse carrier-fraction direction and leave ecDNA dosage ties open",
+  "alt": "Left panel, four rows from two ovarian tumor regions in case p2 contain no ecDNA measurement. The estimated ESRRG carrier fraction in ro2 is 17.9 percentage points lower than in ro1 with two mutant copies in both, or 14.4 points higher with one in ro2. GLIS3 is 40.0 points lower with two copies in both. Right, a separate hypothetical example shows 4.4 to 3.2 mean target copies per sampled cell as the ecDNA carrier share among cancer cells goes from 25% to 12.5%, 25% or 50%.",
+  "caption": "Lower bulk signals admit opposing carrier-fraction directions in HGSOC p2 and three opposing ecDNA carrier trajectories in a separate hypothetical example. Panel A shows fixed-purity local calculations (solid points) and marginal 95% Wilson read-count sensitivity rectangles (dashed bars, not joint 95% CIs) for two right-ovary regions that contain no ecDNA measurement; estimated ESRRG carrier share is lower in ro2 than in ro1 under two mutant copies in both regions and higher in ro2 under one copy in ro2, while separate archived broad-model intervals yield three disjoint ESRRG ranges excluding zero. Panel B uses hollow marks and dashed stems for a separate hypothetical 1,000-cell example (600 cancer cells, lineage marker VAF 15%) where 4.4 to 3.2 mean target copies per sampled cell fits halved, unchanged, or doubled ecDNA carrier shares.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "ecdna-carrier-fraction-hero.png": "9e6fad46e991fc32329c4464e78906685e203c1fafca30e8cf86326cac6790a0",
+    "ecdna-carrier-fraction-hero.svg": "15d1c14a732aa7ddd375e2bdb7855cb96889137f7b6384ec3aaa8dc3f4dc5686"
+  },
+  "inputs": {
+    "regional_contrasts.csv": "fdb69f420530db4d26b71ed88a9290f640279e41a3c1c807fe039ac075ded3d7",
+    "hypothetical_dosage.csv": "4f92976cc4f4389326ba84a83a90f4d36ec8d1785b3e138af1da9cfe971c9d89",
+    "selected_counts.csv": "9fba70ff3ec2e90ed802c41da3e5283f354cb8fdc2f3e4180766607f9e435e1e"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

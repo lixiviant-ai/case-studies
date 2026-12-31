@@ -1,0 +1,25 @@
+{
+  "title": "Hypothetical 5-plex TMT10 capacity and separated spare-channel price menu",
+  "alt": "Five hypothetical TMT10 plexes have 45 non-reference positions initially. Protecting A-B alone versus all pairs leaves 43 versus 40 after allowing one identified loss, or 41 versus 35 for one unidentified error. With one spare per plex, identified-loss protection costs 3 units at a 0.12 log2 span and 9 at 0.08. A separate six-unit plan for an unidentified error needs four spares. Prices and bounds are illustrative.",
+  "caption": "In five hypothetical TMT10 plexes, protecting only A-B against one identified loss leaves 43 non-reference positions, whereas covering every pair leaves 40 (Panel A). On the one-spare menu (Panel B), the identified-loss price rises from 3 to 9 illustrative units as the span target tightens from 0.12 to 0.08 log2, and no one-spare layout passes at 0.06. A separate four-spare standard-only plan (6 units) covers an unidentified error at 0.12. Real designs need independent error bounds and actual costs.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "tmt-reference-design-square.png": "e07d4a342e9ec4d07cda400646b4e41ca840a1bccdfd67d2607212f82e69d3e4",
+    "tmt-reference-design-square.svg": "143255da6b6aa38a82601839e0f01045a2c678e780fc7135d8f8170f0fd673c0"
+  },
+  "inputs": {
+    "capacity.csv": "bb08f17c99ceab867709c24dbaa355064aeb83ad66c0f7bb23bfd7247d35d346",
+    "price_frontier.csv": "439aa5ac7220c1d56a9ffa63b8753ad6ce4144a2e615c1baaf045f933faad5f8",
+    "price_menu.csv": "92a824b2073a232dd71b7a8f717ecf2204fb4fcfab001743e4b6a63867962b68",
+    "agreement_screen.csv": "3d1c3f71cbdd37f00277578124f7f5bc54fc9ffada134b22036d1cc1aef69729",
+    "design_workflow_verification.csv": "93c1c19035e6fdc4b02aae47e4cb84e76742005a1b60a3897ddc51d041f20259",
+    "irs_summary.json": "0dd4cdca18b563527b8a9d32de42ba53d9f44bc471f4ced3064a65864e6e1c54"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Identical bulk totals fit nested or separate clones across multi-region and cross-cohort benchmarks",
+  "alt": "Top, constructed mixtures fit the same two marker fractions in each p2 region. In ro1, 45.7% or zero of the cancer cells carry both markers. These rows do not measure ecDNA. Below, separate studies use different outcomes. The span model separated 0 of 22 ecDNA-labeled cyclic graphs at the four tested spans without a host junction. At 20 kb it separated 2 of all 34 cyclic graphs, both from HCC827. Narrowing purity ranges ruled out a 50-point drop at 3 of 8 loci, up from 0 of 8. Among four tools, labels differed for 14 of 24 clone pairs per mode.",
+  "caption": "Identical bulk marker totals fit nested or disjoint carrier populations in HGSOC p2 (which contain no ecDNA measurement), alongside separate benchmark studies with distinct outcomes and no shared accuracy scale. Panel A plots constructed m = 2 cancer-cell mixtures reproducing ro1 and ro2 bulk VAFs using unrounded shares (forward-VAF parity below 1e-12); holding ro1 reads fixed, disjoint carriers reach 100% at 46.23% purity (40.31% to 53.48% marginal 95% Wilson endpoints). Panel B displays separate cohorts and outcomes: 0 of 22 ecDNA-labeled cyclic graphs separated at 150 bp to 100 kb without a host junction, 2 of all 34 cyclic graphs separated at 20 kb (both HCC827 amplicons 2 and 3 among the 12 other cyclic graphs), 0 of 8 to 3 of 8 SEQC2 loci excluding a 50-point CCF drop under narrower purity ranges (plus the deduplicated 4-locus CN (2,0) pool), and 14 of 24 matched HGSOC clone pairs with discordant labels per sequencing mode across archived CONIPHER, Pairtree, Orchard, and PhyClone trees, plus 16 separate offline synthetic examples.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "ecdna-carrier-overlap-square.png": "8d819e92c6a1921c75ea6f86c47a7ce59deb400d0644b9db64ad82bc570549b4",
+    "ecdna-carrier-overlap-square.svg": "3d077a6858d814747328833e554421bcfd0ee9ac5d25dcdbed7a23c5cf323cf0"
+  },
+  "inputs": {
+    "same_bulk_mixtures.csv": "d29e2e6f01c370eef4aa39b40544d23ae8b5ef8be1d490f3c6d450741f7ce9e2",
+    "purity_sensitivity.csv": "5f9239c0698033c07604d34bb4e9ee3ce2b65864069294d8b30a012965f36e22",
+    "graph_spans.csv": "0e5fc696b4d2a4685dc7c232e588e833472d0e5164d4ce4e3e3360dcd134586b",
+    "dilution_pairs.csv": "1d34d00522576393c46121e8d36a4a3254a9ea9ec35491f8845c82f136e5fd09",
+    "paired_modes.csv": "bd0f38b68c014640b563302685a9bfffbb6ffd7029cdecebb0a43d186fbde8be",
+    "synthetic_workflow_verification.csv": "f3a0abfb17056c31dbbe8565c6d83c0144d3195e3a482240a4ce83eb2d1a1314"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

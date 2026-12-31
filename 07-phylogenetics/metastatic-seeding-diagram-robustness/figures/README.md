@@ -1,0 +1,29 @@
+# Publication Figures (`metastatic-seeding-diagram-robustness`)
+
+Both dark-plate figures are rendered deterministically from `../tables/*.csv` and `../source/counts.csv` with `render_figures.py` and the bundled `lixfig.py` theme module (zero hardcoded data literals, symmetric 72 px canvas margins, `audit == []`, path-outlined SVG exports, and SHA-256 input manifests).
+
+## Re-running Locally
+
+Install Matplotlib 3.10+ (plus Inter and Source Serif 4 fonts pointed to by `LIXIVIANT_FONT_DIR`) and run:
+
+```sh
+python -B render_figures.py
+```
+
+## Panel-to-Table Data Traceability
+
+### 1. `metastatic-seeding-cohort-hero.png` (1600x900, Hero)
+- **Panel A (Left):** Separate-denominator proportional transitions across 67 clones completely assessed at both move limits (788 directed site pairs from human lung adenocarcinoma cells grown in 2 mice; 7 of 74 lacking complete direction coverage excluded), read from `../tables/transitions.csv`, `../tables/coexistence.csv`, `../tables/retention.csv`, `../tables/coverage.csv`, and `../source/counts.csv`.
+- **Panel B (Right):** LL-anchored fixed-tree optimality versus refined-tree optionality at exact minimum `L*` across 68 clones with complete direction coverage (170 of 236 required directions held inside the 49 clones with optional routes), read from `../tables/fixed_vs_refined.csv`, `../tables/coverage.csv`, and `../source/counts.csv`.
+
+### 2. `metastatic-seeding-two-arrows-square.png` (1600x1600, Square)
+- **Panel A (Top):** Four-row schematic of direct LL to M and LL to RL route combinations in `m5k_lg70` against a limit of at most 7 moves (root fixed in LL, returns to LL allowed; total cost counts all site changes), read from `../tables/two_tree_joint.csv`, `../tables/lg70_example_movements.csv`, `../tables/two_tree_check.csv`, and `../source/counts.csv`.
+- **Panel B (Bottom):** Marginal directed-pair counts at `L*` and `L* + 1` for `m5k_lg70` (12 pairs across 4 sites, sole excluded direction Liv to M at 7) versus contrasting clone `m5k_lg95` (6 pairs across 3 sites, both LL to M and LL to RL retained through 6 moves; single-arrow removal takes at least 7 and omitting both is infeasible), with 4 local runs of `phylo.migration` matching all 36 individual direction classifications and category counts, read from `../tables/two_tree_counts.csv`, `../tables/two_tree_directions.csv`, `../tables/two_tree_joint.csv`, and `../tables/workflow_verification_summary.csv`.
+
+## Accessible Alt-Text
+
+### `metastatic-seeding-cohort-hero.png`
+Two-panel dark-plate chart auditing metastatic seeding route stability across clones of human lung adenocarcinoma cells grown in mice from Quinn et al. (2021, GSE161363; 2 mice: 5k 4-site and 100k 6-site; 74 eligible clones, 7 lacking complete direction coverage excluded from paired counts). Panel A shows separate-denominator proportional horizontal bars for 788 directed site pairs across 67 clones completely assessed at both move limits when the move limit increases by one extra site change (L* to L* + 1): of 230 initially required directions, 127 remain required (55.2%, solid teal) and 103 become optional (44.8%, hatched ochre); of 329 initially excluded directions, 122 remain excluded (37.1%, solid slate) and 207 become optional (62.9%, hatched ochre); all 229 initially optional directions stay optional (100%, dotted dim ochre). A callout notes that 56 of 66 clones with optional directions at L* + 1 retain 125 of the 127 surviving requirements (98.4%; 22 clones keep all initial requirements, 35 keep some, 10 keep none; m100k_lg16 alone has 0 optional directions and 2 required). Panel B compares LL-anchored fixed-tree optimality against binary refinements at exact minimum L* across 68 clones with all directed site pairs assessed at L*: among 21 clones with one optimal fixed-tree labeling, 8 gain optional directions under refinements (hatched ochre) and 13 have none (solid slate); among 47 clones with multiple optimal fixed-tree labelings, 41 have optional directions and 6 have none, with those 49 clones carrying 170 of 236 required directions at L*.
+
+### `metastatic-seeding-two-arrows-square.png`
+Two-panel dark-plate figure from an independent local two-tree check on 5k xenograft clones of human lung adenocarcinoma cells grown in mice: m5k_lg70 (48 cells, 9 tip groups, 45 binary trees, sites left lung LL, mediastinal tissue M, right lung RL, liver Liv) and contrasting example m5k_lg95 (28 cells, 12 tip groups, 27 binary trees, sites LL, M, RL), with root fixed in LL and returns to LL allowed. Panel A shows four schematic rows testing direct LL to M and LL to RL routes in m5k_lg70 against a limit of at most 7 moves (total cost counts all site changes): fewest total changes are 6 with both routes present (fits at L*, solid teal arrows and circle), 7 with LL to M alone (fits at L* + 1, solid ochre arrow to M, dashed crossed arrow to RL, diamond), 7 with LL to RL alone (fits at L* + 1, dashed crossed arrow to M, solid ochre arrow to RL, diamond), and at least 8 with neither direct route (exceeds 7, both arrows dashed and crossed in a coral-bordered row, cross), showing both routes are individually optional through 7 yet every compatible history keeps one or both. Panel B compares marginal directed-pair counts (solid teal required, hatched ochre optional, solid slate excluded): m5k_lg70 shifts from 2 required, 5 optional, and 5 excluded at 6 moves to 0 required, 11 optional, and 1 excluded (Liv to M) at 7 moves, whereas m5k_lg95 shifts from 2 required, 2 optional, and 2 excluded at 5 moves to 2 required (LL to M and LL to RL both remain required), 4 optional, and 0 excluded at 6 moves (omitting either alone takes at least 7 moves and omitting both is infeasible within LL, M, and RL; 4 local runs of phylo.migration matched all 36 individual direction classifications and category counts).

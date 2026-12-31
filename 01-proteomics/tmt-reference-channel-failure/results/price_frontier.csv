@@ -1,0 +1,11 @@
+located_losses,diameter_limit,eligible_layouts,minimum_added_price_units,spare_A,spare_B
+0,0.0400000000,1,9,tighter,tighter
+0,0.0600000000,1,9,tighter,tighter
+0,0.0800000000,5,4,tighter,none
+0,0.1000000000,5,4,tighter,none
+0,0.1200000000,9,0,none,none
+1,0.0400000000,0,no feasible layout,,
+1,0.0600000000,0,no feasible layout,,
+1,0.0800000000,1,9,tighter,tighter
+1,0.1000000000,1,9,tighter,tighter
+1,0.1200000000,4,3,standard,standard

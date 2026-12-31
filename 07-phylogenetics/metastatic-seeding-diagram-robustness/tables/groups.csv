@@ -1,0 +1,7 @@
+group,clones,pairs,required_0,optional_0,excluded_0,required_1,optional_1,excluded_1,became_optional_from_required,became_optional_from_excluded,clones_with_optional_1,clones_with_both_1,requirements_in_those_clones_1
+all paired,67,788,230,229,329,127,539,122,103,207,66,56,125
+mouse 5k,55,546,186,147,213,108,348,90,78,123,55,47,108
+mouse 100k,12,242,44,82,116,19,191,32,25,84,11,9,17
+LL sampled yes,47,600,177,201,222,100,443,57,77,165,47,43,100
+LL sampled no,20,188,53,28,107,27,96,65,26,42,19,13,25
+full feature coverage at both limits,48,504,143,132,229,78,331,95,65,134,47,37,76

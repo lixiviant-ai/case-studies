@@ -1,0 +1,4 @@
+at_minimum,required,optional,excluded
+required,127,103,0
+optional,0,229,0
+excluded,0,207,122

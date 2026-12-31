@@ -1,0 +1,9 @@
+background,bands,m,passing,removed_old_passes,new_passes
+strict,1,1560,143,0,0
+strict,2,1560,75,0,0
+strict,4,1560,69,0,0
+strict,8,1560,67,0,0
+strict_covered,1,1560,81,0,2
+strict_covered,2,1560,67,0,0
+strict_covered,4,1560,67,0,0
+strict_covered,8,1560,60,0,0

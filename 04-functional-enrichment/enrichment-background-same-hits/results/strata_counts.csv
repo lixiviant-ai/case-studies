@@ -1,0 +1,9 @@
+background,bands,N,n,family,rejections,retained,lost,gained,neither,below_original_size_filter
+strict,1,13837,3790,1564,143,143,0,0,1421,4
+strict,2,13837,3790,1564,75,75,68,0,1421,4
+strict,4,13837,3790,1564,69,68,75,1,1420,4
+strict,8,13837,3790,1564,67,66,77,1,1420,4
+strict_covered,1,7617,2281,1564,79,79,0,0,1485,4
+strict_covered,2,7617,2281,1564,67,66,13,1,1484,4
+strict_covered,4,7617,2281,1564,67,65,14,2,1483,4
+strict_covered,8,7617,2281,1564,60,58,21,2,1483,4

@@ -1,0 +1,5 @@
+clone,maximum_cost,required,optional,excluded
+m5k_lg70,6,2,5,5
+m5k_lg70,7,0,11,1
+m5k_lg95,5,2,2,2
+m5k_lg95,6,2,4,0

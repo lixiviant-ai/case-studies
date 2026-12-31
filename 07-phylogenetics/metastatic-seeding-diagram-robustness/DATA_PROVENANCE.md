@@ -1,0 +1,44 @@
+# Data Provenance, Evidence Layers, and Attribution (`metastatic-seeding-diagram-robustness`)
+
+This secondary audit re-analyzes published clone-level migration summaries from human lung adenocarcinoma cells grown in mice (Quinn et al., 2021; GEO GSE161363) and performs an independent local two-tree check on two lettered grouped trees (`m5k_lg70` and `m5k_lg95`) with the root fixed in left lung (LL) and returns to LL allowed. No new sequencing, wet-lab experiments, primary tree inference, or hosted commercial API jobs were run for this study.
+
+## Primary Public Sources and Attribution
+
+1. **Original Xenograft Lineage-Tracing Study (GSE161363):** Jeffrey J. Quinn, Matthew G. Jones, Ross A. Okimoto, Shigeki Nanjo, Michelle M. Chan, Nir Yosef, Trever G. Bivona, and Jonathan S. Weissman (2021), *Single-cell lineages reveal the rates, routes, and drivers of metastasis in cancer xenografts*, *Science* 371(6532):eabc1944 (https://doi.org/10.1126/science.abc1944). NCBI GEO accession GSE161363 (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161363; primary tree and metadata records GSM4905334, GSM4905335, GSM4905340, and GSM4905341). No raw sequencing files, GEO archives, or *Science* figures are redistributed in this companion folder.
+2. **Related Code Archive (Zenodo 4243162):** Jeffrey J. Quinn et al. (2020), *Single-cell lineages reveal the rates, routes, and drivers of metastasis in cancer xenografts*, Zenodo record 4243162 (https://zenodo.org/records/4243162, DOI https://doi.org/10.5281/zenodo.4243162). Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The CC BY 4.0 license applies strictly to Zenodo record 4243162 and does not extend to unrelated GEO files, journal figures, or third-party software.
+3. **Pinned Prior Lixiviant Study & Summaries:** Derived from commit `0d7dcd9fa33358a39d7ec0f10e69a37e5d04226e` of the Lixiviant companion repository (https://github.com/lixiviant-ai/case-studies/tree/0d7dcd9fa33358a39d7ec0f10e69a37e5d04226e/07-phylogenetics/crispr-metastasis-route-aliases; canonical page https://lixiviant.ai/analyses/crispr-metastasis-route-aliases/):
+   - `results/gse161363_migration_5k_100k.csv` (74 eligible primary multi-organ clones from the 5k and 100k mice)
+   - `results/gse161363_fitchcount_baseline_all.csv` (82-row fixed-tree baseline joined on the 74 matching 5k and 100k clones; 8 clones from the 10k mouse are outside the primary 74-clone cohort)
+   - `results/competing_optimal_histories.json` (source of the two published grouped hierarchies for `m5k_lg70` and `m5k_lg95`, relabeled with single-letter tip identifiers in `source/two_trees.json`)
+   - Separate contextual sources linked rather than merged into the paired budget table: `results/gse161363_migration_5k_6site_sensitivity.csv` (6-site anatomical sensitivity on `m5k_lg97` and `m5k_lg95`), `results/gse161363_scar_audit_all.csv`, and `results/pycea_0_4_0_fitchcount_verification.json` (unanchored `pycea-lineage` 0.4.0 comparison, kept distinct from the LL-anchored fixed-tree columns).
+4. **Methodological Comparators Cited (Not Newly Benchmarked Here):**
+   - **FitchCount:** Quinn et al. (2021), https://doi.org/10.1126/science.abc1944 (aggregates transition counts over optimal labelings on a supplied tree; mean count differs from universal presence).
+   - **MACHINA:** Mohammed El-Kebir, Gryte Satas, and Benjamin J. Raphael (2018), *Nature Genetics* 50(5):718-726, https://doi.org/10.1038/s41588-018-0106-z.
+   - **MACH2:** Mrinmoy S. Roddur et al. (2026), *Nature Methods* 23(12):2468-2478, https://doi.org/10.1038/s41592-026-03321-5.
+   - **Metient:** Divya Koyyalagunta, Karuna Ganesh, and Quaid Morris (2026 print; 2025 online), *Nature Methods* 23(3):574-584, https://doi.org/10.1038/s41592-025-02924-8.
+   - **BEAM:** Stephen J. Staklinski et al. (2026), *Cell Genomics* 6(6):101193 (PMCID PMC13261679), https://doi.org/10.1016/j.xgen.2026.101193.
+
+## Four Evidence Layers
+
+1. **Published public source & pinned summaries:** `source/counts.csv` consolidates the 74 eligible primary clones (59 from the 5k mouse under four-site `Sample2` categories LL, Liv, M, RL; 15 from the 100k mouse under six-site `sampleID` categories LL, MS, NE, NW, SE, SW; 20 of 74 have unsampled LL with a +1 accounting rule applied under both move limits; 7 of 74 lacked complete direction coverage at one or both limits). `source/two_trees.json` stores the lettered grouped-tree structures for `m5k_lg70` (9 tip groups from 48 cells) and `m5k_lg95` (12 tip groups from 28 cells).
+2. **Offline Python checks (`check_counts.py`, `two_examples.py`, `verify_files.py`):** Standard-library scripts regenerating the 12 offline CSV tables under `tables/` (`coexistence.csv`, `coverage.csv`, `fixed_vs_refined.csv`, `groups.csv`, `lg70_example_movements.csv`, `paired_transitions_by_clone.csv`, `retention.csv`, `transitions.csv`, `two_tree_check.csv`, `two_tree_counts.csv`, `two_tree_directions.csv`, `two_tree_joint.csv`). `two_examples.py` enumerates all 45 (`m5k_lg70`) and 27 (`m5k_lg95`) clade-preserving rooted binary trees and all ancestral site labelings over each clone's observed site set (root fixed in LL, returns to LL allowed) to compute exact marginal statuses and 4-combination joint minima. Counts of labeled trees in `tables/two_tree_check.csv` are recorded strictly for reproducibility and carry no probability or posterior weight.
+3. **Archived local `phylo.migration` verification (`tables/workflow_verification_summary.csv`):** The 13th CSV summary table records four local runs of version 1 of `phylo.migration` on `m5k_lg70` and `m5k_lg95` at `budget_delta` 0 and 1, recording input SHA-256 digests and confirming that all 36 individual direction classifications and all category counts (required, optional, and excluded) matched `source/counts.csv` and `two_examples.py`. These archived local runs are distinct from hosted service calls, quotes, or paid jobs.
+4. **Public self-service documentation:** `phylo.migration` (https://lixiviant.ai/docs/modules/phylogenetics/migration/) classifies individual directed site pairs under declared assumptions (15 credits per run, 30 credits for two billed runs on one eligible tree). `source/two_trees.json` is for offline use only and is not upload-ready for `phylo.migration`; callers should consult https://lixiviant.ai/docs/reference/, https://lixiviant.ai/docs/inputs/, and https://lixiviant.ai/docs/quotes/ (or https://lixiviant.ai/docs/mcp/) rather than reusing older request templates.
+
+## Licensing, Redistribution, and Integrity Manifests
+
+Code, derived tables, and original dark-plate figures in this companion folder are distributed under the MIT License (`source/LICENSE-upstream.txt`, Copyright 2026 2852802 Alberta Ltd.). Upstream scientific records retain their original licenses and attribution (CC BY 4.0 scoped strictly to Zenodo 4243162). Exact SHA-256 digests for `source/counts.csv`, `source/two_trees.json`, `source/LICENSE-upstream.txt`, all 13 CSV summary tables, scripts, docs, and rendered figures are tracked in `SHA256SUMS.txt` and `sha256_manifest.json` and checked offline by `verify_files.py`.
+
+## References & Backlinks
+
+- **Canonical Analysis:** https://lixiviant.ai/analyses/metastatic-seeding-diagram-robustness/
+- **Lixiviant Workflow Documentation:**
+  - `phylo.migration`: https://lixiviant.ai/docs/modules/phylogenetics/migration/
+  - `phylo.lineage.scar`: https://lixiviant.ai/docs/modules/phylogenetics/lineage-scar/
+  - `phylo.tumor.clones`: https://lixiviant.ai/docs/modules/phylogenetics/tumor-clones/
+- **Related Lixiviant Analyses & Guides:**
+  - Prior route-alias audit: https://lixiviant.ai/analyses/crispr-metastasis-route-aliases/ (pinned commit https://github.com/lixiviant-ai/case-studies/tree/0d7dcd9fa33358a39d7ec0f10e69a37e5d04226e/07-phylogenetics/crispr-metastasis-route-aliases)
+  - Alternative amplicon interpretations: https://lixiviant.ai/analyses/ecdna-hsr-amplicon-ties/
+  - Endpoint reference (https://lixiviant.ai/docs/reference/), inputs (https://lixiviant.ai/docs/inputs/), quotes (https://lixiviant.ai/docs/quotes/), MCP docs (https://lixiviant.ai/docs/mcp/), pricing (https://lixiviant.ai/pricing/), billing (https://lixiviant.ai/billing-and-refunds/), terms (https://lixiviant.ai/terms/)
+- **Upstream Baseline Methods (not newly benchmarked here):** Quinn et al. (2021) / FitchCount (https://doi.org/10.1126/science.abc1944), MACHINA (https://doi.org/10.1038/s41588-018-0106-z), MACH2 (https://doi.org/10.1038/s41592-026-03321-5), Metient (https://doi.org/10.1038/s41592-025-02924-8), BEAM (https://doi.org/10.1016/j.xgen.2026.101193)
+- **Primary Dataset & License:** Quinn et al. (2021), GEO GSE161363 (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161363); Zenodo 4243162 (https://zenodo.org/records/4243162, DOI https://doi.org/10.5281/zenodo.4243162, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/, scoped strictly to Zenodo 4243162)

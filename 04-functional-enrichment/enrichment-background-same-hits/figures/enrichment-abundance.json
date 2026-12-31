@@ -1,0 +1,23 @@
+{
+  "title": "Expression abundance stratification shifts 76 Reactome 98 calls on GSE52778",
+  "alt": "Four-panel dark-plate chart of abundance-stratified enrichment sensitivity on the 13,837 one-to-one GSE52778 genes (3,790 selected, 1,564 Reactome 98 pathways, 5% BH cutoff). Panel A shows selection share rising monotonically across pooled-CPM abundance quartiles: 15.7% (Q1), 24.6% (Q2), 30.0% (Q3), and 39.3% (Q4). Panel B compares total passing calls across 1, 2, 4, and 8 abundance bands: full one-to-one (13,837 genes, cream solid circles) drops from 143 to 75, 69, and 67, while pathway-covered one-to-one (7,617 genes, blue dashed triangles) drops from 79 to 67, 67, and 60, with the two 67-call runs sharing 66 pathway IDs. Panel C decomposes the uniform (143) versus 4-band (69) full one-to-one calls by pathway ID: 75 uniform-only calls lost (59 overlapping the 64 calls lost under the covered background), 68 retained, 1 gained (TNFs bind their physiological receptors, R-HSA-5669034), and 1,420 missing both (76 changed calls). Panel D traces four focal pathways across 1, 2, 4, and 8 bands on aligned log scales against the 5% BH cutoff: PI3K/AKT (R-HSA-2219528, cream circles) rises from 0.0301 to 0.1656 at 4 bands, Signaling by VEGF (R-HSA-194138, coral squares) rises from 0.00357 through 0.0479 at 2 bands to 0.13683 at 4 bands, TNFs bind receptors (R-HSA-5669034, teal diamonds) moves the opposite direction from 0.05380 to 0.03468, and the stable example Extracellular matrix organization (R-HSA-1474244, blue triangles in the lower aligned scale) remains below 10^-4 across all 136 settings alongside 58 exploratory shortlist pathways.",
+  "caption": "On the 13,837 one-to-one mapped GSE52778 genes (3,790 selected), selection probability rises from 15.7% in the lowest pooled-CPM quartile to 39.3% in the highest (Panel A). Conditioning hypergeometric null sampling within 2, 4, or 8 abundance strata reduces passing Reactome 98 pathways from 143 to 75, 69, and 67 on the full one-to-one universe and from 79 to 67, 67, and 60 on the 7,617-gene covered subset, where 2- and 4-band runs share 66 of 67 IDs (Panel B). Comparing uniform and 4-band full runs by ID changes 76 decisions (68 retained, 75 lost with 59 overlapping background losses, 1 gained; Panel C). Focal BH trajectories (Panel D) separate boundary-crossing pathways (top log scale) from stable example Extracellular matrix organization (bottom aligned log scale; 58 pathways pass all 136 exploratory checks without a separate 5% FDR guarantee). Because pooled CPM uses the same eight libraries, these stratified runs measure abundance sensitivity rather than establishing false positives.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "enrichment-abundance.png": "d39f58e999915d92b0c3cccbafc2f1434c472179a7f53feaf0e8e1e736bcfe58",
+    "enrichment-abundance.svg": "aa6277824c8d4c09d71297567c56583e66018be1414a6aac9fe25db78472afd2"
+  },
+  "inputs": {
+    "strata_rates.csv": "f64c0155224ecf477c0acc1fd348490da7b570b426c5f5d38b7fae6da199eb67",
+    "strata_counts.csv": "261561c26908236b87b6934b53921788478fcf99301b5fb9785edba955bcffbd",
+    "strata_terms.csv": "dd53aff4097da20d5d54a32191c3d52cb181c822cc8fdd11d62d928006272b4c",
+    "shortlist_58.csv": "6ebfb3e722c7c0a522abc64a7ce4e94519563f90172e1e94a3f77f2393d162c1"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

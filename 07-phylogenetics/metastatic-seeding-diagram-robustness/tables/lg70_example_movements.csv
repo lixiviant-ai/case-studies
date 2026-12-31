@@ -1,0 +1,5 @@
+LL_to_M,LL_to_RL,changes,one_example
+yes,yes,6,LL to Liv x1 | LL to M x2 | LL to RL x3
+yes,no,7,LL to Liv x1 | LL to M x2 | Liv to RL x1 | M to LL x1 | M to RL x2
+no,yes,7,LL to Liv x1 | LL to RL x2 | M to LL x2 | RL to LL x1 | RL to M x1
+no,no,8,LL to Liv x2 | Liv to LL x1 | Liv to M x1 | Liv to RL x2 | RL to LL x1 | RL to M x1

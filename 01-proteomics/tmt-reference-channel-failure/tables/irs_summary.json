@@ -1,0 +1,428 @@
+{
+  "input_sha256": "3803ec126bb93dc050c81991862817f4de11fec5bb1d5f80c907169367b51e16",
+  "complete_feature_groups": 1968,
+  "protein_condition_mean_ratios_vs_norm": {
+    "P04406": {
+      "1": 1.0122,
+      "0.667": 1.0101,
+      "0.5": 1.0089,
+      "0.125": 1.0174,
+      "Norm": 1.0
+    },
+    "P06576": {
+      "1": 1.0146,
+      "0.667": 1.0174,
+      "0.5": 1.0142,
+      "0.125": 1.0151,
+      "Norm": 1.0
+    },
+    "P12277": {
+      "1": 1.0105,
+      "0.667": 0.9939,
+      "0.5": 1.0027,
+      "0.125": 1.0012,
+      "Norm": 1.0
+    },
+    "P23919": {
+      "1": 1.0108,
+      "0.667": 1.0077,
+      "0.5": 0.9859,
+      "0.125": 0.9892,
+      "Norm": 1.0
+    },
+    "P31947": {
+      "1": 1.0456,
+      "0.667": 1.0362,
+      "0.5": 1.0384,
+      "0.125": 1.0232,
+      "Norm": 1.0
+    },
+    "Q15233": {
+      "1": 1.022,
+      "0.667": 1.0075,
+      "0.5": 1.0272,
+      "0.125": 1.0196,
+      "Norm": 1.0
+    },
+    "Q16181": {
+      "1": 1.0311,
+      "0.667": 1.0177,
+      "0.5": 1.0187,
+      "0.125": 1.0191,
+      "Norm": 1.0
+    },
+    "Q9NSD9": {
+      "1": 1.0135,
+      "0.667": 1.0051,
+      "0.5": 0.9945,
+      "0.125": 1.0116,
+      "Norm": 1.0
+    },
+    "Q9UGP8": {
+      "1": 0.9935,
+      "0.667": 0.9826,
+      "0.5": 1.003,
+      "0.125": 1.0084,
+      "Norm": 1.0
+    },
+    "Q9Y450": {
+      "1": 1.05,
+      "0.667": 1.043,
+      "0.5": 0.9825,
+      "0.125": 1.0108,
+      "Norm": 1.0
+    }
+  },
+  "sl_run_log2_total_126_over_131": {
+    "Mixture1_T1": -0.037803,
+    "Mixture1_T2": -0.019166,
+    "Mixture1_T3": -0.036618,
+    "Mixture2_T1": 0.038289,
+    "Mixture2_T2": 0.014718,
+    "Mixture2_T3": 0.101609,
+    "Mixture3_T1": -0.027639,
+    "Mixture3_T2": -0.022001,
+    "Mixture3_T3": -0.017334,
+    "Mixture4_T1": -0.038784,
+    "Mixture4_T2": 0.034923,
+    "Mixture4_T3": 0.080081,
+    "Mixture5_T1": 0.019587,
+    "Mixture5_T2": -0.022272,
+    "Mixture5_T3": -0.009715
+  },
+  "algebraic_cancellation_check": {
+    "max_abs_diff_intact_100": 4.246603069191224e-15,
+    "max_abs_diff_all_1000_deletions": 6.203371150093062e-15,
+    "max_abs_diff_non_endpoint_600": 7.105427357601002e-15,
+    "max_abs_diff_vs_10dec_pairs_csv": 4.982017576260489e-11,
+    "max_abs_diff_vs_10dec_deletions_csv": 4.986168596066154e-11,
+    "pass_lt_1e12": true
+  },
+  "irs_matched_no_sl": {
+    "pairs_gt_threshold": {
+      "0.025": 79,
+      "0.05": 36,
+      "0.1": 11,
+      "0.2": 0
+    },
+    "endpoint_deletions_gt_threshold": {
+      "0.025": 216,
+      "0.05": 92,
+      "0.1": 20,
+      "0.2": 0
+    },
+    "pairs_with_sign_flip": 42,
+    "pairs_baseline_abs_gt_010": 29,
+    "pairs_baseline_abs_gt_010_sign_flip": 1,
+    "flagged_pairs_gt_010_count": 11,
+    "flagged_groups_gt_010": [
+      [
+        "Q9UGP8",
+        "Mixture1"
+      ],
+      [
+        "Q9Y450",
+        "Mixture2"
+      ],
+      [
+        "Q9Y450",
+        "Mixture3"
+      ]
+    ],
+    "top_flagged_pairs": [
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture2",
+        "max_abs_shift": 0.125673,
+        "worst_omit": "Mixture1-131",
+        "both": 0.154184,
+        "min_after": 0.045841,
+        "max_after": 0.279858
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture5",
+        "max_abs_shift": 0.125673,
+        "worst_omit": "Mixture1-131",
+        "both": 0.062864,
+        "min_after": -0.045479,
+        "max_after": 0.188538
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture3",
+        "max_abs_shift": 0.125673,
+        "worst_omit": "Mixture1-131",
+        "both": 0.085128,
+        "min_after": -0.023216,
+        "max_after": 0.210801
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture4",
+        "max_abs_shift": 0.125673,
+        "worst_omit": "Mixture1-131",
+        "both": 0.093566,
+        "min_after": -0.014778,
+        "max_after": 0.219239
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture2",
+        "right": "Mixture3",
+        "max_abs_shift": 0.121579,
+        "worst_omit": "Mixture3-131",
+        "both": 0.115973,
+        "min_after": -0.005605,
+        "max_after": 0.231407
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture3",
+        "right": "Mixture5",
+        "max_abs_shift": 0.121579,
+        "worst_omit": "Mixture3-131",
+        "both": -0.205814,
+        "min_after": -0.304685,
+        "max_after": -0.084235
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture1",
+        "right": "Mixture3",
+        "max_abs_shift": 0.121579,
+        "worst_omit": "Mixture3-131",
+        "both": 0.183079,
+        "min_after": 0.0615,
+        "max_after": 0.281951
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture3",
+        "right": "Mixture4",
+        "max_abs_shift": 0.121579,
+        "worst_omit": "Mixture3-131",
+        "both": -0.014689,
+        "min_after": -0.113561,
+        "max_after": 0.106889
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture2",
+        "right": "Mixture5",
+        "max_abs_shift": 0.115434,
+        "worst_omit": "Mixture2-131",
+        "both": -0.089841,
+        "min_after": -0.191088,
+        "max_after": 0.025594
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture2",
+        "right": "Mixture4",
+        "max_abs_shift": 0.115434,
+        "worst_omit": "Mixture2-131",
+        "both": 0.101284,
+        "min_after": 3.6e-05,
+        "max_after": 0.216718
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture1",
+        "right": "Mixture2",
+        "max_abs_shift": 0.115434,
+        "worst_omit": "Mixture2-131",
+        "both": 0.067106,
+        "min_after": -0.048328,
+        "max_after": 0.168353
+      }
+    ],
+    "ref_gap_exceeding_2eps": {
+      "0.01": 38,
+      "0.02": 30,
+      "0.025": 26,
+      "0.03": 23,
+      "0.05": 12,
+      "0.1": 3,
+      "0.15": 0
+    },
+    "proteins_exceeding_in_ge2_plexes": {
+      "0.01": 10,
+      "0.02": 10,
+      "0.025": 8,
+      "0.03": 7,
+      "0.05": 3,
+      "0.1": 1,
+      "0.15": 0
+    },
+    "max_ref_gap": 0.234017
+  },
+  "irs_with_within_plex_sl": {
+    "pairs_gt_threshold": {
+      "0.025": 78,
+      "0.05": 30,
+      "0.1": 11,
+      "0.2": 0
+    },
+    "endpoint_deletions_gt_threshold": {
+      "0.025": 224,
+      "0.05": 72,
+      "0.1": 16,
+      "0.2": 0
+    },
+    "pairs_with_sign_flip": 46,
+    "pairs_baseline_abs_gt_010": 18,
+    "pairs_baseline_abs_gt_010_sign_flip": 1,
+    "flagged_pairs_gt_010_count": 11,
+    "flagged_groups_gt_010": [
+      [
+        "Q9UGP8",
+        "Mixture1"
+      ],
+      [
+        "Q9Y450",
+        "Mixture2"
+      ],
+      [
+        "Q9Y450",
+        "Mixture3"
+      ]
+    ],
+    "top_flagged_pairs": [
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture2",
+        "right": "Mixture3",
+        "max_abs_shift": 0.14301,
+        "worst_omit": "Mixture2-131",
+        "both": 0.101589,
+        "min_after": -0.023621,
+        "max_after": 0.244599
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture2",
+        "right": "Mixture4",
+        "max_abs_shift": 0.14301,
+        "worst_omit": "Mixture2-131",
+        "both": 0.094707,
+        "min_after": -0.030504,
+        "max_after": 0.237716
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture2",
+        "right": "Mixture5",
+        "max_abs_shift": 0.14301,
+        "worst_omit": "Mixture2-131",
+        "both": -0.010016,
+        "min_after": -0.135226,
+        "max_after": 0.132994
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture1",
+        "right": "Mixture2",
+        "max_abs_shift": 0.14301,
+        "worst_omit": "Mixture2-131",
+        "both": -0.008394,
+        "min_after": -0.151404,
+        "max_after": 0.116816
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture1",
+        "right": "Mixture3",
+        "max_abs_shift": 0.109624,
+        "worst_omit": "Mixture3-131",
+        "both": 0.093195,
+        "min_after": -0.016429,
+        "max_after": 0.181696
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture3",
+        "right": "Mixture4",
+        "max_abs_shift": 0.109624,
+        "worst_omit": "Mixture3-131",
+        "both": -0.006882,
+        "min_after": -0.095384,
+        "max_after": 0.102742
+      },
+      {
+        "protein": "Q9Y450",
+        "left": "Mixture3",
+        "right": "Mixture5",
+        "max_abs_shift": 0.109624,
+        "worst_omit": "Mixture3-131",
+        "both": -0.111605,
+        "min_after": -0.200106,
+        "max_after": -0.001981
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture2",
+        "max_abs_shift": 0.109196,
+        "worst_omit": "Mixture1-131",
+        "both": 0.07603,
+        "min_after": -0.017595,
+        "max_after": 0.185226
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture3",
+        "max_abs_shift": 0.109196,
+        "worst_omit": "Mixture1-131",
+        "both": -0.004751,
+        "min_after": -0.098377,
+        "max_after": 0.104445
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture4",
+        "max_abs_shift": 0.109196,
+        "worst_omit": "Mixture1-131",
+        "both": 0.006625,
+        "min_after": -0.087,
+        "max_after": 0.115821
+      },
+      {
+        "protein": "Q9UGP8",
+        "left": "Mixture1",
+        "right": "Mixture5",
+        "max_abs_shift": 0.109196,
+        "worst_omit": "Mixture1-131",
+        "both": 0.065108,
+        "min_after": -0.028518,
+        "max_after": 0.174304
+      }
+    ],
+    "ref_gap_exceeding_2eps": {
+      "0.01": 40,
+      "0.02": 32,
+      "0.025": 27,
+      "0.03": 24,
+      "0.05": 8,
+      "0.1": 2,
+      "0.15": 0
+    },
+    "proteins_exceeding_in_ge2_plexes": {
+      "0.01": 9,
+      "0.02": 9,
+      "0.025": 9,
+      "0.03": 7,
+      "0.05": 1,
+      "0.1": 0,
+      "0.15": 0
+    },
+    "max_ref_gap": 0.26822
+  },
+  "sl_caveat": "Within-plex SL channel totals in input.pd.rda are summed over only the 10 teaching proteins (not a full proteome background), so SL sensitivity here tests only whether channel-total differences across those 10 proteins explain the duplicate-reference gaps."
+}

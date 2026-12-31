@@ -1,0 +1,4 @@
+read_fractions,cutoff_ro1_purity,sum_at_0.45,sum_at_0.496
+both_marginal_lower,0.40309672,0.93321403,0.87998269
+observed,0.46230364,1.01657159,0.95882396
+both_marginal_upper,0.53482781,1.10711957,1.04448405
