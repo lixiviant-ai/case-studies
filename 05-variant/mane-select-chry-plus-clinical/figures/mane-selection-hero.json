@@ -1,0 +1,23 @@
+{
+  "title": "MANE v1.5 deduplication swaps and filtered chrY/Plus policies",
+  "alt": "Two panels separating full MANE v1.5 deduplication from filtered coding policies (GRCh38.p14). Left: across all 19,363 GeneIDs, status filtering yields 0 swaps, while keeping the first row swaps 28 transcripts (13 same outer span, 3 length-matched) and keeping the last swaps 46 (23 same span, 4 length-matched). Right: across four filtered coding policies, Select with chrY (19,228 transcripts, 19,228 GeneIDs) vs. Select plus Plus Clinical without chrY (19,259 transcripts, 19,185 GeneIDs) nets +31 transcripts, -43 GeneIDs, and 117 membership changes (-43 chrY Select, +74 Plus).",
+  "caption": "Keeping one row per GeneID passes a 19,363-gene count check while silently swapping dozens of MANE Select transcripts, and combining chrY exclusion with MANE Plus Clinical adds transcripts while dropping genes. Panel A compares three rules on the complete MANE v1.5 summary (19,437 rows, 19,363 GeneIDs): status filtering yields 0 swaps (teal diamond), keeping the first row swaps 28 transcripts (3 length-matched in cream, 10 other same-span in blue, 15 different-span in hatched coral; 28 protein differences), and keeping the last row swaps 46 (4 length-matched, 19 other same-span, 23 different-span; 45 protein differences, GATA2 unchanged). Reversing row order flips 28 and 46 because GNAS places its Select row between two Plus Clinical rows. Panel B plots the separate filtered coding policy matrix (chr1 to chr22, chrX, chrY, chrM; positive triplet CDS, 135 Select exclusions) on a non-zero axis starting at 19,165. Select with chrY holds 19,228 transcripts and 19,228 GeneIDs (teal diamond, dashed baseline), Select without chrY holds 19,185 and 19,185 (grey square), and adding Plus Clinical shifts counts to 19,302 across 19,228 with chrY (blue circle linked to hollow GeneID circle) or 19,259 across 19,185 without chrY (coral pair). Comparing 19,228 to 19,259 gives +31 transcripts, -43 GeneIDs, and 117 membership changes (-43 chrY Select, +74 Plus; intersection 19,185). Source: Morales et al. (2022), NCBI/EMBL-EBI MANE v1.5 (GRCh38.p14; RefSeq GCF_000001405.40-RS_2025_08, Ensembl 116).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "mane-selection-hero.png": "348d0837498ad0433e13a616db716913c7e9c9a180eb8ae260724a6b53307142",
+    "mane-selection-hero.svg": "ebc9a7746a9903dc9ead2e7d3ec49602d179de72f2b52a48367613ae0b2234bf"
+  },
+  "inputs": {
+    "pairs.csv": "39359e651d51ec7b65a06280f1a4c40f9b6276cdf93cd12d2456b08ca8397208",
+    "policies.csv": "f428c2096b98e2fed24b053de7569cbe0ad6792d2db704fa752684841b7f6fff",
+    "exclusions.csv": "a41d7384510bc5d7373dcc597ad6f2c1775a3c47e084eaada8cd8916bac61921",
+    "membership.csv": "94bc42037bc80d87288826378a068d8de2cb5dd55525f435bc03d2983b930bdd"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

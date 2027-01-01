@@ -1,0 +1,32 @@
+{
+  "MANE.GRCh38.v1.5.ensembl_genomic.gff.gz": {
+    "bytes": 10349746,
+    "sha256": "69089bbc84d1d3c3ce31c2ed3f85b6c3169fb8836d092a082623c59a43fd22ef",
+    "ncbi_md5": "c1098e415dd549f27e13b2c0833d3057"
+  },
+  "MANE.GRCh38.v1.5.ensembl_genomic.gtf.gz": {
+    "bytes": 8634035,
+    "sha256": "71d4b3c89c9d948683bf0db5d81b00d9ae9f3b943177b74cbd87e68f08e34d66",
+    "ncbi_md5": "e1987a7ad9b004a04c28c3500da116f2"
+  },
+  "MANE.GRCh38.v1.5.ensembl_protein.faa.gz": {
+    "bytes": 7966056,
+    "sha256": "49b71a5acb492cf692f990b584134528877f47b39d4539e1b9f05f607498b71a",
+    "ncbi_md5": "e8c876f5342c95f99b70eff72096b7fc"
+  },
+  "MANE.GRCh38.v1.5.refseq_genomic.gff.gz": {
+    "bytes": 8271212,
+    "sha256": "040f0d4056de2e9a416cd52bc20ff07ef403baadf5f5968faf188907893f6002",
+    "ncbi_md5": "011190055c489f332fb8995fe00822c7"
+  },
+  "MANE.GRCh38.v1.5.refseq_protein.faa.gz": {
+    "bytes": 7180983,
+    "sha256": "b12307f98481b6d8c4e17d9ecd1856ee1f64a63db6507ff7529f669e26f6f372",
+    "ncbi_md5": "efadce6e19c3c7acfd356cf7915c31bd"
+  },
+  "MANE.GRCh38.v1.5.summary.txt.gz": {
+    "bytes": 1115288,
+    "sha256": "d10ace2720681a3b2e0eefd9da4f551274a6b4141ac9bfd6a2565dfb6e9ad55c",
+    "ncbi_md5": "5e82e39c3a0954405cee2163fb7ca2ee"
+  }
+}

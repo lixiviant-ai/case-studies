@@ -1,0 +1,117 @@
+{
+  "file_count": 28,
+  "files": {
+    "AGENTS.md": {
+      "bytes": 8116,
+      "sha256": "220198794b568d876d1592ddeb4c1454f9035464031e6c5e8debc115c569a869"
+    },
+    "check_sign_flips.py": {
+      "bytes": 11042,
+      "sha256": "90ebbd3d92857ecc30f04bc7b472715dc72e867db8a780defab37545eb763e7f"
+    },
+    "compare_python.py": {
+      "bytes": 6480,
+      "sha256": "7509f6ab4de654266657941ae2a9435664093d4a045d292a96d1484558324e44"
+    },
+    "data/paired_panel.csv": {
+      "bytes": 833,
+      "sha256": "4dba7d5fbc2dc76a0358e502f8a57cac5ea5660bbb926aa762311855a68c054c"
+    },
+    "DATA_PROVENANCE.md": {
+      "bytes": 8370,
+      "sha256": "d2a7840dcd9f9470598e7bb34bca7270dc3f9886901d6ff4a11c80f2df5c2cd9"
+    },
+    "explore.html": {
+      "bytes": 12707,
+      "sha256": "0d78f97e506dcb71b5e6ca5ae8394de4a77047ae1de016f7ac6ebf74801a07af"
+    },
+    "figures/Captions.md": {
+      "bytes": 5374,
+      "sha256": "63f3dc73deb8f8ef681a2bd4f1d33e5b2fcdfb6434cd81fbc892e44890781de9"
+    },
+    "figures/lixfig.py": {
+      "bytes": 20047,
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1"
+    },
+    "figures/paired-sign-flip-designs-hero.json": {
+      "bytes": 2992,
+      "sha256": "d29efe40741b02997d2b41944e86cd0810e12e2cbba2c42cd8756c0186e0e6c3"
+    },
+    "figures/paired-sign-flip-designs-hero.png": {
+      "bytes": 207137,
+      "sha256": "e1e9d08837d6634718ce3f397e3d32ed9b37823f039e60af6eee829d3d92120d"
+    },
+    "figures/paired-sign-flip-designs-hero.svg": {
+      "bytes": 203535,
+      "sha256": "e27695df4c1c85d97f0a33586125e0b5ec969c2c775655fd99ccf42e242701c8"
+    },
+    "figures/paired-sign-flip-panel-square.json": {
+      "bytes": 3287,
+      "sha256": "8fa5a6c65be2a733b015c816fff38d95c32a5ab02d5e48d70f78165551872301"
+    },
+    "figures/paired-sign-flip-panel-square.png": {
+      "bytes": 333040,
+      "sha256": "601a7cd8ddaa4ffc4c9d4b58b59d07aad27520afe101f57b318cdc38af5de293"
+    },
+    "figures/paired-sign-flip-panel-square.svg": {
+      "bytes": 234140,
+      "sha256": "a2319f39cbcb3d227fed8efe4de41d70a1710be869a79c3e805571fbbfa1dabc"
+    },
+    "figures/README.md": {
+      "bytes": 3271,
+      "sha256": "4db4c47553bd0367087e8e2f331e09a4733b27e7d9611ebc102bd4088828e8fa"
+    },
+    "make_explorer.py": {
+      "bytes": 7838,
+      "sha256": "b789090e711dc38eba2dcddcb9bfbc0963ee0acbc4dfbbcdb8efc1e8621ff291"
+    },
+    "Methods_Worksheet.md": {
+      "bytes": 7197,
+      "sha256": "b8b8df871d352bb662b2b6aa18e0c4f96414dfd078a271a2a4eaa07c9e4cd1dd"
+    },
+    "README.md": {
+      "bytes": 9029,
+      "sha256": "c11f437dc975581ff0c51e264a767476e1bde20e562b66816d9e2462f1c2d5c1"
+    },
+    "render_figures.py": {
+      "bytes": 38037,
+      "sha256": "c00e72d0740462361329c0bbe96939916fdb02df8d7bd76f6f8a8155b53f7588"
+    },
+    "requirements-comparison.txt": {
+      "bytes": 47,
+      "sha256": "ac67334de68cf14bde7d8481ede48543459809a215592ae0bba47a34cdf27c58"
+    },
+    "SKILL.md": {
+      "bytes": 6593,
+      "sha256": "69383cab2f3ad13dc69ab64d2aad5832fc1781c6193474e4f96996323939fa62"
+    },
+    "tables/assignments.csv": {
+      "bytes": 3952,
+      "sha256": "fd0933780aa601d7ff1d0801a034f744e6faacd7519ab98fea60421ef8132f57"
+    },
+    "tables/designs.csv": {
+      "bytes": 142,
+      "sha256": "45b39fbfb33c57ad77d38fff45ca4d87e77a1b298583aebc107080987fd68fe6"
+    },
+    "tables/panel.csv": {
+      "bytes": 615,
+      "sha256": "bbae5734fc05622e53169efae53e2be9aa5583910f2c90c790c47ecce6f69fa4"
+    },
+    "tables/resolution.csv": {
+      "bytes": 425,
+      "sha256": "660b2b52585a78f25c74262cad980387092d005363a486c2c939d06eb9cc735b"
+    },
+    "tables/skew_null.csv": {
+      "bytes": 258,
+      "sha256": "79cb1f0d1ea9f9850679a7081819b0409b1b11cde698420ec77bcbd043596b31"
+    },
+    "tables/skew_samples.csv": {
+      "bytes": 2286,
+      "sha256": "b168bdb90b99e60099729da484bb562556a4c572cf23af4678f4f596bc347ed1"
+    },
+    "tables/statistics.csv": {
+      "bytes": 144,
+      "sha256": "ac8d2a82e54057cbf94b005f2aa747702b15e803da80996cb44e618b674da2ed"
+    }
+  }
+}

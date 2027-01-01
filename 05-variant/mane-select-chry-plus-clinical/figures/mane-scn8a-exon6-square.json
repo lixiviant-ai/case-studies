@@ -1,0 +1,22 @@
+{
+  "title": "SCN8A exon 6 genomic window and all seven MANE v1.5 length-matched genes",
+  "alt": "Two panels on MANE v1.5 length-matched transcript swaps (GRCh38.p14). Top: SCN8A exon 6 window on chr12 plus strand (51,688,650 to 51,689,200). Select (NM_001330260.2, 51,689,005 to 51,689,096) and Plus Clinical (NM_014191.4, 51,688,758 to 51,688,849) both span 92 bp yet are disjoint (247 bp between starts, 155 bp between intervals), sharing 5,848 of 5,940 CDS bp and differing at 2 of 1,980 amino acids (Select vs. Plus: residue 207 V/I, 212 D/N). Bottom: all 7 length-matched genes giving 128 summary-matched lists (CACNA1C 188 bp/22 aa, SLC39A14 170/20, DNM1 139/15, GRIA3 115/9, NEB 105/28, SCN8A 92/2, SCN2A 92/1) and the GATA2 control.",
+  "caption": "Matching every outer coordinate, ordered exon length, ordered CDS block length, and protein length still misses mutually exclusive exons in seven MANE v1.5 genes. Panel A displays the local genomic window on chr12 (plus strand, 1-based inclusive coordinates 51,688,650 to 51,689,200) for exon 6 of SCN8A (GeneID:6334). Both MANE Select (NM_001330260.2 / ENST00000627620.5, teal block at 51,689,005 to 51,689,096) and MANE Plus Clinical (NM_014191.4 / ENST00000354534.11, coral block at 51,688,758 to 51,688,849) share the same outer span (51,591,233 to 51,812,864), 27 matching exon lengths (11,559 spliced bp), 5,940 GTF CDS bp (5,848 shared, 92 exclusive per side), and 1,980-aa reference proteins. Yet their 92-bp sixth exons are disjoint (247 bases between starts and 155 bases between intervals) and produce 2 reference amino-acid differences (residue 207: V in Select, I in Plus; residue 212: D in Select, N in Plus). Panel B ranks all 7 length-matched genes from tables/seven.csv by exclusive CDS bases per side, separating first-row shortcut swaps (coral bars with circle markers; SCN8A highlighted in cream) from last-row swaps (blue bars with square markers). The seven pairs are CACNA1C (188 bp, 22 aa diffs in 2,138 aa), SLC39A14 (170 bp, 20 in 492), DNM1 (139 bp, 15 in 864), GRIA3 (115 bp, 9 in 894), NEB (105 bp, 28 in 8,525), SCN8A (92 bp, 2 in 1,980), and SCN2A (92 bp, 1 in 2,005: residue 209 D in Select, N in Plus). Choosing independently at these 7 genes generates 2^7 = 128 summary-matched lists with 128 distinct reference protein assignments (a constructed catalog property, not an observed pipeline error rate), while GATA2 (chr3 minus strand) serves as a control whose isoforms differ in outer span yet share identical 1,440-bp GTF CDS and 480-aa proteins (0 differences). Source: Morales et al. (2022), NCBI/EMBL-EBI MANE v1.5 (GRCh38.p14; RefSeq GCF_000001405.40-RS_2025_08, Ensembl 116).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "mane-scn8a-exon6-square.png": "0465f96a7f0fcde5e6d520e2798441b45d3e1ad664cdce209c7d4ac6957937c3",
+    "mane-scn8a-exon6-square.svg": "74ce0618b67ad323266a5237851f18a97c72a003084f8ef9462a468dd278cf67"
+  },
+  "inputs": {
+    "blocks.csv": "2ef38705912b524addc2cc01be418499fdd81e31169335ddfaabcd440dcc11c6",
+    "seven.csv": "4652c899ac89702408adfb3840f8e0b140152e4e06ecba757ce49143f71fb2ed",
+    "pairs.csv": "39359e651d51ec7b65a06280f1a4c40f9b6276cdf93cd12d2456b08ca8397208"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

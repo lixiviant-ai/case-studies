@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which donors decreased together? · Synthetic paired example</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09090b;color:#f4f4f5;font:16px/1.55 Inter,system-ui,sans-serif}
+main{width:min(920px,100%);margin:auto;padding:clamp(16px,5vw,54px) clamp(14px,4vw,44px)}
+h1,h2{font:400 clamp(29px,4.9vw,48px)/1.12 Georgia,serif;color:#fefdd0;margin:12px 0 16px}
+h2{font-size:24px}p{max-width:71ch;color:#d0d0d5;margin:12px 0}small{color:#fefdd0;letter-spacing:.09em;font-size:12px}
+button{color:#f4f4f5;background:#1a1a1e;border:1px solid #898991;min-height:42px;padding:9px 15px;font:inherit;cursor:pointer;border-radius:4px}
+button:hover,button:focus-visible{outline:2px solid #fefdd0;outline-offset:3px}button[aria-pressed=true]{color:#141414;background:#fefdd0;border-color:#fefdd0}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+label{display:block;font-weight:600}select{font:inherit;color:#fff;background:#18181b;padding:8px;border:1px solid #898991;border-radius:4px;width:100%;max-width:350px;margin:5px 0 20px}
+table{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;font-size:clamp(13px,2.1vw,17px);font-variant-numeric:tabular-nums}
+td,th{padding:10px 0;text-align:center}th{font-weight:550;color:#c8c8cb}th:first-child{text-align:left}td{font-weight:650}
+td.warm{color:#ffca79;background:#51331e}td.cool{color:#98d2f6;background:#1c394a}tr:last-child td{border-bottom:2px solid currentColor}td:last-child{color:#fefdd0}
+section{border-top:1px solid #494950;margin-top:25px;padding-top:12px}
+#out{display:grid;grid-template-columns:1fr 1fr;gap:16px}#out p{margin:0}
+strong{display:block;font:400 clamp(26px,4.5vw,42px)/1.3 Georgia,serif;color:#fefdd0;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;height:auto}#tail{margin-top:14px}#legend{color:#d0d0d5;font-size:14px}
+@media(max-width:530px){#out{grid-template-columns:1fr}nav{gap:6px}button{font-size:14px;padding:8px}table{border-spacing:2px}th:first-child{width:36px}}
+</style>
+<main>
+<small>SYNTHETIC EXAMPLE &nbsp; / &nbsp; EIGHT MATCHED PAIRS</small>
+<h1>Which donors decreased together?</h1>
+<p>Each column is a donor. Keep A fixed and choose the three donors where B decreases. Each gene keeps the same eight values. Only the donors receiving B's decreases change, and the combined total stays at 17.</p>
+<nav aria-label="Shared decreases"><button data-h="2">Two shared</button><button data-h="1">One shared</button><button data-h="0">None shared</button></nav>
+<label for="choice">Donors with a decrease in B</label>
+<select id="choice"></select>
+<noscript>This local example uses JavaScript. The same results are in results/placements.csv.</noscript>
+<table aria-label="Signed effects per donor and combined totals">
+<thead><tr><th scope="col">Row</th><th>S1</th><th>S2</th><th>S3</th><th>S4</th><th>S5</th><th>S6</th><th>S7</th><th>S8</th><th>All</th></tr></thead><tbody id="rows"></tbody>
+</table>
+<section id="out" role="status" aria-live="polite" aria-atomic="true">
+<p><strong id="positive"></strong>donors have a positive total</p>
+<p><strong id="pval"></strong>raw two-sided paired sum p-value</p>
+</section>
+<section><h2 id="tail"></h2><p id="legend">Each square is a sign assignment. Outlined gold squares reach or exceed an absolute total of 17. Gray squares fall below it.</p>
+<svg id="grid" viewBox="0 0 512 128" role="img" aria-labelledby="tail legend"></svg>
+<p>One fair sign applies to an entire donor column. For each of the 256 sign patterns, multiply the eight column totals by their signs, sum, then take the absolute value. Count ties.</p>
+<p>The choices above describe different constructed studies. Keep donor identities aligned in real data. This example assumes independent fair assignments and a sharp null. It computes a single raw sum test. GSEApy enrichment and calibrated pathway decisions answer separate questions.</p>
+</section>
+</main>
+<script>
+'use strict';
+const byId=k=>document.getElementById(k);
+const select=byId('choice'), labels=[...document.querySelectorAll('button')];
+const A=[2,2,2,2,2,2,-1,-1];
+for(let i=1;i<=6;i++)for(let j=i+1;j<=7;j++)for(let k=j+1;k<=8;k++){
+  const o=document.createElement('option'); o.value=[i,j,k].join('');
+  o.textContent=[i,j,k].map(n=>'S'+n).join(' · ');select.appendChild(o);
+}
+function render(){
+  const B=A.map((_,i)=>select.value.includes(String(i+1))?-1:2);
+  const C=A.map((a,i)=>a+B[i]);
+  const overlap=B.filter((v,i)=>v<0 && A[i]<0).length;
+  for(const b of labels)b.setAttribute('aria-pressed',String(+b.dataset.h===overlap));
+  const tbody=byId('rows');tbody.replaceChildren();
+  [A,B,C].forEach((v,i)=>{
+    const tr=document.createElement('tr'),th=document.createElement('th');th.scope='row';
+    th.textContent=['A','B','Sum'][i];tr.appendChild(th);
+    for(const z of v){
+      const td=tr.insertCell();td.textContent=(z<0?'−':'+')+Math.abs(z);td.className=z<0?'warm':'cool';
+    }
+    tr.insertCell().textContent=v.reduce((a,b)=>a+b,0);tbody.appendChild(tr);
+  });
+  const grid=byId('grid');grid.replaceChildren();let count=0;
+  for(let t=0;t<256;t++){
+    const signed=C.reduce((sum,x,i)=>sum+((t>>(7-i))&1?-x:x),0);
+    const hit=Math.abs(signed)>=17;if(hit)count++;
+    const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    for(const [k,v] of Object.entries({x:t%32*16+2,y:Math.floor(t/32)*16+2,width:12,height:12,fill:hit?'#f7d78b':'#4f5158',stroke:hit?'#fffddd':'none','stroke-width':1.8}))r.setAttribute(k,v);
+    grid.appendChild(r);
+  }
+  byId('positive').textContent=C.filter(v=>v>0).length+' of 8';
+  byId('pval').textContent=String(count/256);
+  byId('tail').textContent=count+' of 256 assignments reach the threshold';
+}
+for(const b of labels)b.onclick=()=>{select.value=['123','127','678'][+b.dataset.h];render();};
+select.onchange=render;select.value='678';render();
+</script>
+</html>

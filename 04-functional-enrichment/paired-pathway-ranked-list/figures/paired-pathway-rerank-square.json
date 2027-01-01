@@ -1,0 +1,24 @@
+{
+  "title": "Running ES curves after S8 flip and 256-assignment ES tails",
+  "alt": "Two panels on 16 distinct synthetic target genes in a 100-gene ranking. Top: both studies peak at rank 22 (ES 13/14); reversing donor S8 shifts peaks to rank 20 (0.9524) with shared decreases and rank 10 (0.8448) without them. Bottom: 256 global-null flips yield 14/256 versus 12/256 absolute ES tails.",
+  "caption": "Both 16-distinct-profile synthetic studies share the observed curve peaking at rank 22 (walk 13/14; ES 0.928571). Reversing donor S8 across all 100 rows moves peaks to rank 20 (16/16 targets, 20/21) versus rank 10 (8/16 targets, G00 to G07, 0.844770). All 256 global-null flips yield 14/256 versus 12/256 absolute ES tails.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "paired-pathway-rerank-square.png": "a67d292106d63a676e3ea765816bae129199e7d56111bbcf5779df26d50bba13",
+    "paired-pathway-rerank-square.svg": "890076822716e2bd8e629d42e1c440c8457e42b1e9cd519de0f9f9801001ab73"
+  },
+  "inputs": {
+    "distinct_overlap.tsv": "0ced1b7d8b63415b808d0b2259feee2b7225933ee0331550340104b1c126a99d",
+    "distinct_apart.tsv": "abba8d6b1d6542f7f531efaaad43b1f864367bc32faa8ba2a5a542ff1281d485",
+    "distinct.gmt": "bf3d6db809863ce014e10b25e03dcfde5db2ff403868ef3d95456ed81efe17ad",
+    "es_by_sign.csv": "393f612f8487b69e5627b0c2088472ff5fcb07cf146666f3117aeee9d0e151e2",
+    "gseapy.csv": "52e3bd943581d4c2ef2246ea3b6a02ffac697a80119ee2c6d4067cda052eb224"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

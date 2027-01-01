@@ -1,0 +1,10 @@
+pairs,proteins,two_sided_floor,BH_first_possible_rank,BY_largest_cutoff,BY_first_possible_rank,BY_minimum_pairs_for_any_possible_call
+6,1,1/32,1,0.0500000000,1,6
+6,2,1/32,2,0.0333333333,2,6
+6,3,1/32,2,0.0272727273,none,7
+6,6,1/32,4,0.0204081633,none,7
+6,12,1/32,8,0.0161123447,none,7
+6,16,1/32,10,0.0147897096,none,8
+6,100,1/32,63,0.0096387818,none,8
+6,1000,1/32,625,0.0066796065,none,9
+6,10000,1/32,6250,0.0051085015,none,9

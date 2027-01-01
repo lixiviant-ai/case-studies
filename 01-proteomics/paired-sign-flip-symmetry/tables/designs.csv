@@ -1,0 +1,4 @@
+design,assignments,tails,observed_p,size_design,size_if_full_flips
+independent,64,2,1/32,1/32,1/32
+balanced,20,2,1/10,0,1/10
+shared,2,2,1,0,1

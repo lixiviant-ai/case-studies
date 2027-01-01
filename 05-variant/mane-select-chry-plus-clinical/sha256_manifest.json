@@ -1,0 +1,121 @@
+{
+  "file_count": 29,
+  "files": {
+    "AGENTS.md": {
+      "sha256": "fc6afea2d28d378c81788b4fa2ee395f3f45a6a5df305b49c1f827a2c2d0d824",
+      "bytes": 6698
+    },
+    "DATA_PROVENANCE.md": {
+      "sha256": "72bf8271310850b6a1e3db9d1c5888be318c97089ada46ef49465033c6d046fe",
+      "bytes": 8423
+    },
+    "README.md": {
+      "sha256": "7082f3fe9f0f971d4688a29dc70eb10de45d172cbdf93dabefe0b45bdd91f53e",
+      "bytes": 16661
+    },
+    "SKILL.md": {
+      "sha256": "c77f2f4ea02dbc1aebb8db7885dc88db2b7b28c49ca7bad888b3f90845000bcb",
+      "bytes": 6421
+    },
+    "check.py": {
+      "sha256": "7526959341706a2003678787b1eb6f14fd839ffffd61a4910d956eb7a624f836",
+      "bytes": 7795
+    },
+    "check_mane_choices.py": {
+      "sha256": "5c26cedba953997634d8f64463b0ecd3315db201f35f267cca5dd7892e5bfae3",
+      "bytes": 11693
+    },
+    "compare_select.py": {
+      "sha256": "ecaaa1f152f88df877f55c1e91943cb45f515dd93279ce2be436aea524ee443e",
+      "bytes": 5885
+    },
+    "figures/Captions.md": {
+      "sha256": "50938f67e0a4b3740631e9304e4659ec286d5aed9adc695cd6a58d28a69d1554",
+      "bytes": 5210
+    },
+    "figures/README.md": {
+      "sha256": "2de7836a0331290adc8c322270c9b0ac9e69b9a6c3dab0263b3798cbb133e59a",
+      "bytes": 3575
+    },
+    "figures/lixfig.py": {
+      "sha256": "b1203538875143dc5a4e1529a0d320190168d677fce2882441ee8d9c0571e9b1",
+      "bytes": 20047
+    },
+    "figures/mane-scn8a-exon6-square.json": {
+      "sha256": "77612d43cd20982ac89bd6d86158afa659fa5d2a6aa97e7426c3867da8d94120",
+      "bytes": 3321
+    },
+    "figures/mane-scn8a-exon6-square.png": {
+      "sha256": "0465f96a7f0fcde5e6d520e2798441b45d3e1ad664cdce209c7d4ac6957937c3",
+      "bytes": 284193
+    },
+    "figures/mane-scn8a-exon6-square.svg": {
+      "sha256": "74ce0618b67ad323266a5237851f18a97c72a003084f8ef9462a468dd278cf67",
+      "bytes": 231685
+    },
+    "figures/mane-selection-hero.json": {
+      "sha256": "1c3f18a49b46b47d83d4857301f5f52b82886330d7831415d67b423a23ab53cc",
+      "bytes": 2925
+    },
+    "figures/mane-selection-hero.png": {
+      "sha256": "348d0837498ad0433e13a616db716913c7e9c9a180eb8ae260724a6b53307142",
+      "bytes": 203138
+    },
+    "figures/mane-selection-hero.svg": {
+      "sha256": "ebc9a7746a9903dc9ead2e7d3ec49602d179de72f2b52a48367613ae0b2234bf",
+      "bytes": 187684
+    },
+    "pandas_check.py": {
+      "sha256": "96b7edb413ea6cf5c7a7f0bee4d979f180e10f468d85090858f6a75db9aa5476",
+      "bytes": 1929
+    },
+    "render_figures.py": {
+      "sha256": "9fc61ec7217c9e88f7586c30d3b095f1affb11f05ac9b1e480323b419a591aeb",
+      "bytes": 38064
+    },
+    "replay.py": {
+      "sha256": "0da93ebb4a00311fe67a8f2720d9990a686d3faed1a8d93cb94266ddc4acc038",
+      "bytes": 22371
+    },
+    "sources.json": {
+      "sha256": "37a581c7346f96d6fa60ae52681ec92533ba0338d55fd8d3c14e0c4e9fb295a6",
+      "bytes": 1236
+    },
+    "tables/blocks.csv": {
+      "sha256": "2ef38705912b524addc2cc01be418499fdd81e31169335ddfaabcd440dcc11c6",
+      "bytes": 121721
+    },
+    "tables/exclusions.csv": {
+      "sha256": "a41d7384510bc5d7373dcc597ad6f2c1775a3c47e084eaada8cd8916bac61921",
+      "bytes": 11984
+    },
+    "tables/membership.csv": {
+      "sha256": "94bc42037bc80d87288826378a068d8de2cb5dd55525f435bc03d2983b930bdd",
+      "bytes": 9808
+    },
+    "tables/pairs.csv": {
+      "sha256": "39359e651d51ec7b65a06280f1a4c40f9b6276cdf93cd12d2456b08ca8397208",
+      "bytes": 32584
+    },
+    "tables/policies.csv": {
+      "sha256": "f428c2096b98e2fed24b053de7569cbe0ad6792d2db704fa752684841b7f6fff",
+      "bytes": 150
+    },
+    "tables/rule_changes.csv": {
+      "sha256": "078f83a2f5aaef0b0263f578c147097340450ba25b653428806ca1b228a39fbb",
+      "bytes": 6782
+    },
+    "tables/seven.csv": {
+      "sha256": "4652c899ac89702408adfb3840f8e0b140152e4e06ecba757ce49143f71fb2ed",
+      "bytes": 2832
+    },
+    "tables/substitutions.csv": {
+      "sha256": "dbf2b5f308f275b7b71042151d392ede02d1788559a5ace46c6a27f6923117d9",
+      "bytes": 6455
+    },
+    "tables/tie_cases.csv": {
+      "sha256": "3c20f41d4c142d4b2bd8973b9230d92292cac4f8c047c32a85f3cc8741d58f4a",
+      "bytes": 746
+    }
+  }
+}

@@ -1,0 +1,3 @@
+normalization,per_run_min,per_run_max,all_eight_raw,all_eight_first_group_still_at_min,all_eight_keep_direction,failures_over_eight_runs,distinct_original_failures
+fixed,3139,3139,3139,2464,3139,0,0
+refit,3134,3139,3129,2420,3139,13,10

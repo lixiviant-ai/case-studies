@@ -1,0 +1,4 @@
+statistic,tail_count,patterns,p,decimal
+sign_count,18,256,9/128,0.0703125
+signed_rank,50,256,25/128,0.1953125
+linear_sum,220,256,55/64,0.859375

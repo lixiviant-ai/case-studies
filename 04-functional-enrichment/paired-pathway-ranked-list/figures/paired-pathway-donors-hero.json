@@ -1,0 +1,23 @@
+{
+  "title": "Synthetic 8-donor matrices and 56-placement paired-sum tails",
+  "alt": "Two panels on synthetic eight-donor gene effects. Left: with fixed gene totals of 10 and 7, six of eight donor sums are positive when two decreases overlap, versus all eight when none overlap. Right: raw paired-sum p-values across 56 placements drop from 24/256 to 2/256 while GSEApy receives the same ranking.",
+  "caption": "Two synthetic eight-donor tables share gene totals (A = 10, B = 7) and pathway sum (17) yet differ 12-fold in raw paired-sum p-values across 56 placements (24/256 versus 2/256; 256 flips, ties included). GSEApy 1.3.2 receives the same RNK (walk 25/42, ES 0.595238, pinned NES 1.883126, default 1.868028).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "paired-pathway-donors-hero.png": "12df4e4be3fadb56e9a7599d54e50d5105839e1092e984ea289719b6962f90a1",
+    "paired-pathway-donors-hero.svg": "c2e4e78393fb6a7d751bf52655a8ac765f4fc6fa589fd0cd6900ee919f6014bf"
+  },
+  "inputs": {
+    "original_overlap.tsv": "023f71d550258d9696f38beb9df35c7f77f4edc31dbcfd0c120741f41ae763ab",
+    "original_apart.tsv": "8b2d9813347ac06d79d0b1a9208566163a403fbc04fdad95c17b6740d229204a",
+    "placements.csv": "47ff0ae833a12d45082a8e48bf347b39ce1da75b4ccc56669dfdf6064cb184b6",
+    "gseapy.csv": "52e3bd943581d4c2ef2246ea3b6a02ffac697a80119ee2c6d4067cda052eb224"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

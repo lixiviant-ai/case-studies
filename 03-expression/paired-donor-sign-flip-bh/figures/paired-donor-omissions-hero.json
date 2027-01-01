@@ -1,0 +1,22 @@
+{
+  "title": "Donor omissions vs 5% BH cutoff and original-call tracking (GSE96583)",
+  "alt": "Two panels for 10,029 GSE96583 CD14+ monocyte genes tested by paired sign-flips and 5% BH. Left: full-family single-run counts at raw p at or below 1/64 against the 3,135-gene cutoff. All 8 pairs reach 3,139 (+4 margin), while each refitted omission (Pairs 1 to 8, D101 to D1488) reaches 2,565 to 2,852 (283 to 570 short). Right: original 3,139 baseline calls tracked across all 8 refits. All 3,139 keep their mean sign, 3,129 keep raw p below 0.05 in every refit, and 2,420 reach the 1/64 minimum in every refit, yet 5% BH calls fall to 0 in every refit and fixed-factor run.",
+  "caption": "Every leave-one-pair-out refit misses the 3,135-gene 5% Benjamini-Hochberg (BH) cutoff at raw p = 1/64, collapsing 3,139 baseline calls to 0 across all 8 refits and all 8 fixed-factor runs. Panel A shows full-family single-run counts across all 10,029 genes at raw p <= 1/64 for the 8-pair baseline (teal diamond, 3,139, +4 margin) and each refitted 7-pair omission in donor order (Pairs 1 to 8; coral circles, 2,565 to 2,852, 283 to 570 short of the 3,135 dashed cutoff; no later rank qualifies because 1/32 requires 6,269 genes and at most 4,029 reach raw p < 0.05). Panel B tracks only the original 3,139 baseline calls across all 8 refits: all 3,139 keep their mean paired-difference direction, 3,129 keep raw p < 0.05 in every refit, and the same 2,420 reach the 1/64 minimum in every refit (under fixed factors, all 3,139 keep raw p < 0.05 and all 2,464 first-group calls reach 1/64), yet 5% BH calls fall to 0 in every run. Source: Kang et al. (2018), GEO GSE96583 Batch 2 CD14+ monocyte pseudobulk.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "paired-donor-omissions-hero.png": "7758bfb110ef57269182cf4a664ca947efaf6be4002fc7d3a69ab4a77252087a",
+    "paired-donor-omissions-hero.svg": "b78bbf6fc244d2ec5263e0a2b549fa7649b5610d620537aeb3daee910b84d6e7"
+  },
+  "inputs": {
+    "omissions.csv": "551546ef40a0654a4eac655f774b9d6f8e5b583b6d31d2159ca43d7b667101f7",
+    "retention.csv": "d7e49817f25c9996f1bdbabfa83ce3c2c5a7baae189384c31611e968ef37455d",
+    "tiers.csv": "db0f4317dd31d39a24a54e053b946ef0a9d4a212ea27a1cc97d7ab478550fe4b"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

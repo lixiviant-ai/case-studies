@@ -1,0 +1,22 @@
+{
+  "title": "C1QB BH-adjusted p across pair-2 omission and 8-pair JUN reassignment",
+  "alt": "Two separated panels tracking C1QB (10,029 GSE96583 monocyte genes, raw p fixed at 1/64) against the 0.05 BH cutoff. Top: omitting zero-zero pair 2 (D107) with fixed size factors leaves raw p at 1/64 (4/256 to 2/128), shifts genes at or below 1/64 from 3,139 to 2,698 (net -441: 574 left, 133 entered), and raises BH-adjusted p from 0.049921 (called) to 0.058081 (not called). Bottom: separate all-8-pair check after a 61-cell JUN boundary reassignment, zoomed near 0.05. C1QB keeps all 16 counts and raw p = 1/64; BH-adjusted p shifts from 0.049921 (original, 3,139 calls) to 0.049763 (fixed, 3,149 calls) and 0.050113 (refit, 2,467 calls).",
+  "caption": "Cohort rank changes push C1QB across the 5% BH threshold even when its own raw p-value stays fixed at 1/64 across two separate sensitivity checks. Panel A removes donor pair 2 (D107, raw counts 0 and 0 for C1QB) under fixed size factors: C1QB shifts from 4/256 to 2/128 (raw p = 1/64 unchanged), while cumulative genes at raw p <= 1/64 fall from 3,139 to 2,698 (net -441: 574 left the group and 133 entered from outside) and C1QB BH-adjusted p rises from 0.049921 (teal diamond, called) to 0.058081 (coral circle, not called). Panel B resets to all 8 donor pairs and zooms tightly around 0.05 after the published 61-cell JUN boundary reassignment (distinct from the prior 75-cell C1QB scenario). C1QB retains all 16 raw counts and raw p = 1/64, moving from 0.049921 (original labels, 3,139 calls) to 0.049763 with fixed size factors (teal square, 3,149 calls) and 0.050113 after refitting size factors (coral circle, 2,467 calls). Of the 682 genes that lost a call (10 gained), 565 kept their raw p-value; of those, 196 also kept all 16 original counts (206 lost calls kept all 16 counts overall). Source: Kang et al. (2018), GEO GSE96583 Batch 2 CD14+ monocyte pseudobulk.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "paired-donor-c1qb-rank-square.png": "290e788fb4b9a5036ada5cbd0ec34a5792d724d1691360dd82267a1178591ac9",
+    "paired-donor-c1qb-rank-square.svg": "9cd5e54158f9602d6659c57a5652ea0cdfc26392513703785a1056d2dbb80798"
+  },
+  "inputs": {
+    "markers.csv": "9bf53b971fb4e9da73aefd7bd1095ce1824948054c34437689d199ca1e6ca32b",
+    "omissions.csv": "551546ef40a0654a4eac655f774b9d6f8e5b583b6d31d2159ca43d7b667101f7",
+    "reassignments.csv": "2488f531cde165e818dd2ee65c6b174f7dfeb9a1aa556e039bef8a29a41c40c5"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

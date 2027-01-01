@@ -1,0 +1,21 @@
+{
+  "title": "Synthetic 6-protein BH/BY cutoffs and arithmetic BY resolution screen",
+  "alt": "In a synthetic six-protein by six-donor panel, BH selects P01-P04 (adj 0.046875) and BY selects none (adj 0.11484375). After one synthetic P04 D1 log2 intensity changes, neither method selects a protein: BH-adjusted p rises to 0.0625 for P01-P03 and 0.1125 for P04. With six independent donor pairs, the two-sided minimum of 1/32 exceeds every 5% BY cutoff for families of three or more proteins (arithmetic best-case floor across 1 to 10,000 proteins, not a power calculation).",
+  "caption": "With six independent donor pairs, 5% Benjamini-Yekutieli (BY) cannot reject any protein once a prespecified family reaches three or more proteins, and editing one synthetic log2 intensity collapses all four Benjamini-Hochberg (BH) calls to zero. Panel A plots ranks 1 to 6 for the synthetic 6-protein by 6-donor panel (tables/panel.csv, complete rows, log2 differences in exact eighths) against the 6-pair two-sided floor of 2/64 = 0.03125 (dashed cream line). In the base panel, P01 through P04 sit at 0.03125 (cream circles; P05 at 4/64 = 0.0625 and P06 at 64/64 = 1 lie above the plotted y-axis ceiling of 0.058). At rank 4, the teal BH cutoff is 0.03333 (selecting P01 through P04 at BH-adjusted p = 0.046875) and the coral dashed BY cutoff is 0.01361 (0 calls, BY-adjusted p = 0.11484375; the largest BY cutoff at rank 6 is 0.02041, still below 0.03125). Under a deliberate one-value sensitivity edit changing one synthetic log2 intensity for P04 donor D1 (B changed from 16.875 to 17.125 with A fixed at 17), P04 moves off-scale to 6/64 = 0.09375 (fifth in order, BH-adjusted p = 0.1125), leaving only three proteins at 0.03125 where rank-3 BH is 0.02500 and all four BH calls drop to 0 (P01 through P03 BH-adjusted p rises to 0.0625). Panel B plots the largest 5% BY cutoff (0.05/H_m) across all nine family sizes in tables/resolution.csv (m = 1 to 10,000 proteins on a log10 axis) against the 0.03125 floor. Teal diamonds at m = 1 (0.05000) and m = 2 (0.03333) clear the floor with 6 donor pairs, whereas coral circles from m = 3 (0.02727) through m = 10,000 (0.00511) fall strictly below it and require 7 to 9 donor pairs to remove this arithmetic obstruction. For 6 pairs at 5%, BH requires at least ceil(5m/8) proteins at 1/32 (625 of 1,000). This screen is an arithmetic best-case resolution floor assuming complete rows and inclusive ties, not a power calculation; independence or positive regression dependence on the subset of true nulls (PRDS) are standard sufficient conditions for BH control. Source: Lixiviant synthetic companion tables (tables/panel.csv, tables/resolution.csv).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "paired-sign-flip-panel-square.png": "601a7cd8ddaa4ffc4c9d4b58b59d07aad27520afe101f57b318cdc38af5de293",
+    "paired-sign-flip-panel-square.svg": "a2319f39cbcb3d227fed8efe4de41d70a1710be869a79c3e805571fbbfa1dabc"
+  },
+  "inputs": {
+    "panel.csv": "bbae5734fc05622e53169efae53e2be9aa5583910f2c90c790c47ecce6f69fa4",
+    "resolution.csv": "660b2b52585a78f25c74262cad980387092d005363a486c2c939d06eb9cc735b"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

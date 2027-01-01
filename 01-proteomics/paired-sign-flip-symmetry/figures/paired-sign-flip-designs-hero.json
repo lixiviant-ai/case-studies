@@ -1,0 +1,22 @@
+{
+  "title": "Three synthetic paired sign-flip protocols and 5% rejection rates",
+  "alt": "Six observed +1 differences give p = 0.03125 under six independent fair choices, p = 0.10 with mandatory three-left balance, and p = 1 for six readings of a single randomized pair. For these fixed outcomes, applying all 64 patterns rejects at 5% on 3.125%, 10%, and 100% of the respective assignments, while design-specific rates are 3.125%, 0%, and 0%. A separate constructed mean-zero population (+1 with probability 0.9, -9 with 0.1) rejects 53.1442% as a test of the mean alone.",
+  "caption": "Holding six synthetic +1 differences fixed while changing the randomization rule shifts the exact two-sided p-value from 0.03125 to 0.10 to 1, and applying unrestricted flips to a constructed skewed mean-zero population rejects 53.1442% at 5% when treated as a test of the mean alone. Panel A displays all 64 coordinatewise swap assignments as 8x8 grids from tables/assignments.csv: coral diamonds mark the 2 extreme assignments reaching absolute sum 6 (no swaps at top-left, full reversal at bottom-right), teal circles mark other allowed assignments, and hollow circles mark disallowed assignments. Under six independent fair choices (64 assignments), 2/64 gives p = 0.03125; under mandatory 3-left/3-right balance across 6 pairs (20 placements, counts C(3,j)^2), 2/20 gives p = 0.10 even though every pair remains marginally 50% left or right; under 1 randomized pair measured across 6 technical readings (2 assignments), 2/2 gives p = 1. Panel B plots 5% rejection probabilities for these fixed sharp-null outcomes from tables/designs.csv under each design-specific rule (teal bars or diamond at 0%: 3.125%, 0%, 0%) against applying all 64 patterns (valid for the first design at 3.125%; striped coral bars show 10% for balanced and 100% solely for the deliberately duplicated shared-pair control). Below the dashed divider, a separate constructed mean-zero population (6 independent draws of +1 with probability 0.9 and -9 with probability 0.1, tables/skew_null.csv) yields a 53.1442% rejection probability (531,442/1,000,000, cream bar) when unrestricted sign flips are treated as a test of the mean alone. Source: Lixiviant synthetic companion tables (tables/assignments.csv, designs.csv, skew_null.csv).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "paired-sign-flip-designs-hero.png": "e1e9d08837d6634718ce3f397e3d32ed9b37823f039e60af6eee829d3d92120d",
+    "paired-sign-flip-designs-hero.svg": "e27695df4c1c85d97f0a33586125e0b5ec969c2c775655fd99ccf42e242701c8"
+  },
+  "inputs": {
+    "assignments.csv": "fd0933780aa601d7ff1d0801a034f744e6faacd7519ab98fea60421ef8132f57",
+    "designs.csv": "45b39fbfb33c57ad77d38fff45ca4d87e77a1b298583aebc107080987fd68fe6",
+    "skew_null.csv": "79cb1f0d1ea9f9850679a7081819b0409b1b11cde698420ec77bcbd043596b31"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}
