@@ -1,0 +1,578 @@
+metric,gene_id,class,flips_of_6,same_and_ge2_of_6,opposite_ge2_of_6,below2_scenario_numbers
+ordinary_means,FBgn0000071,same_but_smaller,0,3,0,1 4 6
+ordinary_means,FBgn0000079,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0000116,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0000406,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0000567,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0000633,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0001137,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0001224,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0001225,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0001226,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0001967,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0002567,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0002609,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0002773,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0002868,same_but_smaller,0,2,0,1 2 5 6
+ordinary_means,FBgn0003187,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0003360,same_but_smaller,0,4,0,1 2
+ordinary_means,FBgn0003366,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0003447,same_but_smaller,0,1,0,1 2 3 4 6
+ordinary_means,FBgn0003501,same_but_smaller,0,1,0,1 2 3 5 6
+ordinary_means,FBgn0003748,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0004396,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0005660,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0010097,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0010223,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0011260,same_but_smaller,0,3,0,1 2 5
+ordinary_means,FBgn0011589,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0014343,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0015568,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0016715,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0020248,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0020376,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0023091,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0023479,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0023549,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0024288,same_but_smaller,0,3,0,2 3 4
+ordinary_means,FBgn0024315,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0024836,same_but_smaller,0,1,0,1 2 4 5 6
+ordinary_means,FBgn0024977,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0024984,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0025111,same_but_smaller,0,3,0,4 5 6
+ordinary_means,FBgn0025836,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0026415,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0026562,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0026760,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0027111,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0027279,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0027348,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0028373,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0028433,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0028434,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0028939,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0028941,reverse_only_smaller,1,1,0,1 2 3 4 5
+ordinary_means,FBgn0029002,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0029090,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0029167,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0029761,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0029848,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0029896,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0029909,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030041,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0030051,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030262,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030326,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030598,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0030666,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030805,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030904,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030918,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0030954,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031018,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031117,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031127,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031150,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031258,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031322,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031327,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031464,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031547,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031548,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031688,same_but_smaller,0,1,0,1 2 3 4 5
+ordinary_means,FBgn0031689,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0031703,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0031912,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032004,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032405,same_but_smaller,0,3,0,1 2 6
+ordinary_means,FBgn0032422,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032436,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0032498,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032530,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032598,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032638,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0032808,same_but_smaller,0,1,0,1 2 4 5 6
+ordinary_means,FBgn0032879,same_but_smaller,0,1,0,1 3 4 5 6
+ordinary_means,FBgn0033065,same_but_smaller,0,3,0,1 3 5
+ordinary_means,FBgn0033113,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033268,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033277,reverse_only_smaller,2,2,0,2 3 4 6
+ordinary_means,FBgn0033288,same_but_smaller,0,1,0,1 3 4 5 6
+ordinary_means,FBgn0033367,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033368,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033446,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033458,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033481,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033495,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0033541,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033635,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033702,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0033720,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0033724,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033725,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033764,same_but_smaller,0,4,0,1 2
+ordinary_means,FBgn0033775,same_but_smaller,0,1,0,1 2 3 4 5
+ordinary_means,FBgn0033782,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033857,reverse_only_smaller,1,2,0,1 2 5 6
+ordinary_means,FBgn0033913,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0033943,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034010,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034021,same_but_smaller,0,2,0,1 2 4 6
+ordinary_means,FBgn0034067,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034127,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034139,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034159,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034225,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034290,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034354,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034389,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0034391,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034403,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034434,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0034438,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0034636,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0034718,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034736,same_but_smaller,0,3,0,2 3 4
+ordinary_means,FBgn0034751,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034804,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034885,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0034897,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0034911,same_but_smaller,0,1,0,1 3 4 5 6
+ordinary_means,FBgn0035076,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035085,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035147,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035170,reverse_only_smaller,2,4,0,3 5
+ordinary_means,FBgn0035189,same_but_smaller,0,4,0,3 5
+ordinary_means,FBgn0035266,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035267,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035344,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035523,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0035539,reverse_only_smaller,1,2,0,3 4 5 6
+ordinary_means,FBgn0035710,same_but_smaller,0,2,0,1 2 3 4
+ordinary_means,FBgn0035727,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035765,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035789,reverse_only_smaller,1,4,0,2 3
+ordinary_means,FBgn0035932,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035933,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035957,same_but_smaller,0,2,0,1 2 4 6
+ordinary_means,FBgn0035968,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0035969,same_but_smaller,0,1,0,1 2 3 4 6
+ordinary_means,FBgn0036287,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0036560,same_but_smaller,0,2,0,1 2 4 6
+ordinary_means,FBgn0036821,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0036862,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0036985,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0037046,reverse_only_smaller,1,2,0,1 2 3 5
+ordinary_means,FBgn0037153,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0037223,same_but_smaller,0,3,0,1 2 5
+ordinary_means,FBgn0037290,same_but_smaller,0,4,0,1 2
+ordinary_means,FBgn0037635,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0037646,same_but_smaller,0,3,0,2 5 6
+ordinary_means,FBgn0037678,same_but_smaller,0,1,0,1 3 4 5 6
+ordinary_means,FBgn0037754,same_but_smaller,0,2,0,1 2 3 4
+ordinary_means,FBgn0037812,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0037912,reverse_only_smaller,1,4,0,1 2
+ordinary_means,FBgn0037935,reverse_only_smaller,2,1,0,2 3 4 5 6
+ordinary_means,FBgn0038143,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038149,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038198,same_but_smaller,0,2,0,2 4 5 6
+ordinary_means,FBgn0038237,same_but_smaller,0,3,0,2 3 4
+ordinary_means,FBgn0038261,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038351,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038381,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038460,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038484,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038528,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038545,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038603,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038629,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0038832,same_but_smaller,0,3,0,1 2 5
+ordinary_means,FBgn0038975,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039052,same_but_smaller,0,1,0,1 2 3 5 6
+ordinary_means,FBgn0039069,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039094,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039109,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039113,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039155,same_but_smaller,0,5,0,1
+ordinary_means,FBgn0039178,same_but_smaller,0,4,0,3 5
+ordinary_means,FBgn0039419,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039464,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039479,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039485,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039593,same_but_smaller,0,1,0,1 2 3 4 6
+ordinary_means,FBgn0039640,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039651,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0039755,reverse_only_smaller,2,1,0,1 2 4 5 6
+ordinary_means,FBgn0039759,same_but_smaller,0,2,0,1 2 4 6
+ordinary_means,FBgn0039788,same_but_smaller,0,1,0,1 2 3 4 5
+ordinary_means,FBgn0039827,same_but_smaller,0,3,0,3 4 5
+ordinary_means,FBgn0040091,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0040099,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0040391,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0040827,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0040906,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0041605,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0042102,same_but_smaller,0,1,0,1 2 3 5 6
+ordinary_means,FBgn0042106,same_but_smaller,0,1,0,1 3 4 5 6
+ordinary_means,FBgn0043364,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0046258,same_but_smaller,0,2,0,1 2 3 4
+ordinary_means,FBgn0050088,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0050148,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0050281,reverse_only_smaller,2,2,0,1 2 3 5
+ordinary_means,FBgn0050359,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0050463,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0050495,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051092,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051125,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051163,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051462,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051477,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051555,same_but_smaller,0,2,0,1 2 5 6
+ordinary_means,FBgn0051642,same_but_smaller,0,1,0,1 2 3 5 6
+ordinary_means,FBgn0051778,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0051856,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0052024,reverse_only_smaller,2,1,0,1 2 4 5 6
+ordinary_means,FBgn0052135,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0052185,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0052313,same_but_smaller,0,2,0,3 4 5 6
+ordinary_means,FBgn0052407,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0052625,same_but_smaller,0,1,0,1 2 3 4 6
+ordinary_means,FBgn0052677,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0052700,reverse_big,2,4,1,1
+ordinary_means,FBgn0052939,reverse_big,3,2,1,3 5 6
+ordinary_means,FBgn0053137,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0053307,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0053346,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0053468,reverse_only_smaller,2,3,0,1 2 3
+ordinary_means,FBgn0053556,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0053641,reverse_only_smaller,2,1,0,1 2 4 5 6
+ordinary_means,FBgn0053642,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0053643,reverse_only_smaller,2,4,0,1 2
+ordinary_means,FBgn0053868,reverse_big,3,2,1,4 5 6
+ordinary_means,FBgn0062978,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0063498,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0063649,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0063667,same_but_smaller,0,3,0,3 4 6
+ordinary_means,FBgn0085334,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0085359,same_but_smaller,0,4,0,1 2
+ordinary_means,FBgn0085379,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0085407,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0085429,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0085440,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0086367,same_but_smaller,0,2,0,1 2 5 6
+ordinary_means,FBgn0086910,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0087007,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0250829,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0250904,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0259140,same_but_smaller,0,2,0,1 2 4 6
+ordinary_means,FBgn0259151,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0259224,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0259715,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0259740,reverse_big,2,1,1,1 3 4 5
+ordinary_means,FBgn0259741,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0259935,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0260011,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0260429,reverse_only_smaller,1,1,0,2 3 4 5 6
+ordinary_means,FBgn0260963,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0260993,same_but_smaller,0,2,0,1 2 3 5
+ordinary_means,FBgn0261015,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0261284,same_but_smaller,0,3,0,2 4 6
+ordinary_means,FBgn0261359,reverse_only_smaller,1,2,0,3 4 5 6
+ordinary_means,FBgn0261362,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0261388,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0261430,same_but_smaller,0,0,0,1 2 3 4 5 6
+ordinary_means,FBgn0261546,same_but_smaller,0,1,0,2 3 4 5 6
+ordinary_means,FBgn0261552,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0000071,same_but_smaller,0,1,0,1 3 4 5 6
+fixed_layout_mix,FBgn0000078,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0000079,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0000116,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0000406,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0000504,reverse_only_smaller,2,2,0,1 2 3 5
+fixed_layout_mix,FBgn0000567,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0000633,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0001137,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0001224,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0001225,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0001226,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0001967,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0002567,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0002609,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0002773,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0002868,same_but_smaller,0,2,0,1 2 5 6
+fixed_layout_mix,FBgn0003187,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0003360,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0003366,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0003447,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0003501,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0003748,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0004396,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0005660,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0010097,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0010223,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0010395,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0010894,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0011260,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0011589,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0014343,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0015568,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0016715,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0020248,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0020376,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0023091,same_but_smaller,0,2,0,3 4 5 6
+fixed_layout_mix,FBgn0023479,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0023549,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0024288,same_but_smaller,0,5,0,2
+fixed_layout_mix,FBgn0024315,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0024836,same_but_smaller,0,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0024977,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0024984,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0025111,same_but_smaller,0,2,0,3 4 5 6
+fixed_layout_mix,FBgn0026415,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0026562,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0026760,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0027279,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0027348,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0028373,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0028433,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0028434,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0028899,reverse_only_smaller,1,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0028939,same_but_smaller,0,2,0,3 4 5 6
+fixed_layout_mix,FBgn0028941,reverse_only_smaller,1,1,0,1 2 3 4 5
+fixed_layout_mix,FBgn0029002,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029090,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029167,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029659,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029761,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029848,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029896,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0029909,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030041,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0030051,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030262,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030326,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030598,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0030666,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030805,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030904,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030918,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0030954,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031018,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031117,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031127,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031150,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031258,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031322,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031327,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031464,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031547,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031548,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031688,same_but_smaller,0,1,0,1 2 3 4 5
+fixed_layout_mix,FBgn0031689,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0031703,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0031912,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0032004,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0032405,same_but_smaller,0,3,0,1 2 6
+fixed_layout_mix,FBgn0032436,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0032498,same_but_smaller,0,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0032530,reverse_only_smaller,1,2,0,1 2 3 5
+fixed_layout_mix,FBgn0032598,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0032638,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0032730,reverse_big,2,4,1,1
+fixed_layout_mix,FBgn0032808,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033065,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0033113,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033268,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033277,reverse_only_smaller,2,2,0,2 3 4 6
+fixed_layout_mix,FBgn0033288,same_but_smaller,0,1,0,1 3 4 5 6
+fixed_layout_mix,FBgn0033367,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033368,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033446,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033458,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033481,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033495,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0033541,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033635,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033702,same_but_smaller,0,2,0,3 4 5 6
+fixed_layout_mix,FBgn0033720,reverse_only_smaller,1,2,0,3 4 5 6
+fixed_layout_mix,FBgn0033724,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033764,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0033775,same_but_smaller,0,1,0,1 2 3 4 5
+fixed_layout_mix,FBgn0033782,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033857,reverse_only_smaller,1,2,0,1 2 5 6
+fixed_layout_mix,FBgn0033913,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0033943,same_but_smaller,0,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0034010,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034021,same_but_smaller,0,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0034067,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034127,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034139,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034159,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034225,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034290,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0034389,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034391,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034403,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034434,same_but_smaller,0,2,0,1 2 5 6
+fixed_layout_mix,FBgn0034438,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0034636,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0034647,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034718,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034736,same_but_smaller,0,2,0,1 2 3 4
+fixed_layout_mix,FBgn0034751,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034789,reverse_only_smaller,2,2,0,1 2 3 4
+fixed_layout_mix,FBgn0034804,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034885,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034897,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0034911,same_but_smaller,0,1,0,1 3 4 5 6
+fixed_layout_mix,FBgn0035076,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035085,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035147,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035170,reverse_big,2,4,2,
+fixed_layout_mix,FBgn0035189,same_but_smaller,0,4,0,3 5
+fixed_layout_mix,FBgn0035266,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035267,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035344,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035523,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0035539,same_but_smaller,0,2,0,3 4 5 6
+fixed_layout_mix,FBgn0035710,same_but_smaller,0,1,0,1 2 3 4 5
+fixed_layout_mix,FBgn0035727,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035765,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035789,reverse_big,1,3,1,3 4
+fixed_layout_mix,FBgn0035932,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035933,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035957,same_but_smaller,0,2,0,1 2 4 6
+fixed_layout_mix,FBgn0035968,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0035969,same_but_smaller,0,1,0,1 2 3 4 6
+fixed_layout_mix,FBgn0036287,same_but_smaller,0,2,0,3 4 5 6
+fixed_layout_mix,FBgn0036560,same_but_smaller,0,2,0,1 2 4 6
+fixed_layout_mix,FBgn0036576,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0036821,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0036862,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0036985,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0037046,reverse_only_smaller,1,2,0,1 2 3 5
+fixed_layout_mix,FBgn0037153,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0037223,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0037275,reverse_big,2,3,1,1 3
+fixed_layout_mix,FBgn0037290,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0037468,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0037635,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0037646,same_but_smaller,0,2,0,1 2 5 6
+fixed_layout_mix,FBgn0037678,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0037754,same_but_smaller,0,2,0,1 2 3 4
+fixed_layout_mix,FBgn0037812,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0037898,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038143,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038149,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038198,same_but_smaller,0,2,0,2 4 5 6
+fixed_layout_mix,FBgn0038237,same_but_smaller,0,3,0,2 3 4
+fixed_layout_mix,FBgn0038261,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038351,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038381,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038416,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038460,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038484,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038528,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038530,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038545,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038603,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038629,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0038832,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0038975,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039005,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039052,same_but_smaller,0,1,0,1 2 3 5 6
+fixed_layout_mix,FBgn0039094,same_but_smaller,0,1,0,1 2 3 5 6
+fixed_layout_mix,FBgn0039109,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039113,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039155,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0039178,reverse_only_smaller,1,4,0,3 5
+fixed_layout_mix,FBgn0039419,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039464,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039479,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039485,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039500,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039593,same_but_smaller,0,1,0,1 2 3 4 6
+fixed_layout_mix,FBgn0039640,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039651,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0039755,reverse_only_smaller,2,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0039759,same_but_smaller,0,2,0,1 2 4 6
+fixed_layout_mix,FBgn0039788,same_but_smaller,0,2,0,1 2 3 4
+fixed_layout_mix,FBgn0039827,same_but_smaller,0,3,0,1 2 3
+fixed_layout_mix,FBgn0040091,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0040099,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0040271,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0040391,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0040784,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0040827,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0041605,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0041721,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0042102,same_but_smaller,0,1,0,1 2 3 5 6
+fixed_layout_mix,FBgn0042106,reverse_only_smaller,1,1,0,1 3 4 5 6
+fixed_layout_mix,FBgn0043364,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0046258,same_but_smaller,0,2,0,1 2 3 4
+fixed_layout_mix,FBgn0050088,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0050148,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0050281,reverse_only_smaller,1,2,0,1 2 3 5
+fixed_layout_mix,FBgn0050359,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0050463,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0050495,reverse_only_smaller,2,2,0,2 3 4 6
+fixed_layout_mix,FBgn0051092,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0051125,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0051163,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0051363,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0051462,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0051477,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0051555,same_but_smaller,0,2,0,1 2 5 6
+fixed_layout_mix,FBgn0051642,same_but_smaller,0,1,0,1 2 3 5 6
+fixed_layout_mix,FBgn0051856,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0052024,reverse_only_smaller,2,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0052135,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0052185,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0052313,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0052407,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0052625,same_but_smaller,0,2,0,1 2 3 4
+fixed_layout_mix,FBgn0052677,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0052700,reverse_big,1,4,1,1
+fixed_layout_mix,FBgn0052939,reverse_only_smaller,2,2,0,3 4 5 6
+fixed_layout_mix,FBgn0053137,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0053307,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0053346,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0053468,reverse_only_smaller,2,4,0,1 2
+fixed_layout_mix,FBgn0053508,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0053556,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0053641,reverse_only_smaller,2,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0053642,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0053643,reverse_only_smaller,2,4,0,1 2
+fixed_layout_mix,FBgn0053868,reverse_only_smaller,2,2,0,3 4 5 6
+fixed_layout_mix,FBgn0062978,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0063498,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0063649,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0063667,same_but_smaller,0,3,0,3 4 6
+fixed_layout_mix,FBgn0085334,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0085359,same_but_smaller,0,4,0,1 2
+fixed_layout_mix,FBgn0085379,reverse_only_smaller,2,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0085403,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0085407,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0085429,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0085440,reverse_only_smaller,1,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0086367,same_but_smaller,0,1,0,1 2 4 5 6
+fixed_layout_mix,FBgn0086910,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0087007,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0250829,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0250904,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0259140,same_but_smaller,0,2,0,1 2 4 6
+fixed_layout_mix,FBgn0259151,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0259224,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0259715,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0259740,reverse_only_smaller,1,2,0,1 2 3 5
+fixed_layout_mix,FBgn0259741,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0259935,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0260011,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0260429,reverse_only_smaller,1,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0260963,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0260993,same_but_smaller,0,2,0,1 2 3 5
+fixed_layout_mix,FBgn0261284,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0261362,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0261388,same_but_smaller,0,0,0,1 2 3 4 5 6
+fixed_layout_mix,FBgn0261546,same_but_smaller,0,1,0,2 3 4 5 6
+fixed_layout_mix,FBgn0261552,same_but_smaller,0,0,0,1 2 3 4 5 6

@@ -1,0 +1,8 @@
+sample_id	batch	condition
+L05	single-read	untreated
+L02	single-read	untreated
+L07	paired-end	untreated
+L01	paired-end	untreated
+L03	single-read	treated
+L06	paired-end	treated
+L04	paired-end	treated

@@ -1,0 +1,60 @@
+symbol,carrier_count,add_id,add_label,remove_label,best_hits,cost_vs_912,lost_vs_912,gained_vs_912,lost_vs_514,protected_add_id,protected_add_label,protected_remove_label,protected_best_hits,protected_cost_vs_912,protected_lost_vs_912,protected_gained_vs_912,protected_lost_vs_514,panels_with_gene_of_25,all_eligible_carriers
+ACSS1,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ACTR2,4,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,18,R-HSA-2682334 R-HSA-3928662 R-HSA-9658195 R-HSA-9824443
+ACTR3,4,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,18,R-HSA-2682334 R-HSA-3928662 R-HSA-9658195 R-HSA-9824443
+ADGRG6,1,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Muscle contraction,889,23,28,5,28,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Neuronal System,877,35,40,5,0,1,R-HSA-9619665
+ADH1A,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ADH1B,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ADH1C,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ADH5,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ADH6,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ALDH1A1,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ALDH1B1,1,R-HSA-71384,Ethanol oxidation,Muscle contraction,892,20,28,8,28,R-HSA-71384,Ethanol oxidation,Neuronal System,880,32,40,8,0,2,R-HSA-71384
+ARPC3,4,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,18,R-HSA-2682334 R-HSA-3928662 R-HSA-9658195 R-HSA-9824443
+ARPC4,4,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,18,R-HSA-2682334 R-HSA-3928662 R-HSA-9658195 R-HSA-9824443
+ARPC5,4,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,18,R-HSA-2682334 R-HSA-3928662 R-HSA-9658195 R-HSA-9824443
+BBC3,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+BCL2L11,2,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,3,R-HSA-193648 R-HSA-9614657
+CAV2,1,R-HSA-9009391,Extra-nuclear estrogen signaling,Muscle contraction,886,26,28,2,28,R-HSA-9009391,Extra-nuclear estrogen signaling,Neuronal System,874,38,40,2,0,1,R-HSA-9009391
+CD163,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+CITED2,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+CLTB,1,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,9,R-HSA-2682334
+CLTCL1,1,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,9,R-HSA-2682334
+DDIT3,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+DVL2,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+EFNA4,1,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,9,R-HSA-2682334
+EFNB1,2,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,10,R-HSA-2682334 R-HSA-3928662
+ENTPD1,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+EPHA4,1,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,9,R-HSA-2682334
+EPHA5,1,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,9,R-HSA-2682334
+EPHB2,2,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,10,R-HSA-2682334 R-HSA-3928662
+EPHB3,2,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,10,R-HSA-2682334 R-HSA-3928662
+EPHB4,2,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,10,R-HSA-2682334 R-HSA-3928662
+EPHB6,2,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,10,R-HSA-2682334 R-HSA-3928662
+FBLIM1,1,R-HSA-446353,Cell-extracellular matrix interactions,Muscle contraction,890,22,28,6,28,R-HSA-446353,Cell-extracellular matrix interactions,Neuronal System,878,34,40,6,0,1,R-HSA-446353
+FCGR2A,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+GDNF,1,R-HSA-419037,NCAM1 interactions,Muscle contraction,889,23,26,3,26,R-HSA-419037,NCAM1 interactions,Neuronal System,875,37,40,3,0,1,R-HSA-419037
+GFRA1,1,R-HSA-419037,NCAM1 interactions,Muscle contraction,889,23,26,3,26,R-HSA-419037,NCAM1 interactions,Neuronal System,875,37,40,3,0,1,R-HSA-419037
+GGT5,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+LIMK1,2,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,10,R-HSA-2682334 R-HSA-3928662
+LIMS1,1,R-HSA-446353,Cell-extracellular matrix interactions,Muscle contraction,890,22,28,6,28,R-HSA-446353,Cell-extracellular matrix interactions,Neuronal System,878,34,40,6,0,1,R-HSA-446353
+LIMS2,1,R-HSA-446353,Cell-extracellular matrix interactions,Muscle contraction,890,22,28,6,28,R-HSA-446353,Cell-extracellular matrix interactions,Neuronal System,878,34,40,6,0,1,R-HSA-446353
+MAGED1,1,R-HSA-193648,NRAGE signals death through JNK,Muscle contraction,886,26,28,2,28,R-HSA-193648,NRAGE signals death through JNK,Neuronal System,874,38,40,2,0,1,R-HSA-193648
+MYH10,1,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,9,R-HSA-2682334
+MYH9,3,R-HSA-2682334,EPH-Ephrin signaling,Muscle contraction,906,6,24,18,24,R-HSA-2682334,EPH-Ephrin signaling,Neuronal System,890,22,40,18,0,17,R-HSA-2682334 R-HSA-9658195 R-HSA-9824443
+MYO1C,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+NFYA,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+NFYB,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+NFYC,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+NT5E,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+PARVA,1,R-HSA-446353,Cell-extracellular matrix interactions,Muscle contraction,890,22,28,6,28,R-HSA-446353,Cell-extracellular matrix interactions,Neuronal System,878,34,40,6,0,1,R-HSA-446353
+PINK1,1,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Muscle contraction,892,20,28,8,28,R-HSA-9614657,FOXO-mediated transcription of cell death genes,Neuronal System,880,32,40,8,0,2,R-HSA-9614657
+PLK2,2,R-HSA-9658195,Leishmania infection,Muscle contraction,898,14,28,14,28,R-HSA-9658195,Leishmania infection,Neuronal System,886,26,40,14,0,10,R-HSA-9658195 R-HSA-9824443
+PMP22,1,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Muscle contraction,889,23,28,5,28,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Neuronal System,877,35,40,5,0,1,R-HSA-9619665
+PRNP,1,R-HSA-419037,NCAM1 interactions,Muscle contraction,889,23,26,3,26,R-HSA-419037,NCAM1 interactions,Neuronal System,875,37,40,3,0,1,R-HSA-419037
+PRX,1,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Muscle contraction,889,23,28,5,28,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Neuronal System,877,35,40,5,0,1,R-HSA-9619665
+RSU1,1,R-HSA-446353,Cell-extracellular matrix interactions,Muscle contraction,890,22,28,6,28,R-HSA-446353,Cell-extracellular matrix interactions,Neuronal System,878,34,40,6,0,1,R-HSA-446353
+SREBF2,1,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Muscle contraction,889,23,28,5,28,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Neuronal System,877,35,40,5,0,1,R-HSA-9619665
+TEAD1,1,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Muscle contraction,889,23,28,5,28,R-HSA-9619665,EGR2 and SOX10-mediated initiation of Schwann cell myelination,Neuronal System,877,35,40,5,0,1,R-HSA-9619665
+UHMK1,1,R-HSA-9009391,Extra-nuclear estrogen signaling,Muscle contraction,886,26,28,2,28,R-HSA-9009391,Extra-nuclear estrogen signaling,Neuronal System,874,38,40,2,0,1,R-HSA-9009391
+VASP,1,R-HSA-446353,Cell-extracellular matrix interactions,Muscle contraction,890,22,28,6,28,R-HSA-446353,Cell-extracellular matrix interactions,Neuronal System,878,34,40,6,0,1,R-HSA-446353

@@ -1,0 +1,4 @@
+case	outcome	detail
+out_of_order	error	error rownames of the colData:    treated1,treated2,treated3,untreated1,untreated2,untreated3,untreated4    are not in the same order as the colnames of the countData:    untreated1,untreated2,untreated3,untreated4,treated1,treated2,treated3
+keyed	accepted	
+false_positional	accepted	

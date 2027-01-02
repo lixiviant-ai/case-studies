@@ -1,0 +1,3 @@
+view	observed_rows	last_forced_prefix	first_forced_suffix	min_prefix	max_prefix	prefix_choices	worst_binary_probes	true_prefix
+all	186	106	109	106	108	3	2	106
+retained	125	106	none	106	125	20	5	106

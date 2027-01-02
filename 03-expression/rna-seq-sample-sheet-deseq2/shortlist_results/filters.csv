@@ -1,0 +1,9 @@
+metric,k,included,opposite,opposite_both_ge2,any_zero_among_strong
+ordinary_means,1,8781,7432,232,4
+ordinary_means,3,8148,6912,147,0
+ordinary_means,4,7920,6732,131,0
+ordinary_means,7,7456,6337,85,0
+fixed_layout_mix,1,8781,6821,248,4
+fixed_layout_mix,3,8148,6322,165,0
+fixed_layout_mix,4,7920,6163,147,0
+fixed_layout_mix,7,7456,5787,98,0

@@ -1,0 +1,21 @@
+{
+  "title": "Paired CD8 RNA share gain excludes every within-CD8 increase on the TIL10 sensitivity box",
+  "alt": "Two panels on the TIL10 CD8A example (7-13% start, 27-33% end CD8 RNA; no-change line w1 = 2.2472 w0). Left: unconstrained share pairs fit both directions, from 13% to 27% (+8.16% higher) to 7% to 33% (52.20% lower; center 10% to 30% is 25% lower). Right: requiring a 17-23 pp paired gain cuts off both extreme corners so every remaining pair lies above the line (13% to 30% is 0.9739x, -2.61%).",
+  "caption": "Paired-change sensitivity on the fixed-background TIL10 CD8A example (bulk 55.61 to 122.49, B = 1.9925; no-change boundary w1 = 2.2472 × w0). Left: across all share pairs in 7–13% and 27–33%, both within-CD8 directions fit, spanning the extreme corners 13% to 27% (+8.16% higher, 1.0816×) and 7% to 33% (−52.20% lower, 0.4780×), with the center 10% to 30% at 25% lower. Right: adding a paired gain bound of 17–23 percentage points cuts off both extreme corners (14 pp and 26 pp gains), placing every remaining valid pair strictly above the no-change line (worst surviving corner 13% to 30% yields 0.9739×, or −2.61%).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "bulk-expression-paired-change.png": "8ae32e0f641da7cbbd48b92a16068e561c4df5d2ad30a788531a2c937a170156",
+    "bulk-expression-paired-change.svg": "b13f58af7eda9a980cfbeef754939dba89aa2101f979df14ed4423854f449e41"
+  },
+  "inputs": {
+    "signature.csv": "fbeebbff45bf9501435ff6c2898a9a849a1c90a3e5180214505273dcde186262",
+    "paired_change.csv": "bab986b0250462c2f48ac86cb2a666c7b6bae18e00387a87c3da6c797d4cdc86"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

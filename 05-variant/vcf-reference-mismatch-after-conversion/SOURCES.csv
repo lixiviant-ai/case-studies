@@ -1,0 +1,3 @@
+local_name,pinned_url,sha256
+ref.fa.gz,https://raw.githubusercontent.com/google/deepvariant/be7ee2c6f36dd6fc6a07ed48979a6f1e82d307f7/deeptrio/testdata/input/hs37d5.chr20.fa.gz,e865f8bebc13539fbad97fc4cb2b2dd7af08da2bceab7773dd44a52fe8448494
+ref.vcf.gz,https://raw.githubusercontent.com/google/deepvariant/be7ee2c6f36dd6fc6a07ed48979a6f1e82d307f7/deepvariant/testdata/input/test_nist.b37_chr20_100kbp_at_10mb.vcf.gz,50cf21fa136216c6aa92d71120d275965cbc0507d82ec1e98800713d92ef3044

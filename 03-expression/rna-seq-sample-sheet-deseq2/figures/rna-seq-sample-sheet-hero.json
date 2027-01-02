@@ -1,0 +1,23 @@
+{
+  "title": "Twofold mean-CPM shortlist retention under single swaps versus positional error on pasilla",
+  "alt": "Two panels on 284 initial >=2x mean-CPM genes in pasilla (7 libraries, 8,148 retained). Left: across 6 single swaps, 244 keep direction yet dip <2x, 36 reverse <2x, 4 reverse >=2x, and 0 hold >=2x in all 6 (265/284 ruled out by ratio). Right: L02/L03 keeps 26/284 (2,324 rev); positional keeps 0 (6,912 rev, 147 >=2x).",
+  "caption": "Descriptive mean-CPM shortlist stability on the seven-library Drosophila pasilla example (8,148 retained genes; 284 starting at least twofold in either direction). Left: across all 6 layout-preserving single exchanges, 244 keep direction yet dip below twofold at least once, 36 reverse only below twofold, 4 reverse at least twofold once or more, and 0 hold twofold in the original direction across all 6 swaps (265 of 284 ruled out by starting ratio alone). Right: per-swap retention spans 26 to 43 genes (highlighting L02/L03 at 26 kept, 2,324 direction reversals across 8,148 genes, and 46 genes in the fresh list including 18 newcomers), while 6-label positional assignment keeps 0 in the original direction (reversing all 284 initial genes, 147 twofold in the opposite direction, and 6,912 of 8,148 overall). Descriptive CPM comparisons, not DESeq2 significance.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "rna-seq-sample-sheet-hero.png": "2bff008c1fdcce186f8b867cceace627166a217abf0c8de0d3aa37b7c36d9179",
+    "rna-seq-sample-sheet-hero.svg": "4a88bb9e863d2251813dacfc97fdef7dcadda3315276b1a2d725a0447cc6e599"
+  },
+  "inputs": {
+    "shortlist.csv": "940696a2b6238e6accc344bc50fef7e58e762ccdb98890f6f4dd514b0afaf5e2",
+    "scenarios.csv": "51d0074a38f91009f723944c88d9be4ff90acb6752fb2c825d85aec160451959",
+    "sensitivity.csv": "8f8bef72be8fd68024dac73f24db31157cf38bfe9aed4384cc132417dea7a85f",
+    "Shortlist_Methods.md": "86330f2a23d81d6704e87b423b666fbe369b22e8093285f3c923da4cb70a1f39"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

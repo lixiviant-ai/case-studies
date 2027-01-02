@@ -1,0 +1,22 @@
+{
+  "title": "Five pathway swaps lift 10-row coverage from 514 to 912 of 971 shortlist hits",
+  "alt": "Two-panel dark chart of 58 Reactome 98 pathways (971 shortlist hits) in GSE52778 airway smooth muscle. Left: 5 kept BH rows cover 514 hits, and 5 added rows raise the total to 642, 758, 816, 872, and 912, leaving 59 omitted. Right: 5 dropped BH rows (28-46 hits) are nested in kept rows (COL1A1 drops from 7 to 3 rows); 514 stay, 0 lost, 398 gained.",
+  "caption": "Five swaps raise ten-row shortlist coverage from 514 to 912 of 971 distinct hits (93.9% of shortlist hits; 912 of all 3,811 selected symbols, 23.9%) without losing any of the 514 original hits. Left: cumulative coverage in keep-then-add order across the five retained BH rows (teal) and five added replacements (hatched coral) against the 971-hit ceiling (59 omitted). Right: the five dropped BH rows (four nested inside Extracellular matrix organization and Smooth Muscle Contraction nested inside Muscle contraction; COL1A1 drops from 7 to 3 rows) and the 971-hit transition (514 kept, 0 lost, 398 gained, 59 omitted). Data: Himes et al. (2014) GSE52778 and Reactome Release 98 (CC BY 4.0).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "pathway-selection-five-swaps-hero.png": "fe1b6c1e4b86dd743981014270da7739fc14295a290f9d196b9a0b7740c4be18",
+    "pathway-selection-five-swaps-hero.svg": "29887bc457946e784b923ceeb35d2dbee4684bf74d67b3f52ab93d7102abaabb"
+  },
+  "inputs": {
+    "panels.csv": "5db710cdc56244d4c088fb0f55fc51c6543263bc904b46afa8d29e8db8301b2a",
+    "genes.csv": "988ea651c4312e39ec421943b393410be38905daa0498cf3f00879e44d1d1eae",
+    "subsets.csv": "f2cb2113d10eacb3d7b8fc3d2b945bf216d4146f01b5d87b96f8eda5cf45f17e"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,39 @@
+metric,case,changed_condition_ids,reversals_of_8148,both_strong_of_8148,retained_same_ge2,same_below2,opposite_below2,opposite_ge2
+ordinary_means,keyed,,0,0,284,0,0,0
+ordinary_means,single_1,untreated1 treated1,2563,0,43,223,18,0
+ordinary_means,single_2,untreated2 treated1,2324,2,26,245,11,2
+ordinary_means,single_3,untreated3 treated2,2152,1,31,243,9,1
+ordinary_means,single_4,untreated3 treated3,2378,1,37,238,8,1
+ordinary_means,single_5,untreated4 treated2,1683,0,30,247,7,0
+ordinary_means,single_6,untreated4 treated3,1603,0,39,240,5,0
+ordinary_means,other_7,untreated1 untreated3 untreated4 treated1 treated2 treated3,6653,169,0,1,114,169
+ordinary_means,other_8,untreated1 untreated3 treated1 treated3,5047,5,1,62,216,5
+ordinary_means,other_9,untreated1 untreated3 treated1 treated2,4976,10,0,55,219,10
+ordinary_means,other_10,untreated1 untreated4 treated1 treated3,4694,6,3,46,229,6
+ordinary_means,other_11,untreated1 untreated4 treated1 treated2,4573,10,2,53,219,10
+ordinary_means,other_12,untreated2 untreated3 untreated4 treated1 treated2 treated3,6702,164,0,1,119,164
+ordinary_means,other_13,untreated2 untreated3 treated1 treated3,5305,11,1,60,212,11
+ordinary_means,other_14,untreated2 untreated3 treated1 treated2,5227,10,0,55,219,10
+ordinary_means,other_15,untreated2 untreated4 treated1 treated3,5102,8,1,52,223,8
+ordinary_means,other_16,untreated2 untreated4 treated1 treated2,4936,9,0,50,225,9
+ordinary_means,other_17,untreated3 untreated4 treated2 treated3,5074,8,1,69,206,8
+ordinary_means,positional,untreated1 untreated2 untreated3 treated1 treated2 treated3,6912,147,0,0,137,147
+fixed_layout_mix,keyed,,0,0,293,0,0,0
+fixed_layout_mix,single_1,untreated1 treated1,2882,0,31,230,32,0
+fixed_layout_mix,single_2,untreated2 treated1,2596,4,17,254,18,4
+fixed_layout_mix,single_3,untreated3 treated2,1925,1,33,251,8,1
+fixed_layout_mix,single_4,untreated3 treated3,2134,0,42,245,6,0
+fixed_layout_mix,single_5,untreated4 treated2,1548,1,33,256,3,1
+fixed_layout_mix,single_6,untreated4 treated3,1564,0,44,245,4,0
+fixed_layout_mix,other_7,untreated1 untreated3 untreated4 treated1 treated2 treated3,6837,182,0,1,110,182
+fixed_layout_mix,other_8,untreated1 untreated3 treated1 treated3,5312,6,1,41,245,6
+fixed_layout_mix,other_9,untreated1 untreated3 treated1 treated2,5298,15,0,38,240,15
+fixed_layout_mix,other_10,untreated1 untreated4 treated1 treated3,4898,9,3,37,244,9
+fixed_layout_mix,other_11,untreated1 untreated4 treated1 treated2,4840,13,2,40,238,13
+fixed_layout_mix,other_12,untreated2 untreated3 untreated4 treated1 treated2 treated3,6756,171,0,0,122,171
+fixed_layout_mix,other_13,untreated2 untreated3 treated1 treated3,5482,11,1,45,236,11
+fixed_layout_mix,other_14,untreated2 untreated3 treated1 treated2,5442,13,0,41,239,13
+fixed_layout_mix,other_15,untreated2 untreated4 treated1 treated3,5403,8,1,34,250,8
+fixed_layout_mix,other_16,untreated2 untreated4 treated1 treated2,5212,10,0,31,252,10
+fixed_layout_mix,other_17,untreated3 untreated4 treated2 treated3,4529,5,3,84,201,5
+fixed_layout_mix,positional,untreated1 untreated2 untreated3 treated1 treated2 treated3,6322,165,0,2,126,165

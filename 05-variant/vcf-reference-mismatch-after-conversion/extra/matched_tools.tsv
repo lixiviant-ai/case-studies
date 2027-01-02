@@ -1,0 +1,4 @@
+case	rows	strict_exit	warning_exit	warning_mismatches	ebi_format_exit	ebi_assembly_exit	matches
+joined	186	255	0	61	0	1	125
+joined_retained	125	0	0	0	0	0	125
+one_byte	186	0	0	0	0	0	186

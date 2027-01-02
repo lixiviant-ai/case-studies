@@ -1,0 +1,14 @@
+{
+  "workflow": "expression.audit.bulk",
+  "inputs": {
+    "counts": "<counts upload id>",
+    "metadata": "<metadata upload id>",
+    "signature": "<signature upload id>"
+  },
+  "options": {
+    "condition_column": "condition",
+    "control_level": "control",
+    "treated_level": "comparison",
+    "composition_unobserved_fraction": 0.05
+  }
+}

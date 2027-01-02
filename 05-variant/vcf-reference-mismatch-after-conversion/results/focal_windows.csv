@@ -1,0 +1,5 @@
+key,contig,original_pos1,ref,alt,window_start1,window_end1,original_5mer,left_pos1,left_base,right_pos1,right_base,note
+src001,20,10000117,C,T,10000115,10000119,GACTT,10000116,A,10000118,T,First left mismatch (FASTA A vs REF C) and first right mismatch (FASTA T equals ALT)
+src002,20,10000211,C,T,10000209,10000213,ACCAT,10000210,C,10000212,A,Adjacent C passes REF check at both 10000210 (-1) and 10000211 (0); row 1 of left_retained
+src003,20,10000439,T,G,10000437,10000441,CCTTT,10000438,C,10000440,T,Adjacent T passes REF check at both 10000439 (0) and 10000440 (+1); row 1 of right_retained
+src015,20,10002058,T,G,10002056,10002060,TATAG,10002057,A,10002059,A,Left mismatch at 10002057 (FASTA A) flanked by matching T on both sides (10002056 and 10002058)

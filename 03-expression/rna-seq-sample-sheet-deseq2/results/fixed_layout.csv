@@ -1,0 +1,19 @@
+changed_labels,changed_ids,treated_ids,reversals,strong_reversals,focal_ratio
+0,,treated1 treated2 treated3,0,0,6.618449479264949
+2,untreated1 treated1,untreated1 treated2 treated3,2563,0,1.9704066127699855
+2,untreated2 treated1,untreated2 treated2 treated3,2324,2,2.095986793600075
+2,untreated3 treated2,untreated3 treated1 treated3,2152,1,2.0367507772326556
+2,untreated3 treated3,untreated3 treated1 treated2,2378,1,1.8738424528306938
+2,untreated4 treated2,untreated4 treated1 treated3,1683,0,2.0584219618346733
+2,untreated4 treated3,untreated4 treated1 treated2,1603,0,1.893463027468745
+4,untreated1 untreated3 treated1 treated2,untreated1 untreated3 treated3,4976,10,0.7778954922209538
+4,untreated1 untreated3 treated1 treated3,untreated1 untreated3 treated2,5047,5,0.7127857486800703
+4,untreated1 untreated4 treated1 treated2,untreated1 untreated4 treated3,4573,10,0.7863800624945291
+4,untreated1 untreated4 treated1 treated3,untreated1 untreated4 treated2,4694,6,0.7207540771122228
+4,untreated2 untreated3 treated1 treated2,untreated2 untreated3 treated3,5227,10,0.8284851514547373
+4,untreated2 untreated3 treated1 treated3,untreated2 untreated3 treated2,5305,11,0.7602680906859137
+4,untreated2 untreated4 treated1 treated2,untreated2 untreated4 treated3,4936,9,0.8373820679292233
+4,untreated2 untreated4 treated1 treated3,untreated2 untreated4 treated2,5102,8,0.76861129108465
+4,untreated3 untreated4 treated2 treated3,untreated3 untreated4 treated1,5074,8,0.7462072813275552
+6,untreated1 untreated3 untreated4 treated1 treated2 treated3,untreated1 untreated3 untreated4,6653,169,0.18687463161627993
+6,untreated2 untreated3 untreated4 treated1 treated2 treated3,untreated2 untreated3 untreated4,6702,164,0.2129297842583892

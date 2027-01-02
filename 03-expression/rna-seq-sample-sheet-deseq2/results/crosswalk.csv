@@ -1,0 +1,8 @@
+sample_id,source_row_1based,original_file,keyed_condition,positional_condition,keyed_layout,positional_layout
+untreated1,4,untreated1fb,untreated,treated,single-read,single-read
+untreated2,5,untreated2fb,untreated,treated,single-read,paired-end
+untreated3,6,untreated3fb,untreated,treated,paired-end,paired-end
+untreated4,7,untreated4fb,untreated,untreated,paired-end,single-read
+treated1,1,treated1fb,treated,untreated,single-read,single-read
+treated2,2,treated2fb,treated,untreated,paired-end,paired-end
+treated3,3,treated3fb,treated,untreated,paired-end,paired-end

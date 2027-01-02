@@ -1,0 +1,9 @@
+{
+  "workflow": "variant.validate",
+  "inputs": {
+    "request": "<request upload id>",
+    "source": "<source upload id>",
+    "reference": "<reference upload id>"
+  },
+  "options": {}
+}

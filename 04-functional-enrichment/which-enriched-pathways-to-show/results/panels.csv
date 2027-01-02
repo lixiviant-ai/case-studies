@@ -1,0 +1,31 @@
+method,step,id,name,full_bh,hits,new_hits,total,private,shared_label
+ranked,1,R-HSA-1474244,Extracellular matrix organization,5.3049380823143e-11,117,117,117,28,1
+ranked,2,R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,5.677242697659e-11,185,151,268,93,1
+ranked,3,R-HSA-1474290,Collagen formation,9.762422760339e-09,46,0,268,0,0
+ranked,4,R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.1365248516262e-08,35,0,268,0,0
+ranked,5,R-HSA-109582,Hemostasis,1.0294914585997e-07,172,123,391,107,1
+ranked,6,R-HSA-3000171,Non-integrin membrane-ECM interactions,1.0294914585997e-07,44,0,391,0,0
+ranked,7,R-HSA-445355,Smooth Muscle Contraction,1.0294914585997e-07,28,17,408,0,0
+ranked,8,R-HSA-397014,Muscle contraction,2.1835688710093e-07,66,28,436,27,1
+ranked,9,R-HSA-1650814,Collagen biosynthesis and modifying enzymes,3.2053515848474e-07,35,0,436,0,0
+ranked,10,R-HSA-449147,Signaling by Interleukins,1.1823418386294e-06,134,78,514,78,1
+coverage,1,R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,5.677242697659e-11,185,185,185,65,1
+coverage,2,R-HSA-382551,Transport of small molecules,8.4168627010073e-05,178,163,348,112,0
+coverage,3,R-HSA-9012999,RHO GTPase cycle,2.7395700831026e-06,157,132,480,93,0
+coverage,4,R-HSA-109582,Hemostasis,1.0294914585997e-07,172,108,588,67,1
+coverage,5,R-HSA-449147,Signaling by Interleukins,1.1823418386294e-06,134,70,658,59,1
+coverage,6,R-HSA-1474244,Extracellular matrix organization,5.3049380823143e-11,117,66,724,62,1
+coverage,7,R-HSA-1483257,Phospholipid metabolism,0.00023312623854148,73,58,782,58,0
+coverage,8,R-HSA-372790,Signaling by GPCR,2.7395700831026e-06,132,56,838,53,0
+coverage,9,R-HSA-112316,Neuronal System,0.00046509908760764,92,46,884,40,0
+coverage,10,R-HSA-397014,Muscle contraction,2.1835688710093e-07,66,28,912,28,1
+keep_then_add,1,R-HSA-1474244,Extracellular matrix organization,5.3049380823143e-11,117,117,117,62,1
+keep_then_add,2,R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,5.677242697659e-11,185,151,268,65,1
+keep_then_add,3,R-HSA-109582,Hemostasis,1.0294914585997e-07,172,123,391,67,1
+keep_then_add,4,R-HSA-397014,Muscle contraction,2.1835688710093e-07,66,45,436,28,1
+keep_then_add,5,R-HSA-449147,Signaling by Interleukins,1.1823418386294e-06,134,78,514,59,1
+keep_then_add,6,R-HSA-382551,Transport of small molecules,8.4168627010073e-05,178,128,642,112,0
+keep_then_add,7,R-HSA-9012999,RHO GTPase cycle,2.7395700831026e-06,157,116,758,93,0
+keep_then_add,8,R-HSA-1483257,Phospholipid metabolism,0.00023312623854148,73,58,816,58,0
+keep_then_add,9,R-HSA-372790,Signaling by GPCR,2.7395700831026e-06,132,56,872,53,0
+keep_then_add,10,R-HSA-112316,Neuronal System,0.00046509908760764,92,40,912,40,0

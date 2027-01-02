@@ -1,0 +1,22 @@
+{
+  "title": "Bulk CD8A increases despite a 25% within-CD8 drop across four GSE107011 profiles and TIL10 inversion threshold",
+  "alt": "Two panels on constructed immune mixtures. Left: in 4 GSE107011 donors, bulk CD8A rises 1.95x-2.06x (71.8-95.1 to 147.9-188.5 TPM) despite -25% within CD8 (10% to 30% CD8 RNA). Right: TIL10 curve crosses 1.000x at 22.47% CD8 RNA (1.123x at 20%, 0.750x at 30%); +/-2 pp bounds decrease (0.563-0.963x) while +/-3 pp spans 1 (0.478-1.082x).",
+  "caption": "Constructed bulk CD8A mixtures and fixed-baseline inversion bounds. Left: mixing naive CD8 and naive CD4 endogenous TPM profiles from 4 GSE107011 donors (9JD4, 925L, G4YW, DZQV) raises bulk CD8A 1.95× to 2.06× (71.8–95.1 to 147.9–188.5 TPM) when CD8 RNA share increases from 10% to 30% even though within-CD8 CD8A was reduced by 25%. Right: under the fixed TIL10 baseline at its constructed final bulk signal (122.49 TPM, 2.20× baseline), implied within-CD8 expression crosses 1.000× at 22.47% CD8 RNA (22.4721% to 4 decimals), giving an increase below that threshold (1.123× at 20%) and a decrease above it (0.750× at 30%); allowing independent error around both shares resolves a decrease at ±2 pp (0.563–0.963×) and spans equality at ±3 pp (0.478–1.082×).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "bulk-expression-composition-hero.png": "06afaeb05b762b9c50785abbfdf9cb3c8928a6049377e9e5d6962ac409aeb1b8",
+    "bulk-expression-composition-hero.svg": "558b95abe6e6b280c9ea8794f578845d9b5b36d5bd067d405c6cd8ad6c38185a"
+  },
+  "inputs": {
+    "profiles.csv": "f1f514ae220f23eab3b5d5d7aebdbad57ada6d79486cd1fc229253b9e1058cb6",
+    "signature.csv": "fbeebbff45bf9501435ff6c2898a9a849a1c90a3e5180214505273dcde186262",
+    "sprint_mixtures.csv": "5a0b221968a0e26871eab7ac530c3034099f7c4cb2c1c9df265d0ec8b8e55f96"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Budget frontier across 1 to 19 slots and ten-row rule trade-offs",
+  "alt": "Two-panel dark chart of the 58-pathway Reactome 98 shortlist (971 hits) in GSE52778. Left: exact max equals greedy across 1 to 19 slots (912 at 10, 930 at 11, 970 at 18, 971 at 19), above full-BH ranking (514 or 436 at 10; 814 at 19). Right: ten-row rules and swaps (912, MYH10 906 or 890, Smooth Muscle 897, refill 886, largest 826, BH 514/436).",
+  "caption": "Budget frontier across 1 to 19 slots and ten-row rule trade-offs on the 58-pathway Reactome 98 shortlist (971 distinct hits). Left: greedy selection matches the exact maximum at every slot from 1 to 19 (912 at 10, 930 at 11, 970 at 18 omitting only MAGED1, 971 at 19), above full-BH ranking (514 at 10, 436 under the alternate tie, 814 at 19). Right: ten-row rules and gene swaps showing hits and losses from the original 514 ranked hits (solid bars retain all 514; hatched bars drop ranked hits). Data: Himes et al. (2014) GSE52778 and Reactome Release 98 (CC BY 4.0).",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "pathway-selection-label-budget.png": "6f839f6297192a97558012df529b0314da77d9835de057756c62dfc5b4fd65b1",
+    "pathway-selection-label-budget.svg": "91443a9099442bc8d35f2b24009d8a206c54329b7eca7526432cdfd6d8914178"
+  },
+  "inputs": {
+    "frontier.csv": "1a7e5cd7ecde27ce077bbd839947d6f91d0a28e990615a81facd774d3af9e146",
+    "baselines_extended.csv": "3dd9ac68e2c84262954bd63f9b2af04570b92b7d5b0d4977ba41850e050e6aec",
+    "restore_59.csv": "df52bd730d88f5f097f676aeabbc1e7918d99f24c07abcf73b20118e6547593b",
+    "pins.csv": "de41bbbc5385983fa8d096dc3fe09534fe3cc892548f6b0d657711a2e99a31b8"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

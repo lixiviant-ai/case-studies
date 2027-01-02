@@ -1,0 +1,5 @@
+tool	version
+bcftools	bcftools 1.24
+samtools	samtools 1.21
+vcf_validator	vcf_validator version 0.11.0
+vcf_assembly_checker	vcf_assembly_checker 0.11.0

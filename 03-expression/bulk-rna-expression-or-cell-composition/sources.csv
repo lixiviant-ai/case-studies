@@ -1,0 +1,3 @@
+filename,url,sha256
+TIL10_signature.txt,https://raw.githubusercontent.com/omnideconv/immunedeconv/b3fce49bb27b5ae14127e98d94ec95b75b57f94b/inst/extdata/quantiseq/TIL10_signature.txt,76aababc370c143705ee895f094a45eb168b87b10f30783bdcedbe4c4c0fecf9
+GSE107011_Processed_data_TPM.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE107nnn/GSE107011/suppl/GSE107011_Processed_data_TPM.txt.gz,8c4abbdd4a118a051e7ef8ef4858568a3e67e60135733b06dab80b430efc1eb9

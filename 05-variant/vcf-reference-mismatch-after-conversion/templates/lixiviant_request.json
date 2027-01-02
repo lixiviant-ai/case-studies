@@ -1,0 +1,10 @@
+{
+  "workflow": "variant.validate",
+  "version": "1",
+  "inputs": {
+    "request": "request.json",
+    "source": "original.vcf",
+    "reference": "reference.fa"
+  },
+  "options": {}
+}

@@ -1,0 +1,10 @@
+case	input_rows	bcf_strict_exit	bcf_warn_exit	bcf_warn_mismatches	ebi_format_exit	ebi_assembly_exit	ebi_matches
+original	186	0	0	0	0	0	186
+left	186	255	0	145	0	1	41
+right	186	255	0	143	0	1	43
+left_retained	41	0	0	0	0	0	41
+right_retained	43	0	0	0	0	0	43
+restored	186	0	0	0	0	0	186
+mixed_selected	186	0	0	0	0	0	186
+alias_mapped	186	0	0	0	0	0	186
+alias_unmapped	186	255	255	unresolved	0	1	unresolved

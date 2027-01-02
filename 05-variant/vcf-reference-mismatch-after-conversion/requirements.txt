@@ -1,0 +1,3 @@
+# Core verification, key tracing, and pinned source rebuild require only Python 3.10+ standard library.
+# Optional plotting dependency if re-rendering dark-plate figures locally with render_figures.py:
+matplotlib==3.10.8

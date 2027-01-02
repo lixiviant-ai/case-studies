@@ -1,0 +1,17 @@
+{
+  "workflow": "expression.intake",
+  "inputs": {
+    "counts": "<counts upload id>",
+    "metadata": "<metadata upload id>"
+  },
+  "options": {
+    "schema": "lixiviant.expression.intake-preflight.v1",
+    "mode": "tximport_preflight",
+    "sample_id_column": "sample_id",
+    "counts_orientation": "genes_x_observations",
+    "condition_column": "condition",
+    "batch_column": "batch",
+    "allow_reversible_whitespace_trim": false,
+    "allow_fractional_counts": false
+  }
+}

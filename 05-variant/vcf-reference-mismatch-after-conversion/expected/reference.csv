@@ -1,0 +1,4 @@
+delta,snvs,ref_matches,mismatches,wrong_position_among_matches
+0,186,186,0,0
+-1,186,41,145,41
+1,186,43,143,43

@@ -1,0 +1,23 @@
+{
+  "title": "Nine-arm chr20 reference match controls and nearest-match auto-repair failure modes",
+  "alt": "Two panels across 9 chr20 arms (558 0/-1/+1 placements of 186 SNVs). Top: original/restored/mapped pass 186/186 unchanged; ref-guided mixed passes 186/186 (77 moved); left/right retained pass 41/41, 43/43 (0 unchanged); unmapped chr20 unresolved (empty aliases). Bottom: ties (27/145, 28/143), FASTA==ALT (35/145, 52/143; overlaps 7, 11).",
+  "caption": "Reference-check outcomes and nearest-match failure modes across 9 constructed chr20 arms (558 placements of the same 186 biallelic SNVs across original, left, and right on the masked hs37d5 test fixture; the two-export split is separate). Top: literal REF matches (teal) versus source-unchanged positions (blue hatched; hollow coral square for 0). Original, restored, and alias_mapped are byte-identical (186/186 passing and unchanged); reference-guided mixed_selected passes 186/186 while moving 77 positions (41 left, 36 right). Filtered arms left_retained (41/41) and right_retained (43/43) pass REF with 0 unchanged (145 and 143 missing), while alias_unmapped (186 rows, chr20 vs. contig 20, empty alias list) stays unresolved (0/0 evaluable). Bottom: among mismatches (145 left, 143 right), 27/145 (18.6%) and 28/143 (19.6%) have matching REF on both sides (src015 T-A-T), while 35/145 (24.1%) and 52/143 (36.4%) match ALT without any swap (overlaps 7 left, 11 right; do not sum).",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "vcf-validation-controls-square.png": "2ad84de77bc0a0b60f04f71303cea6c7245fb5aadc799bde365650b5bbd69775",
+    "vcf-validation-controls-square.svg": "2dee1572706ce0d0780d9ad53fe8a2600116d00f2ccc4a78b53529a0d24b298c"
+  },
+  "inputs": {
+    "summary.tsv": "26e34fbbe4f3c96bdfc1388eced6577550a8cce49f69757d840c47c8ffd5cfe5",
+    "variant_validate_summary.csv": "612084e052e10dc4b8ba5d40463fec0e4621543b062481008482d657afb789bf",
+    "mismatch_ambiguity.csv": "00aff9e2f7f0334c7ac1d6132aee00a1dd17a03fc94aa7736f92e13790983269",
+    "focal_windows.csv": "b0f9e045c9b5ad0541385fefb769a88d91e6d77c507fb8819e8f8a254fcc2898"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Adjacent reference match at src002 and evidence lost after excluding shifted chr20 SNV mismatches",
+  "alt": "Two panels on 186 chr20 biallelic SNVs shifted -1 on masked hs37d5. Left: src002 (C->T) in ACCAT (20:10,000,209-10,000,213) has adjacent Cs at 10,000,210 (shifted, ATCAT) and 10,000,211 (original, ACTAT); both pass REF. Right: 145/186 fail (78.0%) and 41 match (22.0%); survivors pass REF 41/41 (100%) but keep 0/41 original POS.",
+  "caption": "Why dropping reference mismatches hides a coordinate shift on 186 chr20 biallelic SNVs from the masked hs37d5 test fixture (deliberate −1 shift). Left: around src002 (C→T at 20:10,000,211), the five-base reference window 20:10,000,209–10,000,213 is ACCAT, placing adjacent C bases at 10,000,210 (shifted −1, yielding ATCAT) and 10,000,211 (original 0, yielding ACTAT); both pass literal REF lookup. Right: shifting all 186 SNVs left produces 145 mismatches (78.0%) and 41 accidental matches (22.0%); discarding the 145 failures removes the only records distinguishing offset 0 from +1, leaving 41 of 41 survivors (100%) matching the FASTA while 0 of 41 (0%) remain at their original positions.",
+  "width": 1600,
+  "height": 900,
+  "theme": "plate",
+  "files": {
+    "vcf-reference-mismatch-hero.png": "e6c1a70f1cffae8e456ae8710c3563835b6368c2280d29f00694f14c8b0cf8d9",
+    "vcf-reference-mismatch-hero.svg": "c0d326d05d4d13c3eb74c7a99b65d50ad239b7c4e7325f6d18f144184e6f9f08"
+  },
+  "inputs": {
+    "focal_windows.csv": "b0f9e045c9b5ad0541385fefb769a88d91e6d77c507fb8819e8f8a254fcc2898",
+    "summary.tsv": "26e34fbbe4f3c96bdfc1388eced6577550a8cce49f69757d840c47c8ffd5cfe5",
+    "variant_validate_summary.csv": "612084e052e10dc4b8ba5d40463fec0e4621543b062481008482d657afb789bf"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

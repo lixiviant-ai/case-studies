@@ -1,0 +1,8 @@
+sample_id	batch	condition
+untreated1	single-read	untreated
+untreated2	single-read	untreated
+untreated3	paired-end	untreated
+untreated4	paired-end	untreated
+treated1	single-read	treated
+treated2	paired-end	treated
+untreated1	single-read	untreated

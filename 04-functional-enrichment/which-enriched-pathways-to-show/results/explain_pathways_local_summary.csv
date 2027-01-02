@@ -1,0 +1,7 @@
+request_file,request_sha256_prefix,execution_mode,active_genes,terms,slack,target_min_covered,verdict_plain_language,cover_size,unit_cost,lower_bound_unit_terms,upper_bound_unit_terms,gap_unit_terms,verified_covered_hits,verified_omissions,confirmed_necessary_count,returned_alternatives_count,unresolved_incumbent_count,matches_local_optimum
+cover_58_slack_59.json,590589d7e469,local release build (zero hosted jobs),971,58,59,912,optimal (bounds meet; exact match to local minimum),10,10,10,10,0,912,59,10,0,0,true
+cover_58_slack_58.json,9a829fd58b5c,local release build (zero hosted jobs),971,58,58,913,feasible with open gap (lower bound > 10 rules out any 10-pathway unit-cost cover; incumbent matches a local 11-pathway minimum),11,11,10.048,11,0.952,914,57,0,9,11,true
+cover_58.json,0ef84895a69b,local release build (zero hosted jobs),971,58,0,971,optimal (bounds meet; exact match to local minimum),19,19,19,19,0,971,0,18,1,0,true
+cover_58_slack_1.json,7e5f7b0db942,local release build (zero hosted jobs),971,58,1,970,optimal (bounds meet; exact match to local minimum),18,18,18,18,0,970,1,17,1,0,true
+cover_82.json,a8708261be0a,local release build (zero hosted jobs),1029,82,0,1029,optimal (bounds meet; exact match to local minimum),21,21,21,21,0,1029,0,19,2,0,true
+cover_152.json,a731d2527edb,local release build (zero hosted jobs),1264,152,0,1264,optimal (bounds meet; exact match to local minimum),38,38,38,38,0,1264,0,34,4,0,true

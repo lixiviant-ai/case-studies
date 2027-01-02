@@ -1,0 +1,20 @@
+{
+  "title": "Row versus whole-batch cut resilience in additive RNA-seq batch layouts",
+  "alt": "Two bar panels on 9 Quartet-inspired reference-repeat layouts (45 to 90 repeats, not donors) showing minimum row and batch cuts before D5 vs. M8 breaks (0 = already unsupported). Top: full-rank add_2 breaks at 1 row or batch; split + D6 breaks at 5 D5 or M8 batches vs. 15 rows. Bottom: 6 new rows in 2 batches lift batch cut from 1 to 2.",
+  "caption": "Minimum row losses (teal) versus whole-batch losses (coral hatched) that disconnect D5 versus M8 under additive ~ batch + condition across 9 hypothetical Quartet-inspired reference-material layouts (45 to 90 repeats, not biological donors). Zero means already unsupported. Top: full-rank add_2 still breaks on losing 1 row (bridge1 or bridge2) or 1 batch (B05 or B10), and split + D6 breaks on losing the 5 D5 batches or the 5 M8 batches (losing all 5 F7 batches leaves D5 versus M8 intact). Bottom: with prior batches closed, placing 6 new repeats in 1 new batch leaves N1 critical (2 rows, 1 batch), whereas splitting them across 2 new batches increases the minimum whole-batch loss from 1 to 2 while minimum row loss stays at 2. Structural estimability cuts only, not power or replication guidance.",
+  "width": 1600,
+  "height": 1600,
+  "theme": "plate",
+  "files": {
+    "rna-seq-design-cuts-square.png": "d7d2b0d91387a5a73ffd8cde1c2f75eb42e19c1992dd63786e095b6f7b6b5d11",
+    "rna-seq-design-cuts-square.svg": "fd48311127ab25d0c4914392392af5326dce67ffcd8694dd8dd0cf948c98ba0d"
+  },
+  "inputs": {
+    "design.csv": "545bd444949440ea9f7eea77a26424181c509e7e3ae70bf6f660be10b4ff8621"
+  },
+  "audit": [],
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,7 @@
+file,sha256,terms,genes,memberships,slack,target,local_min_size,evidence
+cover_58.json,0ef84895a69b10321b83b1eb25196bb72e1c5e3761072acd6ff8c34ca44f51ea,58,971,2859,0,971,19,local_reference_only
+cover_58_slack_1.json,7e5f7b0db942df492c030d05021844cd621ee54009f61414a166327052d6eff5,58,971,2859,1,970,18,local_reference_only
+cover_58_slack_59.json,590589d7e4694f7cbed61a010cbba15d18383f25607d10917152c29dd816d365,58,971,2859,59,912,10,local_reference_only
+cover_58_slack_58.json,9a829fd58b5cd28c8c2084844ddaab321b5455dbc2e1eb8e9ebc6364314d276f,58,971,2859,58,913,11,local_reference_only
+cover_82.json,a8708261be0adaf0371d14fdbbdd128dfc2d3e11c60bebcf0c61e54f3a7ddd2f,82,1029,3568,0,1029,21,local_reference_only
+cover_152.json,a731d2527edb72920e566ce8429ac0d9e35fdc48c22fe73451a4aa58ecf2f45b,152,1264,5798,0,1264,38,local_reference_only

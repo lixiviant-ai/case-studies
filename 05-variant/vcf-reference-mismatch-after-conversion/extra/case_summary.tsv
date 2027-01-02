@@ -1,0 +1,4 @@
+file	submitted	matched	moved_submitted	missing	matched_moved	compatible_global_offsets	bytes	vcf_sha256
+joined	186	125	80	0	19	{}	5512	fe9bb46bcd42fe758182e1279dc14c8de873015ade9c003375d87378b6d81e73
+joined_retained	125	125	19	61	19	{0}	3743	d5e7e60ba8e79bd621ac0ca37d5d28af56bb39f59ded972f77b56f84bd03dc5a
+one_byte	186	186	1	0	1	{0}	5512	7e213d80cc20fc6f34eeac1ecffea44d45be5616e6d6bd73f8ea8f5eca5da868

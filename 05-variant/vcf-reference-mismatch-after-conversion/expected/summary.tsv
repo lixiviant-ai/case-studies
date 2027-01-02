@@ -1,0 +1,9 @@
+case	submitted	ref_matches	mismatches	moved	missing	mismatches_tied	mismatches_equal_alt
+original	186	186	0	0	0	0	0
+left	186	41	145	186	0	27	35
+right	186	43	143	186	0	28	52
+alias_mapped	186	186	0	0	0	0	0
+restored	186	186	0	0	0	0	0
+mixed_selected	186	186	0	77	0	0	0
+left_retained	41	41	0	41	145	0	0
+right_retained	43	43	0	43	143	0	0

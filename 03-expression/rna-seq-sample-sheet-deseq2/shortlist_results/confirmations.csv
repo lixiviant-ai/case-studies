@@ -1,0 +1,22 @@
+metric,claim,minimum,agreed_ids,compatible_allocations,min_focal_ratio
+ordinary_means,higher,2,untreated3 untreated4,3,1.970406613
+ordinary_means,higher,2,untreated3 treated1,3,1.893463027
+ordinary_means,higher,2,untreated4 treated1,3,1.873842453
+ordinary_means,higher,2,treated1 treated2,3,1.873842453
+ordinary_means,higher,2,treated1 treated3,3,2.036750777
+ordinary_means,higher,2,treated2 treated3,3,1.970406613
+ordinary_means,at_least_twice,2,treated1 treated3,3,2.036750777
+ordinary_means,full_assignment,3,untreated3 untreated4 treated1,1,6.618449479
+ordinary_means,full_assignment,3,treated1 treated2 treated3,1,6.618449479
+fixed_layout_mix,higher,2,untreated3 untreated4,3,1.875892716
+fixed_layout_mix,higher,2,untreated3 treated1,3,1.824294635
+fixed_layout_mix,higher,2,untreated4 treated1,3,1.806313524
+fixed_layout_mix,higher,2,treated1 treated2,3,1.806313524
+fixed_layout_mix,higher,2,treated1 treated3,3,1.955924056
+fixed_layout_mix,higher,2,treated2 treated3,3,1.875892716
+fixed_layout_mix,at_least_twice,3,untreated1 untreated3 untreated4,2,2.012346755
+fixed_layout_mix,at_least_twice,3,untreated1 treated2 treated3,2,2.012346755
+fixed_layout_mix,at_least_twice,3,untreated3 untreated4 treated1,1,6.478397538
+fixed_layout_mix,at_least_twice,3,treated1 treated2 treated3,1,6.478397538
+fixed_layout_mix,full_assignment,3,untreated3 untreated4 treated1,1,6.478397538
+fixed_layout_mix,full_assignment,3,treated1 treated2 treated3,1,6.478397538

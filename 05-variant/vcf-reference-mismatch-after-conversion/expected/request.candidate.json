@@ -1,0 +1,18 @@
+{
+  "mode": "fail_closed",
+  "operation": "validate",
+  "reference_profile": {
+    "assembly": "b37-chr20-masked-test",
+    "contigs": {
+      "20": {
+        "aliases": [],
+        "length": 63025520,
+        "sha256": "c749110f05671dca127923836e26d15cb7041090a1d6554865573b14c1d3b552"
+      }
+    },
+    "fasta_sha256": "6abfba8b7d2176a6ea3d7d1a05d3d125a1940d492d7ec4c0eba4c71f1b29dde1",
+    "profile_id": "s2-deepvariant-masked-20-v1",
+    "taxon_id": 9606
+  },
+  "schema": "lixiviant.variant.request.v1"
+}
